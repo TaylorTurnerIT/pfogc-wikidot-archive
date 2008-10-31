@@ -1,0 +1,2 @@
+title:Ability Scores
+Ability scores determine your character’s most basic attributes and are used to decide a wide variety of details and statistics. Some class selections require you to have  better than average scores for some of your abilities.
