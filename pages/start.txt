@@ -1,18 +1,12 @@
 title:Pathfinder Open Game Content
-Introduction
-Generating a Character
-Races
-Clases
-Skills
-Feats
-Equipment
-Description
-Combat
-Magic
-Spells
-Additional Rules
-Nonplayer Characters
-Magic Items
-Glossary
-Playtesting
-Character Sheet
+This Wiki is intended to provide a resource for players of Paizo's Pathfinder(tm) role playing game.
+
+Paizo identifies Open Game Content by the following:
+
+Product Identity: The following items are hereby identified as Product Identity, as defined in the Open Game License version 1.0a, Section 1(e), and are not Open Content: All trademarks, registered trademarks, proper names (characters, deities, artifacts, places, etc.), dialogue, plots, storylines, language, incidents, locations, characters, artwork, and trade dress. 
+
+Open Content: Except for material designated as Product Identity (see above), the contents of this Paizo Publishing game product are Open Game Content, as defined in the Open Gaming License version 1.0a Section 1(d). No portion of this work other than the material designated as Open Game Content might be reproduced in any form without written permission. To learn more about the Open Game License and the d20 System License, please visit wizards.com/d20.
+
+The Pathfinder RPG, Beta Playtest Edition is published by Paizo Publishing, LLC under the Open Game License v 1.0a Copyright 2000 Wizards of the Coast, Inc. All other trademarks are property of Paizo Publishing, LLC. ©2008 Paizo Publishing. Printed in China.
+
+Every effort has been made to exclude Product Identity material from this wiki.  Please address any concerns or questions to joe dot shill at gmail dot com.
