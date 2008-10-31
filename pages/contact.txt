@@ -1,0 +1,4 @@
+title:Contact
+[[note]]
+Please change this page according to your needs
+[[/note]]
