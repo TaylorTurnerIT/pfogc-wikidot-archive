@@ -34,7 +34,7 @@ The ability that governs bonus spells depends on what type of spellcaster your c
 Table 2–3: Ability Modifiers and Bonus Spells
 ||Bonus Spells (by Spell Level)||
 ||Score||Modifier||0||1st||2nd||3rd||4th||5th||6th||7th||8th||9th||
-||1||–5|||||||||||||||||||||Can’t cast spells tied to this ability||
+||1||–5||||||||||||||||||||Can’t cast spells tied to this ability||
 ||2–3||–4||||||||||||||||||||Can’t cast spells tied to this ability||
 ||4–5||–3||||||||||||||||||||Can’t cast spells tied to this ability||
 ||6–7||–2||||||||||||||||||||Can’t cast spells tied to this ability||
