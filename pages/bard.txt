@@ -3,8 +3,8 @@ Table 4–3: Bard
 
 
 
-||~         ||~ Base Attack         ||~ Fort||~ Ref||~ Will||~ ||||||||||||~ Spells Per Day||
-||~ Level||~ Bonus||~ Save||~ Save||~ Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
+||~         ||~         ||~ ||~ ||~ ||~ ||||||||||||~ Spells Per Day||
+||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
 ||1st||+0||+0||+2||+2||Bardic knowledge, bardic performance,cantrips, countersong, distraction, fascinate, inspire courage +1||1||—||—||—||—||—||
 ||2nd||+1||+0||+3||+3||Well-versed||2||—||—||—||—||—||
 ||3rd||+2||+1||+3||+3||Inspire competence||3||—||—||—||—||—||
