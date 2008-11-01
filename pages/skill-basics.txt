@@ -58,13 +58,13 @@ The following skill descriptions are either entirely new or altered from recent 
 ||Acrobatics||C||C||—||—||—||C||—||—||C||—||—||Yes||Dex^^1^^||
 ||Appraise||—||C||C||—||—||—||—||—||C||C||C||Yes||Int||
 ||Bluff||—||C||—||—||—||—||—||—||C||C||—||Yes||Cha||
-||Climb||C||C||—||C||C||C||—||C||C||—||—||Yes||Str1||
+||Climb||C||C||—||C||C||C||—||C||C||—||—||Yes||Str^^1^^||
 ||Craft||C||C||C||C||C||C||C||C||C||C||C||Yes||Int||
 ||Diplomacy||—||C||C||—||—||—||C||—||C||—||—||Yes||Cha||
-||Disable Device||—||—||—||—||—||—||—||—||C||—||—||No||Dex1||
+||Disable Device||—||—||—||—||—||—||—||—||C||—||—||No||Dex^^1^^||
 ||Disguise||—||C||—||—||—||—||—||—||C||—||—||Yes||Cha||
-||Escape Artist||—||C||—||—||—||C||—||—||C||—||—||Yes||Dex1||
-||Fly||—||—||—||C||—||—||—||—||—||C||C||No||Dex1||
+||Escape Artist||—||C||—||—||—||C||—||—||C||—||—||Yes||Dex^^1^^||
+||Fly||—||—||—||C||—||—||—||—||—||C||C||No||Dex^^1^^||
 ||Handle Animal||C||—||—||C||C||—||C||C||—||—||—||No||Cha||
 ||Heal||—||—||C||C||—||—||C||C||—||—||—||Yes||Wis||
 ||Intimidate||C||—||—||—||C||C||—||C||C||C||—||Yes||Cha||
@@ -82,12 +82,12 @@ The following skill descriptions are either entirely new or altered from recent 
 ||Perception||C||C||—||C||—||C||—||C||C||—||—||Yes||Wis||
 ||Perform||—||C||—||—||—||C||—||—||C||—||—||Yes||Cha||
 ||Profession||—||C||C||C||C||C||C||C||C||C||C||No||Wis||
-||Ride||C||—||—||C||C||C||C||C||—||—||—||Yes||Dex1||
+||Ride||C||—||—||C||C||C||C||C||—||—||—||Yes||Dex^^1^^||
 ||Sense Motive||—||C||C||—||—||C||C||—||C||—||—||Yes||Wis||
-||Sleight of Hand||—||C||—||—||—||—||—||—||C||—||—||No||Dex1||
+||Sleight of Hand||—||C||—||—||—||—||—||—||C||—||—||No||Dex^^1^^||
 ||Spellcraft||—||C||C||C||—||—||C||C||—||C||C||Yes||Int||
-||Stealth||—||C||—||—||—||C||—||C||C||—||—||Yes||Dex1||
+||Stealth||—||C||—||—||—||C||—||C||C||—||—||Yes||Dex^^1^^||
 ||Survival||C||—||—||C||C||—||—||C||—||—||—||Yes||Wis||
-||Swim||C||—||—||C||C||C||—||C||C||—||—||Yes||Str1||
+||Swim||C||—||—||C||C||C||—||C||C||—||—||Yes||Str^^1^^||
 ||Use Magic Device||—||C||—||—||—||—||—||—||C||C||—||No||Cha||
 ||||||||||||||||||||||||||||C = Class Skill; ^^1^^Armor check penalty applies||
