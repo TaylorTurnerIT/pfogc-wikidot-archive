@@ -1,6 +1,4 @@
-title:pfogc - Pathfinder Open Game Content
-This Wiki is intended to provide a resource for players of Paizo's Pathfinder(tm) role playing game.
-
+title:Main
 [[[Introductrion]]]
 [[[Ability Scores]]]
 [[[Races]]]
