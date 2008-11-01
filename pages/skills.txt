@@ -1,4 +1,7 @@
 title:Skills
++++ [[[Skill Basics]]]
+
++++ [[[Skill Descriptions]]]
 [[[Acrobatics]]]
 [[[Appraise]]]
 [[[Bluff]]]
