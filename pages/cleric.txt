@@ -70,3 +70,5 @@ A cleric who grossly violates the code of conduct required by her god loses all 
 
 > +++ Designer Notes: Orisons
 > In giving clerics the ability to cast orisons at will, it is important to remove cure minor wounds from the game to keep them balanced and prevent them from healing everyone up to full hit points between every fight. Instead, we replaced cure minor wounds with stabilize and inflict minor wounds with bleed, both of which you can find in the Spells and Magic Chapter.
+
+[[[start |pfogc]]]:[[[classes]]]:cleric
