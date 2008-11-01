@@ -136,7 +136,7 @@ A druid of sufficiently high level can select her animal companion from the Alte
 
 
 [[div style="-moz-column-count: 4;-moz-column-gap: 20px;column-count: 4;column-gap: 20px;"]]
-***4th Level or Higher (Level –3)***
+**4th Level or Higher (Level –3)**
 Ape (animal)
 Bear, black (animal)
 Bison (animal)
@@ -153,7 +153,7 @@ Snake, constrictor (animal)
 Snake, Large viper (animal)
 Wolverine (animal)
 
-***7th Level or Higher (Level –6)***
+**7th Level or Higher (Level –6)**
 Bear, brown (animal)
 Dire wolverine
 Crocodile, giant^^1^^ (animal)
@@ -174,7 +174,7 @@ Tiger (animal)
  
  
  
-***10th Level or Higher (Level –9)***
+**10th Level or Higher (Level –9)**
 Bear, polar (animal)
 Dire lion
 Megaraptor (dinosaur)
@@ -182,12 +182,12 @@ Shark, Huge^^1^^ (animal)
 Snake, giant constrictor (animal)
 Whale, orca^^1^^ (animal)
 
-***13th Level or Higher (Level –12)***
+**13th Level or Higher (Level –12)**
 Dire bear
 Elephant (animal)
 Octopus, giant^^1^^ (animal)
 
-***16th Level or Higher (Level –15)***
+**16th Level or Higher (Level –15)**
 Dire shark^^1^^
 Dire tiger
 Squid, giant^^1^^ (animal)
