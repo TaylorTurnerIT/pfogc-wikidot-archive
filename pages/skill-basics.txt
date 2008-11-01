@@ -53,7 +53,7 @@ The following skill descriptions are either entirely new or altered from recent 
 ||Tumble|| Acrobatics||
 ||Use Rope|| —||
 
-Table 5–4: New Skills
++++ Table 5–4: New Skills
 ||~ Skill||~ Bbn||~ Brd||~ Clr||~ Drd||~ Ftr||~ Mnk||~ Pal||~ Rgr||~ Rog||~ Sor||~ Wiz||~ Untrained||~ Ability||
 ||Acrobatics||C||C||—||—||—||C||—||—||C||—||—||Yes||Dex^^1^^||
 ||Appraise||—||C||C||—||—||—||—||—||C||C||C||Yes||Int||
