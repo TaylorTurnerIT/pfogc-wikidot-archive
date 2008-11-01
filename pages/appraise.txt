@@ -1,5 +1,6 @@
 title:Appraise (Int)
 With this skill, you can evaluate the value of any object, picking out priceless treasures from worthless junk. If you are trained in this skill, you can use it in conjunction with detect magic to ascertain the properties of a magic item.
+
 **Check:** The DC of the Appraise checks on non-magical items depends on their value, as noted on the following chart. If you fail the check, you are unable to accurately gauge the value of an item. The GM might invent a value for the item that is wildly off the mark if your check fails by 5 or more. Particularly rare or exotic items might increase the DC of this check by +5.
 
 ||~ Mundane Item Value||~ Appraise DC||
