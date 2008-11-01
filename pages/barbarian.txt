@@ -73,8 +73,7 @@ Rage Powers: As a barbarian gains experience, she learns to harness her rage in 
 : **Surprise Accuracy (Ex)** : The barbarian adds her barbarian level on one attack roll. This power is used as a swift action before the roll to hit. (4 rage points)
 : **Swift Foot (Ex)** : The barbarian gains an enhancement bonus to her speed for 1 round equal to 10 feet per 2 rage points spent. Her speed cannot be increased by more than 30 feet in this way. (2, 4, or 6 rage points)
 : **Terrifying Howl (Su)** : The barbarian unleashes a terrifying howl as a standard action. All enemies within 30 feet must make a Will save (DC equal to 10 + 1/2 the barbarian’s level + the barbarian’s Strength modifier) or be panicked for 1d4+1 rounds. Once an enemy has made a save versus terrifying howl (successful or not) it is immune to this power for 24 hours. A barbarian must have the intimidating glare rage power to select this rage power. A barbarian must be at least 8th level before selecting this power. (8 rage points)
-: **Unexpected Strike (Ex)** : The barbarian can take one additional attack as part of a full-attack action at her highest bonus. This additional attack does not stack with
-haste or other similar effects. A barbarian must be at least 8th level before selecting this power. (8 rage points)
+: **Unexpected Strike (Ex)** : The barbarian can take one additional attack as part of a full-attack action at her highest bonus. This additional attack does not stack with haste or other similar effects. A barbarian must be at least 8th level before selecting this power. (8 rage points)
 ++++ Uncanny Dodge (Ex)
 At 2nd level, a barbarian retains his Dexterity bonus to AC (if any) even if he is caught flatfooted or struck by an invisible attacker. He still loses his Dexterity bonus to AC if immobilized. If a barbarian already has uncanny dodge from a different class, he automatically gains improved uncanny dodge (see below) instead.
 ++++ Trap Sense (Ex)
