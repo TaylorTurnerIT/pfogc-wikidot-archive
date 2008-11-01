@@ -13,3 +13,24 @@ The following skill descriptions are either entirely new or altered from recent 
 
 > +++ Designer Notes: Prestige Skills
 > With the changes to the skill system, the requirements to enter various prestige classes must change as well. Whenever a prestige class calls for a number of skill ranks, you can qualify for the prestige class if you meet that number of ranks –3 if you also have the skill as a class skill. If you do not have the skill as a class skill, you must possess double that number of ranks. For example, a 3.5 prestige class might require eight ranks in Move Silently. In the Pathfinder RPG, it instead requires five ranks of the Stealth skill if Stealth is one of your class skills and ten ranks if it is not.
+
++++ Table 5–1: Skill Points
+||~ Class||~ Skill Points||
+||Barbarian|| 4 + Int modifier||
+||Bard|| 6 + Int modifier||
+||lCleric|| 2 + Int modifier||
+||Druid|| 4 + Int modifier||
+||Fighter|| 2 + Int modifier||
+||Monk|| 4 + Int modifier||
+||Paladin|| 2 + Int modifier||
+||Ranger|| 6 + Int modifier||
+||Rogue|| 8 + Int modifier||
+||Sorcerer|| 2 + Int modifier||
+||Wizard|| 2 + Int modifier||
+
++++ Table 5–2: Skill Check Bonuses
+||~ Skill||~ Skill Check is Equal To^^1^^||
+||Untrained|| 1d20 + Ability modifier + racial modifier||
+||Trained|| 1d20 + Skill ranks + ability modifier + racial modifier||
+||Trained Class Skill|| 1d20 + Skill ranks + ability modifier + racial modifier + 3||
+||||^^1^^ Armor check penalty applies to all Strength and Dexterity-based skill checks.||
