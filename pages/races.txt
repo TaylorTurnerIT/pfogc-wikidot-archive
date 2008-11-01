@@ -25,7 +25,7 @@ Goblin, Orc, and Undercommon.
 Since the dawn of history, the elves have looked upon the other races from their forest abodes, watching them grow and prosper, struggling through barbarism and war. The elves are eternal, or nearly so, having life spans that rival the mighty dragons. While most elves live in woodland settings, others dwell in towering elven cities, full of graceful spires that blend in with the surrounding trees. Some elves choose to leave their kin behind and mingle with the other races, dwelling alongside them but never quite belonging. Elves are patient craftsmen, spending years perfecting their art, be it sword smithing, armor crafting, poetry, or song.
 
 ++ Elf Racial Traits
-+2 Dexterity, +2 Intelligence, –2 Constitution: Elves are nimble, both in body and mind, but their form is frail.
+**+2 Dexterity, +2 Intelligence, –2 Constitution:** Elves are nimble, both in body and mind, but their form is frail.
 **Medium:** Elves are Medium creatures, and have no bonuses or penalties due to their size.
 **Normal Speed:** Elves have a base speed of 30 feet.
 **Low-Light Vision:** Elves can see twice as far as humans in conditions of poor illumination.
