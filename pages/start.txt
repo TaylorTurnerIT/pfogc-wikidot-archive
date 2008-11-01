@@ -1,21 +1,20 @@
 title:pfogc - Pathfinder Open Game Content
 This Wiki is intended to provide a resource for players of Paizo's Pathfinder(tm) role playing game.
 
-Introduction
-Ability Scores
-Races
-Classes
-Skills
-Feats
-Equipment
-Description
-Combat
-Magic
-Spells
-Additional Rules
-Nonplayer Characters
-Magic Items
-Glossary
-Playtesting
-Character Sheet
+[[[Introductrion]]]
+[[[Ability Scores]]]
+[[[Races]]]
+[[[Classes]]]
+[[[Skills]]]
+[[[Feats]]]
+[[[Equipment]]]
+[[[Description]]]
+[[[Combat]]]
+[[[Magic]]]
+[[[Spells]]]
+[[[Additional Rules]]]
+[[[Nonplayer Characters]]]
+[[[Magic Items]]]
+[[[Glossary]]]
+[[[Playtesting]]]
 [[[Open Game Content]]]
