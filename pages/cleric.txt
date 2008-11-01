@@ -50,9 +50,7 @@ A cleric may channel energy a number of times per day equal to 3 + her Charisma 
 Each cleric must choose a deity. Each deity has a number of domains associated with its faith, and its clerics must choose two of these domains to focus on.  Each domain grants a number of domain powers dependent upon the level of the cleric, as well as a number of bonus spells. A cleric gains both of the listed powers and bonus spells granted by her domains at each of the listed levels. See the Spells Chapter for more information.
 If your cleric is not devoted to a particular deity, you still select two domains to represent her spiritual inclinations. 
 ++++ Orisons (Sp)
-Clerics can prepare a number of orisons, or 0-level spells, each day. They can cast these spells at will as a spell-like ability. The number of orisons a cleric can prepare
-each day is noted in Table 4–5 under “Spells per day.” Orisons are treated like any other spell cast by the cleric in terms of duration and other variables based on level. Orisons cannot
-be channeled through spontaneous casting. 
+Clerics can prepare a number of orisons, or 0-level spells, each day. They can cast these spells at will as a spell-like ability. The number of orisons a cleric can prepare each day is noted in Table 4–5 under “Spells per day.” Orisons are treated like any other spell cast by the cleric in terms of duration and other variables based on level. Orisons cannot be channeled through spontaneous casting. 
 ++++ Spontaneous Casting
 A good cleric (or a neutral cleric of a good deity) can channel stored spell energy into healing spells that she did not prepare ahead of time. The cleric can “lose” any prepared spell that is not an orison in order to cast any cure spell of the same spell level or lower (a cure spell is any spell with “cure” in its name).
 An evil cleric (or a neutral cleric of an evil deity) can’t convert prepared spells to cure spells but can convert them to inflict spells (an inflict spell is one with “inflict” in its name).
