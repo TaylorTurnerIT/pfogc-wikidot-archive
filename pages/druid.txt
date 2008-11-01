@@ -193,6 +193,6 @@ Dire tiger
 Squid, giant^^1^^ (animal)
 Triceratops (dinosaur)
 Tyrannosaurus (dinosaur)
-^^1^^ Available only in an aquatic
-environment.
+
+^^1^^ Available only in an aquatic environment.
 [[/div]]
