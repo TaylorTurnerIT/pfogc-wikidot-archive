@@ -1,4 +1,6 @@
 title:Skills
+[[[start |main]]]
+
 +++ [[[Skill Basics]]]
 
 +++ [[[Skill Descriptions]]]
