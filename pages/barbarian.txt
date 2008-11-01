@@ -1,16 +1,20 @@
 title:Barbarian
 **Alignment:** Any nonlawful.
 **Hit Die:** d12.
-++Class Skills
++++ Class Skills
 The barbarian’s class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Handle Animal (Cha), Intimidate (Cha), Knowledge (nature) (Int), Perception (Wis), Ride (Dex),
 Survival (Wis), and Swim (Str).
-**Skill Ranks Per Level:** 4 + Int modifier.
++++ Skill Ranks Per Level
+ 4 + Int modifier.
 
-++Class Features
+++ Class Features
 All of the following are class features of the barbarian.
- **Weapon and Armor Proficiency:** A barbarian is proficient with all simple and martial weapons, light armor, medium armor, and shields (except tower shields).
- **Fast Movement (Ex):** A barbarian’s land speed is faster than the norm for her race by +10 feet. This benefit applies only when he is wearing no armor, light armor, or medium armor, and not carrying a heavy load. Apply this bonus before modifying the barbarian’s speed because of any load carried or armor worn.
- **Rage (Ex):** A barbarian can call upon inner reserves of strength and ferocity, granting her additional combat prowess. Starting at 1st level, a barbarian gains a number of rage points equal to 4 + her Constitution modifier. At each level after 1st, she gains an additional number of rage points equal to 2 + her Constitution modifier.
+ +++ Weapon and Armor Proficiency
+ A barbarian is proficient with all simple and martial weapons, light armor, medium armor, and shields (except tower shields).
+ +++ Fast Movement (Ex):
+A barbarian’s land speed is faster than the norm for her race by +10 feet. This benefit applies only when he is wearing no armor, light armor, or medium armor, and not carrying a heavy load. Apply this bonus before modifying the barbarian’s speed because of any load carried or armor worn.
++++ Rage (Ex):
+A barbarian can call upon inner reserves of strength and ferocity, granting her additional combat prowess. Starting at 1st level, a barbarian gains a number of rage points equal to 4 + her Constitution modifier. At each level after 1st, she gains an additional number of rage points equal to 2 + her Constitution modifier.
 Temporary increases to Constitution, such as those gained from rage and spells like bear’s endurance, do not increase a barbarian’s total number of rage points. A
 barbarian must spend one rage point to enter a rage and one additional point at the start of any round spent in rage. In addition, rage points can be spent to activate rage powers. A barbarian can enter rage as a free action. Rage points are renewed after resting for 8 hours, although these hours do not need to be consecutive.
 While in rage, a barbarian gains a +4 bonus to her Strength and Constitution, as well as a +2 morale bonus on Will saves. In addition, she takes a –2 penalty to Armor Class. The increase to Constitution grants the barbarian 2 hit points per Hit Dice, but these disappear when the rage ends and are not lost first like temporary hit points. While in rage, a barbarian cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration.
