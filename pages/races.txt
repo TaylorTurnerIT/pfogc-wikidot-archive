@@ -21,10 +21,10 @@ regardless of whether or not they are actively looking.
 Goblin, Orc, and Undercommon.
 **Favored Class:** The favored class of dwarves is cleric or fighter. This choice must be made at 1st level and cannot be changed.
 
-+Elves
++ Elves
 Since the dawn of history, the elves have looked upon the other races from their forest abodes, watching them grow and prosper, struggling through barbarism and war. The elves are eternal, or nearly so, having life spans that rival the mighty dragons. While most elves live in woodland settings, others dwell in towering elven cities, full of graceful spires that blend in with the surrounding trees. Some elves choose to leave their kin behind and mingle with the other races, dwelling alongside them but never quite belonging. Elves are patient craftsmen, spending years perfecting their art, be it sword smithing, armor crafting, poetry, or song.
 
-++Elf Racial Traits
+++ Elf Racial Traits
 +2 Dexterity, +2 Intelligence, –2 Constitution: Elves are nimble, both in body and mind, but their form is frail.
 Medium: Elves are Medium creatures, and have no bonuses or penalties due to their size.
 Normal Speed: Elves have a base speed of 30 feet.
@@ -38,10 +38,10 @@ Languages: Elves begin play speaking Common and Elven. Elves with high Intellige
 and Sylvan.
 Favored Class: The favored class of elves is ranger or wizard. This choice must be made at 1st level and cannot be changed.
 
-+Gnomes
++ Gnomes
 Where the elves have a tie to nature, gnomes are linked to the fey that inhabit the quiet corners of the world. While many can seem whimsical and distant, gnomes that dwell alongside other races often take to one craft or profession with obsessive zeal, using that passion to root them in their surroundings. Many view such gnomes as eccentric, as their passions tend toward invention, alchemy, or other technical pursuits. Those that dwell with fey are often the opposite, their lives full of frivolous endeavors, making them seem odd and fickle to outside observers. Even these gnomes take to one passion or another, usually music, song, or poetry. Some theorize that without passion, a gnome fades into the wild to join the fey forever. 
 
-++Gnome Racial Traits
+++ Gnome Racial Traits
 +2 Constitution, +2 Charisma, –2 Strength: Gnomes are physically weak but surprisingly hardy, and their attitude makes them naturally agreeable.
 Small: Gnomes are Small creatures, and gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, and a +4 size bonus on Stealth checks.
 Slow Speed: Gnomes have a base speed of 20 feet. 
@@ -56,10 +56,10 @@ Defensive Training: Gnomes get a +4 dodge bonus to AC against monsters of the gi
 Languages: Gnomes begin play speaking Common, Gnome, and Sylvan. Gnomes with high Intelligence scores can choose any of the following: Draconic, Dwarven, Elven, Giant, Goblin, and Orc.
 Favored Class: The favored class of gnomes is bard or sorcerer. This choice must be made at 1st level and cannot be changed.
 
-+Half-elves
++ Half-elves
 Born from elven and human parents, half-elves have trouble adjusting to either society. Ever since the elves and humans first met, there have been half-elves. Most halfelves are born from loving couples who tend their offspring in a manner best suited to their lifestyle. Half-elves tend to follow the societal path that they were  raised in. While this is typically human, making those half-elves passionate and energetic, some are raised in elven clans, making them more reserved and deliberate. In either case, traits from the other parent seem to slip through, causing them no end of trouble among their peers. Like their human ancestors, half-elves are skilled at nearly any craft. Half-elves tend to be wanderers, as they find it difficult to fit in anywhere. It is no surprise, then, that many turn to a life of adventuring.
 
-++Half-Elf Racial Traits
+++ Half-Elf Racial Traits
 +2 to one ability score: Half-elf characters get a +2 bonus on one ability score of their choice at creation, to represent their varied nature.
 Medium: Half-elves are Medium creatures, and have no bonuses or penalties due to their size.
 Normal Speed: Half-elves have a base speed of 30 feet.
@@ -72,11 +72,11 @@ Languages: Half-elves begin play speaking Common and Elven. Half-elves with high
 such as Druidic).
 Favored Class: Half-elves can choose any one class as their favored class at 1st level. Once made, this choice cannot be changed.
 
-+Half-orcs
++ Half-orcs
 Born from orc and human parents, half-orcs are outcasts, looked upon with fear, hatred, and pity by most of the civilized world. Half-orcs are not a new phenomenon: in
 the days when orcs and humans clashed endlessly, many who found themselves caught in-between were the subjects of terrible violence, with half-orcs as the  byproduct. While many half-orcs today share this dark history, others come from entire communities of half-orcs, bound together by their common lineage. Half-orcs favor many of the traits of their less-civilized parents, tending toward violence and a dark, brooding outlook. From their human parentage, half-orcs are gifted with a wide variety of passions. While these stereotypes are not universal, they are quite common. Half-orcs raised in orc society tend to blend in, earning positions of respect so long as they can physically match their peers. Those raised in human society often find themselves the targets of cruel prejudices and are frequently the suspect whenever a crime is uncovered. Due to such difficulties, many half-orcs turn to lives of crime or adventuring, where their combination of strength and wits serves them best.
 
-++Half-Orc Racial Traits
+++ Half-Orc Racial Traits
 +2 Strength, +2 Wisdom, –2 Intelligence: Half-orcs are physically strong and constantly on the lookout for danger, but their orc stock hinders their intelligence. 
 Medium: Half-orcs are Medium creatures, and have no bonuses or penalties due to their size.
 Normal Speed: Half-orcs have a base speed of 30 feet.
@@ -88,11 +88,11 @@ Orc Blood: Half-orcs count as both humans and orcs for any effect related to rac
 Languages: Half-orcs begin play speaking Common and Orc. Half-orcs with high Intelligence scores can choose any of the following: Draconic, Giant, Gnoll, Goblin, and Abyssal.
 Favored Class: The favored class of half-orcs is barbarian or druid. This choice must be made at 1st level and cannot be changed.
 
-+Halflings
++ Halflings
 Living alongside many other civilized races, half lings are an accepted part of most societies. Although their role varies greatly from citizen to slave, it’s their spirit and
 sense of community that sets them apart. Half lings care a great deal about their families and other close relations, making them great friends as well as bitter enemies to those who have wronged them. While some halflings prefer to settle in one location, usually with others of their kind and extended families, others feel a greater sense of wanderlust and move from place to place as their moods and the situations dictate. Half lings have a relatively optimistic outlook, being able to find the bright side of nearly any situation. This, combined with their uncanny luck, makes them relatively fearless, willing to risk their lives for the chance of adventure.
 
-++Halfling Racial Traits
+++ Halfling Racial Traits
 +2 Dexterity, +2 Charisma, –2 Strength: Half lings are nimble and strong-willed, but their small stature makes them weaker than other races.
 Small: Half lings are Small creatures, and gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, and a +4 size bonus on Stealth checks.
 Slow Speed: Half lings have a base speed of 20 feet. 
@@ -104,11 +104,11 @@ Weapon Familiarity: Half lings are proficient with slings and treat any weapon w
 Languages: Halflings begin play speaking Common and Halfling. Half lings with high Intelligence scores can choose any of the following: Abyssal, Dwarven, Elven, Gnome, and Goblin. 
 Favored Class: The favored class of half lings is bard or rogue. This choice must be made at 1st level and cannot be changed.
 
-+Humans
++ Humans
 Of all the races, humans show the most variety. They’re a young race by the standards of elves and dwarves, but have accomplished much in their short time. Human
 cities dot the landscape and their kingdoms rule much of the world. Yet for all of their power, they can easily recede into barbarism within a generation. While some strive to make the world a better place, others seek to conquer it, drawing up great hosts to march on their civilized neighbors. While their craftsmanship does not equal that of many other races, humans are skilled at nearly every trade imaginable. Not surprisingly, adventuring is a common occupation, as most humans have an innate curiosity about what lies beyond the next horizon or at the bottom of the nearest dungeon. 
 
-++Human Racial Traits
+++ Human Racial Traits
 +2 to one ability score: Human characters get a +2 bonus on one ability score of their choice at creation, to represent their varied nature.
 Medium: Humans are Medium creatures, and have no bonuses or penalties due to their size. 
 Normal Speed: Humans have a base speed of 30 feet. 
