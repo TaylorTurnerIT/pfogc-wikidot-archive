@@ -34,3 +34,21 @@ The following skill descriptions are either entirely new or altered from recent 
 ||Trained|| 1d20 + Skill ranks + ability modifier + racial modifier||
 ||Trained Class Skill|| 1d20 + Skill ranks + ability modifier + racial modifier + 3||
 ||||^^1^^ Armor check penalty applies to all Strength and Dexterity-based skill checks.||
+
++++ Table 5–3: Altered Skills
+||~ Old Skill||~ New Skill||
+||Balance|| Acrobatics||
+||Concentration|| Spellcraft||
+||Decipher Script|| Linguistics||
+||Forgery|| Linguistics||
+||Gather Information|| Diplomacy||
+||Hide|| Stealth||
+||Jump|| Acrobatics||
+||Listen|| Perception||
+||Move Silently|| Stealth||
+||Open Lock|| Disable Device||
+||Search|| Perception||
+||Speak Languages|| Linguistics||
+||Spot|| Perception||
+||Tumble|| Acrobatics||
+||Use Rope|| —||
