@@ -10,3 +10,6 @@ Whenever your character is required to make a skill check, roll 1d20 and add the
 
 +++ Skill Summary
 The following skill descriptions are either entirely new or altered from recent editions. For a complete summary of all of the skills, see Table 5–4. Some previous skills have been combined into one unified skill. For a summary of these changes, see Table 5–3.
+
+> +++ Designer Notes: Prestige Skills
+> With the changes to the skill system, the requirements to enter various prestige classes must change as well. Whenever a prestige class calls for a number of skill ranks, you can qualify for the prestige class if you meet that number of ranks –3 if you also have the skill as a class skill. If you do not have the skill as a class skill, you must possess double that number of ranks. For example, a 3.5 prestige class might require eight ranks in Move Silently. In the Pathfinder RPG, it instead requires five ranks of the Stealth skill if Stealth is one of your class skills and ten ranks if it is not.
