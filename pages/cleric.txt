@@ -63,3 +63,7 @@ Chaotic, Evil, Good, and Lawful Spells: A cleric can’t cast spells of an align
 A cleric’s bonus language options include Celestial, Abyssal, and Infernal (the languages of good, chaotic evil, and lawful evil outsiders, respectively). These choices are in addition to the bonus languages available to the character because of her race. 
 +++ Ex-Clerics
 A cleric who grossly violates the code of conduct required by her god loses all spells and class features, except for armor and shield proficiencies and proficiency with simple weapons. She cannot thereafter gain levels as a cleric of that god until she atones for her deeds (see the atonement spell description).
+
+> +++ Designer Notes: Orisons
+> In giving clerics the ability to cast orisons at will, it is important to remove cure minor wounds from the game to keep them balanced and prevent them from healing everyone up to full
+hit points between every fight. Instead, we replaced cure minor wounds with stabilize and inflict minor wounds with bleed, both of which you can find in the Spells and Magic Chapter.
