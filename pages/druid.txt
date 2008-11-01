@@ -131,7 +131,7 @@ When subjected to an attack that normally allows a Ref lex saving throw for half
 +++ Alternative Animal Companions
 A druid of sufficiently high level can select her animal companion from the Alternative Animal Companion lists, applying the indicated adjustment to the druid’s level (in parentheses) for purposes of determining the companion’s characteristics and special abilities.
 
-+++ Alternative Animal Companions
+++ Table: Alternative Animal Companions
 
 
 
@@ -197,7 +197,7 @@ Tyrannosaurus (dinosaur)
 ^^1^^ Available only in an aquatic environment.
 [[/div]]
 
-+++ Animal Companion Advancement
+++ Table: Animal Companion Advancement
 ||~ Class Level||~ Bonus HD||~ Natural Armor Adj.||~ Str/Dex Adj.||~ Bonus Tricks||~ Special||
 ||1st–2nd|| +0|| +0|| +0|| 1|| Link, share spells||
 ||3rd–5th|| +2|| +2|| +1|| 2 ||Evasion||
