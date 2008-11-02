@@ -1,5 +1,4 @@
-title:Heal
-Heal (WIS)
+title:Heal (Wis)
 You are skilled at tending to the ailments of others. 
 +++ Check
 The DC and effect depend on the task you attempt.
