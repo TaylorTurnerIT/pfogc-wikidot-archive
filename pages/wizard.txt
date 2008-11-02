@@ -140,10 +140,12 @@ Armor restricts the complicated gestures that a wizard or sorcerer must make whi
 
 If a spell doesn’t have a somatic component, an arcane spellcaster can cast it with no arcane spell failure chance while wearing armor. Such spells can also be cast even if the caster’s hands are bound or he is grappling (although Spellcraft checks still apply normally). Also, the metamagic feat Still Spell allows a spellcaster to prepare or cast a spell at one spell level higher than normal without the somatic component. This also provides a way to cast a spell while wearing armor without risking arcane spell failure.
 
+[[# designer-notes-class-hit-dice]]
 > ++ Designer Notes: Class Hit Dice
 >
 > By now, you probably have noticed that we changed the Hit Dice of both the rogue and the wizard. This change was made for two reasons: first, to increase the hardiness of each class, and second, to create a more standardized system for determining class Hit Dice. In these, and other classes, your Hit Dice are now directly tied to your base attack bonus progression. Classes such as wizard and sorcerer, which advance the slowest, now receive d6 Hit Dice. Bards, clerics, druids, monks, and rogues, who advance at a moderate pace, now all receive d8 Hit Dice. Classes that feature a fast base attack bonus progression, such as fighters, paladins, and rangers, receive d10 Hit Dice. The only exception to this rule is the barbarian, who retains his impressive d12 Hit Dice.
 
+[[# designer-notes-race-and-class-power]]
 > ++ Designer Notes: Race and Class Power
 >
 > These rules increase the power of the base races and classes to some extent. This was done for a number of reasons, the most important of which was to balance them with the current level of power in the game. Over the years, a number of other races and classes have been released that are a bit more powerful than the base options. Since we do not want the core races and classes to be suboptimal choices, and we cannot change the other material, adding to the base choices seemed like the best option. We think that you will find these changes are not all that intrusive, and might even allow you to play with some of the other races and classes on an even scale.
