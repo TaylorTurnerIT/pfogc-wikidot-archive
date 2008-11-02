@@ -15,4 +15,5 @@ title:Main
 [[[Magic Items]]]
 [[[Glossary]]]
 [[[Playtesting]]]
+[[[Designer Notes]]]
 [[[Open Game Content]]]
