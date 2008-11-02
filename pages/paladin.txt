@@ -88,7 +88,8 @@ This ability functions while the paladin is conscious, but not if she is unconsc
 At 9th level, a paladin can spend two uses of her lay on hands ability to remove curse, as the spell. Her caster level for this effect is equal to her paladin level.
 +++ Aura of Justice (Su)
 At 11th level, a paladin can expend two uses of her smite evil ability to grant the ability to smite evil to all allies within 10 feet, using her bonuses. Allies must use this smite evil ability by the start of the paladin’s next turn. Using this ability is a free action. Evil creatures gain no benefit from this ability. 
-+++ Neutralize Poison (Sp): At 12th level, a paladin can spend two uses of her lay on hands ability to neutralize poison, as the spell. Her caster level for this effect is equal to her
++++ Neutralize Poison (Sp)
+At 12th level, a paladin can spend two uses of her lay on hands ability to neutralize poison, as the spell. Her caster level for this effect is equal to her
 paladin level.
 +++ Aura of Faith (Su)
 At 14th level, a paladin’s weapons are treated as good aligned for the purposes of overcoming damage reduction. Any attack made against an enemy within 10 feet of her is treated as good aligned for the purposes of overcoming damage reduction. 
