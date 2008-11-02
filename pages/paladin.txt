@@ -1,6 +1,7 @@
 title:Paladin
 ++ Table 4-9: Paladin
 
+|| || || || || || ||||||||~ Spells Per Day||
 ||~ Level||~ Base-Attack-Bonus||~ Fort-Save||~ Ref-Save||~ Will-Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||
 ||1st||+1||+2||+0||+0||Aura of good, detect evil, smite evil 1/day||—||—||—||—||
 ||2nd||+2||+3||+0||+0||Divine grace, lay on hands||—||—||—||—||
