@@ -24,11 +24,11 @@ title:Ranger
 ||19th||+19/+14/+9/+4||+11||+11||+6||Improved quarry||4||3||3||2||
 ||20th||+20/+15/+10/+5||+12||+12||+6||5th favored enemy, master hunter||4||4||3||3||
 
-+++Alignment
++++ Alignment
 Any.
-+++Hit Die
++++ Hit Die
 d10.
-+++Class Skills
++++ Class Skills
 The ranger’s class skills are Climb (Str), Craft (Int), Handle Animal (Cha), Heal (Wis), Intimidate (Cha), Knowledge (dungeoneering) (Int), Knowledge (geography) (Int), Knowledge (nature) (Int), Perception (Wis), Profession (Wis), Ride (Dex), Spellcraft (Int), Stealth (Dex), Survival (Wis), and Swim (Str). 
 +++ Skill Ranks Per Level
 6 + Int modifier.
