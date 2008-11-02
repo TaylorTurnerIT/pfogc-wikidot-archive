@@ -324,3 +324,5 @@ You can call upon the foul powers of the afterlife. Unfortunately, the more you 
 : //Incorporeal Form (Su)// : At 15th level, you can become incorporeal for 1 round per caster level. While in this form, you gain the incorporeal subtype and your spells do not affect corporeal creatures, but your grave touch ability functions normally. You can use this ability once per day.
 
 : //One of Us (Ex): At 20th level, your form begins to rot (although the appearance is up to you) and undead begin to see you as one of them. You gain immunity to cold, nonlethal damage, paralysis, and sleep. You also gain DR 5/—. Unintelligent undead do not notice you unless you attack them. You receive a +4 morale bonus on saving throws made against spells and spell-like abilities cast by undead.
+
+[[[start |pfogc]]]:[[[classes]]]:sorcerer
