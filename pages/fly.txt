@@ -36,3 +36,13 @@ Creatures with perfect maneuverability get a +8 racial bonus on all Fly checks.
 Creatures without a maneuverability rating are assumed to have an average maneuverability and take no penalty on Fly checks.
 
 You cannot take this skill without a natural means of flight or a reliable means of flying every day (either through a spell or other magical manner, such as a druid’s wild shape ability).
+
+++ Wind Effects on Fly
+||~ Wind Force||~ Wind Speed||~ Checked Size||~ Blown Away Size||~ Fly Penalty||
+||Light|| 0–10 mph|| —|| —|| —||
+||Moderate|| 11–20 mph|| —|| —|| —||
+||Strong|| 21–30 mph|| Tiny|| —|| –2||
+||Severe|| 31–50 mph|| Small|| Tiny|| –4||
+||Windstorm|| 51–74 mph|| Medium|| Small|| –8||
+||Hurricane|| 75–174 mph|| Large|| Medium|| –12||
+||Tornado|| 175+ mph|| Huge|| Large|| –16||
