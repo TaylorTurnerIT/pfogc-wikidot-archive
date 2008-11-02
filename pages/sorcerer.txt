@@ -195,27 +195,16 @@ The power of dragons flows through you and manifests in a number of ways. At 1st
 
 
 ||~ Dragon Type||~ Energy Type||~ Breath Shape||
-
 ||Black|| Acid|| 60-foot line||
-
 ||Blue|| Electricity|| 60-foot line||
-
 ||Green|| Acid|| 30-foot cone||
-
 ||Red|| Fire|| 30-foot cone||
-
 ||White|| Cold|| 30-foot cone||
-
 ||Brass|| Fire|| 60-foot line||
-
 ||Bronze|| Electricity|| 60-foot line||
-
 ||Copper|| Acid|| 60-foot line||
-
 ||Gold|| Fire|| 30-foot cone||
-
 ||Silver|| Cold|| 30-foot cone||
-
 
 : //Claws (Ex)// : Starting at 1st level, you can make two claw attacks as a full-attack action. These claws are treated as natural weapons, meaning that you are always considered armed and you do not gain additional attacks for a high base attack bonus. These attacks deal 1d6 points of damage plus your Strength modifier (1d4 if you are Small). At 5th level, these claws are considered magic weapons for the purpose of overcoming DR. At 7th level, the damage increases to 1d8 points of damage (1d6 if you are Small). At 11th level, these claws deal an additional 1d6 points of damage of your energy type on a successful hit. This is a supernatural ability.
 
@@ -234,8 +223,7 @@ The power of the elements resides in you, and at times you can hardly control it
 Knowledge (planes).
 
 +++ Bonus Spells
-burning hands* (3rd), scorching ray^^*^^ (5th), protection from energy (7th), elemental body I (9th), elemental body II (11th), elemental body III (13th), elemental body IV (15th), summon monster VIII (elementals only) (17th), elemental swarm (19th).
-^^*^^These spells always deal a type of damage determined by your element.
+burning hands* (3rd), scorching ray^^*^^ (5th), protection from energy (7th), elemental body I (9th), elemental body II (11th), elemental body III (13th), elemental body IV (15th), summon monster VIII (elementals only) (17th), elemental swarm (19th). ^^*^^These spells always deal a type of damage determined by your element.
 
 +++ Bonus Feats
 Dodge, Empower Spell, Great Fortitude, Improved Initiative, Lightning Reflexes, Power Attack, Skill Focus (Knowledge [planes]), Weapon Finesse.
@@ -243,17 +231,11 @@ Dodge, Empower Spell, Great Fortitude, Improved Initiative, Lightning Reflexes, 
 +++ Bloodline Powers
 One of the four elements is fused to your being, and you can draw upon its power in times of need. At first level, you must select one of the four elements: air, earth, fire, or water. This choice cannot be changed. A number of your abilities grant resistances and deal damage based on your element, as noted on the following table.
 
-
 ||~ Element||~  Energy Type||~ Elemental Movement||
-
 ||Air|| Electricity|| Fly 60 feet (average)||
-
 ||Earth|| Acid|| Burrow 30 feet||
-
 ||Fire|| Fire|| +30 feet base speed||
-
 ||Water|| Cold|| Swim 60 feet||
-
 
 : //Elemental Ray (Su)// : Starting at 1st level, you can unleash an elemental ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. This ray deals 1d6 points of damage of your energy type +1 for every two caster levels you possess.
 
