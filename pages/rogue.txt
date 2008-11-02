@@ -1,0 +1,76 @@
+title:Rogue
++++ Alignment
+Any.
++++ Hit Die
+d8.
++++ Class Skills
+The rogue’s class skills are Acrobatics (Dex), Appraise (Int), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Disable Device (Dex), Disguise (Cha), Escape Artist (Dex), Intimidate (Cha),  Knowledge (dungeoneering) (Int), Knowledge (local) (Int), Linguistics (Int), Perception (Wis), Perform (Cha), Profession (Wis), Sense Motive (Wis), Sleight of Hand (Dex), Stealth (Dex), Swim (Str), and Use Magic Device (Cha). 
++++ Skill Ranks Per Level
+8 + Int modifier.
++++ Class Features
+The following are class features of the rogue.
++++ Weapon and Armor Proficiency
+Rogues are proficient with all simple weapons, plus the hand crossbow, rapier, sap, shortbow, and short sword. Rogues are proficient with light armor, but not with shields.
++++ Sneak Attack
+If a rogue can catch an opponent when he is unable to defend himself effectively from her attack, she can strike a vital spot for extra damage. 
+
+The rogue’s attack deals extra damage any time her target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when the rogue flanks her target. This extra damage is 1d6 at 1st level, and it increases by 1d6 every two rogue levels thereafter. Should the rogue score a critical hit with a sneak attack, this extra damage is not multiplied. Ranged attacks can count as sneak attacks only if the target is within 30 feet. 
+
+With a sap (blackjack) or an unarmed strike, a rogue can make a sneak attack that deals nonlethal damage instead oflethal damage. She cannot use a weapon that deals lethal damage to deal nonlethal damage in a sneak attack, not even with the usual –4 penalty. 
+
+The rogue must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. A rogue cannot sneak attack while striking a creature with concealment or striking the limbs of a creature whose vitals are beyond reach.
+
++++ Trapfinding
+Rogues (and only rogues) can use the Perception skill to locate traps when the task has a Difficulty Class higher than 20.
+
+Finding a nonmagical trap has a DC of at least 10, or higher if it is well hidden. Finding a magic trap has a DC of 25 + the level of the spell used to create it.
+
+Rogues (and only rogues) can use the Disable Device skill to disarm magic traps. A magic trap generally has a DC of 25 + the level of the spell used to create it.
+ 
+A rogue who beats a trap’s DC by 10 or more with a Disable Device check can study a trap, figure out how it works, and bypass it (with her party) without disarming it.
+
++++ Evasion (Ex)
+At 2nd level and higher, a rogue can avoid even magical and unusual attacks with great agility. If she makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, she instead takes no damage. Evasion can be used only if the rogue is wearing light armor or no armor. A helpless rogue does not gain the benefit of evasion.
+
++++ Rogue Talents
+As a rogue gains experience she learns a number of talents that aid her and confound her foes. Starting at 2nd level, a rogue gains one rogue talent. She gains an additional rogue talent for every 2 levels of rogue attained after 2nd level. A rogue cannot select an individual talent more than once.
+
+: //Bleeding Attack (Ex)// : A rogue with this ability can cause living opponents to bleed when hitting them with a sneak attack. This attack causes the target to take 1 additional point of damage each round for each die of the rogue’s sneak attack (ie. 4d6 equals 4 points of bleed). Bleeding creatures take that amount of damage at the start of each of their turns. The bleeding can be stopped by a DC 15 Heal check or the application of any effect that heals hit point damage. Bleeding damage from this ability does not stack with itself.
+: //Combat Trick// : A rogue may gain a combat feat that she qualifies for in place of a rogue talent.
+: //Fast Stealth (Ex)// : This ability allows a rogue to move at full speed using Stealth without penalty.
+: //Finesse Rogue// : A rogue may gain the Weapon Finesse feat in place of a rogue talent.
+: //Ledge Walker (Ex)// : This ability allows a rogue to move along narrow surfaces at full speed using Acrobatics without penalty.
+: //Major Magic (Sp)// : A rogue with this talent gains the ability to cast a 1st-level spell from the wizard/sorcerer spell list. This spell can be cast 2/day as a spell-like ability. The caster level for this ability is equal to half her rogue level. The save DC for this spell is determined using the rogue’s Intelligence modifier. A rogue must have the minor magic rogue talent before choosing this talent.
+: //Minor Magic (Sp)// : A rogue with this talent gains the ability to cast a 0-level spell from the wizard/sorcerer spell list. This spell can be cast 2/day as a spell-like ability. The caster level for this ability is equal to half her rogue level. The save DC for this spell is determined using the rogue’s Intelligence modifier.
+: //Quick Disable (Ex)// : It takes a rogue with this ability half the normal amount of time to disable a trap using Disable Device (minimum 1 round).
+: //Resiliency (Ex)// : Once per day, a rogue with this ability can gain a number of temporary hit points equal to the rogue’s level. Activating this ability is an immediate action that can only be performed when she is brought to below 0 hit points. This ability can be used to prevent her from dying. These temporary hit points last for 1 minute. If the rogue’s hit points drop below 0 due to the loss of these temporary hit points, she falls unconscious and is dying as normal.
+: //Rogue Crawl (Ex)// : While prone, a rogue with this ability can move at half speed. This movement provokes attacks of opportunity as normal. A rogue cannot take 5-foot steps while crawling.
+: //Slow Reactions (Ex)// : Opponents damaged by this rogue’s sneak attack cannot make attacks of opportunity for 1 round.
+: //Stand Up (Ex)// : A rogue with this ability can stand up from a prone position as a free action. This still provokes attacks of opportunity for standing up while threatened by a foe.
+: //Surprise Attacks (Ex)// : During the surprise round, opponents are always considered flat-footed to a rogue with this ability, even if they have acted. Opponents who cannot be caught flat-footed (such as through improved uncanny dodge) are immune.
+: //Weapon Training// : A rogue may gain the Weapon Focus feat in place of a rogue talent.
++++ Trap Sense (Ex)
+At 3rd level, a rogue gains an intuitive sense that alerts her to danger from traps, giving her a +1 bonus on Reflex saves made to avoid traps and a +1 dodge bonus to AC against attacks made by traps. These bonuses rise to +2 when the rogue reaches 6th level, to +3 when she reaches 9th level, to +4 when she reaches 12th level, to +5 at 15th, and to +6 at 18th level.
+
+Trap sense bonuses gained from multiple classes stack.
++++ Uncanny Dodge (Ex)
+Starting at 4th level, a rogue can react to danger before her senses would normally allow her to do so. She retains her Dexterity bonus to AC (if any) even if she is caught flat-footed or struck by an invisible attacker. She still loses her Dexterity bonus to AC if immobilized. If a rogue already has uncanny dodge from a different class, she automatically gains improved uncanny dodge (see below) instead.
++++ Improved Uncanny Dodge (Ex)
+A rogue of 8th level or higher can no longer be flanked. 
+
+This defense denies another rogue the ability to sneak attack the character by flanking her, unless the attacker has at least four more rogue levels than the target does. 
+
+If a character already has uncanny dodge (see above) from another class, the character automatically gains improved uncanny dodge instead, and the levels from the classes that grant uncanny dodge stack to determine the minimum rogue level required to flank the character. 
++++ Advanced Talents
+At 10th level, and every two levels thereafter, a rogue can choose one of the following advanced talents in place of a rogue talent.
+: //Crippling Strike (Ex)// : A rogue with this ability can sneak attack opponents with such precision that her blows weaken and hamper them. An opponent damaged by one of her sneak attacks also takes 2 points of Strength damage. Ability points lost to damage return on their own at the rate of 1 point per day for each damaged ability.
+Defensive Roll (Ex): The rogue can roll with a potentially lethal blow to take less damage from it than she otherwise would. Once per day, when she would be reduced to 0 or fewer hit points by damage in combat (from a weapon or other blow, not a spell or special ability), the rogue can attempt to roll with the damage. To use this ability, the rogue must attempt a Reflex saving throw (DC = damage dealt). If the save succeeds, she takes only half damage from the blow; if it fails, she takes full damage. She must be aware of the attack and able to react to it in order to execute her defensive roll—if she is denied her Dexterity bonus to AC, she can’t use this ability. Since this effect would not normally allow a character to make a Reflex save for half damage, the rogue’s evasion ability does not apply to the defensive roll.
+: //Dispelling Attack (Su)// : Opponents that are dealt sneak attack damage by a rogue with this ability are affected by a targeted dispel magic, targeting the lowest level spell effect active on the target. The caster level for this ability is equal to the rogue’s level. A rogue must have the major magic rogue talent before choosing dispelling attack. 
+Improved Evasion (Ex): This ability works like evasion, except that while the rogue still takes no damage on a successful Reflex saving throw against attacks, she henceforth takes only half damage on a failed save. A helpless rogue does not gain the benefit of improved evasion.
+: //Opportunist (Ex)// : Once per round, the rogue can make an attack of opportunity against an opponent who has just been struck for damage in melee by another character. This attack counts as the rogue’s attack of opportunity for that round. Even a rogue with the Combat Reflexes feat can’t use the opportunist ability more than once per round. 
+: //Skill Mastery// : The rogue becomes so certain in the use of certain skills that she can use them reliably even under adverse conditions.
+Upon gaining this ability, she selects a number of skills equal to 3 + her Intelligence modifier. When making a skill check with one of these skills, she may take 10 even if stress and distractions would normally prevent her from doing so. A rogue may gain this special ability multiple times, selecting additional skills for it to apply to each time. 
+: //Slippery Mind (Ex)// : This ability represents the rogue’s ability to wriggle free from magical effects that would otherwise control or compel her. If a rogue with slippery mind is affected by an enchantment spell or effect and fails her saving throw, she can attempt it again 1 round later at the same DC. She gets only this one extra chance to succeed on her saving throw. 
+: //Feat// : A rogue may gain any feat that she qualifies for in place of a rogue talent.
++++ Master Strike (Ex)
+Upon reaching 20th level, a rogue becomes incredibly deadly when dealing sneak attack damage. This can have one of three effects. The target can be put to sleep for 1d4 hours, paralyzed for 2d6 rounds, or slain. Regardless of the effect chosen, the target receives a Fortitude save to resist with a DC equal to 20 plus the rogue’s Intelligence modifier. This attack deals damage normally. Once a creature has been the target of a master strike, regardless of whether or not the save is made, that creature is immune to that rogue’s master strike for 24 hours. Creatures that are immune to sneak attack damage are also immune to this ability.
