@@ -1,0 +1,142 @@
+title:Ranger
+++ Table 4–10: Ranger
+
+||~ ||~ ||~ ||~ ||~ ||~ ||||||||~ Spells Per Day|| 
+||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||
+||1st||+1||+2||+2||+0||1st favored enemy, track, wild empathy||—||—||—||—||
+||2nd||+2||+3||+3||+0||Combat style feat||—||—||—||—||
+||3rd||+3||+3||+3||+1||Endurance, 1st favored terrain||—||—||—||—||
+||4th||+4||+4||+4||+1||Hunter’s bond||0||—||—||—||
+||5th||+5||+4||+4||+1||2nd favored enemy||1||—||—||—||
+||6th||+6/+1||+5||+5||+2||Combat style feat||1||—||—||—||
+||7th||+7/+2||+5||+5||+2||Woodland stride||1||0||—||—||
+||8th||+8/+3||+6||+6||+2||Swift tracker, 2nd favored terrain||1||1||—||—||
+||9th||+9/+4||+6||+6||+3||Evasion||2||1||—||—||
+||10th||+10/+5||+7||+7||+3||3rd favored enemy, combat style feat||2||1||0||—||
+||11th||+11/+6/+1||+7||+7||+3||Quarry||2||1||1||—||
+||12th||+12/+7/+2||+8||+8||+4||Camouflage||2||2||1||—||
+||13th||+13/+8/+3||+8||+8||+4||3rd favored terrain||3||2||1||0||
+||14th||+14/+9/+4||+9||+9||+4||Combat style feat||3||2||1||1||
+||15th||+15/+10/+5||+9||+9||+5||4th favored enemy||3||2||2||1||
+||16th||+16/+11/+6/+1||+10||+10||+5||Improved evasion||3||3||2||1||
+||17th||+17/+12/+7/+2||+10||+10||+5||Hide in plain sight||4||3||2||1||
+||18th||+18/+13/+8/+3||+11||+11||+6||4th favored terrain, combat style feat||4||3||2||2||
+||19th||+19/+14/+9/+4||+11||+11||+6||Improved quarry||4||3||3||2||
+||20th||+20/+15/+10/+5||+12||+12||+6||5th favored enemy, master hunter||4||4||3||3||
+
++++Alignment
+Any.
++++Hit Die
+d10.
++++Class Skills
+The ranger’s class skills are Climb (Str), Craft (Int), Handle Animal (Cha), Heal (Wis), Intimidate (Cha), Knowledge (dungeoneering) (Int), Knowledge (geography) (Int), Knowledge (nature) (Int), Perception (Wis), Profession (Wis), Ride (Dex), Spellcraft (Int), Stealth (Dex), Survival (Wis), and Swim (Str). 
++++ Skill Ranks Per Level
+6 + Int modifier.
++++ Class Features
+All of the following are class features of the ranger. 
++++ Weapon and Armor Proficiency
+A ranger is proficient with all simple and martial weapons and with light armor and shields (except tower shields).
++++ Favored Enemy (Ex)
+At 1st level, a ranger may select a type of creature from among those given on the Ranger Favored Enemies Table. The ranger gains a +2 bonus on Bluff, Perception, Sense Motive, and Survival checks when using these skills against creatures of his selected type. Likewise, he gets a +2 bonus on weapon attack and damage rolls against such creatures.
+
+At 5th level and every five levels thereafter (10th, 15th, and 20th level), the ranger may select an additional favored enemy from those given on the table. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by +2. 
+
+If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table. If a specific creature falls into more than one category of favored enemy, the ranger’s bonuses do not stack; he simply uses whichever bonus is higher. 
+
+||||~ Table: Ranger Favored Enemies||
+||~ Type (Subtype)||~ Type (Subtype)||
+||Aberration|| Humanoid (reptilian)||
+||Animal|| Magical beast||
+||Construct|| Monstrous humanoid||
+||Dragon|| Ooze||
+||Elemental|| Outsider (air)||
+||Fey|| Outsider (chaotic)||
+||Giant|| Outsider (earth)||
+||Humanoid (aquatic)|| Outsider (evil)||
+||Humanoid (dwarf )|| Outsider (fire)||
+||Humanoid (elf )|| Outsider (good)||
+||Humanoid (goblinoid)|| Outsider (lawful)||
+||Humanoid (gnoll)|| Outsider (native)||
+||Humanoid (gnome)|| Outsider (water)||
+||Humanoid (halfling)|| Plant||
+||Humanoid (human)|| Undead||
+||Humanoid (orc)|| Vermin||
+
++++ Track (Ex)
+A ranger adds half his level to Survival skill checks made to follow or identify tracks. 
++++ Wild Empathy (Ex)
+A ranger can improve the attitude of an animal. This ability functions just like a Diplomacy check to improve the attitude of a person. The ranger rolls 1d20 and adds his ranger level and his Charisma bonus to determine the wild empathy check result. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly.
+
+To use wild empathy, the ranger and the animal must be able to study each other, which means that they must be within 30 feet of one another under normal visibility conditions.  Generally, inf luencing an animal in this way takes 1 minute, but, as with influencing people, it might take more or less time. 
+
+The ranger can also use this ability to influence a magical beast with an Intelligence score of 1 or 2, but he takes a –4 penalty on the check. 
++++ Combat Style Feat (Ex)
+At 2nd level, a ranger must select one of two combat styles to pursue: archery or two-weapon combat. This choice affects the character’s class features but does not restrict his selection of feats gained through normal advancement. He can choose these feats, even if he does not have the normal prerequisites.
+
+If the ranger selects archery, he can choose from the following list whenever he gains a combat style feat: Careful Targeting, Point Blank Shot, Precise Shot, and Rapid Shot. At 6th level, he adds the following feats to his list: Exact Targeting and Many Shot. At 11th level, he adds the following feats to his list: Pinpoint Targeting and Shot on the Run.
+
+If the ranger selects two-weapon combat, he can choose from the following list whenever he gains a combat style feat: Deft Shield, Double Slice, Two-Weapon Defense, and Two-
+Weapon Fighting. At 6th level, he adds the following feats to his list: Improved Two-Weapon Fighting and Weapon Swap. At 11th level, he adds the following feats to his list: Greater
+Two-Weapon Fighting and Two-Weapon Rend. 
+
+The benefits of the ranger’s chosen style feats apply only when he wears light or no armor. He loses all benefits of his combat style feats when wearing medium or heavy armor.
++++ Endurance
+A ranger gains Endurance as a bonus feat at 3rd level. 
++++ Favored Terrain (Ex)
+At 3rd level, a ranger may select a type of terrain from among those given on the Favored Terrain Table. The ranger gains a +2 bonus on Knowledge (geography), Perception, Stealth, and Survival skill checks when he is in this terrain. Likewise, he gets a +1 bonus on initiative checks when in this terrain. 
+
+At 8th level and every five levels thereafter (13th and 18th level), the ranger may select an additional favored terrain from those given on the table. In addition, at each such interval, the skill bonus in any one favored terrain (including the one just selected, if so desired) increase by +2, while the initiative bonus increases by +1.
+
+If a specific terrain falls into more than one category of favored terrain, the ranger’s bonuses do not stack; he simply uses whichever bonus is higher.
+
+||~ Favored Terrains Table||
+||Cold (ice, glaciers, snow, and tundra)||
+||Desert (sand and wastelands)||
+||Forest (coniferous and deciduous)||
+||Jungle||
+||Mountain (including hills)||
+||Plains||
+||Planes (pick one, other than Material)||
+||Swamp||
+||Underground (caves)||
+||Underground (dungeons)||
+||Urban (buildings, streets, and sewers)||
+||Water (on boats and other craft)||
+||Water (below surface)||
+
++++ Hunter’s Bond (Ex)
+At 4th level, a ranger forms a bond with those he hunts with. This bond can take one of two forms. The first is a bond to his companions. This bond allows him to spend a move action to grant half his favored enemy bonus against a single target to all allies within 30 feet who can see or hear him. This bonus lasts for a number of rounds equal to the ranger’s Wisdom modifier (minimum 1). This bonus does not stack with any favored enemy bonuses possessed by his allies; they use whichever bonus is higher.
+
+The second option is to form a close bond with an animal companion. A ranger who selects an animal companion can choose from the following list: badger, camel, dire rat, dog, riding dog, eagle, hawk, horse (light or heavy), owl, pony, snake (Small or Medium viper), or wolf. If the campaign takes place wholly or partly in an  aquatic environment, the following  creatures may be added to the ranger’s list of options: porpoise, Medium shark, and squid. This animal is a loyal companion that accompanies the ranger on his adventures as appropriate for its kind. A ranger’s animal companion shares his favored enemy and favored terrain bonuses.
+
+This ability functions like the druid ability of the same name, except that the ranger’s effective druid level is one-half his ranger level. A ranger may select from the alternative lists of animal companions just as a druid can, though again his effective druid level is half his ranger level. Like a druid, a ranger cannot select an alternative animal if the choice would reduce his effective druid level below 1st.
++++ Spells
+Beginning at 4th level, a ranger gains the ability to cast a small number of divine spells, which are drawn from the ranger spell list. A ranger must choose and prepare his spells in  advance (see below).
+
+To prepare or cast a spell, a ranger must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a ranger’s spell is 10 + the spell level + the ranger’s Wisdom modifier.
+
+Like other spellcasters, a ranger can cast only a certain number of spells of each spell level per day. His base daily spell allotment is given on Table 4–10. In addition, he receives bonus spells per day if he has a high Wisdom score. When Table 4–10 indicates that the ranger gets 0 spells per day of a given spell level, he gains only the bonus spells he would be entitled to based on his Wisdom score for that spell level. The ranger does not have access to any domain spells or granted powers, as a cleric does. 
+
+A ranger prepares and casts spells the way a cleric does, though he cannot lose a prepared spell to cast a cure spell in its place. A ranger may prepare and cast any spell on the ranger spell list, provided that he can cast spells of that level, but he must choose which spells to prepare during his daily meditation.
+
+Through 3rd level, a ranger has no caster level. At 4th level and higher, his caster level is one-half his ranger level.
+
++++ Woodland Stride (Ex)
+Starting at 7th level, a ranger may move through any sort of undergrowth (such as natural thorns, briars, overgrown areas, and similar terrain) at his normal speed and without taking damage or suffering any other impairment. Thorns, briars, and overgrown areas that are enchanted or magically manipulated to impede motion, however, still affect him.
+
++++ Swift Tracker (Ex)
+Beginning at 8th level, a ranger can move at his normal speed while using Survival to follow tracks without taking the normal –5 penalty. He takes only a –10 penalty (instead of the normal –20) when moving at up to twice normal speed while tracking.
++++ Evasion (Ex)
+At 9th level, a ranger can avoid even magical and unusual attacks with great agility. If he makes a successful Ref lex saving throw against an attack that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if the ranger is wearing light armor or no armor. A helpless ranger does not gain the benefit of evasion.
++++ Quarry (Ex)
+At 11th level, a ranger can, as a standard action, denote one target within his line of sight as his quarry. Whenever he is following the tracks of his quarry, a ranger can take 10 on his Survival skill checks while moving at normal speed, without penalty. In addition, he receives a +2 insight bonus on attack rolls m ade against his quarry and all critical threats are  automatically confirmed. A ranger can have no more than one quarry at a time and the creature’s type must correspond to one of his favored enemy types. He can end this effect at any time as a free action, but he cannot select a new quarry for 24 hours. If his quarry is killed, he can select a new quarry after waiting 1 hour. This ability does not confer the ability to know whether or not the quarry is still alive. The ranger must see proof that his quarry has been killed to select another after 1 hour.
++++ Camouflage (Ex)
+A ranger of 12th level or higher can use the Stealth skill to hide in any sort of natural terrain, even if the terrain doesn’t grant cover or concealment. 
++++ Improved Evasion (Ex)
+At 16th level, a ranger’s evasion improves. This ability works like evasion, except that while the ranger still takes no damage on a successful Reflex saving throw against attacks, he henceforth takes only half damage on a failed save. A helpless ranger does not gain the benefit of improved evasion.
++++ Hide in Plain Sight (Ex)
+While in any sort of natural terrain, a ranger of 17th level or higher can use the Stealth skill even while being observed. 
++++ Improved Quarry (Ex)
+At 19th level, the ranger’s ability to hunt his quarry improves. He can now select a quarry as a free action. He can now take 20 while using Survival to track his quarry, while moving at normal speed without penalty. His insight bonus to attack his quarry increases to +4. If his quarry is killed or dismissed, he can select a new one after 10 minutes have passed. 
++++ Master Hunter (Ex)
+A ranger of 20th level becomes a master hunter. He can always move at full speed while using Survival to follow tracks without penalty. He can, as a standard action, make a single attack against a favored enemy at his full attack bonus. If the attack hits, the target takes damage normally and must make a Fortitude save or die. The DC of this save is equal to 20 plus the ranger’s Wisdom modifier. A ranger can choose instead to deal an amount of nonlethal damage equal to the creature’s current hit points. A successful save negates this  damage. A ranger can use this ability once per day against each favored enemy type he possesses, but not against the same creature more than once in a 24-hour period.
