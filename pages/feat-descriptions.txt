@@ -77,7 +77,7 @@ With the right item creation feat, you can store a metamagic version of a spell 
 
 [[# counterspelling-metamagic-spells]]
 ++++ Counterspelling Metamagic Spells 
-Whether or not a spell has been enhanced by a metamagic feat does not affect its vulnerability to counterspelling or its ability to counterspell another spell.  + FEAT DESCRIPTIONS  
+Whether or not a spell has been enhanced by a metamagic feat does not affect its vulnerability to counterspelling or its ability to counterspell another spell. 
 
 [[# description]]
 + Feat Descriptions
@@ -94,9 +94,11 @@ A minimum ability score, another feat or feats, a minimum base attack bonus, a m
 What the feat enables the character (“you” in the feat description) to do. If a character has the same feat more than once, its benefits do not stack unless indicated otherwise in the description. 
 [[# description-normal]]
 ++++ Normal 
-What a character who does not have this feat is limited to or restricted from doing. If not having the feat causes no particular drawback, this entry is absent. ++++ Special
+What a character who does not have this feat is limited to or restricted from doing. If not having the feat causes no particular drawback, this entry is absent. 
+++++ Special
 Additional facts about the feat that may be helpful while you decide whether or not to acquire the feat.   
 
++ Feats
 [[# acrobatic]]
 ++ Acrobatic 
 You are skilled at leaping, jumping, and climbing.  
