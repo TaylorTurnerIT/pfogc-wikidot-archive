@@ -79,6 +79,8 @@ With the right item creation feat, you can store a metamagic version of a spell 
 ++++ Counterspelling Metamagic Spells 
 Whether or not a spell has been enhanced by a metamagic feat does not affect its vulnerability to counterspelling or its ability to counterspell another spell.  + FEAT DESCRIPTIONS  
 
+[[# description]]
++ Feat Descriptions
 The following format is used for all feat descriptions.   
 
 [[# description-feat-name]]
