@@ -231,7 +231,7 @@ When you create a potion, you make any choices that you would normally make when
 
 Any potion that stores a spell with a costly material component also carries a commensurate cost. In addition to the costs derived from the base price, you must expend the material component when creating the potion. 
 
-[[#caught-off-guard]]
+[[# caught-off-guard]]
 + Caught Off-Guard (Combat) 
 Foes are surprised by your use of unorthodox weapons. 
 ++++ Prerequisites 
@@ -580,7 +580,7 @@ You get a +2 bonus on caster level checks (1d20 + caster level) made to overcome
 
 This bonus stacks with the one from Spell Penetration. 
 
-[[#greater-two-weapon-fighting]]
+[[# greater-two-weapon-fighting]]
 + Greater Two-Weapon Fighting (Combat) 
 You are incredibly skilled at fighting with two weapons. 
 ++++ Prerequisites 
