@@ -757,29 +757,19 @@ You can’t add the masterwork quality to armor or a  shield after it is creat
 
 Armor and shields for unusually big creatures, unusually  little creatures, and nonhumanoid creatures have different  costs and weights from those given on Table 7–6. Refer to  the appropriate line on Table 7–7 and apply the multipliers  to cost and weight for the armor type in question.  
 
-______________________________
-Table 7–7 
 
-Armor for Unusual Creatures  
+++ Table 7–7: Armor for Unusual Creatures  
 
-Humanoid Nonhumanoid  
-
-Size Cost Weight Cost Weight Cost  
-
-Tiny or smaller1 x1/2 x1/10 x1 x1/10  
-
-Small x1 x1/2 x2 x1/2  
-
-Medium x1 x1 x2 x1  
-
-Large x2 x2 x4 x2  
-
-Huge x4 x5 x8 x5  
-
-Gargantuan x8 x8 x16 x8  
-
-Colossal x16 x12 x32 x12  1 Divide armor bonus by 2.  
-____________________________________
+||~ ||||~ Humanoid||||~ Nonhumanoid||
+||~ Size Cost||~ Weight||~ Cost||~ Weight||~ Cost  ||
+||Tiny or smaller^^1^^|| x1/2|| x1/10|| x1|| x1/10  ||
+||Small|| x1|| x1/2|| x2|| x1/2  ||
+||Medium|| x1|| x1|| x2|| x1  ||
+||Large|| x2|| x2|| x4|| x2  ||
+||Huge|| x4|| x5|| x8|| x5  ||
+||Gargantuan|| x8|| x8|| x16|| x8||  
+||Colossal|| x16|| x12|| x32|| x12||
+||||||||||^^1^^ Divide armor bonus by 2.  ||
 
 ++ Getting Into and Out of Armor  
 
