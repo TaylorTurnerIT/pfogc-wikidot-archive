@@ -1106,15 +1106,12 @@ Armor for a horse (a Large nonhumanoid creature)  costs four times as much as 
 
 Flying mounts can’t fly in medium or heavy barding.  Removing and fitting barding takes five times as long  as the figures given on Table 7–8. A barded animal cannot  be used to carry any load other than the rider and  normal saddlebags.  
 
-______________________
-Base Speed  
+||~ ||||||~ Base Speed  ||
+||~ Barding||~ (40 ft.)||~ (50 ft.)||~ (60 ft.)  ||
+||Medium|| 30 ft.|| 35 ft.|| 40 ft.  ||
+||Heavy|| 30 ft.^^1^^|| 35 ft.^^1^^|| 40 ft.^^1^^||
+||||||||  ^^1^^ A mount wearing heavy armor moves at only triple its normal  speed when running instead of quadruple.  ||
 
-Barding (40 ft.) (50 ft.) (60 ft.)  
-
-Medium 30 ft. 35 ft. 40 ft.  
-
-Heavy 30 ft.1 35 ft.1 40 ft.1  1 A mount wearing heavy armor moves at only triple its normal  speed when running instead of quadruple.  
-_______________________
 
 
 ++++ Dog, Riding 
