@@ -1429,7 +1429,7 @@ In addition, not every town or village  has a spellcaster of sufficient level 
 ||Wagon||35 gp||400 lb.||
 ||Warship||25,000 gp||—||
 ||||||~ Spellcasting and Services||
-||||~ Service||||~ Cost||
+||~ Service||||~ Cost||
 ||Coachcab||||3 cp per mile||
 ||Hireling, trained||||3 sp per day||
 ||Hireling, untrained||||1 sp per day||
