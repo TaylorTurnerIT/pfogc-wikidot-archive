@@ -75,543 +75,258 @@ bonus also denies you dodge bonuses. (Wearing armor, however, does not limit the
 ++++ Touch Attacks
 Some attacks disregard armor, including shields and natural armor. In these cases, the attacker makes a touch attack roll (either ranged or melee). When you are the target of a touch attack, your AC doesn’t include any armor bonus, shield bonus, or natural armor bonus. All other modifiers, such as your size modifier, Dexterity modifier, and deflection bonus (if any) apply normally.
 
+++ Table 9–1: Size Modifiers to Attack Rolls
 
-Table 9–1: Size Modifiers to Attack Rolls
-Size Size Modifier
-Colossal –8
-Gargantuan –4
-Huge –2
-Large –1
-Medium +0
-Small +1
-Tiny +2
-Diminutive +4
-Fine +8
+||~ Size||~ Size Modifier||
+||Colossal|| –8||
+||Gargantuan|| –4||
+||Huge|| –2||
+||Large|| –1||
+||Medium|| +0||
+||Small|| +1||
+||Tiny|| +2||
+||Diminutive|| +4||
+||Fine|| +8||
 
+++ Hit Points
+When your hit point total reaches 0, you’re disabled. When it reaches –1, you’re dying. When it gets to –10 (or a negative amount equal to your Constitution score, whichever is less), you’re dead. See Injury and Dying for more information.
 
-Hit Points
-When your hit point total reaches 0, you’re disabled.
-When it reaches –1, you’re dying. When it gets to –10
-(or a negative amount equal to your Constitution score,
-whichever is less), you’re dead. See Injury and Dying for
-more information.
 Speed
-Your speed tells you how far you can move in a round
-and still do something, such as attack or cast a spell.
-Your speed depends mostly on your race and what armor
-you’re wearing.
-Dwarves, gnomes, and halflings have a speed of 20 feet
-(4 squares), or 15 feet (3 squares) when wearing medium
-or heavy armor (except for dwarves, who move 20 feet in
-any armor).
-Humans, elves, half-elves, and half-orcs have a speed
-of 30 feet (6 squares), or 20 feet (4 squares) in medium or
-heavy armor.
-If you use two move actions in a round (sometimes
-called a “double move” action), you can move up to double
-your speed. If you spend the entire round to run all out,
-you can move up to quadruple your speed (or triple if you
-are in heavy armor).
-Saving Throws
-Generally, when you are subject to an unusual or magical
-attack, you get a saving throw to avoid or reduce the effect.
-Like an attack roll, a saving throw is a d20 roll plus a bonus
-based on your class, level, and an ability score. Your saving
-throw modifier is:
+Your speed tells you how far you can move in a round and still do something, such as attack or cast a spell. Your speed depends mostly on your race and what armor you’re wearing.
+
+Dwarves, gnomes, and halflings have a speed of 20 feet (4 squares), or 15 feet (3 squares) when wearing medium or heavy armor (except for dwarves, who move 20 feet in any armor).
+
+Humans, elves, half-elves, and half-orcs have a speed of 30 feet (6 squares), or 20 feet (4 squares) in medium or heavy armor.
+
+If you use two move actions in a round (sometimes called a “double move” action), you can move up to double your speed. If you spend the entire round to run all out, you can move up to quadruple your speed (or triple if you are in heavy armor).
+
+++ Saving Throws
+Generally, when you are subject to an unusual or magical attack, you get a saving throw to avoid or reduce the effect. Like an attack roll, a saving throw is a d20 roll plus a bonus based on your class, level, and an ability score. Your saving throw modifier is:
+
 Base save bonus + ability modifier.
-Saving Throw Types: The three different kinds of
-saving
-throws are Fortitude, Reflex, and Will:
-Fortitude: These saves measure your ability to stand up
-to physical punishment or attacks against your vitality
-and health. Apply your Constitution modifier to your
-Fortitude saving throws.
-Reflex: These saves test your ability to dodge area attacks.
-Apply your Dexterity modifier to your Reflex
-saving
-throws.
-Will: These saves reflect your resistance to mental
-influence as well as many magical effects. Apply your
-Wisdom modifier to your Will saving throws.
-Saving Throw Difficulty Class: The DC for a save is
-determined by the attack itself.
-Automatic Failures and Successes: A natural 1 (the d20
-comes up 1) on a saving throw is always a failure (and may
-cause damage to exposed items; see Items Surviving after
-a Saving Throw). A natural 20 (the d20 comes up 20) is
+
+++++ Saving Throw Types
+The three different kinds of saving throws are Fortitude, Reflex, and Will:
+
+//Fortitude:// These saves measure your ability to stand up to physical punishment or attacks against your vitality and health. Apply your Constitution modifier to your Fortitude saving throws.
+
+//Reflex:// These saves test your ability to dodge area attacks. Apply your Dexterity modifier to your Reflex saving throws.
+
+//Will:// These saves reflect your resistance to mental influence as well as many magical effects. Apply your Wisdom modifier to your Will saving throws. 
+
+++++ Saving Throw Difficulty Class
+The DC for a save is determined by the attack itself. 
+
+++++ Automatic Failures and Successes
+A natural 1 (the d20 comes up 1) on a saving throw is always a failure (and may cause damage to exposed items; see Items Surviving after a Saving Throw). A natural 20 (the d20 comes up 20) is
 always a success.
-Initiative
-At the start of a battle, each combatant makes an initiative
-check. An initiative check is a Dexterity check. Each
-character applies his or her Dexterity modifier to the roll.
-Characters act in order, counting down from highest result
-to lowest. In every round that follows, the characters
-act in the same order (unless a character takes an action
-that results in his or her initiative changing; see Special
-Initiative Actions).
-If two or more combatants have the same initiative
-check result, the combatants who are tied act in order
-of total initiative modifier (highest first). If there is still
-a tie, the tied characters should roll again to determine
-which one of them goes before the other.
-Flat-Footed: At the start of a battle, before you have
-had a chance to act (specifically, before your first regular
-turn in the initiative order), you are flat-footed. You can’t
-use your Dexterity bonus to AC (if any) while flat-footed.
-Barbarians and rogues have the uncanny dodge extraordinary
-ability, which allows them to avoid losing their
-Dexterity bonus to AC due to being flat-footed.
-A flat-footed character can’t make attacks of
-opportunity.
-Inaction: Even if you can’t take actions, you retain your
-initiative score for the duration of the encounter.
-Surprise
-When a combat starts, if you are not aware of your opponents
-and they are aware of you, you’re surprised.
-Sometimes all the combatants on a side are aware of their
-opponents, sometimes none are, and sometimes only some
-of them are. Sometimes a few combatants on each side are
-aware and the other combatants on each side are unaware.
-Determining awareness may call for Perception checks
-or other checks.
-The Surprise Round: If some but not all of the combatants
-are aware of their opponents, a surprise round
-happens before regular rounds begin. Any combatants
-aware of the opponents can act in the surprise round, so
-they roll for initiative. In initiative order (highest to lowest),
-combatants who started the battle aware of their opponents
-each take a standard action during the surprise
-round. You can also take free actions during the surprise
-round. If no one or everyone is surprised, no surprise
-round occurs.
-Unaware Combatants: Combatants who are unaware at
-the start of battle don’t get to act in the surprise round.
-Unaware combatants are flat-footed because they have
-not acted yet, so they lose any Dexterity bonus to AC.
-Attacks of Opportunity
-Sometimes a combatant in a melee lets her guard down.
-In this case, combatants near her can take advantage of
-her lapse in defense to attack her for free. These free attacks
-are called attacks of opportunity.
-Threatened Squares: You threaten all squares into
-which you can make a melee attack, even when it is not
-your action. Generally, that means everything in all
-squares adjacent to your space (including diagonally). An
-enemy that takes certain actions while in a threatened
-square provokes an attack of opportunity from you. If
-you’re unarmed, you don’t normally threaten any squares
-and thus can’t make attacks of opportunity.
-Reach Weapons: Most creatures of Medium or smaller
-size have a reach of only 5 feet. This means that they can
-make melee attacks only against creatures up to 5 feet
-(1 square) away. However, Small and Medium creatures
-wielding reach weapons threaten more squares than a
-typical creature. In addition, most creatures larger than
-Medium have a natural reach of 10 feet or more.
-Provoking an Attack of Opportunity: Two kinds of actions
-can provoke attacks of opportunity: moving out of
-a threatened square and performing an action within a
-threatened square.
-Moving: Moving out of a threatened square usually
-provokes an attack of opportunity from the threatening
-opponent. There are two common methods of avoiding
-such an attack—the 5-foot-step and the withdraw action
-(see below).
-Performing a Distracting Act: Some actions, when performed
-in a threatened square, provoke attacks of opportunity
-as you divert your attention from the battle. Table:
-Actions in Combat notes many of the actions that provoke
-attacks of opportunity.
-Remember that even actions that normally provoke attacks
-of opportunity may have exceptions to this rule.
-Making an Attack of Opportunity: An attack of opportunity
-is a single melee attack, and you can only make one
-per round. You don’t have to make an attack of opportunity
-if you don’t want to.
-An experienced character gets additional regular melee
-attacks (by using the full attack action), but at a lower
-attack bonus. You make your attack of opportunity, however,
-at your normal attack bonus—even if you’ve already
-attacked in the round.
-An attack of opportunity “interrupts” the normal flow
-of actions in the round. If an attack of opportunity is
-provoked,
-immediately resolve the attack of opportunity,
-then continue with the next character’s turn (or complete
-the current turn, if the attack of opportunity was provoked
-in the midst of a character’s turn).
-Combat Reflexes and Additional Attacks of Opportunity:
-If you have the Combat Reflexes feat, you can add
-your Dexterity modifier to the number of attacks of
-opportunity
-you can make in a round. This feat does
-not let you make more than one attack for a given
-opportunity,
-but if the same opponent provokes two
-attacks of opportunity
-from you, you could make two
-separate
-attacks of opportunity
-(since each one represents
-a different
-opportunity). Moving out of more than
-one square threatened by the same opponent in the same
-round doesn’t count as more than one opportunity for
-that opponent. All these attacks are at your full normal
-attack bonus.
-ACTIONS IN COMBAT
-The Combat Round
-Each round represents 6 seconds in the game world. A
-round presents an opportunity for each character involved
-in a combat situation to take an action.
-Each round’s activity begins with the character with
-the highest initiative result and then proceeds, in order,
-from there. Each round of a combat uses the same initiative
-order. When a character’s turn comes up in the
-initiative sequence, that character performs his entire
-round’s worth of actions. (For exceptions, see Attacks of
-Opportunity and Special Initiative Actions.)
-For almost all purposes, there is no relevance to the
-end of a round or the beginning of a round. A round can
-be a segment of game time starting with the first character
-to act and ending with the last, but it usually means
-a span of time from 1 round to the same initiative count
-in the next round. Effects that last a certain number of
-rounds end just before the same initiative count that they
+
+++ Initiative
+At the start of a battle, each combatant makes an initiative check. An initiative check is a Dexterity check. Each character applies his or her Dexterity modifier to the roll. Characters act in order, counting down from highest result to lowest. In every round that follows, the characters act in the same order (unless a character takes an action that results in his or her initiative changing; see Special Initiative Actions).
+
+If two or more combatants have the same initiative check result, the combatants who are tied act in order of total initiative modifier (highest first). If there is still a tie, the tied characters should roll again to determine which one of them goes before the other.
+
+++++ Flat-Footed
+At the start of a battle, before you have  had a chance to act (specifically, before your first regular turn in the initiative order), you are flat-footed. You can’t use your Dexterity bonus to AC (if any) while flat-footed. Barbarians and rogues have the uncanny dodge extraordinary ability, which allows them to avoid losing their Dexterity bonus to AC due to being flat-footed. A flat-footed character can’t make attacks of opportunity.
+
+++++ Inaction
+Even if you can’t take actions, you retain your initiative score for the duration of the encounter.
+
+++ Surprise
+When a combat starts, if you are not aware of your opponents and they are aware of you, you’re surprised.
+
+Sometimes all the combatants on a side are aware of their opponents, sometimes none are, and sometimes only some of them are. Sometimes a few combatants on each side are aware and the other combatants on each side are unaware.
+
+Determining awareness may call for Perception checks or other checks.
+
+++++ The Surprise Round
+If some but not all of the combatants are aware of their opponents, a surprise round happens before regular rounds begin. Any combatants aware of the opponents can act in the surprise round, so they roll for initiative. In initiative order (highest to lowest), combatants who started the battle aware of their opponents each take a standard action during the surprise round. You can also take free actions during the surprise round. If no one or everyone is surprised, no surprise round occurs.
+
+++++ Unaware Combatants
+Combatants who are unaware at the start of battle don’t get to act in the surprise round. Unaware combatants are flat-footed because they have not acted yet, so they lose any Dexterity bonus to AC.
+
+++ Attacks of Opportunity
+Sometimes a combatant in a melee lets her guard down. In this case, combatants near her can take advantage of her lapse in defense to attack her for free. These free attacks are called attacks of opportunity.
+
+++++ Threatened Squares
+You threaten all squares into which you can make a melee attack, even when it is not your action. Generally, that means everything in all squares adjacent to your space (including diagonally). An enemy that takes certain actions while in a threatened square provokes an attack of opportunity from you. If you’re unarmed, you don’t normally threaten any squares and thus can’t make attacks of opportunity.
+
+//Reach Weapons:// Most creatures of Medium or smaller size have a reach of only 5 feet. This means that they can make melee attacks only against creatures up to 5 feet (1 square) away. However, Small and Medium creatures wielding reach weapons threaten more squares than a typical creature. In addition, most creatures larger than Medium have a natural reach of 10 feet or more.
+
+++++ Provoking an Attack of Opportunity
+Two kinds of actions can provoke attacks of opportunity: moving out of a threatened square and performing an action within a threatened square.
+
+//Moving:// Moving out of a threatened square usually provokes an attack of opportunity from the threatening opponent. There are two common methods of avoiding such an attack—the 5-foot-step and the withdraw action (see below).
+
+//Performing a Distracting Act:// Some actions, when performed in a threatened square, provoke attacks of opportunity as you divert your attention from the battle. Table: Actions in Combat notes many of the actions that provoke attacks of opportunity.
+
+Remember that even actions that normally provoke attacks of opportunity may have exceptions to this rule.
+
+++++ Making an Attack of Opportunity
+An attack of opportunity is a single melee attack, and you can only make one per round. You don’t have to make an attack of opportunity if you don’t want to.
+
+An experienced character gets additional regular melee attacks (by using the full attack action), but at a lower attack bonus. You make your attack of opportunity, however, at your normal attack bonus—even if you’ve already attacked in the round.
+
+An attack of opportunity “interrupts” the normal flow of actions in the round. If an attack of opportunity is provoked, immediately resolve the attack of opportunity, then continue with the next character’s turn (or complete the current turn, if the attack of opportunity was provoked in the midst of a character’s turn).
+
+//Combat Reflexes and Additional Attacks of Opportunity:// If you have the Combat Reflexes feat, you can add your Dexterity modifier to the number of attacks of opportunity you can make in a round. This feat does not let you make more than one attack for a given opportunity, but if the same opponent provokes two attacks of opportunity from you, you could make two separate attacks of opportunity
+(since each one represents a different opportunity). Moving out of more than one square threatened by the same opponent in the same round doesn’t count as more than one opportunity for that opponent. All these attacks are at your full normal attack bonus.
+
+> ++ Designer Notes: CMB
+> A number of the special actions that you can perform in combat all function off the same basic formula. This change was made to simplify these maneuvers and speed up combat. Generally speaking, these rules also make performing these maneuvers a bit more difficult than they were under the 3.5 rules set. We also removed the opposed roll for these maneuvers, much for the same reasons.
+
+++ ACTIONS IN COMBAT
+++ The Combat Round
+Each round represents 6 seconds in the game world. A round presents an opportunity for each character involved in a combat situation to take an action.
+
+Each round’s activity begins with the character with the highest initiative result and then proceeds, in order, from there. Each round of a combat uses the same initiative order. When a character’s turn comes up in the  initiative sequence, that character performs his entire round’s worth of actions. (For exceptions, see Attacks of Opportunity and Special Initiative Actions.)
+
+For almost all purposes, there is no relevance to the end of a round or the beginning of a round. A round can be a segment of game time starting with the first character to act and ending with the last, but it usually means a span of time from 1 round to the same initiative count in the next round. Effects that last a certain number of rounds end just before the same initiative count that they
 began on.
-Action Types
-An action’s type essentially tells you how long the action
-takes to perform (within the framework of the 6-second
-combat round) and how movement is treated. There are
-fived types of actions: standard actions, move actions,
-full-round actions, swift actions, and free actions.
-In a normal round, you can perform a standard action
-and a move action, or you can perform a full-round
-Designer Notes: CMB
-A number of the special actions that you can perform in
-combat all function off the same basic formula. This change
-was made to simplify these maneuvers and speed up combat.
-Generally speaking, these rules also make performing these
-maneuvers a bit more difficult than they were under the
-3.5 rules set. We also removed the opposed roll for these
-maneuvers, much for the same reasons.
-paizo.com #1066111, Chris Manrique <chris.manrique@gmail.com>, Oct 21, 2008
-paizo.com #1066111, Chris Manrique <chris.manrique@gmail.com>, Oct 21, 2008
-134
-Pathfinder Roleplaying Game
-action. You can also perform one swift action and one or
-more free actions. You can always take a move action in
-place of a standard action.
-In some situations (such as in a surprise round), you
-may be limited to taking only a single move action or
-standard action.
-Standard Action: A standard action allows you to do
-something, most commonly make an attack or cast a spell.
-See Table: Actions in Combat for other standard actions.
-Move Action: A move action allows you to move your
-speed or perform an action that takes a similar amount
-of time. See Table: Actions in Combat.
-You can take a move action in place of a standard action.
-If you move no actual distance in a round (commonly
-because you have swapped your move for one or more
-equivalent actions), you can take one 5-foot step either
-before, during, or after the action.
-Full-Round Action: A full-round action consumes all
-your effort during a round. The only movement you can
-take during a full-round action is a 5-foot step before,
-during, or after the action. You can also perform free
-actions
-and swift actions (see below).
-Some full-round actions do not allow you to take a
-5-foot step.
-Some full-round actions can be taken as standard actions,
-but only in situations when you are limited to performing
-only a standard action during your round. The
-descriptions of specific actions, below, detail which actions
-allow this option.
-Free Action: Free actions consume a very small
-amount of time and effort. You can perform one or
-more free actions while taking another action normally.
-However, there are reasonable limits on what you can
-really do for free.
-Swift Action: A swift action consumes a very small
-amount of time, but represents a larger expenditure of effort
-and energy than a free action. You can perform only a
-single swift action per turn.
-Immediate Action: An immediate action is very similar
-to a swift action, but can be performed at any time—
-even ifit’s not your turn.
-Not an Action: Some activities are so minor that they
-are not even considered free actions. They literally don’t
-take any time at all to do and are considered an inherent
-part of doing something else.
-Restricted Activity: In some situations, you may be unable
-to take a full round’s worth of actions. In such cases,
-you are restricted to taking only a single standard action
-or a single move action (plus free actions as normal). You
-can’t take a full-round action (though you can start or
-complete a full-round action by using a standard action;
-see below).
-Standard Actions
-Most of the common actions characters take, aside from
-movement, fall into the realm of standard actions.
-Attack
+
+++ Action Types
+An action’s type essentially tells you how long the action takes to perform (within the framework of the 6-second combat round) and how movement is treated. There are fived types of actions: standard actions, move actions, full-round actions, swift actions, and free actions.
+
+In a normal round, you can perform a standard action and a move action, or you can perform a full-round action. You can also perform one swift action and one or more free actions. You can always take a move action in place of a standard action.
+
+In some situations (such as in a surprise round), you may be limited to taking only a single move action or standard action.
+
+++++ Standard Action
+A standard action allows you to do something, most commonly make an attack or cast a spell. See Table: Actions in Combat for other standard actions.
+
+++++ Move Action
+A move action allows you to move your speed or perform an action that takes a similar amount of time. See Table: Actions in Combat.
+
+You can take a move action in place of a standard action. If you move no actual distance in a round (commonly because you have swapped your move for one or more equivalent actions), you can take one 5-foot step either before, during, or after the action.
+
+++++ Full-Round Action
+A full-round action consumes all your effort during a round. The only movement you can take during a full-round action is a 5-foot step before, during, or after the action. You can also perform free
+actions and swift actions (see below).
+
+Some full-round actions do not allow you to take a 5-foot step.
+
+Some full-round actions can be taken as standard actions, but only in situations when you are limited to performing only a standard action during your round. The descriptions of specific actions, below, detail which actions allow this option.
+
+++++ Free Action
+Free actions consume a very small amount of time and effort. You can perform one or more free actions while taking another action normally. However, there are reasonable limits on what you can really do for free.
+
+++++ Swift Action
+A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform only a single swift action per turn.
+
+++++ Immediate Action
+An immediate action is very similar to a swift action, but can be performed at any time— even if it’s not your turn.
+
+++++ Not an Action: Some activities are so minor that they are not even considered free actions. They literally don’t take any time at all to do and are considered an inherent part of doing something else.
+
+++++ Restricted Activity
+In some situations, you may be unable to take a full round’s worth of actions. In such cases, you are restricted to taking only a single standard action or a single move action (plus free actions as normal). You can’t take a full-round action (though you can start or complete a full-round action by using a standard action; see below).
+
+++ Standard Actions
+Most of the common actions characters take, aside from movement, fall into the realm of standard actions.
+
++++ Attack
 Making an attack is a standard action.
-Melee Attacks: With a normal melee weapon, you can
-strike any opponent within 5 feet. (Opponents within 5
-feet are considered adjacent to you.) Some melee weapons
-have reach, as indicated in their descriptions. With a typical
-reach weapon, you can strike opponents 10 feet away,
-but you can’t strike adjacent foes (those within 5 feet).
-Unarmed Attacks: Striking for damage with punches,
-kicks, and head butts is much like attacking with a melee
-weapon, except for the following:
-Attacks of Opportunity: Attacking unarmed provokes an
-attack of opportunity from the character you attack, provided
-she is armed. The attack of opportunity comes before
-your attack. An unarmed attack does not provoke attacks
-of opportunity from other foes, nor does it provoke
-an attack of opportunity from an unarmed foe.
-An unarmed character can’t take attacks of opportunity
-(but see “Armed” Unarmed Attacks, below).
-“Armed” Unarmed Attacks: Sometimes a character’s or
-creature’s unarmed attack counts as an armed attack. A
-monk, a character with the Improved Unarmed Strike
-feat, a spellcaster delivering a touch attack spell, and a
-creature with natural physical weapons all count as being
-armed.
-Note that being armed counts for both offense and defense
-(the character can make attacks of opportunity)
-Unarmed Strike Damage: An unarmed strike from a
-Medium character deals 1d3 points of damage (plus your
-Strength modifier, as normal). A Small character’s unarmed
-strike deals 1d2 points of damage, while a Large
-character’s unarmed strike deals 1d4 points of damage.
-All damage from unarmed strikes is nonlethal damage.
-Unarmed strikes count as light weapons (for purposes of
-two-weapon attack penalties and so on).
-Dealing Lethal Damage: You can specify that your unarmed
-strike will deal lethal damage before you make
-your attack roll, but you take a –4 penalty on your attack
-roll. If you have the Improved Unarmed Strike feat, you
-can deal lethal damage with an unarmed strike without
-taking a penalty on the attack roll.
-Ranged Attacks: With a ranged weapon, you can
-shoot or throw at any target that is within the weapon’s
-maximum
-range and in line of sight. The maximum
-range for a thrown weapon is five range increments.
-For projectile weapons, it is ten range increments. Some
-ranged weapons have shorter maximum ranges, as
-specif
-ied in their descriptions.
-action. You can also perform one swift action and one or
-more free actions. You can always take a move action in
-place of a standard action.
-In some situations (such as in a surprise round), you
-may be limited to taking only a single move action or
-standard action.
-Standard Action: A standard action allows you to do
-something, most commonly make an attack or cast a spell.
-See Table: Actions in Combat for other standard actions.
-Move Action: A move action allows you to move your
-speed or perform an action that takes a similar amount
-of time. See Table: Actions in Combat.
-You can take a move action in place of a standard action.
-If you move no actual distance in a round (commonly
-because you have swapped your move for one or more
-equivalent actions), you can take one 5-foot step either
-before, during, or after the action.
-Full-Round Action: A full-round action consumes all
-your effort during a round. The only movement you can
-take during a full-round action is a 5-foot step before,
-during, or after the action. You can also perform free
-actions
-and swift actions (see below).
-Some full-round actions do not allow you to take a
-5-foot step.
-Some full-round actions can be taken as standard actions,
-but only in situations when you are limited to performing
-only a standard action during your round. The
-descriptions of specific actions, below, detail which actions
-allow this option.
-Free Action: Free actions consume a very small
-amount of time and effort. You can perform one or
-more free actions while taking another action normally.
-However, there are reasonable limits on what you can
-really do for free.
-Swift Action: A swift action consumes a very small
-amount of time, but represents a larger expenditure of effort
-and energy than a free action. You can perform only a
-single swift action per turn.
-Immediate Action: An immediate action is very similar
-to a swift action, but can be performed at any time—
-even ifit’s not your turn.
-Not an Action: Some activities are so minor that they
-are not even considered free actions. They literally don’t
-take any time at all to do and are considered an inherent
-part of doing something else.
-Restricted Activity: In some situations, you may be unable
-to take a full round’s worth of actions. In such cases,
-you are restricted to taking only a single standard action
-or a single move action (plus free actions as normal). You
-can’t take a full-round action (though you can start or
-complete a full-round action by using a standard action;
-see below).
-Standard Actions
-Most of the common actions characters take, aside from
-movement, fall into the realm of standard actions.
-Attack
-Making an attack is a standard action.
-Melee Attacks: With a normal melee weapon, you can
-strike any opponent within 5 feet. (Opponents within 5
-feet are considered adjacent to you.) Some melee weapons
-have reach, as indicated in their descriptions. With a typical
-reach weapon, you can strike opponents 10 feet away,
-but you can’t strike adjacent foes (those within 5 feet).
-Unarmed Attacks: Striking for damage with punches,
-kicks, and head butts is much like attacking with a melee
-weapon, except for the following:
-Attacks of Opportunity: Attacking unarmed provokes an
-attack of opportunity from the character you attack, provided
-she is armed. The attack of opportunity comes before
-your attack. An unarmed attack does not provoke attacks
-of opportunity from other foes, nor does it provoke
-an attack of opportunity from an unarmed foe.
-An unarmed character can’t take attacks of opportunity
-(but see “Armed” Unarmed Attacks, below).
-“Armed” Unarmed Attacks: Sometimes a character’s or
-creature’s unarmed attack counts as an armed attack. A
-monk, a character with the Improved Unarmed Strike
-feat, a spellcaster delivering a touch attack spell, and a
-creature with natural physical weapons all count as being
-armed.
-Note that being armed counts for both offense and defense
-(the character can make attacks of opportunity)
-Unarmed Strike Damage: An unarmed strike from a
-Medium character deals 1d3 points of damage (plus your
-Strength modifier, as normal). A Small character’s unarmed
-strike deals 1d2 points of damage, while a Large
-character’s unarmed strike deals 1d4 points of damage.
-All damage from unarmed strikes is nonlethal damage.
-Unarmed strikes count as light weapons (for purposes of
-two-weapon attack penalties and so on).
-Dealing Lethal Damage: You can specify that your unarmed
-strike will deal lethal damage before you make
-your attack roll, but you take a –4 penalty on your attack
-roll. If you have the Improved Unarmed Strike feat, you
-can deal lethal damage with an unarmed strike without
-taking a penalty on the attack roll.
-Ranged Attacks: With a ranged weapon, you can
-shoot or throw at any target that is within the weapon’s
-maximum
-range and in line of sight. The maximum
-range for a thrown weapon is five range increments.
-For projectile weapons, it is ten range increments. Some
-ranged weapons have shorter maximum ranges, as
-specif
-ied in their descriptions.
-Table 9–2: Actions in Combat
-Attack of
-Standard Action Opportunity1
-Attack (melee) No
-Attack (ranged) Yes
-Attack (unarmed) Yes
-Activate a magic item other than a potion or oil No
-Aid another Maybe2
-Cast a spell (1 standard action casting time) Yes
-Channel energy No
-Concentrate to maintain an active spell No
-Dismiss a spell No
-Draw a hidden weapon (see Sleight of Hand skill) No
-Drink a potion or apply an oil Yes
-Escape a grapple No
-Feint No
-Light a torch with a tindertwig Yes
-Lower spell resistance No
-Make a dying friend stable (see Heal skill) Yes
-Read a scroll Yes
-Ready (triggers a standard action) No
-Total defense No
-Use extraordinary ability No
-Use skill that takes 1 action Usually
-Use spell-like ability Yes
-Use supernatural ability No
-Attack of
-Move Action Opportunity1
-Move Yes
-Control a frightened mount Yes
-Direct or redirect an active spell No
-Draw a weapon3 No
-Load a hand crossbow or light crossbow Yes
-Open or close a door No
-Mount a horse or dismount No
-Move a heavy object Yes
-Pick up an item Yes
-Sheathe a weapon Yes
-Stand up from prone Yes
-Ready or loose a shield3 No
-Retrieve a stored item Yes
-Attack of
-Full-Round Action Opportunity1
-Full attack No
-Charge4 No
-Deliver coup de grace Yes
-Escape from a net Yes
-Extinguish flames No
-Light a torch Yes
-Load a heavy or repeating crossbow Yes
-Lock or unlock weapon in locked gauntlet Yes
-Prepare to throw splash weapon Yes
-Run Yes
-Use skill that takes 1 round Usually
-Use touch spell on up to six friends Yes
-Withdraw4 No
-Attack of
-Free Action Opportunity1
-Cease concentration on a spell No
-Drop an item No
-Drop to the floor No
-Prepare spell components to cast a spell5 No
-Speak No
-Attack of
-Swift Action Opportunity1
-Cast a quickened spell No
-Attack of
-Immediate Action Opportunity1
-Cast feather fall No
-Attack of
-No Action Opportunity1
-Delay No
-5-foot step No
-Attack of
-Action Type Varies Opportunity1
-Perform a combat maneuver6 Yes
-Use feat7 Varies
-1 Regardless of the action, if you move out of a threatened
-square, you usually provoke an attack of opportunity. This
-column indicates whether the action itself, not moving, provokes
-an attack of opportunity.
-2 If you aid someone performing an action that would normally
-provoke an attack of opportunity, then the act of aiding
-another provokes an attack of opportunity as well.
-3 If you have a base attack bonus of +1 or higher, you can
-combine one of these actions with a regular move. If you
-have the Two- Weapon Fighting feat, you can draw two light
-or one-handed weapons in the time it would normally take
-you to draw one.
-4 May be taken as a standard action if you are limited to taking
-only a single action in a round.
-5 Unless the component is an extremely large or awkward
-item.
-6 Some combat maneuvers substitute for a melee attack, not
-an action. As melee attacks, they can be used once in an
-attack or charge action, one or more times in a full-attack
-action, or even as an attack of opportunity. Others are used
-as a separate action.
-7 The description of a feat defines its effect.
-Attack Rolls: An attack roll represents your attempts to
-strike your opponent.
+
+++++ Melee Attacks
+With a normal melee weapon, you can strike any opponent within 5 feet. (Opponents within 5 feet are considered adjacent to you.) Some melee weapons have reach, as indicated in their descriptions. With a typical reach weapon, you can strike opponents 10 feet away, but you can’t strike adjacent foes (those within 5 feet).
+
+++++ Unarmed Attacks
+Striking for damage with punches, kicks, and head butts is much like attacking with a melee weapon, except for the following:
+
+//Attacks of Opportunity:// Attacking unarmed provokes an attack of opportunity from the character you attack, provided she is armed. The attack of opportunity comes before your attack. An unarmed attack does not provoke attacks of opportunity from other foes, nor does it provoke an attack of opportunity from an unarmed foe.
+
+An unarmed character can’t take attacks of opportunity (but see “Armed” Unarmed Attacks, below).
+
+//“Armed” Unarmed Attacks:// Sometimes a character’s or creature’s unarmed attack counts as an armed attack. A monk, a character with the Improved Unarmed Strike feat, a spellcaster delivering a touch attack spell, and a creature with natural physical weapons all count as being armed.
+
+Note that being armed counts for both offense and defense (the character can make attacks of opportunity) 
+
+//Unarmed Strike Damage:// An unarmed strike from a Medium character deals 1d3 points of damage (plus your Strength modifier, as normal). A Small character’s unarmed strike deals 1d2 points of damage, while a Large character’s unarmed strike deals 1d4 points of damage. All damage from unarmed strikes is nonlethal damage. Unarmed strikes count as light weapons (for purposes of two-weapon attack penalties and so on).
+
+//Dealing Lethal Damage:// You can specify that your unarmed strike will deal lethal damage before you make your attack roll, but you take a –4 penalty on your attack roll. If you have the Improved Unarmed Strike feat, you can deal lethal damage with an unarmed strike without taking a penalty on the attack roll.
+
+++++ Ranged Attacks
+With a ranged weapon, you can shoot or throw at any target that is within the weapon’s maximum range and in line of sight. The maximum range for a thrown weapon is five range increments. For projectile weapons, it is ten range increments. Some  ranged weapons have shorter maximum ranges, as specified in their descriptions.
+
+++ Table 9–2: Actions in Combat
+
+||~ Standard Action||~ Attack of Opportunity^^1^^||
+||Attack (melee)|| No||
+||Attack (ranged)|| Yes||
+||Attack (unarmed)|| Yes||
+||Activate a magic item other than a potion or oil|| No||
+||Aid another|| Maybe^^2^^||
+||Cast a spell (1 standard action casting time)|| Yes||
+||Channel energy|| No||
+||Concentrate to maintain an active spell|| No||
+||Dismiss a spell|| No||
+||Draw a hidden weapon (see Sleight of Hand skill)|| No||
+||Drink a potion or apply an oil|| Yes||
+||Escape a grapple|| No||
+||Feint|| No||
+||Light a torch with a tindertwig|| Yes||
+||Lower spell resistance|| No||
+||Make a dying friend stable (see Heal skill)|| Yes||
+||Read a scroll|| Yes||
+||Ready (triggers a standard action)|| No||
+||Total defense|| No||
+||Use extraordinary ability|| No||
+||Use skill that takes 1 action|| Usually||
+||Use spell-like ability|| Yes||
+||Use supernatural ability|| No||
+||~ Move Action||~ Attack of Opportunity^^1^^||
+||Move|| Yes||
+||Control a frightened mount|| Yes||
+||Direct or redirect an active spell|| No||
+||Draw a weapon^^3^^|| No||
+||Load a hand crossbow or light crossbow|| Yes||
+||Open or close a door|| No||
+||Mount a horse or dismount|| No||
+||Move a heavy object|| Yes||
+||Pick up an item|| Yes||
+||Sheathe a weapon|| Yes||
+||Stand up from prone|| Yes||
+||Ready or loose a shield^^3^^|| No||
+||Retrieve a stored item|| Yes||
+||~ Full-Round Action||~ Attack of Opportunity^^1^^||
+||Full attack|| No||
+||Charge^^4^^|| No||
+||Deliver coup de grace|| Yes||
+||Escape from a net|| Yes||
+||Extinguish flames|| No||
+||Light a torch|| Yes||
+||Load a heavy or repeating crossbow|| Yes||
+||Lock or unlock weapon in locked gauntlet|| Yes||
+||Prepare to throw splash weapon|| Yes||
+||Run|| Yes||
+||Use skill that takes 1 round|| Usually||
+||Use touch spell on up to six friends|| Yes||
+||Withdraw^^4^^|| No||
+||~ Free Action||~ Attack of Opportunity^^1^^||
+||Cease concentration on a spell|| No||
+||Drop an item|| No||
+||Drop to the floor|| No||
+||Prepare spell components to cast a spell^^5^^|| No||
+||Speak|| No||
+||~ Swift Action||~ Attack of Opportunity^^1^^||
+||Cast a quickened spell|| No||
+||~ Immediate Action||~ Attack of Opportunity^^1^^||
+||Cast feather fall|| No||
+||~ No Action||~ Attack of Opportunity^^1^^||
+||Delay|| No||
+||5-foot step|| No||
+||~ Action Type Varies||~ Attack of Opportunity^^1^^||
+||Perform a combat maneuver^^6^^|| Yes||
+||Use feat^^7^^|| Varies||
+||||^^1^^ Regardless of the action, if you move out of a threatened square, you usually provoke an attack of opportunity. This column indicates whether the action itself, not moving, provokes an attack of opportunity.||
+||||^^2^^ If you aid someone performing an action that would normally provoke an attack of opportunity, then the act of aiding another provokes an attack of opportunity as well.||
+||||^^3^^ If you have a base attack bonus of +1 or higher, you can combine one of these actions with a regular move. If you have the Two- Weapon Fighting feat, you can draw two light or one-handed weapons in the time it would normally take you to draw one.||
+||||^^4^^ May be taken as a standard action if you are limited to taking only a single action in a round. ||
+||||^^5^^ Unless the component is an extremely large or awkward item.||
+||||^^6^^ Some combat maneuvers substitute for a melee attack, not an action. As melee attacks, they can be used once in an attack or charge action, one or more times in a full-attack action, or even as an attack of opportunity. Others are used as a separate action.||
+||||^^7^^ The description of a feat defines its effect. ||
+
+
 Your attack roll is 1d20 + your attack bonus with the
 weapon you’re using. If the result is at least as high as the
 target’s AC, you hit and deal damage.
