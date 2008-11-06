@@ -635,3 +635,147 @@ A character who becomes stable on his own (by making the 10% roll while dying) a
 Even once he becomes conscious and is disabled, an unaided character still does not recover hit points naturally. Instead, each day he has a 10% chance to start recovering hit points naturally (starting with that day); otherwise, he loses 1 hit point.
 
 Once an unaided character starts recovering hit points naturally, he is no longer in danger of naturally losing hit points (even if his current hit point total is negative).
+
+
+
+
+++ Healing
+After taking damage, you can recover hit points through natural healing or through magical healing. In any case, you can’t regain hit points past your full normal hit point total.
+
+++++ Natural Healing
+With a full night’s rest (8 hours of sleep or more), you recover 1 hit point per character level. Any significant interruption during your rest prevents you from healing that night. 
+
+If you undergo complete bed rest for an entire day and night, you recover twice your character level in hit points. 
+++++ Magical Healing
+Various abilities and spells can restore hit points.
+
+++++ Healing Limits
+You can never recover more hit points than you lost. Magical healing won’t raise your current hit points higher than your full normal hit point total. 
+
+++++ Healing Ability Damage
+Temporary ability damage returns at the rate of 1 point per night of rest (8 hours) for each affected ability score. Complete bed rest restores 2 points per day (24 hours) for each affected ability score.
+
+++ Temporary Hit Points
+Certain effects give a character temporary hit points. When a character gains temporary hit points, note his current hit point total. When the temporary hit points go away, the character’s hit points drop to his current hit point total. If the character’s hit points are below his current hit point total at that time, all the temporary hit points have already been lost and the character’s hit point total does not drop further. 
+
+When temporary hit points are lost, they cannot be restored as real hit points can be, even by magic.
+
+++++ Increases in Constitution Score and Current Hit Points
+An increase in a character’s Constitution score, even a temporary one, can give her more hit points (an effective hit point increase), but these are not temporary hit points. They can be restored, and they are not lost first as temporary hit points are.
+
+++ Nonlethal Damage
+Nonlethal damage represents harm to a character that is not life-threatening. Unlike normal damage, nonlethal damage is healed quickly with rest.
+++++ Dealing Nonlethal Damage
+Certain attacks deal nonlethal damage. Other effects, such as heat or being exhausted, also deal nonlethal damage. When you take nonlethal damage, keep a running total of how much you’ve accumulated. Do not deduct the nonlethal damage number from your current hit points. It is not “real” damage. Instead, when your nonlethal damage equals your current hit points, you’re staggered, and when it exceeds your current hit points, you fall unconscious. It doesn’t matter whether the nonlethal damage equals or exceeds your current hit points because the nonlethal damage has gone up or because your current hit points have gone down.
+
+//Nonlethal Damage with a Weapon that Deals Lethal Damage:// You can use a melee weapon that deals lethal damage to deal nonlethal damage instead, but you take a –4 penalty on your attack roll.
+
+//Lethal Damage with a Weapon that Deals Nonlethal Damage:// You can use a weapon that deals nonlethal damage, including an unarmed strike, to deal lethal damage instead, but you take a –4 penalty on your attack roll. 
+
+++++ Staggered and Unconscious
+When your nonlethal damage equals your current hit points, you’re staggered. You can only take a standard action or a move action in each round. You cease being staggered when your current hit points once again exceed your nonlethal damage. 
+
+When your nonlethal damage exceeds your current hit points, you fall unconscious. While unconscious, you are helpless.
+
+Spellcasters who fall unconscious retain any spellcasting ability they had before going unconscious. 
+
+++++ Healing Nonlethal Damage
+
+You heal nonlethal damage at the rate of 1 hit point per hour per character level. When a spell or ability cures hit point damage, it also removes an equal amount of nonlethal damage.
+
+++ MOVEMENT, POSITION, AND DISTANCE
+ 
+Miniatures are on the 30mm scale—a miniature figure of a six-foot-tall human is approximately 30mm tall. A square on the battle grid is 1 inch across, representing a 5-foot-by-5-foot area.
+
+++ Tactical Movment
+Your speed is determined by your race and your armor (see Table 9–3). Your speed while unarmored is your base land speed.
+
+++++ Encumbrance
+A character encumbered by carrying a large amount of gear, treasure, or fallen comrades may move slower than normal.
+
+++++ Hampered Movement
+Difficult terrain, obstacles, or poor visibility can hamper movement. 
+
+++++ Movement in Combat
+Generally, you can move your speed in a round and still do something (take a move action and a standard action).
+
+If you do nothing but move (that is, if you use both of your actions in a round to move your speed), you can move double your speed.
+
+If you spend the entire round running, you can move quadruple your speed. If you do something that requires a full round, you can only take a 5-foot step.
+
+++++ Bonuses to Speed
+A barbarian has a +10 foot bonus to his speed (unless he’s wearing heavy armor). Experienced monks also have higher speed (unless they’re wearing armor of any sort). In addition, many spells and magic items can affect a character’s speed. Always apply any modifiers to a character’s speed before adjusting the character’s speed based on armor or encumbrance, and remember that multiple bonuses of the same type to a character’s speed don’t stack.
+
+++ Measuring Distance
+Distance is measured assuming that 1 square equals 5 feet. 
+
+++++ Diagonals
+When measuring distance, the first diagonal counts as 1 square, the second counts as 2 squares, the third counts as 1, the fourth as 2, and so on.
+
+You can’t move diagonally past a corner (even by taking a 5-foot step). You can move diagonally past a creature, even an opponent.
+
+You can also move diagonally past other impassable obstacles, such as pits.
+
+++++ Closest Creature
+When it’s important to determine the closest square or creature to a location, if two squares or creatures are equally close, randomly determine which one counts as closest by rolling a die.
+
+++ Moving through a Square
+You can move through an unoccupied square without difficulty in most circumstances. Difficult terrain and a number of spell effects might hamper your movement through open spaces.
+
+++++ Friend
+You can move through a square occupied by a friendly character, unless you are charging. When you move through a square occupied by a friendly character, that character doesn’t provide you with cover. 
+
+++++ Opponent
+You can’t move through a square occupied by an opponent unless the opponent is helpless. You can move through a square occupied by a helpless opponent without penalty. Some creatures, particularly very large ones, may present an obstacle even when helpless. In such cases, each square you move through counts as 2 squares.
+
+++++ Ending Your Movement
+You can’t end your movement in the same square as another creature unless it is helpless.
+
+++++ Overrun
+During your movement, you can attempt to move through a square occupied by an opponent.
+
+++++ Tumbling
+A trained character can attempt to use Acrobatics to move through a square occupied by an opponent (see the Acrobatics skill).
+
+++++ Very Small Creature
+A Fine, Diminutive, or Tiny creature can move into or through an occupied square. The creature provokes attacks of opportunity when doing so.
+
+++++ Square Occupied by Creature Three Sizes Larger or Smaller
+Any creature can move through a square occupied by a creature three size categories larger than it is. 
+
+A big creature can move through a square occupied by a creature three size categories smaller than it is.
+
+++++ Designated Exceptions
+Some creatures break the above rules. A creature that completely fills the squares it occupies cannot be moved past, even with the Acrobatics skill or similar special abilities.
+
+++ Terrain and Obstacles
+From tangled plants to broken stone, there are a number of terrain features that can affect your movement.
+
+++++ Difficult Terrain
+Difficult terrain hampers movement. Each square of difficult terrain counts as 2 squares of movement. Each diagonal move into a difficult terrain square counts as 3 squares. You can’t run or charge across difficult terrain.
+
+If you occupy squares with different kinds of terrain, you can move only as fast as the most difficult terrain you occupy will allow.
+
+Flying and incorporeal creatures are not hampered by difficult terrain.
+
+++++ Obstacles
+Like difficult terrain, obstacles can hamper movement. If an obstacle hampers movement but doesn’t completely block it, each obstructed square or obstacle between squares counts as 2 squares of movement. You must pay this cost to cross the barrier, in addition to the cost to move into the square on the other side. If you don’t have sufficient movement to cross the barrier and move into the square on the other side, you can’t cross the barrier. Some obstacles may also require a skill check to cross.
+ 
+On the other hand, some obstacles block movement entirely. A character can’t move through a blocking obstacle.
+
+Flying and incorporeal creatures can avoid most obstacles.
+
+++++ Squeezing
+In some cases, you may have to squeeze into or through an area that isn’t as wide as the space you take up. You can squeeze through or into a space that is at least half as wide as your normal space. Each move into or through a narrow space counts as ifit were 2 squares, and while squeezed in a narrow space, you take a –4 penalty on attack rolls and a –4 penalty to AC. 
+
+When a Large creature (which normally takes up 4 squares) squeezes into a space that’s 1 square wide, the creature’s miniature figure occupies 2 squares, centered on the line between the 2 squares. For a bigger creature, center the creature likewise in the area it squeezes into. 
+
+A creature can squeeze past a creature while moving but it can’t end its movement in an occupied square. 
+
+To squeeze through or into a space less than half your space’s width, you must use the Escape Artist skill. You can’t attack while using Escape Artist to squeeze through or into a narrow space, you take a –4 penalty to AC, and you lose any Dexterity bonus to AC.
+
+++ Table 9–3: Tactical Speed
+||~ Race||~ No Armor or Light Armor||~ Medium or Heavy Armor||
+||Human, elf, half-elf, half-orc|| 30 ft.(6 squares)|| 20 ft.(4 squares)||
+||Dwarf|| 20 ft.(4 squares)|| 20 ft.(4 squares)||
+||Halfling, gnome|| 20 ft.(4 squares)|| 15 ft.(3 squares)||
