@@ -780,466 +780,379 @@ To squeeze through or into a space less than half your space’s width, you must
 ||Dwarf|| 20 ft.(4 squares)|| 20 ft.(4 squares)||
 ||Halfling, gnome|| 20 ft.(4 squares)|| 15 ft.(3 squares)||
 
-
-
-Special Movement Rules
+++ Special Movement Rules
 These rules cover special movement situations.
-Accidentally Ending Movement in an Illegal Space:
-Sometimes a character ends its movement while moving
-through a space where it’s not allowed to stop. When that
-happens, put your miniature in the last legal position you
-occupied, or the closest legal position, if there’s a legal
-position that’s closer.
-Double Movement Cost: When your movement is hampered
-in some way, your movement usually costs double.
-For example, each square of movement through difficult
-terrain counts as 2 squares, and each diagonal move
-through such terrain counts as 3 squares ( just as two diagonal
-moves normally do).
-If movement cost is doubled twice, then each square
-counts as 4 squares (or as 6 squares if moving diagonally).
-If movement cost is doubled three times, then each
-square counts as 8 squares (12 if diagonal) and so on. This
-is an exception to the general rule that two doublings are
-equivalent to a tripling.
-Minimum Movement: Despite whatever penalties to
-movement you might have, you can take a full-round action
-to move 5 feet (1 square) in any direction, even diagonally.
-This rule doesn’t allow you to move through
-impassable terrain or to move when all movement is prohibited.
-Such movement provokes attacks of opportunity
-as normal (despite the distance covered, this move isn’t a
-5-foot step).
-BIG AND LITTLE CREATURES IN
-COMBAT
-Creatures smaller than Small or larger than Medium
-have special rules relating to position.
-Tiny, Diminutive, and Fine Creatures: Very small
-creatures take up less than 1 square of space. This
-means that more than one such creature can fit into
-a single square. A Tiny creature typically occupies a
-space only 2-1/2 feet across, so four can fit into a single
-square. 25 Diminutive creatures or 100 Fine creatures
-can fit into a single square. Creatures that take up less
-than 1 square of space typically have a natural reach of
-0 feet, meaning they can’t reach into adjacent squares.
-They must enter an opponent’s square to attack in melee.
-This provokes an attack of opportunity from the
-opponent. You can attack into your own square if you
-need to, so you can attack such creatures normally.
-Since they have no natural reach, they do not threaten
-the squares around them. You can move past them
-without provoking attacks of opportunity. They also
-can’t flank an enemy.
-Large, Huge, Gargantuan, and Colossal Creatures:
+
+++++ Accidentally Ending Movement in an Illegal Space
+
+Sometimes a character ends its movement while moving through a space where it’s not allowed to stop. When that happens, put your miniature in the last legal position you occupied, or the closest legal position, if there’s a legal position that’s closer.
+
+++++ Double Movement Cost
+When your movement is hampered in some way, your movement usually costs double. For example, each square of movement through difficult terrain counts as 2 squares, and each diagonal move through such terrain counts as 3 squares ( just as two diagonal moves normally do).
+
+If movement cost is doubled twice, then each square counts as 4 squares (or as 6 squares if moving diagonally). If movement cost is doubled three times, then each square counts as 8 squares (12 if diagonal) and so on. This is an exception to the general rule that two doublings are equivalent to a tripling.
+
+++++ Minimum Movement
+Despite whatever penalties to movement you might have, you can take a full-round action to move 5 feet (1 square) in any direction, even diagonally.   This  rule doesn’t allow you to move through impassable terrain or to move when all movement is prohibited. Such movement provokes attacks of opportunity as normal (despite the distance covered, this move isn’t a 5-foot step).
+
+++ BIG AND LITTLE CREATURES IN COMBAT
+Creatures smaller than Small or larger than Medium have special rules relating to position.
+
+Tiny, Diminutive, and Fine Creatures: Very small creatures take up less than 1 square of space. This means that more than one such creature can fit into a single square. A Tiny creature typically occupies a space only 2-1/2 feet across, so four can fit into a single square. 25 Diminutive creatures or 100 Fine creatures can fit into a single square. Creatures that take up less than 1 square of space typically have a natural reach of 0 feet, meaning they can’t reach into adjacent squares. They must enter an opponent’s square to attack in melee. This provokes an attack of opportunity from the opponent. You can attack into your own square if you need to, so you can attack such creatures normally. Since they have no natural reach, they do not threaten the squares around them. You can move past them without provoking attacks of opportunity. They also can’t flank an enemy.
+
+++Table 9–4: Creature Size and Scale 
+||~ Creature Size||~ Space^^1^^||~ Natural Reach^^1^^||
+||Fine|| 1/2 ft.|| 0||
+||Diminutive|| 1 ft.|| 0||
+||Tiny|| 2-1/2 ft.|| 0||
+||Small|| 5 ft.|| 5 ft.||
+||Medium|| 5 ft.|| 5 ft.||
+||Large (tall)|| 10 ft.|| 10 ft.||
+||Large (long)|| 10 ft.|| 5 ft.||
+||Huge (tall)|| 15 ft.|| 15 ft.||
+||Huge (long)|| 15 ft.|| 10 ft.||
+||Gargantuan (tall)|| 20 ft.|| 20 ft.||
+||Gargantuan (long)|| 20 ft.|| 15 ft.||
+||Colossal (tall)|| 30 ft.|| 30 ft.||
+||Colossal (long)|| 30 ft.|| 20 ft.||
+||||||^^1^^ These values are typical for creatures of the indicated size.||
+||||||Some exceptions exist.||
+
+++ Table 9–5: Attack Roll Modifiers
+||~Attacker is …||~ Melee||~ Ranged||
+||Dazzled|| –1|| –1||
+||Entangled|| –2^^1^^|| –2^^1^^||
+||Flanking defender|| +2|| —||
+||Invisible|| +2^^2^^|| +2^^2^^||
+||On higher ground|| +1|| +0||
+||Prone|| –4|| —^^3^^||
+||Shaken or frightened|| –2|| –2||
+||Squeezing through a space|| –4|| –4||
+||||||1 An entangled character also takes a –4 penalty to Dexterity, which may affect his attack roll.||
+||||||2 The defender loses any Dexterity bonus to AC.||
+||||||3 Most ranged weapons can’t be used while the attacker is prone, but you can use a crossbow or shuriken while prone at no penalty.||
+
+++++ Large, Huge, Gargantuan, and Colossal Creatures
+
 Very large creatures take up more than 1 square.
-Table 9–4: Creature Size and Scale
-Creature Size Space1 Natural Reach1
-Fine 1/2 ft. 0
-Diminutive 1 ft. 0
-Tiny 2-1/2 ft. 0
-Small 5 ft. 5 ft.
-Medium 5 ft. 5 ft.
-Large (tall) 10 ft. 10 ft.
-Large (long) 10 ft. 5 ft.
-Huge (tall) 15 ft. 15 ft.
-Huge (long) 15 ft. 10 ft.
-Gargantuan (tall) 20 ft. 20 ft.
-Gargantuan (long) 20 ft. 15 ft.
-Colossal (tall) 30 ft. 30 ft.
-Colossal (long) 30 ft. 20 ft.
-1 These values are typical for creatures of the indicated size.
-Some exceptions exist.
-Table 9–5: Attack Roll Modifiers
-Attacker is … Melee Ranged
-Dazzled –1 –1
-Entangled –21 –21
-Flanking defender +2 —
-Invisible +22 +22
-On higher ground +1 +0
-Prone –4 —3
-Shaken or frightened –2 –2
-Squeezing through a space –4 –4
-1 An entangled character also takes a –4 penalty to Dexterity,
-which may affect his attack roll.
-2 The defender loses any Dexterity bonus to AC.
-3 Most ranged weapons can’t be used while the attacker is
-prone, but you can use a crossbow or shuriken while prone
-at no penalty.
-Creatures that take up more than 1 square typically
-have a natural reach of 10 feet or more, meaning that
-they can reach targets even if they aren’t in adjacent
+
+Creatures that take up more than 1 square typically have a natural reach of 10 feet or more, meaning that they can reach targets even if they aren’t in adjacent
 squares.
-Unlike when someone uses a reach weapon, a creature
-with greater than normal natural reach (more than
-5 feet) still threatens squares adjacent to it. A creature
-with greater than normal natural reach usually gets an
-attack of opportunity against you if you approach it, because
-you must enter and move within the range ofits
-reach before you can attack it. This attack of opportunity
-is not provoked if you take a 5-foot step.
-Large or larger creatures using reach weapons can
-strike up to double their natural reach but can’t strike at
-their natural reach or less.
-COMBAT MODIFIERS
-A number of factors and conditions can influence an attack
-roll. Many of these situations grant a bonus or penalty
-on attack rolls or to a defender’s Armor Class.
-Cover
-To determine whether your target has cover from your
-ranged attack, choose a corner of your square. If any line
-from this corner to any corner of the target’s square passes
-through a square or border that blocks line of effect or
-provides cover, or through a square occupied by a creature,
-the target has cover (+4 to AC).
-When making a melee attack against an adjacent target,
-your target has cover if any line from your square to
-the target’s square goes through a wall (including a low
-wall). When making a melee attack against a target that
-isn’t adjacent to you (such as with a reach weapon), use the
-rules for determining cover from ranged attacks.
-Low Obstacles and Cover: A low obstacle (such as a
-wall no higher than half your height) provides cover, but
-only to creatures within 30 feet (6 squares) ofit. The attacker
-can ignore the cover if he’s closer to the obstacle
-than his target.
-Cover and Attacks of Opportunity: You can’t execute
-an attack of opportunity against an opponent with cover
-relative to you.
-Cover and Reflex Saves: Cover grants you a +2 bonus
-on Reflex saves against attacks that originate or burst out
-from a point on the other side of the cover from you. Note
-that spread effects can extend around corners and thus
-negate this cover bonus.
-Cover and Stealth Checks: You can use cover to make
-a Stealth check. Without cover, you usually need concealment
-(see below) to make a Stealth check.
-Soft Cover: Creatures, even your enemies, can provide
-you with cover against ranged attacks, giving you a +4 bonus
-to AC. However, such soft cover provides no bonus
-on Reflex saves, nor does soft cover allow you to make a
-Stealth check.
-Big Creatures and Cover: Any creature with a space
-larger than 5 feet (1 square) determines cover against melee
-attacks slightly differently than smaller creatures do.
-Such a creature can choose any square that it occupies
-to determine if an opponent has cover against its melee
-attacks. Similarly, when making a melee attack against
-such a creature, you can pick any of the squares it occupies
-to determine ifit has cover against you.
-Partial Cover: If a creature has cover, but more than
-half the creature is visible, its cover bonus is reduced to
-a +2 to AC and a +1 bonus on Reflex saving throws. This
-partial cover is subject to the GM’s discretion.
-Total Cover: If you don’t have line of effect to your target,
-he is considered to have total cover from you. You
-can’t make an attack against a target that has total cover.
-Improved Cover: In some cases, cover may provide a
-greater bonus to AC and Reflex saves. In such situations,
-the normal cover bonuses to AC and Reflex saves can
-be doubled (to +8 and +4, respectively). A creature with
-this improved cover effectively gains improved evasion
-against any attack to which the Reflex save bonus applies.
-Furthermore, improved cover provides a +10 bonus on
-Stealth checks.
-Concealment
-To determine whether your target has concealment from
-your ranged attack, choose a corner of your square. If any
-line from this corner to any corner of the target’s square
-passes through a square or border that provides concealment,
-the target has concealment.
-When making a melee attack against an adjacent target,
-your target has concealment if his space is entirely
-within an effect that grants concealment. When making
-a melee attack against a target that isn’t adjacent to
-you, use the rules for determining concealment from
-ranged attacks.
-In addition, some magical effects provide concealment
-against all attacks, regardless of whether any intervening
-concealment exists.
-Concealment Miss Chance: Concealment gives the
-subject of a successful attack a 20% chance that the attacker
-missed because of the concealment. If the attacker
-hits, the defender must make a miss chance percentile
-roll to avoid being struck. Multiple concealment conditions
-do not stack.
-Concealment and Stealth Checks: You can use concealment
-to make a Stealth check. Without concealment, you
-usually need cover to make a Stealth check.
-Total Concealment: If you have line of effect to a target
-but not line of sight, he is considered to have total
-concealment from you. You can’t attack an opponent
-that has total concealment, though you can attack into
-a square that you think he occupies. A successful attack
-into a square occupied by an enemy with total concealment
-has a 50% miss chance (instead of the normal 20%
-miss chance for an opponent with concealment).
-You can’t execute an attack of opportunity against an
-opponent with total concealment, even if you know what
-square or squares the opponent occupies.
-Ignoring Concealment: Concealment isn’t always effective.
-A shadowy area or darkness doesn’t provide
-Table 9–6: Armor Class Modifiers
-Defender is … Melee Ranged
-Behind cover +4 +4
-Blinded –21 –21
-Concealed or invisible — See Concealment —
-Cowering –21 –21
-Entangled +02 +02
-Flat-footed (such as surprised, balancing, climbing) +01 +01
-Grappling (but attacker is not) +01 +01
-Helpless (such as paralyzed, sleeping, or bound) –43 +03
-Kneeling or sitting –2 +2
-Pinned –43 +03
-Prone –4 +4
-Squeezing through a space –4 –4
-Stunned –21 –21
-1 The defender loses any Dexterity bonus to AC.
-2 An entangled character takes a –4 penalty to Dexterity.
-3 Treat the defender’s Dexterity as 0 (–5 modifier). Rogues can sneak attack helpless or pinned defenders.
-any concealment against an opponent with darkvision.
-Characters with low-light vision can see clearly for a greater
-distance with the same light source than other characters.
-Although invisibility provides total concealment,
-sighted opponents may still make Perception checks to
-notice the location of an invisible character. An invisible
-character gains a +20 bonus on Stealth checks if moving,
-or a +40 bonus on Stealth checks when not moving
-(even
-though opponents can’t see you, they might be able to figure
-out where you are from other visual clues).
-Varying Degrees of Concealment: Certain situations
-may provide more or less than typical concealment, and
-modify the miss chance accordingly.
-Flanking
-When making a melee attack, you get a +2 flanking bonus
-if your opponent is threatened by a character or creature
-friendly to you on the opponent’s opposite border or opposite
-corner.
-When in doubt about whether two friendly characters
-flank an opponent in the middle, trace an imaginary line
-between the two friendly characters’ centers. If the line
-passes through opposite borders of the opponent’s space
-(including corners of those borders), then the opponent
-is flanked.
-Exception: If a flanker takes up more than 1 square, it
-gets the flanking bonus if any square it occupies counts
-for flanking.
-Only a creature or character that threatens the defender
-can help an attacker get a flanking bonus.
-Creatures with a reach of 0 feet can’t flank an opponent.
-Helpless Defenders
-A helpless opponent is someone who is bound, sleeping,
-paralyzed, unconscious, or otherwise at your mercy.
-Regular Attack: A helpless character takes a –4 penalty
-to AC against melee attacks, but no penalty to AC against
-ranged attacks.
-A helpless defender can’t use any Dexterity bonus to
-AC. In fact, his Dexterity score is treated as ifit were 0
-and his Dexterity modifier to AC as ifit were –5 (and a
-rogue can sneak attack him).
-Coup de Grace: As a full-round action, you can use a
-melee weapon to deliver a coup de grace to a helpless opponent.
-You can also use a bow or crossbow, provided you
-are adjacent to the target.
-You automatically hit and score a critical hit. If the defender
-survives the damage, he must make a Fortitude
-save (DC 10 + damage dealt) or die. A rogue also gets her
-extra sneak attack damage against a helpless opponent
-when delivering a coup de grace.
-Delivering a coup de grace provokes attacks of opportunity
-from threatening opponents.
-You can’t deliver a coup de grace against a creature that
-is immune to critical hits. You can deliver a coup de grace
-against a creature with total concealment, but doing this
-requires two consecutive full-round actions (one to “find”
-the creature once you’ve determined what square it’s in,
-and one to deliver the coup de grace).
-SPECIAL ATTACKS
-This section discusses all of the various standard maneuvers
-you can perform during combat other than normal
-attacks, casting spells, or using other class abilities.
-Aid Another
-In melee combat, you can help a friend attack or defend
-by distracting or interfering with an opponent.
-If you’re in position to make a melee attack on an opponent
-that is engaging a friend in melee combat, you
-can attempt to aid your friend as a standard action. You
-make an attack roll against AC 10. If you succeed, your
-friend gains either a +2 bonus on his next attack roll
-against that opponent or a +2 bonus to AC against that
-opponent’s next attack (your choice), as long as that
-attack comes before the beginning of your next turn.
-Multiple characters can aid the same friend, and similar
-bonuses stack.
-You can also use this standard action to help a friend
-in other ways, such as when he is affected by a spell, or to
-assist another character’s skill check.
-Channel Energy
-Drawing upon the power of your deity, you can cause a
-wave of energy to emanate from you, dealing damage
-to undead creatures or causing them to become immobilized
-for a number of rounds. With sufficient power,
-you can even cause them to be destroyed outright or bend
-them to your will.
-Channeling energy is a supernatural ability you can
-perform as a standard action. It does not provoke attacks
-of opportunity, but you must be able to present your holy
-symbol to use this ability. Good characters, or those who
-worship good deities, use this ability to channel positive
-energy, which harms undead creatures and causes them
-to flee. Evil characters, or those who worship evil deities,
-channel negative energy instead, which heals undead and
-can cause them to obey the will of the character. Neutral
-characters that worship neutral deities must choose
-whether to channel positive or negative energy when they
-gain this ability.
-Some feats allow channeled energy to be used on other
-creatures. Regardless of the character’s alignment,
-such attempts only deal damage and do not cause such
-creatures to flee or allow the character to gain control of
-creatures other than undead.
-Channel Positive Energy
-When you channel positive energy, you unleash a wave
-of positive energy in a 30-foot burst. All undead in this
-radius take 1d6 points of positive energy damage plus
-1d6 points of positive energy damage for every two cleric
-levels you have attained beyond 1st (1d6 at 1st level, 2d6
-at 3rd, 3d6 at 5th, and so on) and must flee from you (as
-if frightened) for 1d4 rounds + your Charisma modifier.
-Undead in this radius are allowed a Will save that negates
-the frightened condition and results in half damage. The
-DC of this save is equal to 10 + 1/2 your cleric level + your
-Charisma modifier. Undead who take damage greater
-than their hit points crumble to dust and are destroyed
-by the power of your deity. If a fleeing undead is subject
-to channeled negative energy, it is not controlled, but
-does receive a new saving throw to dispel the flee effect.
-Living creatures within the area are healed a like
-amount by this wave of positive energy. You can choose
-whether or not to include yourselfin this effect. Hit
-points gained above a living creature’s total are lost.
-Channel Negative Energy
-When you channel negative energy, you unleash a wave
-of negative energy in a 30-foot burst. All living creatures
-in this radius take 1d6 points of negative energy damage
-plus 1d6 points of negative energy damage for every two
-cleric levels you have attained beyond 1st (1d6 at 1st level,
-2d6 at 3rd, 3d6 at 5th, and so on). Living creatures in this
-radius are allowed a Will save that results in half damage.
-The DC of this save is equal to 10 + 1/2 your cleric level +
-your Charisma modifier. You can choose whether or not
-to include yourselfin this effect.
-Undead creatures within the area are healed a like
-amount by this wave of negative energy. Hit points above
-the undead’s total are lost. Undead who are within the
-area of this effect must make a Will save or fall under
-your command. A cleric can command any number of undead
-whose total Hit Dice do not exceed his level. Clerics
-can relinquish control of undead to gain control of new
-undead. Commanding undead is a standard action that
-requires line of effect. Intelligent undead receive a new
-saving throw each day to break free of from your command.
-If a commanded undead is subject to channeled
-positive energy, it might flee, but it also receives a new
-saving throw to dispel the command effect.
+
+Unlike when someone uses a reach weapon, a creature with greater than normal natural reach (more than 5 feet) still threatens squares adjacent to it. A creature with greater than normal natural reach usually gets an attack of opportunity against you if you approach it, because you must enter and move within the range of its reach before you can attack it. This attack of opportunity is not provoked if you take a 5-foot step.
+
+Large or larger creatures using reach weapons can strike up to double their natural reach but can’t strike at their natural reach or less.
+
+++ COMBAT MODIFIERS
+A number of factors and conditions can influence an attack roll. Many of these situations grant a bonus or penalty on attack rolls or to a defender’s Armor Class.
+
+++ Cover
+To determine whether your target has cover from your ranged attack, choose a corner of your square. If any line from this corner to any corner of the target’s square passes through a square or border that blocks line of effect or provides cover, or through a square occupied by a creature, the target has cover (+4 to AC).
+
+When making a melee attack against an adjacent target, your target has cover if any line from your square to the target’s square goes through a wall (including a low wall). When making a melee attack against a target that isn’t adjacent to you (such as with a reach weapon), use the rules for determining cover from ranged attacks.
+
+++++ Low Obstacles and Cover
+A low obstacle (such as a wall no higher than half your height) provides cover, but only to creatures within 30 feet (6 squares) ofit. The attacker can ignore the cover if he’s closer to the obstacle than his target.
+
+++++ Cover and Attacks of Opportunity
+You can’t execute an attack of opportunity against an opponent with cover relative to you.
+
+++++ Cover and Reflex Saves
+Cover grants you a +2 bonus on Reflex saves against attacks that originate or burst out from a point on the other side of the cover from you. Note that spread effects can extend around corners and thus negate this cover bonus.
+
+++++ Cover and Stealth Checks
+You can use cover to make a Stealth check. Without cover, you usually need concealment (see below) to make a Stealth check. 
+
+++++ Soft Cover
+Creatures, even your enemies, can provide you with cover against ranged attacks, giving you a +4 bonus to AC. However, such soft cover provides no bonus on Reflex saves, nor does soft cover allow you to make a Stealth check.
+
+++++ Big Creatures and Cover
+Any creature with a space larger than 5 feet (1 square) determines cover against melee attacks slightly differently than smaller creatures do. Such a creature can choose any square that it occupies to determine if an opponent has cover against its melee attacks. Similarly, when making a melee attack against such a creature, you can pick any of the squares it occupies to determine if it has cover against you.
+
+++++ Partial Cover
+If a creature has cover, but more than half the creature is visible, its cover bonus is reduced to a +2 to AC and a +1 bonus on Reflex saving throws. This partial cover is subject to the GM’s discretion. 
+
+++++ Total Cover
+If you don’t have line of effect to your target, he is considered to have total cover from you. You can’t make an attack against a target that has total cover. 
+
+++++ Improved Cover
+In some cases, cover may provide a greater bonus to AC and Reflex saves. In such situations, the normal cover bonuses to AC and Reflex saves can be doubled (to +8 and +4, respectively). A creature with this improved cover effectively gains improved evasion against any attack to which the Reflex save bonus applies. Furthermore, improved cover provides a +10 bonus on Stealth checks.
+
+++ Concealment
+To determine whether your target has concealment from your ranged attack, choose a corner of your square. If any line from this corner to any corner of the target’s square passes through a square or border that provides concealment, the target has concealment.
+
+When making a melee attack against an adjacent target, your target has concealment if his space is entirely within an effect that grants concealment. When making a melee attack against a target that isn’t adjacent to you, use the rules for determining concealment from ranged attacks.
+
+In addition, some magical effects provide concealment against all attacks, regardless of whether any intervening concealment exists.
+
+++++ Concealment Miss Chance
+Concealment gives the subject of a successful attack a 20% chance that the attacker missed because of the concealment. If the attacker hits, the defender must make a miss chance percentile roll to avoid being struck. Multiple concealment conditions do not stack.
+
+++++ Concealment and Stealth Checks
+You can use concealment to make a Stealth check. Without concealment, you usually need cover to make a Stealth check. 
+
+++++ Total Concealment
+If you have line of effect to a target but not line of sight, he is considered to have total concealment from you. You can’t attack an opponent that has total concealment, though you can attack into a square that you think he occupies. A successful attack into a square occupied by an enemy with total concealment has a 50% miss chance (instead of the normal 20% miss chance for an opponent with concealment). 
+
+You can’t execute an attack of opportunity against an opponent with total concealment, even if you know what square or squares the opponent occupies. 
+
+++ Table 9–6: Armor Class Modifiers
+||~ Defender is …||~ Melee||~ Ranged||
+||Behind cover|| +4|| +4||
+||Blinded|| –2^^1^^|| –2^^1^^||
+||Concealed or invisible|| — See Concealment —|| ||
+||Cowering|| –2^^1^^|| –2^^1^^||
+||Entangled|| +0^^2^^|| +0^^2^^||
+||Flat-footed (such as surprised, balancing, climbing)|| +0^^1^^|| +01||
+||Grappling (but attacker is not)|| +0^^1^^|| +0^^1^^||
+||Helpless (such as paralyzed, sleeping, or bound)|| –4^^3^^|| +0^^3^^||
+||Kneeling or sitting|| –2|| +2||
+||Pinned|| –4^^3^^|| +0^^3^^||
+||Prone|| –4|| +4||
+||Squeezing through a space|| –4|| –4||
+||Stunned|| –2^^1^^|| –2^^1^^||
+||||||^^1^^ The defender loses any Dexterity bonus to AC.||
+||||||^^2^^ An entangled character takes a –4 penalty to Dexterity.||
+||||||^^3^^ Treat the defender’s Dexterity as 0 (–5 modifier). Rogues can sneak attack helpless or pinned defenders.||
+
+++ Special Movement Rules
+These rules cover special movement situations.
+
+++++ Accidentally Ending Movement in an Illegal Space
+
+Sometimes a character ends its movement while moving through a space where it’s not allowed to stop. When that happens, put your miniature in the last legal position you occupied, or the closest legal position, if there’s a legal position that’s closer.
+
+++++ Double Movement Cost
+When your movement is hampered in some way, your movement usually costs double. For example, each square of movement through difficult terrain counts as 2 squares, and each diagonal move through such terrain counts as 3 squares ( just as two diagonal moves normally do).
+
+If movement cost is doubled twice, then each square counts as 4 squares (or as 6 squares if moving diagonally). If movement cost is doubled three times, then each square counts as 8 squares (12 if diagonal) and so on. This is an exception to the general rule that two doublings are equivalent to a tripling.
+
+++++ Minimum Movement
+Despite whatever penalties to movement you might have, you can take a full-round action to move 5 feet (1 square) in any direction, even diagonally.   This  rule doesn’t allow you to move through impassable terrain or to move when all movement is prohibited. Such movement provokes attacks of opportunity as normal (despite the distance covered, this move isn’t a 5-foot step).
+
+++ BIG AND LITTLE CREATURES IN COMBAT
+Creatures smaller than Small or larger than Medium have special rules relating to position.
+
+Tiny, Diminutive, and Fine Creatures: Very small creatures take up less than 1 square of space. This means that more than one such creature can fit into a single square. A Tiny creature typically occupies a space only 2-1/2 feet across, so four can fit into a single square. 25 Diminutive creatures or 100 Fine creatures can fit into a single square. Creatures that take up less than 1 square of space typically have a natural reach of 0 feet, meaning they can’t reach into adjacent squares. They must enter an opponent’s square to attack in melee. This provokes an attack of opportunity from the opponent. You can attack into your own square if you need to, so you can attack such creatures normally. Since they have no natural reach, they do not threaten the squares around them. You can move past them without provoking attacks of opportunity. They also can’t flank an enemy.
+
+++Table 9–4: Creature Size and Scale 
+||~ Creature Size||~ Space^^1^^||~ Natural Reach^^1^^||
+||Fine|| 1/2 ft.|| 0||
+||Diminutive|| 1 ft.|| 0||
+||Tiny|| 2-1/2 ft.|| 0||
+||Small|| 5 ft.|| 5 ft.||
+||Medium|| 5 ft.|| 5 ft.||
+||Large (tall)|| 10 ft.|| 10 ft.||
+||Large (long)|| 10 ft.|| 5 ft.||
+||Huge (tall)|| 15 ft.|| 15 ft.||
+||Huge (long)|| 15 ft.|| 10 ft.||
+||Gargantuan (tall)|| 20 ft.|| 20 ft.||
+||Gargantuan (long)|| 20 ft.|| 15 ft.||
+||Colossal (tall)|| 30 ft.|| 30 ft.||
+||Colossal (long)|| 30 ft.|| 20 ft.||
+||||||^^1^^ These values are typical for creatures of the indicated size.||
+||||||Some exceptions exist.||
+
+++ Table 9–5: Attack Roll Modifiers
+||~Attacker is …||~ Melee||~ Ranged||
+||Dazzled|| –1|| –1||
+||Entangled|| –2^^1^^|| –2^^1^^||
+||Flanking defender|| +2|| —||
+||Invisible|| +2^^2^^|| +2^^2^^||
+||On higher ground|| +1|| +0||
+||Prone|| –4|| —^^3^^||
+||Shaken or frightened|| –2|| –2||
+||Squeezing through a space|| –4|| –4||
+||||||1 An entangled character also takes a –4 penalty to Dexterity, which may affect his attack roll.||
+||||||2 The defender loses any Dexterity bonus to AC.||
+||||||3 Most ranged weapons can’t be used while the attacker is prone, but you can use a crossbow or shuriken while prone at no penalty.||
+
+++++ Large, Huge, Gargantuan, and Colossal Creatures
+
+Very large creatures take up more than 1 square.
+
+Creatures that take up more than 1 square typically have a natural reach of 10 feet or more, meaning that they can reach targets even if they aren’t in adjacent
+squares.
+
+Unlike when someone uses a reach weapon, a creature with greater than normal natural reach (more than 5 feet) still threatens squares adjacent to it. A creature with greater than normal natural reach usually gets an attack of opportunity against you if you approach it, because you must enter and move within the range of its reach before you can attack it. This attack of opportunity is not provoked if you take a 5-foot step.
+
+Large or larger creatures using reach weapons can strike up to double their natural reach but can’t strike at their natural reach or less.
+
+++ COMBAT MODIFIERS
+A number of factors and conditions can influence an attack roll. Many of these situations grant a bonus or penalty on attack rolls or to a defender’s Armor Class.
+
+++ Cover
+To determine whether your target has cover from your ranged attack, choose a corner of your square. If any line from this corner to any corner of the target’s square passes through a square or border that blocks line of effect or provides cover, or through a square occupied by a creature, the target has cover (+4 to AC).
+
+When making a melee attack against an adjacent target, your target has cover if any line from your square to the target’s square goes through a wall (including a low wall). When making a melee attack against a target that isn’t adjacent to you (such as with a reach weapon), use the rules for determining cover from ranged attacks.
+
+++++ Low Obstacles and Cover
+A low obstacle (such as a wall no higher than half your height) provides cover, but only to creatures within 30 feet (6 squares) ofit. The attacker can ignore the cover if he’s closer to the obstacle than his target.
+
+++++ Cover and Attacks of Opportunity
+You can’t execute an attack of opportunity against an opponent with cover relative to you.
+
+++++ Cover and Reflex Saves
+Cover grants you a +2 bonus on Reflex saves against attacks that originate or burst out from a point on the other side of the cover from you. Note that spread effects can extend around corners and thus negate this cover bonus.
+
+++++ Cover and Stealth Checks
+You can use cover to make a Stealth check. Without cover, you usually need concealment (see below) to make a Stealth check. 
+
+++++ Soft Cover
+Creatures, even your enemies, can provide you with cover against ranged attacks, giving you a +4 bonus to AC. However, such soft cover provides no bonus on Reflex saves, nor does soft cover allow you to make a Stealth check.
+
+++++ Big Creatures and Cover
+Any creature with a space larger than 5 feet (1 square) determines cover against melee attacks slightly differently than smaller creatures do. Such a creature can choose any square that it occupies to determine if an opponent has cover against its melee attacks. Similarly, when making a melee attack against such a creature, you can pick any of the squares it occupies to determine if it has cover against you.
+
+++++ Partial Cover
+If a creature has cover, but more than half the creature is visible, its cover bonus is reduced to a +2 to AC and a +1 bonus on Reflex saving throws. This partial cover is subject to the GM’s discretion. 
+
+++++ Total Cover
+If you don’t have line of effect to your target, he is considered to have total cover from you. You can’t make an attack against a target that has total cover. 
+
+++++ Improved Cover
+In some cases, cover may provide a greater bonus to AC and Reflex saves. In such situations, the normal cover bonuses to AC and Reflex saves can be doubled (to +8 and +4, respectively). A creature with this improved cover effectively gains improved evasion against any attack to which the Reflex save bonus applies. Furthermore, improved cover provides a +10 bonus on Stealth checks.
+
+++ Concealment
+To determine whether your target has concealment from your ranged attack, choose a corner of your square. If any line from this corner to any corner of the target’s square passes through a square or border that provides concealment, the target has concealment.
+
+When making a melee attack against an adjacent target, your target has concealment if his space is entirely within an effect that grants concealment. When making a melee attack against a target that isn’t adjacent to you, use the rules for determining concealment from ranged attacks.
+
+In addition, some magical effects provide concealment against all attacks, regardless of whether any intervening concealment exists.
+
+++++ Concealment Miss Chance
+Concealment gives the subject of a successful attack a 20% chance that the attacker missed because of the concealment. If the attacker hits, the defender must make a miss chance percentile roll to avoid being struck. Multiple concealment conditions do not stack.
+
+++++ Concealment and Stealth Checks
+You can use concealment to make a Stealth check. Without concealment, you usually need cover to make a Stealth check. 
+
+++++ Total Concealment
+If you have line of effect to a target but not line of sight, he is considered to have total concealment from you. You can’t attack an opponent that has total concealment, though you can attack into a square that you think he occupies. A successful attack into a square occupied by an enemy with total concealment has a 50% miss chance (instead of the normal 20% miss chance for an opponent with concealment). 
+
+You can’t execute an attack of opportunity against an opponent with total concealment, even if you know what square or squares the opponent occupies. 
+
+++ Table 9–6: Armor Class Modifiers
+||~ Defender is …||~ Melee||~ Ranged||
+||Behind cover|| +4|| +4||
+||Blinded|| –2^^1^^|| –2^^1^^||
+||Concealed or invisible|| — See Concealment —|| ||
+||Cowering|| –2^^1^^|| –2^^1^^||
+||Entangled|| +0^^2^^|| +0^^2^^||
+||Flat-footed (such as surprised, balancing, climbing)|| +0^^1^^|| +01||
+||Grappling (but attacker is not)|| +0^^1^^|| +0^^1^^||
+||Helpless (such as paralyzed, sleeping, or bound)|| –4^^3^^|| +0^^3^^||
+||Kneeling or sitting|| –2|| +2||
+||Pinned|| –4^^3^^|| +0^^3^^||
+||Prone|| –4|| +4||
+||Squeezing through a space|| –4|| –4||
+||Stunned|| –2^^1^^|| –2^^1^^||
+||||||^^1^^ The defender loses any Dexterity bonus to AC.||
+||||||^^2^^ An entangled character takes a –4 penalty to Dexterity.||
+||||||^^3^^ Treat the defender’s Dexterity as 0 (–5 modifier). Rogues can sneak attack helpless or pinned defenders.||
+
+++++ Ignoring Concealment
+Concealment isn’t always effective. A shadowy area or darkness doesn’t provide  any concealment against an opponent with darkvision. Characters with low-light vision can see clearly for a greater distance with the same light source than other characters. Although invisibility provides total concealment, sighted opponents may still make Perception checks to notice the location of an invisible character. An invisible character gains a +20 bonus on Stealth checks if moving, or a +40 bonus on Stealth checks when not moving (even though opponents can’t see you, they might be able to figure out where you are from other visual clues). 
+
+++++ Varying Degrees of Concealment
+Certain situations may provide more or less than typical concealment, and modify the miss chance accordingly.
+
+++ Flanking
+When making a melee attack, you get a +2 flanking bonus if your opponent is threatened by a character or creature friendly to you on the opponent’s opposite border or opposite corner.
+
+When in doubt about whether two friendly characters flank an opponent in the middle, trace an imaginary line between the two friendly characters’ centers. If the line passes through opposite borders of the opponent’s space (including corners of those borders), then the opponent is flanked.
+
+//Exception:// If a flanker takes up more than 1 square, it gets the flanking bonus if any square it occupies counts for flanking.
+
+Only a creature or character that threatens the defender can help an attacker get a flanking bonus.
+
+Creatures with a reach of 0 feet can’t flank an opponent. 
+
+++ Helpless Defenders
+A helpless opponent is someone who is bound, sleeping, paralyzed, unconscious, or otherwise at your mercy. 
+++++ Regular Attack
+A helpless character takes a –4 penalty to AC against melee attacks, but no penalty to AC against ranged attacks.
+
+A helpless defender can’t use any Dexterity bonus to AC. In fact, his Dexterity score is treated as if it were 0 and his Dexterity modifier to AC as if it were  –5 (and a rogue can sneak attack him).
+
+++++ Coup de Grace
+As a full-round action, you can use a melee weapon to deliver a coup de grace to a helpless opponent. You can also use a bow or crossbow, provided you are adjacent to the target.
+
+You automatically hit and score a critical hit. If the defender survives the damage, he must make a Fortitude save (DC 10 + damage dealt) or die. A rogue also gets her extra sneak attack damage against a helpless opponent when delivering a coup de grace.
+
+Delivering a coup de grace provokes attacks of opportunity from threatening opponents. 
+
+You can’t deliver a coup de grace against a creature that is immune to critical hits. You can deliver a coup de grace against a creature with total concealment, but doing this requires two consecutive full-round actions (one to “find” the creature once you’ve determined what square it’s in, and one to deliver the coup de grace).
+
+++ SPECIAL ATTACKS
+This section discusses all of the various standard maneuvers you can perform during combat other than normal attacks, casting spells, or using other class abilities. 
+
+++ Aid Another
+In melee combat, you can help a friend attack or defend by distracting or interfering with an opponent. If you’re in position to make a melee attack on an opponent that is engaging a friend in melee combat, you can attempt to aid your friend as a standard action. You make an attack roll against AC 10. If you succeed, your friend gains either a +2 bonus on his next attack roll against that opponent or a +2 bonus to AC against that opponent’s next attack (your choice), as long as that attack comes before the beginning of your next turn. Multiple characters can aid the same friend, and similar bonuses stack.
+
+You can also use this standard action to help a friend in other ways, such as when he is affected by a spell, or to assist another character’s skill check.
+
+++ Channel Energy
+Drawing upon the power of your deity, you can cause a wave of energy to emanate from you, dealing damage to undead creatures or causing them to become immobilized for a number of rounds. With sufficient power, you can even cause them to be destroyed outright or bend them to your will.
+
+Channeling energy is a supernatural ability you can perform as a standard action. It does not provoke attacks of opportunity, but you must be able to present your holy symbol to use this ability. Good characters, or those who worship good deities, use this ability to channel positive energy, which harms undead creatures and causes them to flee. Evil characters, or those who worship evil deities, channel negative energy instead, which heals undead and can cause them to obey the will of the character. Neutral characters that worship neutral deities must choose whether to channel positive or negative energy when they gain this ability. 
+
+Some feats allow channeled energy to be used on other creatures. Regardless of the character’s alignment, such attempts only deal damage and do not cause such creatures to flee or allow the character to gain control of creatures other than undead. 
+
+++ Channel Positive Energy
+When you channel positive energy, you unleash a wave of positive energy in a 30-foot burst. All undead in this radius take 1d6 points of positive energy damage plus 1d6 points of positive energy damage for every two cleric levels you have attained beyond 1st (1d6 at 1st level, 2d6 at 3rd, 3d6 at 5th, and so on) and must flee from you (as if frightened) for 1d4 rounds + your Charisma modifier. Undead in this radius are allowed a Will save that negates the frightened condition and results in half damage. The DC of this save is equal to 10 + 1/2 your cleric level + your Charisma modifier. Undead who take damage greater than their hit points crumble to dust and are destroyed by the power of your deity. If a fleeing undead is subject to channeled negative energy, it is not controlled, but does receive a new saving throw to dispel the flee effect. 
+
+Living creatures within the area are healed a like amount by this wave of positive energy. You can choose whether or not to include yourselfin this effect. Hit points gained above a living creature’s total are lost. 
+
+++ Channel Negative Energy
+When you channel negative energy, you unleash a wave of negative energy in a 30-foot burst. All living creatures in this radius take 1d6 points of negative energy damage plus 1d6 points of negative energy damage for every two cleric levels you have attained beyond 1st (1d6 at 1st level, 2d6 at 3rd, 3d6 at 5th, and so on). Living creatures in this radius are allowed a Will save that results in half damage. The DC of this save is equal to 10 + 1/2 your cleric level + your Charisma modifier. You can choose whether or not to include yourselfin this effect. 
+
+Undead creatures within the area are healed a like amount by this wave of negative energy. Hit points above the undead’s total are lost. Undead who are within the area of this effect must make a Will save or fall under your command. A cleric can command any number of undead whose total Hit Dice do not exceed his level. Clerics can relinquish control of undead to gain control of new undead. Commanding undead is a standard action that requires line of effect. Intelligent undead receive a new saving throw each day to break free of from your command. If a commanded undead is subject to channeled positive energy, it might flee, but it also receives a new saving throw to dispel the command effect. 
+
 Charge
-Charging is a special full-round action that allows you to
-move up to twice your speed and attack during the action.
-Charging, however, carries tight restrictions on how you
-can move.
-Movement During a Charge: You must move before
-your attack, not after. You must move at least 10 feet (2
-squares) and may move up to double your speed directly
-toward the designated opponent.
-You must have a clear path toward the opponent, and
-nothing can hinder your movement (such as difficult
-terrain or obstacles). You must move to the closest space
-from which you can attack the opponent. If this space is
-occupied or otherwise blocked, you can’t charge. If any
-line from your starting space to the ending space passes
-through a square that blocks movement, slows movement,
-or contains a creature (even an ally), you can’t charge.
-Helpless creatures don’t stop a charge.
-If you don’t have line of sight to the opponent at the
-start of your turn, you can’t charge that opponent.
-You can’t take a 5-foot step in the same round as a charge.
-If you are able to take only a standard action or a move
-action on your turn, you can still charge, but you are only
-allowed to move up to your speed (instead of up to double
-your speed). You can’t use this option unless you are restricted
-to taking only a standard action or move action
-on your turn.
-Attacking on a Charge: After moving, you may make a
-single melee attack. You get a +2 bonus on the attack roll
-and take a –2 penalty to your AC until the start of your
-next turn.
-A charging character gets a +2 bonus on combat maneuver
-attack rolls made to bull rush an opponent (see
-Bull Rush).
-Even if you have extra attacks, such as from having a
-high enough base attack bonus or from using multiple
-weapons, you only get to make one attack during a charge.
-Designer Notes: Channeled Healing
-In an attempt to give adventuring groups a ready supply of
-healing without dramatically boosting the spells for clerics,
-we unified the rules for positive and negative energy. This
-means that channeled positive energy harms undead, but
-also heals the living who are in the radius (both friend and
-foe). This allows it to work much like the cure and inflict
-spells. This is a significant change, though, as it dramatically
-increases the amount of healing available in a group. We
-hope this means that the clerics of the world can actually cast
-their spells instead of just converting them to healing. We are
-also hoping that this eliminates the need for low-level parties
-to rest after only a handful of encounters. As with all of the
-rules in the Pathfinder RPG, give these a try and let us know
-what you think.
-Lances and Charge Attacks: A lance deals double damage
-if employed by a mounted character in a charge.
-Weapons Readied against a Charge: Spears, tridents,
-and certain other piercing weapons deal double damage
-when readied (set) and used against a charging character.
-Combat Maneuvers
-During combat, you can attempt to perform a number
-of maneuvers that can hinder or even cripple your foe,
-including bull rush, disarm, grapple, overrun, sunder,
-and trip. Although these maneuvers have vastly different
-results, they all use a similar mechanic to determine the
-degree of success.
-Combat Maneuver Bonus: Each character and creature
-has a combat maneuver bonus (or CMB) that represents
-its skill at performing and resisting combat
-maneuvers. A creature’s CMB is determined using the
-following formula:
-CMB = Base attack bonus + Strength modifier +
-special
-size modifier
-The special size modifier for a creature’s combat maneuver
-bonus is as follows: Fine –8, Diminutive –4, Tiny
-–2, Small –1, Medium +0, Large +1, Huge +2, Gargantuan
-+4, Colossal +8. Some feats and abilities grant a bonus to
-your CMB when performing specific maneuvers.
-Performing a Combat Maneuver: When performing
-a combat maneuver, you must use an action appropriate
-to the maneuver you are attempting to perform. While
-most combat maneuvers can be performed as part of an
-attack action (in place of a melee attack), others require
-specific actions. Unless otherwise stated, performing
-a combat maneuver provokes an attack of opportunity
-from the target of the maneuver. If you are hit by the
-target, add the damage to the DC to perform the maneuver.
-If your target is immobilized, unconscious, or
-otherwise incapacitated, your maneuver automatically
-succeeds. If your target is stunned, you receive a +4 bonus
-on your attack roll to perform a combat manuever
-against it.
-When you perform a combat maneuver, make an attack
-roll and add your CMB to the result plus any bonuses you
-might have due to specific feats or abilities. The DC to
-successfully perform the maneuver is determined using
-the following formula:
-DC = 15 + the target’s CMB
+Charging is a special full-round action that allows you to move up to twice your speed and attack during the action. Charging, however, carries tight restrictions on how you can move. 
+
+++++ Movement During a Charge
+You must move before your attack, not after. You must move at least 10 feet (2 squares) and may move up to double your speed directly toward the designated opponent. You must have a clear path toward the opponent, and nothing can hinder your movement (such as difficult terrain or obstacles). You must move to the closest space from which you can attack the opponent. If this space is occupied or otherwise blocked, you can’t charge. If any line from your starting space to the ending space passes through a square that blocks movement, slows movement, or contains a creature (even an ally), you can’t charge.  Helpless creatures don’t stop a charge.
+
+If you don’t have line of sight to the opponent at the start of your turn, you can’t charge that opponent.
+
+You can’t take a 5-foot step in the same round as a charge. 
+
+If you are able to take only a standard action or a move action on your turn, you can still charge, but you are only allowed to move up to your speed (instead of up to double  your speed). You can’t use this option unless you are restricted to taking only a standard action or move action on your turn.
+
+++++ Attacking on a Charge
+After moving, you may make asingle melee attack. You get a +2 bonus on the attack rolland take a –2 penalty to your AC until the start of your next turn.
+
+A charging character gets a +2 bonus on combat maneuver attack rolls made to bull rush an opponent (see Bull Rush).
+
+Even if you have extra attacks, such as from having a high enough base attack bonus or from using multiple weapons, you only get to make one attack during a charge.
+
+>++ Designer Notes: Channeled Healing
+> In an attempt to give adventuring groups a ready supply of healing without dramatically boosting the spells for clerics, we unified the rules for positive and negative energy. This means that channeled positive energy harms undead, but also heals the living who are in the radius (both friend and foe). This allows it to work much like the cure and inflict spells. This is a significant change, though, as it dramatically increases the amount of healing available in a group. We hope this means that the clerics of the world can actually cast their spells instead of just converting them to healing. We are also hoping that this eliminates the need for low-level parties to rest after only a handful of encounters. As with all of the rules in the Pathfinder RPG, give these a try and let us know what you think.
+
+++++ Lances and Charge Attacks
+A lance deals double damage if employed by a mounted character in a charge. 
+
+++++ Weapons Readied against a Charge
+Spears, tridents,and certain other piercing weapons deal double damagewhen readied (set) and used against a charging character. 
+
+++ Combat Maneuvers
+During combat, you can attempt to perform a number of maneuvers that can hinder or even cripple your foe, including bull rush, disarm, grapple, overrun, sunder, and trip. Although these maneuvers have vastly different results, they all use a similar mechanic to determine the degree of success.
+
+++++ Combat Maneuver Bonus
+Each character and creature has a combat maneuver bonus (or CMB) that represents its skill at performing and resisting combat maneuvers. A creature’s CMB is determined using the following formula: 
+
+    CMB = Base attack bonus + Strength modifier + special size modifier
+
+The special size modifier for a creature’s combat maneuver bonus is as follows: Fine –8, Diminutive –4, Tiny –2, Small –1, Medium +0, Large +1, Huge +2, Gargantuan +4, Colossal +8. Some feats and abilities grant a bonus to your CMB when performing specific maneuvers. 
+
+++++ Performing a Combat Maneuver
+When performing a combat maneuver, you must use an action appropriate to the maneuver you are attempting to perform. While most combat maneuvers can be performed as part of an attack action (in place of a melee attack), others require specific actions. Unless otherwise stated, performing a combat maneuver provokes an attack of opportunity from the target of the maneuver. If you are hit by the target, add the damage to the DC to perform the maneuver. If your  arget is immobilized, unconscious, or otherwise incapacitated, your maneuver automatically succeeds. If your target is stunned, you receive a +4 bonus on your attack roll to perform a combat manuever against it.
+
+When you perform a combat maneuver, make an attack roll and add your CMB to the result plus any bonuses you might have due to specific feats or abilities. The DC to successfully perform the maneuver is determined using the following formula: 
+
+    DC = 15 + the target’s CMB
+
 Determine Success: If your attack roll equals or exceeds
 the DC of the target, your maneuver is a success
 and has the listed effect. Some maneuvers, such as bull
