@@ -1,5 +1,6 @@
 title:Spells A B
-++ Acid Arrow 
+----
++++ Acid Arrow 
 **School:** conjuration (creation) [acid]; Level sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -14,7 +15,8 @@ A magical arrow of acid springs from your hand and speeds to its target. You mus
 
 The arrow deals 2d4 points of acid damage with no splash damage. For every three caster levels you possess (to a maximum of 6 additional rounds at 18th level), the acid, unless somehow neutralized, lasts for another round, dealing another 2d4 points of damage in that round.
 
-++ Acid Fog 
+----
++++ Acid Fog 
 **School:** conjuration (creation) [acid]; Level sorcerer/wizard 6 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -27,7 +29,8 @@ The arrow deals 2d4 points of acid damage with no splash damage. For every three
 ++++ DESCRIPTION 
 Acid fog creates a billowing mass of misty vapors similar to that produced by a solid fog spell. In addition to slowing creatures down and obscuring sight, this spell’s vapors are highly acidic. Each round on your turn, starting when you cast the spell, the fog deals 2d6 points of acid damage to each creature and object within it.
 
-++ Aid 
+----
++++ Aid 
 **School:** enchantment (compulsion) [mind-affecting]; Level cleric 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -40,7 +43,8 @@ Target living creature touched
 ++++ DESCRIPTION 
 Aid grants the target a +1 morale bonus on attack rolls and saves against fear effects, plus temporary hit points equal to 1d8 + caster level (to a maximum of 1d8+10 temporary hit points at caster level 10th).
 
-++ Air Wal k 
+----
++++ Air Wal k 
 **School:** transmutation [air]; Level cleric 4, druid 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -62,7 +66,8 @@ Should the spell duration expire while the subject is still aloft, the magic fai
 You can cast air walk on a specially trained mount so it can be ridden through the air. You can train a mount to move with the aid of air walk (counts as a trick; see Handle Animal skill) with one week of work and a 
 DC 25 Handle Animal check.
 
-++ Ala rm 
+----
++++ Ala rm 
 **School:** abjuration; Level bard 1, ranger 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -85,7 +90,8 @@ Ethereal or astral creatures do not trigger the alarm.
 
 Alarm can be made permanent with a permanency spell.
 
-++ Align Fang 
+----
++++ Align Fang 
 **School:** transmutation [see text]; Level druid 2, ranger 2 
 Casting 
 **Casting Time:**  1 standard action 
@@ -100,7 +106,8 @@ Align fang makes one natural weapon of the subject good, evil, lawful, or chaoti
 
 When you make a natural weapon good, evil, lawful, or chaotic, align fang is a good, evil, lawful, or chaotic spell, respectively.
 
-++ Align Weap on 
+----
++++ Align Weap on 
 **School:** transmutation [see text]; Level cleric 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -117,7 +124,8 @@ You can’t cast this spell on a natural weapon, such as an unarmed strike.
 
 When you make a weapon good, evil, lawful, or chaotic, align weapon is a good, evil, lawful, or chaotic spell, respectively.
 
-++ Alte r Self 
+----
++++ Alte r Self 
 **School:** transmutation (polymorph); Level bard 2, sorcerer/wizard 2 
 Casting 
 **Casting Time:**  1 standard action 
@@ -134,7 +142,8 @@ Small creature: If the form you take is that of a Small humanoid, you gain a +2 
 
 Medium creature: If the form you take is that of a Medium humanoid, you gain a +2 enhancement bonus to your Strength.
 
-++ Anal yze Dweomer 
+----
++++ Anal yze Dweomer 
 **School:** divination; Level bard 6, sorcerer/wizard 6 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -151,7 +160,8 @@ An attended object may attempt a Will save to resist this effect if its holder s
 
 Analyze dweomer does not function when used on an artifact.
 
-++ Animal Growth 
+----
++++ Animal Growth 
 **School:** transmutation; Level druid 5, ranger 4, sorcerer/wizard 5 
 Casting 
 **Casting Time:**  1 standard action 
@@ -174,7 +184,8 @@ The spell gives no means of command or influence over the enlarged animal.
 
 Multiple magical effects that increase size do not stack.
 
-++ Animal Messenge r 
+----
++++ Animal Messenge r 
 **School:** enchantment (compulsion) [mind-affecting]; Level bard 2, druid 2, ranger 1 
 Casting 
 **Casting Time:**  1 standard action 
@@ -191,7 +202,8 @@ Using some type of food desirable to the animal as a lure, you call the animal t
 
 During this period of waiting, the messenger allows others to approach it and remove any scroll or token it carries. The intended recipient gains no special ability to communicate with the animal or read any attached message (if it’s written in a language he doesn’t know, for example).
 
-++ Animal Shapes 
+----
++++ Animal Shapes 
 **School:** transmutation (polymorph); Level druid 8 
 Casting 
 **Casting Time:**  1 standard action 
@@ -205,7 +217,8 @@ Targets up to one willing creature per level, all within 30 ft. of each other.
 Description 
 As beast shape III, except you change the form of up to one willing creature per caster level into an animal of your choice; the spell has no effect on unwilling creatures. All creatures must take the same kind of animal form. Recipients remain in the animal form until the spell expires or until you dismiss it for all recipients. In addition, an individual subject may choose to resume its normal form as a full-round action; doing so ends the spell for that subject alone.
 
-++ Animal Trance 
+----
++++ Animal Trance 
 **School:** enchantment (compulsion) [mind-affecting, sonic]; Level bard 2, druid 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -220,7 +233,8 @@ Your swaying motions and music (or singing, or chanting) compel animals and magi
 
 A magical beast, a dire animal, or an animal trained to attack or guard is allowed a saving throw; an animal not trained to attack or guard is not.
 
-++ Animate Dea d 
+----
++++ Animate Dea d 
 **School:** necromancy [evil]; Level cleric 3, sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -245,7 +259,8 @@ Zombies A zombie can be created only from a mostly intact corpse.
 
 The corpse must be that of a creature with a true anatomy.
 
-++ Animate Plants 
+----
++++ Animate Plants 
 **School:** transmutation; Level druid 7 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -266,7 +281,8 @@ Entangle Alternatively, you may imbue all plants within range with a degree of m
 
 This effect lasts 1 hour per caster level.
 
-++ Ant ilife Shell 
+----
++++ Ant ilife Shell 
 **School:** abjuration; Level cleric 6, druid 6 
 ++++ CASTING 
 **Components:**  V, S, DF 
@@ -284,7 +300,8 @@ The effect hedges out animals, aberrations, dragons, fey, giants, humanoids, mag
 
 This spell may be used only defensively, not aggressively. Forcing an abjuration barrier against creatures that the spell keeps at bay collapses the barrier.
 
-++ Ant iplant Shell 
+----
++++ Ant iplant Shell 
 **School:** abjuration; Level druid 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -298,7 +315,8 @@ This spell may be used only defensively, not aggressively. Forcing an abjuration
 ++++DESCRIPTION 
 The antiplant shell spell creates an invisible, mobile barrier that keeps all creatures within the shell protected from attacks by plant creatures or animated plants. As with many abjuration spells, forcing the barrier against creatures that the spell keeps at bay strains and collapses the field.
 
-++ Arcane Eye 
+----
++++ Arcane Eye 
 **School:** divination (scrying); Level sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  10 minutes 
@@ -317,7 +335,8 @@ The eye can travel in any direction as long as the spell lasts. Solid barriers b
 
 You must concentrate to use an arcane eye. If you do not concentrate, the eye is inert until you again concentrate.
 
-++ Arcane Lock 
+----
++++ Arcane Lock 
 **School:** abjuration; Level sorcerer/wizard 2 
 Casting 
 **Casting Time:**  1 standard action 
@@ -330,7 +349,8 @@ Target door, chest, or portal touched, up to 30 sq. ft./level in size
 Description 
 An arcane lock spell cast upon a door, chest, or portal magically locks it. You can freely pass your own arcane lock without affecting it. If the locked object has a lock, the DC to open that lock increases by 10 while it remains attached to the object. If the object does not have a lock, this spell creates one that can only be opened with a DC 20 Disable Device skill check. A door or object secured with this spell can be opened only by breaking in or with a successful dispel magic or knock spell. Add 10 to the normal DC to break open a door or portal affected by this spell. A knock spell does not remove an arcane lock; it only suppresses the effect for 10 minutes.
 
-++ Arcane Ma rk 
+----
++++ Arcane Ma rk 
 **School:** universal; Level sorcerer/wizard 0 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -351,7 +371,8 @@ If an arcane mark is placed on a living being, normal wear gradually causes the 
 
 Arcane mark must be cast on an object prior to casting instant summons on the same object (see that spell description for details).
 
-++ Arcane Sight 
+----
++++ Arcane Sight 
 **School:** divination; Level sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -371,13 +392,15 @@ As with detect magic, you can use this spell to identify the properties of magic
 
 Arcane sight can be made permanent with a permanency spell.
 
-++ Arcane Sight, Greate r 
+----
++++ Arcane Sight, Greate r 
 **School:** divination; Level sorcerer/wizard 7 
 This spell functions like arcane sight, except that you automatically know which spells or magical effects are active upon any individual or object you see.
 
 Unlike arcane sight, this spell cannot be made permanent with a permanency spell.
 
-++ Augury 
+----
++++ Augury 
 **School:** divination; Level cleric 2 
 ++++ CASTING 
 **Casting Time:**  1 minute 
@@ -395,7 +418,8 @@ If the spell fails, you get the “nothing” result. A cleric who gets the “n
 
 The augury can see into the future only about half an hour, so anything that might happen after that does not affect the result. Thus, the result might not take into account the long-term consequences of a contemplated action. All auguries cast by the same person about the same topic use the same dice result as the first casting.
 
-++ Awaken 
+----
++++ Awaken 
 **School:** transmutation; Level druid 5 
 Casting 
 **Casting Time:**  24 hours 
@@ -417,7 +441,8 @@ Its type becomes magical beast (augmented animal). An awakened animal can’t se
 An awakened tree or animal can speak one language that you know, plus one additional language that you know per point of Intelligence bonus (if any). This spell does not function on an animal or plant with an 
 Intelligence greater than 2.
 
-++ Balef ul Polymorph 
+----
++++ Balef ul Polymorph 
 **School:** transmutation (polymorph); Level druid 5, sorcerer/wizard 5 
 Casting 
 **Casting Time:**  1 standard action 
@@ -436,7 +461,8 @@ Charisma scores of its new form in place of its own. It still retains its class 
 
 Incorporeal or gaseous creatures are immune to baleful polymorph, and a creature with the shapechanger subtype can revert to its natural form as a standard action.
 
-++ Bane 
+----
++++ Bane 
 **School:** enchantment (compulsion) [fear, mind-affecting]; Level cleric 1 
 Casting 
 **Casting Time:**  1 standard action 
@@ -453,7 +479,8 @@ Bane fills your enemies with fear and doubt. Each affected creature takes a –1
 
 Bane counters and dispels bless.
 
-++ Ban ishment 
+----
++++ Ban ishment 
 **School:** abjuration; Level cleric 6, sorcerer/wizard 7 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -470,7 +497,8 @@ You can improve the spell’s chance of success by presenting at least one objec
 
 Certain rare items might work twice as well as a normal item for the purpose of the bonuses (each providing a +2 bonus on the caster level check against spell resistance and increasing the save DC by 4).
 
-++ Barkskin 
+----
++++ Barkskin 
 **School:** transmutation; Level druid 2, ranger 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -485,7 +513,8 @@ Barkskin toughens a creature’s skin. The effect grants a +2 enhancement bonus 
 
 The enhancement bonus provided by barkskin stacks with the target’s natural armor bonus, but not with other enhancement bonuses to natural armor. A creature without natural armor has an effective natural armor bonus of +0.
 
-++ Bea r’s Endurance 
+----
++++ Bea r’s Endurance 
 **School:** transmutation; Level cleric 2, druid 2, ranger 2, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -500,7 +529,8 @@ The affected creature gains greater vitality and stamina. The spell grants the s
 
 Hit points gained by a temporary increase in Constitution score are not temporary hit points. They go away when the subject’s Constitution drops back to normal. They are not lost first as temporary hit points are.
 
-++ Bea r’s Endurance, Mass 
+----
++++ Bea r’s Endurance, Mass 
 **School:** transmutation; Level cleric 6, druid 6, sorcerer/wizard 6 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
@@ -508,7 +538,8 @@ Targets one creature/level, no two of which can be more than 30 ft. apart
 ++++DESCRIPTION 
 Mass bear’s endurance works like bear ’s endurance, except that it affects multiple creatures.
 
-++ Beast Shape I 
+----
++++ Beast Shape I 
 **School:** transmutation (polymorph); Level wizard/sorcerer 3 
 Casting 
 **Casting Time:**  1 standard action 
@@ -525,7 +556,8 @@ Small animal: If the form you take is that of a Small animal, you gain a +2 enha
 
 Medium animal: If the form you take is that of a Medium animal, you gain a +2 enhancement bonus to your Strength and a +2 natural armor bonus.
 
-++ Beast Shape II 
+----
++++ Beast Shape II 
 **School:** transmutation (polymorph); Level wizard/sorcerer 4 
 Description 
 This spell functions as beast shape I, except that it also allows you to assume the form of a Tiny or Large creature of the animal type. If the form you assume has any of the following abilities, you gain the listed ability: climb 60 feet, fly 60 feet (good maneuverability), swim 60 feet, darkvision 60 feet, low-light vision, scent, improved grab, pounce, and trip.
@@ -534,7 +566,8 @@ Tiny animal: If the form you take is that of a Tiny animal, you gain a +4 enhanc
 
 Large animal: If the form you take is that of a Large animal, you gain a +4 enhancement bonus to your Strength, a –2 penalty to your Dexterity, and a +4 natural armor bonus.
 
-++ Beast Shape II 
+----
++++ Beast Shape II 
 **School:** transmutation (polymorph); Level wizard/sorcerer 5 
 Description 
 This spell functions as beast shape II, except that it also allows you to assume the form of a Diminutive or Huge creature of the animal type.
@@ -550,7 +583,8 @@ Small magical beast: If the form you take is that of a Small magical beast, you 
 
 Medium magical beast: If the form you take is that of a Medium magical beast, you gain a +4 enhancement bonus to your Strength and a +4 natural armor bonus.
 
-++ Beast Shape IV 
+----
++++ Beast Shape IV 
 **School:** transmutation (polymorph); Level wizard/sorcerer 6 
 Description 
 This spell functions as beast shape III except that it also allows you to assume the form of a Tiny or Large creature of the magical beast type. If the form you assume has any of the following abilities you gain the listed ability: burrow 60 feet, climb 90 feet, fly 120 feet (good maneuverability), swim 120 feet, blindsense 60 feet, darkvision 90 feet, low-light vision, scent, tremorsense 60 feet, breath weapon, constrict, ferocity, improved grab, jet, poison, pounce, rake, rend, roar, spikes, trample, trip, and web. If the creature has immunity or resistance to any elements, you gain resistance 20 to those elements. If the creature has vulnerability to an element, you gain that vulnerability.
@@ -560,7 +594,8 @@ Dexterity and a +3 natural armor bonus.
 
 Large magical beast: If the form you take is that of a Large magical beast, you gain a +6 enhancement bonus to your Strength, a –2 penalty on your Dexterity, a +2 enhancement bonus on your Constitution, and a +6 natural armor bonus.
 
-++ Best ow Curse 
+----
++++ Best ow Curse 
 **School:** necromancy; Level cleric 3, sorcerer/wizard 4 
 Casting 
 **Casting Time:**  1 standard action 
@@ -579,7 +614,8 @@ The curse bestowed by this spell cannot be dispelled, but it can be removed with
 
 Bestow curse counters remove curse.
 
-++ Bla ck Tenta cles 
+----
++++ Bla ck Tenta cles 
 **School:** conjuration (creation); Level sorcerer/wizard 4 
 Casting 
 **Casting Time:**  1 standard action 
@@ -600,7 +636,8 @@ If the tentacles succeed in grappling a foe, that foe takes 1d6+4 points of dama
 
 The tentacles created by this spell cannot be damaged, but they can be dispelled as normal. The entire area of effect is considered difficult terrain while the tentacles last.
 
-++ Bla de Barrier 
+----
++++ Bla de Barrier 
 **School:** evocation [force]; Level cleric 6 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -617,7 +654,8 @@ If you evoke the barrier so that it appears where creatures are, each creature t
 
 A blade barrier provides cover (+4 bonus to AC, +2 bonus on Reflex saves) against attacks made through it.
 
-++ Blee d 
+----
++++ Blee d 
 **School:** necromancy; Level cleric 0, sorcerer/wizard 0 
 Casting 
 **Casting Time:**  1 standard action 
@@ -630,7 +668,8 @@ Saving Throw: Will negates; Spell Resistance: yes
 Description 
 You cause a living creature that is below 0 hit points, but stabilized, to resume dying. Upon casting this spell, you target a living creature that has –1 or fewer hit points. That creature begins dying, taking 1 point of damage per round. The creature can be stabilized later normally. This spell causes a creature that is dying to take 1 point of damage.
 
-++ Bless 
+----
++++ Bless 
 **School:** enchantment (compulsion) [mind-affecting]; Level cleric 1, paladin 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -646,7 +685,8 @@ Bless fills your allies with courage. Each ally gains a +1 morale bonus on attac
 
 Bless counters and dispels bane.
 
-++ Bless Wate r 
+----
++++ Bless Wate r 
 **School:** transmutation [good]; Level cleric 1, paladin 1 
 ++++ CASTING 
 **Casting Time:**  1 minute 
@@ -659,7 +699,8 @@ Target flask of water touched
 ++++DESCRIPTION 
 This transmutation imbues a flask (1 pint) of water with positive energy, turning it into holy water.
 
-++ Bless Weap on 
+----
++++ Bless Weap on 
 **School:** transmutation; Level paladin 1 
 Casting 
 **Casting Time:**  1 standard action 
@@ -674,7 +715,8 @@ This transmutation makes a weapon strike true against evil foes. The weapon is t
 
 In addition, all critical hit rolls against evil foes are automatically successful, so every threat is a critical hit. This last effect does not apply to any weapon that already has a magical effect related to critical hits, such as a keen weapon or a vorpal sword.
 
-++ Blindness /Deafnes 
+----
++++ Blindness /Deafnes 
 **School:** necromancy; Level bard 2, cleric 3, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -687,7 +729,8 @@ Target one living creature
 ++++DESCRIPTION 
 You call upon the powers of unlife to render the subject blinded or deafened, as you choose.
 
-++ Blink 
+----
++++ Blink 
 **School:** transmutation; Level bard 3, sorcerer/wizard 3 
 Casting 
 **Casting Time:**  1 standard action 
@@ -720,7 +763,8 @@ An ethereal creature can see and hear the Material Plane, but everything looks g
 
 Force effects and abjurations affect you normally. Their effects extend onto the Ethereal Plane from the Material Plane, but not vice versa. An ethereal creature can’t attack material creatures, and spells you cast while ethereal affect only other ethereal things. Certain material creatures or objects have attacks or effects that work on the Ethereal Plane. Treat other ethereal creatures and objects as material.
 
-++ Blur 
+----
++++ Blur 
 **School:** illusion (glamer); Level bard 2, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -737,7 +781,8 @@ A see invisibility spell does not counteract the blur effect, but a true seeing 
 
 Opponents that cannot see the subject ignore the spell’s effect (though fighting an unseen opponent carries penalties of its own).
 
-++ Brea k Enchant ment 
+----
++++ Brea k Enchant ment 
 **School:** abjuration; Level bard 4, cleric 5, paladin 4, sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 minute 
@@ -756,7 +801,8 @@ If the spell is one that cannot be dispelled by dispel magic, break enchantment 
 
 If the effect comes from some permanent magic item, break enchantment does not remove the curse from the item, but it does frees the victim from the item’s effects.
 
-++ Breat h of Life 
+----
++++ Breat h of Life 
 **School:** conjuration (healing); Level cleric 5 
 Casting 
 **Casting Time:**  1 standard action 
@@ -778,7 +824,8 @@ Creatures slain by death effects cannot be saved by breath of life.
 
 Like cure spells, breath of life deals damage to undead creatures rather than curing them.
 
-++ Bull ’s Strengt h 
+----
++++ Bull ’s Strengt h 
 **School:** transmutation; Level cleric 2, druid 2, paladin 2, sorcerer/ wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
@@ -791,7 +838,8 @@ Target creature touched
 ++++DESCRIPTION 
 The subject becomes stronger. The spell grants a +4 enhancement bonus to Strength, adding the usual benefits to melee attack rolls, melee damage rolls, and other uses of the Strength modifier.
 
-++ Bull ’s Strengt h, Mass 
+----
++++ Bull ’s Strengt h, Mass 
 **School:** transmutation; Level cleric 6, druid 6, sorcerer/wizard 6 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
@@ -799,7 +847,8 @@ Targets one creature/level, no two of which can be more than 30 ft. apart
 ++++DESCRIPTION 
 This spell functions like bull’s strength, except that it affects multiple creatures.
 
-++ Burning Hands 
+----
++++ Burning Hands 
 **School:** evocation [fire]; Level sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
