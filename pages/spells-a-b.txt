@@ -1,5 +1,4 @@
 title:Spells A B
-----
 ++ Acid Arrow 
 **School:** conjuration (creation) [acid]; Level sorcerer/wizard 2 
 ++++ CASTING 
