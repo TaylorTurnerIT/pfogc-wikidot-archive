@@ -27,6 +27,12 @@ With a ranged weapon, your attack bonus is:
 
 Base attack bonus + Dexterity modifier + size modifier + range penalty 
 
+[[# base-attack-bonus]]
+>++Base Attack Bonus
+>
+>A base attack bonus is an attack roll bonus derived from character class and level or creature type and Hit Dice (or combinations thereof). Base attack bonuses increase at different rates for different character classes and creature types. A second attack is gained when a base attack bonus reaches +6, a third with a base attack bonus of +11 or higher, and a fourth with a base attack bonus of +16 or higher. Base attack bonuses gained from different sources, such as when a character is a multiclass character, stack. 
+> ^^*^^ This material not in Pathfinder Players Handbook.  Quoted from d20 System Reference Document
+
 ++ Damage 
 When your attack succeeds, you deal damage. The type of weapon used determines the amount of damage you deal. Effects that modify weapon damage apply to unarmed
 strikes and the natural physical attack forms of creatures.
