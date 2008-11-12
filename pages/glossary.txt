@@ -2,15 +2,19 @@ title:Glossary
 This chapter contains rules concerning special abilities and general conditions. 
 ++ Special abilities 
 The following special abilities include rules commonly used by a number of creatures, spells, and traps. 
+[[# extraordinary-abilities]]
 ++++ Extraordinary Abilities (Ex)
  Extraordinary abilities are nonmagical. They are, however, not something that just anyone can do or even learn to do without extensive training. Effects or areas that negate or disrupt magic have no effect on extraordinary abilities. 
+[[# spell-like-abilities]]
 ++++ Spell-Like Abilities (Sp)
  Spell-like abilities, as the name implies, are magical abilities that are very much like spells. Spell-like abilities are subject to spell resistance and dispel magic. They do not function in areas where magic is suppressed or negated (such as an antimagic field). 
+[[# supernatural-abilities]]
 ++++ Supernatural Abilities (Su)
  Supernatural abilities are magical but not spell-like. Supernatural abilities are not subject to spell resistance and do not function in areas where magic is suppressed or negated (such as an antimagic field). A supernatural ability’s effect cannot be dispelled and is not subject to counterspells. See the table below for a summary of the types of special abilities. 
 ++ Ability Score Bonuses 
 Some spells and abilities increase your ability scores. 
 Ability score increases whose duration is 1 day or less give only temporary bonuses. For every two points of increase to a single ability, apply a +1 bonus to the skills and statistics listed with the relevant ability. 
+[[# strength]]
 ++++ Strength
  Increases to your Strength score give you a bonus on Strength-based skill checks, melee attack rolls, and weapon damage rolls (if they rely on Strength). The bonus also applies to your combat maneuver bonus, both to perform manuevers and to resist them. 
 ++++ Dexterity
@@ -25,6 +29,7 @@ Ability score increases whose duration is 1 day or less give only temporary bonu
  Increases to your Charisma score give you a bonus on Charisma-based skill checks. This bonus also applies to any spell DCs based on Charisma. 
 Ability bonuses with a duration greater than 1 day actually increase the relevant ability score after 24 hours. 
 Modify all skills and statistics related to that ability. This might cause you to gain skill points, hit points, and other bonuses. These bonuses should be noted separately in case they are removed. 
+[[# ability-damage]]
 ++ Ability Score Damage and Ability Drain 
 Diseases, poisons, spells, and other abilities can all deal damage directly to your ability scores. This damage does not actually reduce your ability, but it does apply a penalty to many of the skills and statistics that are based on that ability. 
 For every two points of damage you take to a single ability, apply a –1 penalty to skills and statistics listed with the relevant ability. If the amount of ability damage you have taken equals or exceeds your ability score, you immediately fall unconscious until the damage is less than your ability score. The only exception to this is your 
@@ -62,6 +67,7 @@ The penalty also applies to your Armor Class.
  Damage to your Charisma score causes you to take penalties on Charisma-based skill checks. This penalty also applies to any spell DCs based off Charisma. 
 Ability drain actually reduces the relevant ability score. 
 Modify all skills and statistics related to that ability. This might cause you to lose skill points, hit points, and other bonuses. Ability drain can be healed through the use of spells such as restoration. 
+[[# afflictions]]
 ++ Afflictions 
 From curses to poisons to diseases, there are a number of afflictions that can affect a creature. While each of these afflictions has a different effect, they all function using the same basic system. All afflictions grant a saving throw when they are contracted. If successful, the creature does not suffer from the affliction and does not need to make any further rolls. If the saving throw is a failure, the creature falls victim to the affliction and must deal with its effects. 
 Afflictions require a creature to make a saving throw after a period of time to avoid taking certain penalties. 
@@ -83,6 +89,7 @@ Some afflictions have a variable amount of time before they set in, such as dise
 ++++ Cure
  This tells you how the affliction is cured. 
 Commonly, this is a number of saving throws that must be made consecutively. If the affliction has a limited frequency, it still might be cured prematurely if enough saving throws are made. Some afflictions can only be cured through powerful spells, such as neutralize poison and remove curse. These are denoted by a “—”. 
+[[# curses]]
 Curses 
 Careless rogues plundering a tomb, drunken hisoes insulting a powerful wizard, and foolhardy adventurers who pick up ancient swords all might suffer from curses. 
 These magic afflictions can have a wide variety of effects, from a simple penalty to most checks to transforming the victim into a toad. Some even cause the afflicted to slowly rot away, leaving nothing behind but dust. Unlike other afflictions, most curses cannot be cured through a number of successful saving throws. Curses can be cured through magic, however, usually via spells such as remove curse and break enchantment. While some cause a progressive deterioration, others inflict a static penalty from the moment they are contracted, neither fading over time nor growing worse. 
@@ -118,8 +125,9 @@ The following samples present just some of the possibilities when creating curse
 **Level** 3 curse, injury; **Save** Fortitude DC 15 negates, Will DC 15 to avoid effects 
 ++++ Effects 
 **Frequency** on the night of every full moon or whenever the target is injured; **Effect** target transforms into a wolf under the GM’s control until the next morning; **Cure** —
+
 ----
-Diseases 
+[[# diseases]]Diseases 
 From a widespread plague to the bite of a dire rat, disease is a serious threat to common folk and adventurers alike. Diseases almost never have a limited frequency, and some have a variable amount of time before they begin to take effect, known as the incubation period. 
 Diseases only have the listed effect when a saving throw after the f irst is failed. Most diseases can be cured by a number of consecutive saving throws or by spells such as remove disease. 
 The following samples represent just some of the possibilities when creating diseases. 
@@ -169,8 +177,7 @@ The following samples represent just some of the possibilities when creating dis
 ++++ Effects 
 **Frequency** 1 day; **Effect** 1d4 Con damage, target must make a second Fort save or 1 point of the damage is drain instead; **Cure** 2 consecutive saves 
 ----
-
-Poison 
+[[# poison]]Poison 
 No other affliction is so prevalent as poison. From the fangs of a viper to the ichor-stained assassin’s blade, poison is a constant threat. Unless otherwise noted, poisons have a frequency of 1 round and deal ability score damage for a limited number of rounds until a saving throw is made. In addition, many poisons have different initial and secondary effects. Poisons can be cured by successful saving throws and spells such as neutralize poison. 
 The following samples represent just some of the possibilities when creating poisons. 
 ----
@@ -329,26 +336,39 @@ The following samples represent just some of the possibilities when creating poi
 ++++ Effects 
 **Frequency** 1 round (7); **Effect** 2 Con damage; **Cure** 1 save 
 ----
-Blindsight and Blindsense 
+[[# blindsight]]
+++ Blindsight and Blindsense 
 Some creatures have blindsight, the extraordinary ability to use a nonvisual sense (or a combination of such senses) to operate effectively without vision. Such sense may include sensitivity to vibrations, acute scent, keen hearing, or echolocation. 
 This ability makes invisibility and concealment (even magical darkness) irrelevant to the creature (though it still can’t see ethereal creatures). This ability operates out to a range specified in the creature description. – Blindsight never allows a creature to distinguish color or visual contrast. A creature cannot read with blindsight. – Blindsight does not subject a creature to gaze attacks (even though darkvision does). – Blinding attacks do not penalize creatures using blindsight. – Deafening attacks thwart blindsight if it relies on hearing. – Blindsight works underwater but not in a vacuum. – Blindsight negates displacement and blur effects. 
+[[# blindsense]]
 ++++ Blindsense
  Other creatures have blindsense, a lesser ability that lets the creature notice things it cannot see, but without the precision of blindsight. The creature with blindsense usually does not need to make Perception checks to notice and locate creatures within range of its blindsense ability, provided that it has line of effect to that creature. Any opponent that cannot be seen has total concealment (50% miss chance) against a creature with blindsense, and the blindsensing creature still has the normal miss chance when attacking foes that have concealment. 
 Visibility still affects the movement of a creature with blindsense. A creature with blindsense is still denied its Dexterity bonus to Armor Class against attacks from creatures it cannot see. 
-Charm and Compulsion 
+
+> ++++ Designer Notes
+> ++ Lose a Level 
+> Few things are more disruptive to a game session than losing a level, be it from a monster or being raised from the dead. 
+> In the 3.5 rules set, this means “un-building” your character, trying to undo all of the choices you made the last time you gained a level. There is no simple way to do this and you often end up permanently behind the curve of the rest of the party. To address this problem, we have taken the mechanics for a negative level, streamlined them a bit, and made them permanent in some cases. So, when you suffer an effect that would have caused you to lose a level, you instead take a permanent negative level. No more “un-building” your character and losing a bunch of abilities that allow you to keep up with the rest of the group. Now you just take some penalties until you get a restoration or similar spell cast on you. While this does take some of the bite out oflosing a level, it speeds up play and lets you continue playing your character without a bunch of messy calculations.
+
+[[# charm]]
+++ Charm and Compulsion 
 Many abilities and spells can cloud the minds of characters and monsters, leaving them unable to tell friend from foe—or worse yet, deceiving them into thinking that their former friends are now their worst enemies. 
-++++ Two general types of enchantments affect characters and creatures
- charms and compulsions. 
+++++ Two general types of enchantments affect characters and creatures - charms and compulsions. 
 Charming another creature gives the charming character the ability to befriend and suggest courses of actions to his minion, but the servitude is not absolute or mindless. Charms of this type include the various charm spells and some monster abilities. Essentially, a charmed character retains free will but makes choices according to a skewed view of the world. 
-++++ Designer Notes
- Lose a Level 
-Few things are more disruptive to a game session than losing a level, be it from a monster or being raised from the dead. 
-In the 3.5 rules set, this means “un-building” your character, trying to undo all of the choices you made the last time you gained a level. There is no simple way to do this and you often end up permanently behind the curve of the rest of the party. To address this problem, we have taken the mechanics for a negative level, streamlined them a bit, and made them permanent in some cases. So, when you suffer an effect that would have caused you to lose a level, you instead take a permanent negative level. No more “un-building” your character and losing a bunch of abilities that allow you to keep up with the rest of the group. Now you just take some penalties until you get a restoration or similar spell cast on you. While this does take some of the bite out oflosing a level, it speeds up play and lets you continue playing your character without a bunch of messy calculations. – A charmed creature doesn’t gain any magical ability to understand his new friend’s language. – A charmed character retains his original alignment and allegiances, generally with the exception that he now regards the charming creature as a dear friend and will give great weight to his suggestions and directions. – A charmed character fights his former allies only if they threaten his new friend, and even then he uses the least lethal means at his disposal as long as these tactics show any possibility of success ( just as he would in a fight between two actual friends). – A charmed character is entitled to an opposed 
-Charisma check against his master in order to resist instructions or commands that would make him do something he wouldn’t normally do even for a close friend. If he succeeds, he decides not to go along with that order but remains charmed. – A charmed character never obeys a command that is obviously suicidal or grievously harmful to him. – If the charming creature commands his minion to do something that the influenced character would be violently opposed to, the subject may attempt a new saving throw to break free of the influence altogether. – A charmed character who is openly attacked by the creature who charmed him or by that creature’s apparent allies is automatically freed of the spell or effect. 
-Compulsion is a different matter altogether. A compulsion overrides the subject’s free will in some way or simply changes the way the subject’s mind works. 
-A charm makes the subject a friend of the caster; a compulsion makes the subject obey the caster. 
+
+A charmed creature doesn’t gain any magical ability to understand his new friend’s language. – A charmed character retains his original alignment and allegiances, generally with the exception that he now regards the charming creature as a dear friend and will give great weight to his suggestions and directions. 
+
+* A charmed character fights his former allies only if they threaten his new friend, and even then he uses the least lethal means at his disposal as long as these tactics show any possibility of success ( just as he would in a fight between two actual friends). 
+* A charmed character is entitled to an opposed Charisma check against his master in order to resist instructions or commands that would make him do something he wouldn’t normally do even for a close friend. If he succeeds, he decides not to go along with that order but remains charmed. 
+* A charmed character never obeys a command that is obviously suicidal or grievously harmful to him. 
+* If the charming creature commands his minion to do something that the influenced character would be violently opposed to, the subject may attempt a new saving throw to break free of the influence altogether. 
+* A charmed character who is openly attacked by the creature who charmed him or by that creature’s apparent allies is automatically freed of the spell or effect. 
+
+Compulsion is a different matter altogether. A compulsion overrides the subject’s free will in some way or simply changes the way the subject’s mind works. A charm makes the subject a friend of the caster; a compulsion makes the subject obey the caster. 
+
 Regardless of whether a character is charmed or compelled, he won’t volunteer information or tactics that his master doesn’t ask for. 
-Damage Reduction 
+[[# damage-reduction]]
+++ Damage Reduction 
 Some magic creatures have the supernatural ability to instantly heal damage from weapons or to ignore blows altogether as though they were invulnerable. 
 The numerical part of a creature’s damage reduction (or DR) is the amount of damage the creature ignores from normal attacks. Usually, a certain type of weapon can overcome this reduction (see Overcoming DR). This information is separated from the damage reduction number by a slash. 
 Whenever damage reduction completely negates the damage from an attack, it also negates most special effects that accompany the attack, such as injury type poison, a monk’s stunning, and injury type disease. Damage reduction does not negate touch attacks, energy damage dealt along with an attack, or energy drains. Nor does it affect poisons or diseases delivered by inhalation, ingestion, or contact. 
@@ -365,37 +385,41 @@ Similarly, ammunition fired from a projectile weapon with an alignment gains the
 Weapons with an enhancement bonus of +3 or greater can ignore some types of damage reduction, regardless of their actual material or alignment. The following table shows what type of enhancement bonus is needed to overcome some common types of damage reduction. 
 W eapon Enhancement 
 DR Type Bonus Equivalent cold iron/silver +3 adamantine* +4 alignment-based +5 * Note that this does not give the ability to ignore hardness, like an actual adamantine weapon does 
-Darkvision 
+[[# darkvision]]Darkvision 
 Darkvision is the extraordinary ability to see with no light source at all, out to a range specified for the creature. 
+
 Darkvision is black and white only (colors cannot be discerned). It does not allow characters to see anything that they could not see otherwise—invisible objects are still invisible, and illusions are still visible as what they seem to be. Likewise, darkvision subjects a creature to gaze attacks normally. The presence oflight does not spoil darkvision. 
-Death Attacks 
+[[# death-attacks]]Death Attacks 
 In most cases, a death attack allows the victim a Fortitude save to avoid the effect, but if the save fails, the character dies instantly. – Raise dead doesn’t work on someone killed by a death attack. – Death attacks slay instantly. A victim cannot be made stable and thereby kept alive. – In case it matters, a dead character, no matter how he died, has –10 hit points. – The spell death ward protects a character against these attacks. 
-Energy Drain and Negative Levels 
+[[energy-drain]]Energy Drain and Negative Levels 
 Some spells and a number of undead creatures have the ability to bestow negative levels. These levels cause a character to take a number of penalties, but they never result in actual level loss. 
-For each negative level a creature has, it takes a cumulative –1 penalty on all ability checks, attack rolls, combat maneuver checks, saving throws, and skill checks. In addition, the creature reduces its current and total hit points by 5 for each negative level it possesses. The creature is also treated as one level lower for the purpose oflevel-dependent variables (such as spellcasting) for each negative level possessed. Spellcasters do not lose any prepared spells or slots as a result of negative levels. If a creature’s negative levels equals or exceeds its total Hit 
-Dice, it dies. 
+
+For each negative level a creature has, it takes a cumulative –1 penalty on all ability checks, attack rolls, combat maneuver checks, saving throws, and skill checks. In addition, the creature reduces its current and total hit points by 5 for each negative level it possesses. The creature is also treated as one level lower for the purpose oflevel-dependent variables (such as spellcasting) for each negative level possessed. Spellcasters do not lose any prepared spells or slots as a result of negative levels. If a creature’s negative levels equals or exceeds its total HitDice, it dies. 
+
 A creature with negative levels receives a new saving throw to remove the negative level each day. The DC of this save is the same as the effect that caused the negative levels. 
 Some abilities and spells (such as raise dead) bestow permanent level drain on a creature. These are treated just like negative levels, but they do not allow a new save each day to remove them. Level drain can be removed through spells like restoration. These permanent negative levels remain after a dead creature is restored to life. A creature whose permanent negative levels equals its Hit Dice cannot be brought back to life through spells like raise dead and resurrection without also receiving a restoration spell, cast the round after it is restored to life. 
-Energy Immunity 
+[[# energy-immunity]]Energy Immunity 
 A creature with energy immunity never takes damage from that energy type. If a creature has f ire immunity, it also has vulnerability to cold. If a creature has cold immunity, it also has vulnerability to f ire. Vulnerability means the creature takes half again as much (+50%) damage as normal from that energy type, regardless of whether a saving throw is allowed or if the save is a success or failure. 
-Fear 
+[[# fear]] ++ Fear 
 Spells, magic items, and certain monsters can affect characters with fear. In most cases, the character makes a Will saving throw to resist this effect, and a failed roll means that the character is shaken, frightened, or panicked. 
-++++ Shaken
+[[# shaken]] ++++ Shaken
  Characters who are shaken take a –2 penalty on attack rolls, saving throws, skill checks, and ability checks. 
-++++ Frightened
+[[# frightened]] ++++ Frightened
  Characters who are frightened are shaken, and in addition they flee from the source of their fear as quickly as they can. They can choose the path of their flight. Other than that stipulation, once they are out of sight (or hearing) of the source of their fear, they can act as they want. If the duration of their fear continues, however, characters can be forced to flee if the source of their fear presents itself again. Characters unable to flee can fight (though they are still shaken). 
-++++ Panicked
+[[# panicked]] ++++ Panicked
  Characters who are panicked are shaken, and they run away from the source of their fear as quickly as they can. Other than running away from the source, their path is random. They flee from all other dangers that confront them rather than facing those dangers. 
 Once they are out of sight (or hearing) of any source of danger, they can act as they want. Panicked characters cower if they are prevented from fleeing. 
 ++++ Becoming Even More Fearful
- Fear effects are cumulative. 
+Fear effects are cumulative. 
+
 A shaken character who is made shaken again becomes frightened, and a shaken character who is made frightened becomes panicked instead. A frightened character who is made shaken or frightened becomes panicked instead. 
-Invisibility 
-The ability to move about unseen is not foolproof. While they can’t be seen, invisible creatures can be heard, smelled, or felt. 
-Invisibility makes a creature undetectable by vision, including darkvision. 
-Invisibility does not, by itself, make a creature immune to critical hits, but it does make the creature immune to extra damage from being a ranger’s favored enemy and from sneak attacks. 
+[[# invisibility]] ++ Invisibility 
+The ability to move about unseen is not foolproof. While they can’t be seen, invisible creatures can be heard, smelled, or felt. Invisibility makes a creature undetectable by vision, including darkvision. Invisibility does not, by itself, make a creature immune to critical hits, but it does make the creature immune to extra damage from being a ranger’s favored enemy and from sneak attacks. 
+
 A creature can generally notice the presence of an active invisible creature within 30 feet with a DC 20 Perception check. The observer gains a hunch that “something’s there” but can’t see it or target it accurately with an attack. 
+
 It’s practically impossible (+20 DC) to pinpoint an invisible creature’s location with a Perception check, and even if a character succeeds on such a check, the invisible creature still benefits from total concealment (50% miss chance). There are a number of modifiers that can be applied to this DC if the invisible creature is moving or engaged in a noisy activity. 
+
 Perception DC Modifiers 
 Invisible Creature Is… D C 
 In combat or speaking –20 
@@ -406,38 +430,51 @@ Using Stealth Stealth check +40
 Some distance away +1 per 10 feet 
 Behind an obstacle (door) +5 
 Behind an obstacle (stone wall) +15 
+
 A creature can grope about to find an invisible creature. 
+
 A character can make a touch attack with his hands or a weapon into two adjacent 5-foot squares using a standard action. If an invisible target is in the designated area, there is a 50% miss chance on the touch attack. If successful, the groping character deals no damage but has successfully pinpointed the invisible creature’s current location. If the invisible creature moves, its location, obviously, is once again unknown. 
+
 If an invisible creature strikes a character, the character struck still knows the location of the creature that struck him (until, of course, the invisible creature moves). The only exception is if the invisible creature has a reach greater than 5 feet. In this case, the struck character knows the general location of the creature but has not pinpointed the exact location. 
+
 If a character tries to attack an invisible creature whose location he has pinpointed, he attacks normally, but the invisible creature still benef its from full concealment (and thus a 50% miss chance). A particularly large and slow invisible creature might get a smaller miss chance. 
-If a character tries to attack an invisible creature whose location he has not pinpointed, have the player choose the space where the character will direct the attack. 
-If the invisible creature is there, conduct the attack normally. If the enemy’s not there, roll the miss chance as if it were there, don’t let the player see the result, and tell him that the character has missed. That way the player doesn’t know whether the attack missed because the enemy’s not there or because you successfully rolled the miss chance. 
+
+If a character tries to attack an invisible creature whose location he has not pinpointed, have the player choose the space where the character will direct the attack. If the invisible creature is there, conduct the attack normally. If the enemy’s not there, roll the miss chance as if it were there, don’t let the player see the result, and tell him that the character has missed. That way the player doesn’t know whether the attack missed because the enemy’s not there or because you successfully rolled the miss chance. 
+
 If an invisible character picks up a visible object, the object remains visible. One could coat an invisible object with flour to at least keep track of its position (until the flour falls off or blows away). An invisible creature can pick up a small visible item and hide it on his person (tucked in a pocket or behind a cloak) and render it effectively invisible. 
+
 Invisible creatures leave tracks. They can be tracked normally. Footprints in sand, mud, or other soft surfaces can give enemies clues to an invisible creature’s location. 
 An invisible creature in the water displaces water, revealing its location. The invisible creature, however, is still hard to see and benefits from concealment. 
+
 A creature with the scent ability can detect an invisible creature as it would a visible one. 
+
 A creature with the Blind-Fight feat has a better chance to hit an invisible creature. Roll the miss chance twice, and he misses only if both rolls indicate a miss. (Alternatively, make one 25% miss chance roll rather than two 50% miss chance rolls.) 
+
 A creature with blindsight can attack (and otherwise interact with) creatures regardless of invisibility. 
+
 An invisible burning torch still gives offlight, as does an invisible object with a light spell (or similar spell) cast upon it. 
-Ethereal creatures are invisible. Since ethereal creatures are not materially present, Perception checks, Scent, Blind- 
-Fight, and blindsight don’t help locate them. Incorporeal creatures are often invisible. Scent, Blind-Fight, and blindsight don’t help creatures find or attack invisible, incorporeal creatures, but Perception checks can help. 
+
+Ethereal creatures are invisible. Since ethereal creatures are not materially present, Perception checks, Scent, Blind-Fight, and blindsight don’t help locate them. Incorporeal creatures are often invisible. Scent, Blind-Fight, and blindsight don’t help creatures find or attack invisible, incorporeal creatures, but Perception checks can help. 
+
 Invisible creatures cannot use gaze attacks. 
+
 Invisibility does not thwart detect spells. 
+
 Since some creatures can detect or even see invisible creatures, it is helpful to be able to hide even when invisible. 
-Low-Light Vision 
+[[# low-light-vision]] ++ Low-Light Vision 
 Characters with low-light vision have eyes that are so sensitive to light that they can see twice as far as normal in dim light. Low-light vision is color vision. A spellcaster with low-light vision can read a scroll as long as even the tiniest candle flame is next to him as a source oflight. 
 Characters with low-light vision can see outdoors on a moonlit night as well as they can during the day. 
-Paralysis 
+[[# paralysis]]Paralysis 
 Some monsters and spells have the supernatural or spell-like ability to paralyze their victims, immobilizing them through magical means. Paralysis from toxins is discussed in the Afflictions section. 
 A paralyzed character cannot move, speak, or take any physical action. He is rooted to the spot, frozen and helpless. 
 Not even friends can move his limbs. He may take purely mental actions, such as casting a spell with no components. 
 A winged creature flying in the air at the time that it becomes paralyzed cannot flap its wings and falls. A swimmer can’t swim and may drown. 
-Resistance to Energy 
+[[# energy-resistance]] ++ Resistance to Energy 
 A creature with resistance to energy has the ability (usually extraordinary) to ignore some damage of a certain type each round, but it does not have total immunity. 
 Each resistance ability is defined by what energy type it resists and how many points of damage are resisted. 
 It doesn’t matter whether the damage has a mundane or magical source. 
 When resistance completely negates the damage from an energy attack, the attack does not disrupt a spell. This resistance does not stack with the resistance that a spell might provide. 
-Scent 
+[[# scent]] ++ Scent 
 This extraordinary ability lets a creature detect approaching enemies, sniff out hidden foes, and track by sense of smell. 
 A creature with the scent ability can detect opponents by sense of smell, generally within 30 feet. If the opponent is upwind, the range is 60 feet. If it is downwind, the range is 15 feet. Strong scents, such as smoke or rotting garbage, can be detected at twice the ranges noted above. 
 Overpowering scents, such as skunk musk or troglodyte stench, can be detected at three times these ranges. 
@@ -451,7 +488,7 @@ Water, particularly running water, ruins a trail for airbreathing creatures. Wat
 False, powerful odors can easily mask other scents. 
 The presence of such an odor completely spoils the ability to properly detect or identify creatures, and the base 
 Survival DC to track becomes 20 rather than 10. 
-Spell Resistance 
+[[# spell-resistance]] ++ Spell Resistance 
 Spell resistance is the extraordinary ability to avoid being affected by spells. Some spells also grant spell resistance. 
 To affect a creature that has spell resistance, a spellcaster must make a caster level check (1d20 + caster level) at least equal to the creature’s spell resistance. 
 The defender’s spell resistance is like an Armor Class against magical attacks. If the caster fails the check, the spell doesn’t affect the creature. The possessor does not have to do anything special to use spell resistance. The creature need not even be aware of the threat for its spell resistance to operate. 
@@ -462,6 +499,7 @@ Doing so is a standard action that does not provoke an attack of opportunity. On
 A creature’s spell resistance never interferes with its own spells, items, or abilities. 
 A creature with spell resistance cannot impart this power to others by touching them or standing in their midst. Only the rarest of creatures and a few magic items have the ability to bestow spell resistance upon another. 
 Spell resistance does not stack. It overlaps. 
+
 When Spell Resistance Applies 
 ++++ Each spell includes an entry that indicates whether spell resistance applies to the spell. In general, whether spell resistance applies depends on what the spell does
  
