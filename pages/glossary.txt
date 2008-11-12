@@ -1,5 +1,6 @@
 title:Glossary
 [[[Special Abilities]]]
+* [[[special-abilities#extraordinary-abilities| Extraordinary Abilities (Ex)]]]
 
 This chapter contains rules concerning special abilities and general conditions. 
 ++ Special abilities 
