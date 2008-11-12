@@ -114,7 +114,7 @@ Base save bonus + ability modifier.
 ++++ Saving Throw Types
 The three different kinds of saving throws are Fortitude, Reflex, and Will:
 
-[[# fort-save]
+[[# fort-save]]
 //Fortitude:// These saves measure your ability to stand up to physical punishment or attacks against your vitality and health. Apply your Constitution modifier to your Fortitude saving throws.
 
 [[# ref-save]]
