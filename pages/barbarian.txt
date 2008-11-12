@@ -16,7 +16,7 @@ title:Barbarian
 ||13th||+13/+8/+3||+8||+4||+4||[#damage-reduction Damage reduction 3/—]||
 ||14th||+14/+9/+4||+9||+4||+4||[#indomitable will Indomitable will], [#rage-power rage power]||
 ||15th||+15/+10/+5||+9||+5||+5||[#trap-sense Trap sense +5]||
-||16th||+16/+11/+6/+1||+10||+5||+5||[damage-reduction Damage reduction 4/—], [#rage-power rage power]||
+||16th||+16/+11/+6/+1||+10||+5||+5||[#damage-reduction Damage reduction 4/—], [#rage-power rage power]||
 ||17th||+17/+12/+7/+2||+10||+5||+5||[#tireless-rage Tireless rage]||
 ||18th||+18/+13/+8/+3||+11||+6||+6||[#rage-power Rage power], [#trap-sense trap sense +6]||
 ||19th||+19/+14/+9/+4||+11||+6||+6||[#damage-reduction Damage reduction 5/—]||
