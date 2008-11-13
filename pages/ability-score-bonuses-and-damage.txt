@@ -2,8 +2,7 @@ title:Ability Score Bonuses And Damage
 ++ Ability Score Bonuses 
 Some spells and abilities increase your ability scores. 
 Ability score increases whose duration is 1 day or less give only temporary bonuses. For every two points of increase to a single ability, apply a +1 bonus to the skills and statistics listed with the relevant ability. 
-[[# str-bonus]]
-: Strength :  Increases to your Strength score give you a bonus on Strength-based skill checks, melee attack rolls, and weapon damage rolls (if they rely on Strength). The bonus also applies to your combat maneuver bonus, both to perform manuevers and to resist them. 
+[[# str-bonus]] : Strength :  Increases to your Strength score give you a bonus on Strength-based skill checks, melee attack rolls, and weapon damage rolls (if they rely on Strength). The bonus also applies to your combat maneuver bonus, both to perform manuevers and to resist them. 
 [[# dex-bonus]]
 : Dexterity : Increases to your Dexterity score give you a bonus on Dexterity-based skill checks, ranged attack rolls, initiative checks, and Reflex saving throws. The bonus also applies to your Armor Class. 
 [[# con-bonus]]
