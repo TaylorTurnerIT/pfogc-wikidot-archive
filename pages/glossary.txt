@@ -14,6 +14,7 @@ title:Glossary
 [[[Charm and Compulsion]]]
 [[[Damage Reduction]]]
 [[[Darkvision]]]
+[[[Death Attacks]]]
 [[[Fear]]]
 
 
