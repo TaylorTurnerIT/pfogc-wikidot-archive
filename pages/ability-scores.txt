@@ -1,7 +1,7 @@
 title:Ability Scores
 Ability scores represent a character’s most basic attributes. They are his raw talent and prowess. While a character rarely rolls a check using just his ability score, these scores, and the modifiers they create, affect nearly every other aspect of a character’s skills and abilities. Ability scores for characters generally range from 3 to 18, although racial bonuses and penalties can alter this, and the average of any score is 10.
 
-++ [[[# table-2-1]]]Table 2-1 Ability Score Costs
+++ [[# table-2-1]]Table 2-1 Ability Score Costs
 
 ||~ Score||~ Points||
 ||7||–4||
@@ -17,7 +17,7 @@ Ability scores represent a character’s most basic attributes. They are his raw
 ||17||13||
 ||18||17||
 
-++ [[[# table-2-2]]]Table 2–2: Total Points
+++ [[# table-2-2]]Table 2–2: Total Points
 ||~ Campaign Type||~ Points||
 ||Low Fantasy||10||
 ||Standard Fantasy||15||
@@ -31,7 +31,7 @@ The modifier is the number you apply to the die roll when your character tries t
 **Abilities and Spellcasters**
 The ability that governs bonus spells depends on what type of spellcaster your character is: Intelligence for wizards, Wisdom for clerics, druids, paladins, and rangers, or Charisma for sorcerers and bards. In addition to having a high ability score, a spellcaster must be of a high enough class level to be able to cast spells of a given spell level. See the class descriptions for details.
 
-++ [[[# table-2-3]]]Table 2–3: Ability Modifiers and Bonus Spells
+++ [[# table-2-3]]Table 2–3: Ability Modifiers and Bonus Spells
 ||~ ||~ ||||||||||||||||||||~ Bonus Spells (by Spell Level)||
 ||~ Score||~ Modifier||~ 0||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||~ 7th||~ 8th||~ 9th||
 ||1||–5||||||||||||||||||||Can’t cast spells tied to this ability||
