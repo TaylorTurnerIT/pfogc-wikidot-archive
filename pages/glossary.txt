@@ -15,6 +15,7 @@ title:Glossary
 [[[Damage Reduction]]]
 [[[Darkvision]]]
 [[[Death Attacks]]]
+[[[Energy Drain]]]
 [[[Fear]]]
 
 
