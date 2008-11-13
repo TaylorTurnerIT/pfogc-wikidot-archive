@@ -83,6 +83,9 @@ title:Equipment
  * [[[weapons#whip|Whip]]]
 * [[[weapons#masterwork-weapons|MasterworkWeapons]]]
 
+[[[Armor]]]
+
+
 
 
 ++ ARMOR  
