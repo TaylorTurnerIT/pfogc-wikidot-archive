@@ -1,7 +1,7 @@
 title:Main
-[[[Introductrion]]]
-[[[Ability Scores]]]
-[[[Races]]]
+[[[Basics]]]
+* [[[Ability Scores]]]
+* [[[Races]]]
 [[[Classes]]]
 [[[Skills]]]
 [[[Feats]]]
