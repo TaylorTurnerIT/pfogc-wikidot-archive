@@ -88,17 +88,17 @@ the days when orcs and humans clashed endlessly, many who found themselves caugh
 
 + [[#halflings]]Halflings
 Living alongside many other civilized races, halflings are an accepted part of most societies. Although their role varies greatly from citizen to slave, it’s their spirit and
-sense of community that sets them apart. Half lings care a great deal about their families and other close relations, making them great friends as well as bitter enemies to those who have wronged them. While some halflings prefer to settle in one location, usually with others of their kind and extended families, others feel a greater sense of wanderlust and move from place to place as their moods and the situations dictate. Half lings have a relatively optimistic outlook, being able to find the bright side of nearly any situation. This, combined with their uncanny luck, makes them relatively fearless, willing to risk their lives for the chance of adventure.
+sense of community that sets them apart. Half lings care a great deal about their families and other close relations, making them great friends as well as bitter enemies to those who have wronged them. While some halflings prefer to settle in one location, usually with others of their kind and extended families, others feel a greater sense of wanderlust and move from place to place as their moods and the situations dictate. Halflings have a relatively optimistic outlook, being able to find the bright side of nearly any situation. This, combined with their uncanny luck, makes them relatively fearless, willing to risk their lives for the chance of adventure.
 
 ++ Halfling Racial Traits
-**+2 Dexterity, +2 Charisma, –2 Strength:** Half lings are nimble and strong-willed, but their small stature makes them weaker than other races.
-**Small:** Half lings are Small creatures, and gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, and a +4 size bonus on Stealth checks.
-**Slow Speed:** Half lings have a base speed of 20 feet. 
-**Keen Senses:** Half lings receive a +2 racial bonus on sound-based Perception skill checks.
+**+2 Dexterity, +2 Charisma, –2 Strength:** Halflings are nimble and strong-willed, but their small stature makes them weaker than other races.
+**Small:** Halflings are Small creatures, and gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, and a +4 size bonus on Stealth checks.
+**Slow Speed:** Halflings have a base speed of 20 feet. 
+**Keen Senses:** Halflings receive a +2 racial bonus on sound-based Perception skill checks.
 **Sure-footed:** Halflings receive a +2 racial bonus on Acrobatics and Climb skill checks.
 **Halfling Luck:** Halflings receive a +1 racial bonus on all saving throws.
-**Fearless:** Half lings receive a +2 racial bonus on all saving throws against fear. This bonus stacks with the bonus granted by halfling luck.
-**Weapon Familiarity:** Half lings are proficient with slings and treat any weapon with the word “halfling” in its name as a martial weapon.
+**Fearless:** Halflings receive a +2 racial bonus on all saving throws against fear. This bonus stacks with the bonus granted by halfling luck.
+**Weapon Familiarity:** Halflings are proficient with slings and treat any weapon with the word “halfling” in its name as a martial weapon.
 **Languages:** Halflings begin play speaking Common and Halfling. Half lings with high Intelligence scores can choose any of the following: Abyssal, Dwarven, Elven, Gnome, and Goblin. 
 **Favored Class:** The favored class of halflings is bard or rogue. This choice must be made at 1st level and cannot be changed.
 
