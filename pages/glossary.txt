@@ -11,33 +11,14 @@ title:Glossary
 * [[[afflictions#diseases|Diseases]]]
 * [[[afflictions#poison|Poison]]]
 [[[Blindsight and Blindsense]]]
+[[[Charm and Compulsion]]]
 
 
 
 
 
-> ++++ Designer Notes
-> ++ Lose a Level 
-> Few things are more disruptive to a game session than losing a level, be it from a monster or being raised from the dead. 
-> In the 3.5 rules set, this means “un-building” your character, trying to undo all of the choices you made the last time you gained a level. There is no simple way to do this and you often end up permanently behind the curve of the rest of the party. To address this problem, we have taken the mechanics for a negative level, streamlined them a bit, and made them permanent in some cases. So, when you suffer an effect that would have caused you to lose a level, you instead take a permanent negative level. No more “un-building” your character and losing a bunch of abilities that allow you to keep up with the rest of the group. Now you just take some penalties until you get a restoration or similar spell cast on you. While this does take some of the bite out oflosing a level, it speeds up play and lets you continue playing your character without a bunch of messy calculations.
 
-[[# charm]]
-++ Charm and Compulsion 
-Many abilities and spells can cloud the minds of characters and monsters, leaving them unable to tell friend from foe—or worse yet, deceiving them into thinking that their former friends are now their worst enemies. 
-++++ Two general types of enchantments affect characters and creatures - charms and compulsions. 
-Charming another creature gives the charming character the ability to befriend and suggest courses of actions to his minion, but the servitude is not absolute or mindless. Charms of this type include the various charm spells and some monster abilities. Essentially, a charmed character retains free will but makes choices according to a skewed view of the world. 
 
-A charmed creature doesn’t gain any magical ability to understand his new friend’s language. – A charmed character retains his original alignment and allegiances, generally with the exception that he now regards the charming creature as a dear friend and will give great weight to his suggestions and directions. 
-
-* A charmed character fights his former allies only if they threaten his new friend, and even then he uses the least lethal means at his disposal as long as these tactics show any possibility of success ( just as he would in a fight between two actual friends). 
-* A charmed character is entitled to an opposed Charisma check against his master in order to resist instructions or commands that would make him do something he wouldn’t normally do even for a close friend. If he succeeds, he decides not to go along with that order but remains charmed. 
-* A charmed character never obeys a command that is obviously suicidal or grievously harmful to him. 
-* If the charming creature commands his minion to do something that the influenced character would be violently opposed to, the subject may attempt a new saving throw to break free of the influence altogether. 
-* A charmed character who is openly attacked by the creature who charmed him or by that creature’s apparent allies is automatically freed of the spell or effect. 
-
-Compulsion is a different matter altogether. A compulsion overrides the subject’s free will in some way or simply changes the way the subject’s mind works. A charm makes the subject a friend of the caster; a compulsion makes the subject obey the caster. 
-
-Regardless of whether a character is charmed or compelled, he won’t volunteer information or tactics that his master doesn’t ask for. 
 [[# damage-reduction]]
 ++ Damage Reduction 
 Some magic creatures have the supernatural ability to instantly heal damage from weapons or to ignore blows altogether as though they were invulnerable. 
@@ -339,3 +320,8 @@ Dexterity bonus to AC (if any).
 [[# unconscious]]
 ++++ Unconscious
  Knocked out and helpless. Unconsciousness can result from having negative hit points (but not more than the creature’s Constitution score), or from nonlethal damage in excess of current hit points.
+
+> ++++ Designer Notes
+> ++ Lose a Level 
+> Few things are more disruptive to a game session than losing a level, be it from a monster or being raised from the dead. 
+> In the 3.5 rules set, this means “un-building” your character, trying to undo all of the choices you made the last time you gained a level. There is no simple way to do this and you often end up permanently behind the curve of the rest of the party. To address this problem, we have taken the mechanics for a negative level, streamlined them a bit, and made them permanent in some cases. So, when you suffer an effect that would have caused you to lose a level, you instead take a permanent negative level. No more “un-building” your character and losing a bunch of abilities that allow you to keep up with the rest of the group. Now you just take some penalties until you get a restoration or similar spell cast on you. While this does take some of the bite out oflosing a level, it speeds up play and lets you continue playing your character without a bunch of messy calculations.
