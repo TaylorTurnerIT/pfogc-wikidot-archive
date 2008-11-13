@@ -5,11 +5,14 @@ title:Main
 [[[Classes]]]
 [[[Skills]]]
 [[[Feats]]]
+----
 [[[Equipment]]]
 [[[Description]]]
 [[[Combat]]]
+----
 [[[Magic]]]
 [[[Spells]]]
+----
 [[[Additional Rules]]]
 [[[Nonplayer Characters]]]
 [[[Magic Items]]]
