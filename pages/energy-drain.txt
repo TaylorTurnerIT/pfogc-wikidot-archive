@@ -1,5 +1,5 @@
 title:Energy Drain and Negative Levels
-[[energy-drain]]Some spells and a number of undead creatures have the ability to bestow negative levels. These levels cause a character to take a number of penalties, but they never result in actual level loss. 
+[[# energy-drain]]Some spells and a number of undead creatures have the ability to bestow negative levels. These levels cause a character to take a number of penalties, but they never result in actual level loss. 
 
 For each negative level a creature has, it takes a cumulative –1 penalty on all ability checks, attack rolls, combat maneuver checks, saving throws, and skill checks. In addition, the creature reduces its current and total hit points by 5 for each negative level it possesses. The creature is also treated as one level lower for the purpose oflevel-dependent variables (such as spellcasting) for each negative level possessed. Spellcasters do not lose any prepared spells or slots as a result of negative levels. If a creature’s negative levels equals or exceeds its total HitDice, it dies. 
 
