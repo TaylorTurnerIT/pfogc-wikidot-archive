@@ -3,6 +3,9 @@ title:Glossary
 * [[[special-abilities#extraordinary-abilities|Extraordinary Abilities (Ex)]]]
 * [[[special-abilities#spell-like-abilities|Spell-Like Abilities (Sp)]]]
 * [[[special-abilities#supernatural-abilities|Supernatural Abilities (Su)]]]
+[[[Ability Score Bonuses and Damage]]]
+* [[[Ability Score Bonuses]]]
+* [[[Ability Damage and Drain]]]
 
 
 ++ Ability Score Bonuses 
