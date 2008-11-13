@@ -21,8 +21,7 @@ Some afflictions have a variable amount of time before they set in, such as dise
  This tells you how the affliction is cured. 
 Commonly, this is a number of saving throws that must be made consecutively. If the affliction has a limited frequency, it still might be cured prematurely if enough saving throws are made. Some afflictions can only be cured through powerful spells, such as neutralize poison and remove curse. These are denoted by a “—”. 
 
-[[# curses]]
-++ Curses 
+++ [[#curses]]Curses 
 Careless rogues plundering a tomb, drunken hisoes insulting a powerful wizard, and foolhardy adventurers who pick up ancient swords all might suffer from curses. 
 These magic afflictions can have a wide variety of effects, from a simple penalty to most checks to transforming the victim into a toad. Some even cause the afflicted to slowly rot away, leaving nothing behind but dust. Unlike other afflictions, most curses cannot be cured through a number of successful saving throws. Curses can be cured through magic, however, usually via spells such as remove curse and break enchantment. While some cause a progressive deterioration, others inflict a static penalty from the moment they are contracted, neither fading over time nor growing worse. 
 The following samples present just some of the possibilities when creating curses. 
@@ -59,7 +58,7 @@ The following samples present just some of the possibilities when creating curse
 **Frequency** on the night of every full moon or whenever the target is injured; **Effect** target transforms into a wolf under the GM’s control until the next morning; **Cure** —
 
 ----
-[[# diseases]]Diseases 
+++ [[# diseases]]Diseases 
 From a widespread plague to the bite of a dire rat, disease is a serious threat to common folk and adventurers alike. Diseases almost never have a limited frequency, and some have a variable amount of time before they begin to take effect, known as the incubation period. 
 Diseases only have the listed effect when a saving throw after the f irst is failed. Most diseases can be cured by a number of consecutive saving throws or by spells such as remove disease. 
 The following samples represent just some of the possibilities when creating diseases. 
