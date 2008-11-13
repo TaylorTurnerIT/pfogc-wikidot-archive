@@ -1,11 +1,26 @@
 title:Wealth And Money
-+ [[# wealth-and-money]]WEALTH AND MONEY
-
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 ++ [[# basic-clothes]]Basic Clothes
 Assume a character owns at least one outfit of normal clothes. Pick any one of the following clothing outfits: artisan’s outfit, entertainer’s outfit, explorer’s outfit, monk’s outfit, peasant’s outfit, scholar’s outfit, or traveler’s outfit.
 
 Each character begins play with an amount of gold that they can spend on weapons, armor, and other equipment. As a character adventures, he will accumulate more wealth that can be spent on  better gear and magic items. Table 7–1 lists the stating gold piece values by class. For characters above 1st level, see Table 12–4.
 
+++ [[# coins]]Coins
+The most common coin is the gold piece (gp). A gold piece is worth 10 silver pieces. Each silver piece is worth 10 copper pieces (cp). In addition to copper, silver, and gold coins, there are also  platinum pieces (pp), which are each worth 10 gp.
+
+The standard coin weighs about a third of an ounce (50 to the pound).
+
+++ [[# other-wealth]]Other Wealth
+Merchants commonly exchange trade goods without using currency. As a means of comparison, some trade goods are detailed on Table 7–3.
+
+++ [[# selling-treasure]]Selling Treasure
+In general, a character can sell something for half its listed price, including weapons, armor, gear, and magic items. To keep things balanced, this also includes character-created
+items.
+
+Trade goods are the exception to the half-price rule. A trade good, in this sense, is a valuable good that can be easily exchanged almost as if it were cash itself.
+
+[[/div]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 ++ [[# table-7-1-starting-character-wealth]]Table 7–1: Starting Character Wealth
 
 ||~ ||~ Starting Wealth||~  Average||
@@ -21,10 +36,6 @@ Each character begins play with an amount of gold that they can spend on weapons
 ||Sorcerer|| 2d6 × 10 gp|| 70 gp||
 ||Wizard|| 2d6 × 10 gp|| 70 gp||
 
-++ [[# coins]]Coins
-The most common coin is the gold piece (gp). A gold piece is worth 10 silver pieces. Each silver piece is worth 10 copper pieces (cp). In addition to copper, silver, and gold coins, there are also  platinum pieces (pp), which are each worth 10 gp.
-
-The standard coin weighs about a third of an ounce (50 to the pound).
 
 ++ [[# table-7-2-coins]]Table 7–2: Coins
 
@@ -35,8 +46,6 @@ The standard coin weighs about a third of an ounce (50 to the pound).
 ||Gold piece (gp) =|| 100|| 10|| 1|| 1/10||
 ||Platinum piece (pp) =|| 1,000|| 100|| 10|| 1||
 
-++ [[# other-wealth]]Other Wealth
-Merchants commonly exchange trade goods without using currency. As a means of comparison, some trade goods are detailed on Table 7–3.
 
 ++ [[# table-7-3-trade-goods]]Table 7–3: Trade Goods
 
@@ -55,8 +64,5 @@ Merchants commonly exchange trade goods without using currency. As a means of co
 ||50 gp|| One pound of gold||
 ||500 gp|| One pound of platinum||
 
-++ [[# selling-treasure]]Selling Treasure
-In general, a character can sell something for half its listed price, including weapons, armor, gear, and magic items. To keep things balanced, this also includes character-created
-items.
-
-Trade goods are the exception to the half-price rule. A trade good, in this sense, is a valuable good that can be easily exchanged almost as if it were cash itself.
+[[/div]]
+~~~~
