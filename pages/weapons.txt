@@ -49,7 +49,6 @@ The measure of how much effort it takes to use a weapon (whether the weapon is d
 ++++ [[# improvised-weapons]]Improvised Weapons
 Sometimes objects not crafted to be weapons nonetheless see use in combat. Because such objects are not designed for this use, any creature that uses an improvised weapon in combat is considered to be non-proficient with it and takes a –4 penalty on attack rolls made with that object. To determine the size category and appropriate damage for an improvised weapon, compare its relative size and damage potential to the weapon list to find a reasonable match. An improvised weapon scores a threat on a natural roll of 20 and deals double damage on a critical hit. An improvised thrown weapon has a range increment of 10 feet.
 
-[[div style="float:left; width: 45%; padding: 0 2%"]]
 ++ [[# weapon-qualities]]Weapon Qualities
 Here is the format for weapon entries (given as column headings on Table: Weapons, below). 
 ++++ [[# cost]]Cost
@@ -86,8 +85,7 @@ In other cases, a weapon can deal either of two types of damage. In a situation 
 
 ++++ [[# special]]Special
 Some weapons have special features. See the weapon descriptions for details. 
-[[/div]]
-[[div style="float:left; width: 45%; padding: 0 2%"]]
+
 ++ [[# table-7-4-tiny-ant-large-weapon-damage]]Table 7–4: Tiny and Large Weapon Damage
 ||~ Medium Weapon Damage||~ Tiny Weapon Damage||~ Large Weapon Damage||
 ||1d2|| —|| 1d3||
@@ -101,43 +99,9 @@ Some weapons have special features. See the weapon descriptions for details.
 ||2d6|| 1d8|| 3d6||
 ||2d8|| 1d10|| 3d8||
 ||2d10|| 2d6|| 4d8||
-[[/div]]
-~~~~
 
 ++ [[# weapon-descriptions]]Weapon Descriptions
 Weapons found on Table 7–5 that have special options for the wielder (“you”) are described below. Splash weapons are described under Special Substances and Items. 
-
-++++ [[# arrows]]Arrows
-An arrow used as a melee weapon is treated as a light improvised weapon (–4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier ×2). Arrows come in a leather quiver that holds 20 arrows. An arrow that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost.
-
-++++ [[# axe-orc-double]]Axe, Orc Double
-An orc double axe is a double weapon. You can fight with it as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. 
-
-A creature wielding an orc double axe in one hand can’t use it as a double weapon—only one end of the weapon can be used in any given round.
-
-++++ [[# blowgun]]Blowgun
-Blowguns are generally used to deliver debilitating (although infrequently fatal) poisons at a range. They are nearly silent when fired. 
-
-++++ [[# bolas]]Bolas
-You can use this weapon to make a ranged trip attack against an opponent. You can’t be tripped during your own trip attempt when using a set of bolas.
-
-++++ [[# bolts]]Bolts
-A crossbow bolt used as a melee weapon is treated as a light improvised weapon (–4 penalty on attack rolls) and deals damage as a dagger of its size (crit ×2). Bolts come in a wooden case that holds 10 bolts (or 5, for a repeating crossbow). A bolt that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost.
-
-++++ [[# bullets-sling]]Bullets, Sling
-Bullets come in a leather pouch that holds 10 bullets. A bullet that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost. 
-
-++++ [[# chain-spiked]]Chain, Spiked
-A spiked chain has reach, so you can strike opponents 10 feet away with it. In addition, unlike most other weapons with reach, it can be used against an adjacent foe.
-
-You can make trip attacks with the chain. If you are tripped during your own trip attempt, you can drop the chain to avoid being tripped.
-
-When using a spiked chain, you get a +2 bonus on combat maneuver checks made to disarm an opponent. 
-
-You can use the Weapon Finesse feat to apply your Dexterity modifier instead of your Strength modifier to attack rolls with a spiked chain sized for you, even though it isn’t a light weapon.
-
-++++ [[# crossbow-hand]]Crossbow, Hand
-You can draw a hand crossbow back by hand. Loading a hand crossbow is a move action that provokes attacks of opportunity.
 
 ++ [[# table-7-5-weapons]]Table 7–5: Weapons
 ||||~ Simple Weapons||~  Cost||~ Dmg (S)||~ Dmg (M)||~ Critical||~ Range Increment||~ Weight^^1^^||~ Type^^2^^||
@@ -247,6 +211,39 @@ You can draw a hand crossbow back by hand. Loading a hand crossbow is a move act
 ||||||||||||||||||^^2^^ When two types are given, the weapon is both types if the entry specifies “and,” or either type (player’s choice at time of attack) if the entry specifies “or.”||
 ||||||||||||||||||^^3^^ The weapon deals nonlethal damage rather than lethal damage.||
 ||||||||||||||||||^^4^^ Reach weapon. ^^5^^ Double weapon.||
+
+
+++++ [[# arrows]]Arrows
+An arrow used as a melee weapon is treated as a light improvised weapon (–4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier ×2). Arrows come in a leather quiver that holds 20 arrows. An arrow that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost.
+
+++++ [[# axe-orc-double]]Axe, Orc Double
+An orc double axe is a double weapon. You can fight with it as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. 
+
+A creature wielding an orc double axe in one hand can’t use it as a double weapon—only one end of the weapon can be used in any given round.
+
+++++ [[# blowgun]]Blowgun
+Blowguns are generally used to deliver debilitating (although infrequently fatal) poisons at a range. They are nearly silent when fired. 
+
+++++ [[# bolas]]Bolas
+You can use this weapon to make a ranged trip attack against an opponent. You can’t be tripped during your own trip attempt when using a set of bolas.
+
+++++ [[# bolts]]Bolts
+A crossbow bolt used as a melee weapon is treated as a light improvised weapon (–4 penalty on attack rolls) and deals damage as a dagger of its size (crit ×2). Bolts come in a wooden case that holds 10 bolts (or 5, for a repeating crossbow). A bolt that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost.
+
+++++ [[# bullets-sling]]Bullets, Sling
+Bullets come in a leather pouch that holds 10 bullets. A bullet that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost. 
+
+++++ [[# chain-spiked]]Chain, Spiked
+A spiked chain has reach, so you can strike opponents 10 feet away with it. In addition, unlike most other weapons with reach, it can be used against an adjacent foe.
+
+You can make trip attacks with the chain. If you are tripped during your own trip attempt, you can drop the chain to avoid being tripped.
+
+When using a spiked chain, you get a +2 bonus on combat maneuver checks made to disarm an opponent. 
+
+You can use the Weapon Finesse feat to apply your Dexterity modifier instead of your Strength modifier to attack rolls with a spiked chain sized for you, even though it isn’t a light weapon.
+
+++++ [[# crossbow-hand]]Crossbow, Hand
+You can draw a hand crossbow back by hand. Loading a hand crossbow is a move action that provokes attacks of opportunity.
 
 ﻿You can shoot, but not load, a hand crossbow with one hand at no penalty. You can shoot a hand crossbow with each hand, but you take a penalty on attack rolls as if attacking with two light weapons.    
 
