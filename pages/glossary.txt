@@ -13,6 +13,8 @@ title:Glossary
 [[[Blindsight and Blindsense]]]
 [[[Charm and Compulsion]]]
 [[[Damage Reduction]]]
+[[[Darkvision]]]
+[[[Fear]]]
 
 
 
@@ -20,19 +22,6 @@ title:Glossary
 
 
 
-[[# darkvision]]Darkvision 
-Darkvision is the extraordinary ability to see with no light source at all, out to a range specified for the creature. 
-
-Darkvision is black and white only (colors cannot be discerned). It does not allow characters to see anything that they could not see otherwise—invisible objects are still invisible, and illusions are still visible as what they seem to be. Likewise, darkvision subjects a creature to gaze attacks normally. The presence oflight does not spoil darkvision. 
-[[# death-attacks]]Death Attacks 
-In most cases, a death attack allows the victim a Fortitude save to avoid the effect, but if the save fails, the character dies instantly. – Raise dead doesn’t work on someone killed by a death attack. – Death attacks slay instantly. A victim cannot be made stable and thereby kept alive. – In case it matters, a dead character, no matter how he died, has –10 hit points. – The spell death ward protects a character against these attacks. 
-[[energy-drain]]Energy Drain and Negative Levels 
-Some spells and a number of undead creatures have the ability to bestow negative levels. These levels cause a character to take a number of penalties, but they never result in actual level loss. 
-
-For each negative level a creature has, it takes a cumulative –1 penalty on all ability checks, attack rolls, combat maneuver checks, saving throws, and skill checks. In addition, the creature reduces its current and total hit points by 5 for each negative level it possesses. The creature is also treated as one level lower for the purpose oflevel-dependent variables (such as spellcasting) for each negative level possessed. Spellcasters do not lose any prepared spells or slots as a result of negative levels. If a creature’s negative levels equals or exceeds its total HitDice, it dies. 
-
-A creature with negative levels receives a new saving throw to remove the negative level each day. The DC of this save is the same as the effect that caused the negative levels. 
-Some abilities and spells (such as raise dead) bestow permanent level drain on a creature. These are treated just like negative levels, but they do not allow a new save each day to remove them. Level drain can be removed through spells like restoration. These permanent negative levels remain after a dead creature is restored to life. A creature whose permanent negative levels equals its Hit Dice cannot be brought back to life through spells like raise dead and resurrection without also receiving a restoration spell, cast the round after it is restored to life. 
 [[# energy-immunity]]Energy Immunity 
 A creature with energy immunity never takes damage from that energy type. If a creature has f ire immunity, it also has vulnerability to cold. If a creature has cold immunity, it also has vulnerability to f ire. Vulnerability means the creature takes half again as much (+50%) damage as normal from that energy type, regardless of whether a saving throw is allowed or if the save is a success or failure. 
 [[# fear]]
