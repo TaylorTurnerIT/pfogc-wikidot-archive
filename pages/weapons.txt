@@ -111,23 +111,23 @@ Weapons found on Table 7–5 that have special options for the wielder (“you�
 ||||||||||||||||||//Light Melee Weapons//||
 || ||[#dagger Dagger]|| 2 gp|| 1d3|| 1d4|| 19–20/×2|| 10 ft.|| 1 lb.|| Piercing or slashing||
 || ||[#dagger-punching Dagger, punching]|| 2 gp|| 1d3|| 1d4|| ×3|| —|| 1 lb.|| Piercing||
-|| ||[#gauntlet-spiked|Gauntlet, spiked]|| 5 gp|| 1d3|| 1d4|| ×2|| —|| 1 lb.|| Piercing||
-|| ||[#mace-light|Mace, light]|| 5 gp|| 1d4|| 1d6|| ×2|| —|| 4 lb.|| Bludgeoning||
-|| ||[#sickle|Sickle]|| 6 gp|| 1d4|| 1d6|| ×2|| —|| 2 lb.|| Slashing||
+|| ||[#gauntlet-spiked Gauntlet, spiked]|| 5 gp|| 1d3|| 1d4|| ×2|| —|| 1 lb.|| Piercing||
+|| ||[#mace-light Mace, light]|| 5 gp|| 1d4|| 1d6|| ×2|| —|| 4 lb.|| Bludgeoning||
+|| ||[#sickle Sickle]|| 6 gp|| 1d4|| 1d6|| ×2|| —|| 2 lb.|| Slashing||
 ||||||||||||||||||//One-Handed Melee Weapons//||
-|| ||[#club|Club]|| —|| 1d4|| 1d6|| ×2|| 10 ft.|| 3 lb.|| Bludgeoning||
-|| ||[#mace-heavy|Mace, heavy]|| 12 gp|| 1d6|| 1d8|| ×2|| —|| 8 lb.|| Bludgeoning||
-|| ||[#morningstar|Morningstar]|| 8 gp|| 1d6|| 1d8|| ×2|| —|| 6 lb.|| Bludgeoning and piercing||
-|| ||[#shortspear|Shortspear]|| 1 gp|| 1d4|| 1d6|| ×2|| 20 ft.|| 3 lb.|| Piercing||
+|| ||[#club Club]|| —|| 1d4|| 1d6|| ×2|| 10 ft.|| 3 lb.|| Bludgeoning||
+|| ||[#mace-heavy Mace, heavy]|| 12 gp|| 1d6|| 1d8|| ×2|| —|| 8 lb.|| Bludgeoning||
+|| ||[#morningstar Morningstar]|| 8 gp|| 1d6|| 1d8|| ×2|| —|| 6 lb.|| Bludgeoning and piercing||
+|| ||[#shortspear Shortspear]|| 1 gp|| 1d4|| 1d6|| ×2|| 20 ft.|| 3 lb.|| Piercing||
 ||||||||||||||||||//Two-Handed Melee Weapons//||
-|| ||[#longspear|Longspear]^^4^^|| 5 gp|| 1d6|| 1d8|| ×3|| —|| 9 lb.|| Piercing||
-|| ||[#quarterstaff|Quarterstaff]^^5^^|| —|| 1d4/1d4|| 1d6/1d6|| ×2|| —|| 4 lb.|| Bludgeoning||
-|| ||[spear|Spear]|| 2 gp|| 1d6|| 1d8|| ×3|| 20 ft.|| 6 lb.|| Piercing||
+|| ||[#longspear Longspear]^^4^^|| 5 gp|| 1d6|| 1d8|| ×3|| —|| 9 lb.|| Piercing||
+|| ||[#quarterstaff Quarterstaff]^^5^^|| —|| 1d4/1d4|| 1d6/1d6|| ×2|| —|| 4 lb.|| Bludgeoning||
+|| ||[#spear Spear]|| 2 gp|| 1d6|| 1d8|| ×3|| 20 ft.|| 6 lb.|| Piercing||
 ||||||||||||||||||//Ranged Weapons//||
-|| ||Blowgun|| 2 gp|| 1|| 1d2|| ×2|| 20 ft.|| 1 lb.|| Piercing||
+|| ||[#blowgun Blowgun]|| 2 gp|| 1|| 1d2|| ×2|| 20 ft.|| 1 lb.|| Piercing||
 || ||Darts, blowgun (10)|| 5 sp|| —|| —|| —|| —|| 0 lb.|| —||
-|| ||Crossbow, heavy|| 50 gp|| 1d8|| 1d10|| 19–20/×2|| 120 ft.|| 8 lb.|| Piercing||
-|| ||Bolts, crossbow (10)|| 1 gp|| —|| —|| —|| —|| 1 lb.|| —||
+|| ||[#crossbow-heavy Crossbow, heavy]|| 50 gp|| 1d8|| 1d10|| 19–20/×2|| 120 ft.|| 8 lb.|| Piercing||
+|| ||[#bolts Bolts, crossbow (10)]|| 1 gp|| —|| —|| —|| —|| 1 lb.|| —||
 || ||Crossbow, light|| 35 gp|| 1d6|| 1d8|| 19–20/×2|| 80 ft.|| 4 lb.|| Piercing||
 || ||Bolts, crossbow (10)|| 1 gp|| —|| —|| —|| —|| 1 lb.|| —||
 || ||Dart|| 5 sp|| 1d3|| 1d4|| ×2|| 20 ft.|| 1/2 lb.|| Piercing||
