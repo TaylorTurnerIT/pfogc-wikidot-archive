@@ -21,7 +21,7 @@ Some afflictions have a variable amount of time before they set in, such as dise
  This tells you how the affliction is cured. 
 Commonly, this is a number of saving throws that must be made consecutively. If the affliction has a limited frequency, it still might be cured prematurely if enough saving throws are made. Some afflictions can only be cured through powerful spells, such as neutralize poison and remove curse. These are denoted by a “—”. 
 
-++ [[#curses]]Curses 
+++ [[# curses]]Curses 
 Careless rogues plundering a tomb, drunken hisoes insulting a powerful wizard, and foolhardy adventurers who pick up ancient swords all might suffer from curses. 
 These magic afflictions can have a wide variety of effects, from a simple penalty to most checks to transforming the victim into a toad. Some even cause the afflicted to slowly rot away, leaving nothing behind but dust. Unlike other afflictions, most curses cannot be cured through a number of successful saving throws. Curses can be cured through magic, however, usually via spells such as remove curse and break enchantment. While some cause a progressive deterioration, others inflict a static penalty from the moment they are contracted, neither fading over time nor growing worse. 
 The following samples present just some of the possibilities when creating curses. 
@@ -108,7 +108,7 @@ The following samples represent just some of the possibilities when creating dis
 ++++ Effects 
 **Frequency** 1 day; **Effect** 1d4 Con damage, target must make a second Fort save or 1 point of the damage is drain instead; **Cure** 2 consecutive saves 
 ----
-[[# poison]]Poison 
+++ [[# poison]]Poison 
 No other affliction is so prevalent as poison. From the fangs of a viper to the ichor-stained assassin’s blade, poison is a constant threat. Unless otherwise noted, poisons have a frequency of 1 round and deal ability score damage for a limited number of rounds until a saving throw is made. In addition, many poisons have different initial and secondary effects. Poisons can be cured by successful saving throws and spells such as neutralize poison. 
 The following samples represent just some of the possibilities when creating poisons. 
 ----
