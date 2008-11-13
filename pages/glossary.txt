@@ -9,7 +9,7 @@ title:Glossary
 [[[Afflictions]]]
 * [[[afflictions#curses|Curses]]]
 * [[[afflictions#diseases|Diseases]]]
-* [[[afflictions#poisons|Poison]]]
+* [[[afflictions#poison|Poison]]]
 
 
 [[# blindsight]]
