@@ -12,6 +12,7 @@ title:Glossary
 * [[[afflictions#poison|Poison]]]
 [[[Blindsight and Blindsense]]]
 [[[Charm and Compulsion]]]
+[[[Damage Reduction]]]
 
 
 
@@ -19,24 +20,6 @@ title:Glossary
 
 
 
-[[# damage-reduction]]
-++ Damage Reduction 
-Some magic creatures have the supernatural ability to instantly heal damage from weapons or to ignore blows altogether as though they were invulnerable. 
-The numerical part of a creature’s damage reduction (or DR) is the amount of damage the creature ignores from normal attacks. Usually, a certain type of weapon can overcome this reduction (see Overcoming DR). This information is separated from the damage reduction number by a slash. 
-Whenever damage reduction completely negates the damage from an attack, it also negates most special effects that accompany the attack, such as injury type poison, a monk’s stunning, and injury type disease. Damage reduction does not negate touch attacks, energy damage dealt along with an attack, or energy drains. Nor does it affect poisons or diseases delivered by inhalation, ingestion, or contact. 
-Attacks that deal no damage because of the target’s damage reduction do not disrupt spells. 
-Spells, spell-like abilities, and energy attacks (even nonmagical fire) ignore damage reduction. 
-Sometimes damage reduction is instant healing. 
-Sometimes damage reduction represents the creature’s tough hide or body. In either case, characters can see that conventional attacks don’t work. 
-If a creature has damage reduction from more than one source, the two forms of damage reduction do not stack. 
-Instead, the creature gets the benefit of the best damage reduction in a given situation. 
-++++ Overcoming DR
- Damage reduction may be overcome by special materials, by magic weapons (any weapon with a +1 or higher enhancement bonus, not counting the enhancement from masterwork quality), certain types of weapons (such as slashing or bludgeoning), and weapons imbued with an alignment. If a dash follows the slash, then the damage reduction is effective against any attack that does not ignore damage reduction. 
-Ammunition fired from a projectile weapon with an enhancement bonus of +1 or higher is treated as a magic weapon for the purpose of overcoming damage reduction. 
-Similarly, ammunition fired from a projectile weapon with an alignment gains the alignment of that projectile weapon (in addition to any alignment it may already have). 
-Weapons with an enhancement bonus of +3 or greater can ignore some types of damage reduction, regardless of their actual material or alignment. The following table shows what type of enhancement bonus is needed to overcome some common types of damage reduction. 
-W eapon Enhancement 
-DR Type Bonus Equivalent cold iron/silver +3 adamantine* +4 alignment-based +5 * Note that this does not give the ability to ignore hardness, like an actual adamantine weapon does 
 [[# darkvision]]Darkvision 
 Darkvision is the extraordinary ability to see with no light source at all, out to a range specified for the creature. 
 
