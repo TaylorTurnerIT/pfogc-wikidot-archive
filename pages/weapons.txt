@@ -49,6 +49,7 @@ The measure of how much effort it takes to use a weapon (whether the weapon is d
 ++++ [[# improvised-weapons]]Improvised Weapons
 Sometimes objects not crafted to be weapons nonetheless see use in combat. Because such objects are not designed for this use, any creature that uses an improvised weapon in combat is considered to be non-proficient with it and takes a –4 penalty on attack rolls made with that object. To determine the size category and appropriate damage for an improvised weapon, compare its relative size and damage potential to the weapon list to find a reasonable match. An improvised weapon scores a threat on a natural roll of 20 and deals double damage on a critical hit. An improvised thrown weapon has a range increment of 10 feet.
 
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 ++ [[# weapon-qualities]]Weapon Qualities
 Here is the format for weapon entries (given as column headings on Table: Weapons, below). 
 ++++ [[# cost]]Cost
@@ -61,20 +62,6 @@ The Damage columns give the damage dealt by the weapon on a successful hit. The 
 
 ++++ [[# critical]]Critical
 The entry in this column notes how the weapon is used with the rules for critical hits. When your character scores a critical hit, roll the damage two, three, or four times, as indicated by its critical multiplier (using all applicable modifiers on each roll), and add all the results together. 
-
-++ [[# table-7-4-tiny-ant-large-weapon-damage]]Table 7–4: Tiny and Large Weapon Damage
-||~ Medium Weapon Damage||~ Tiny Weapon Damage||~ Large Weapon Damage||
-||1d2|| —|| 1d3||
-||1d3|| 1|| 1d4||
-||1d4|| 1d2|| 1d6||
-||1d6|| 1d3|| 1d8||
-||1d8|| 1d4|| 2d6||
-||1d10|| 1d6|| 2d8||
-||1d12|| 1d8|| 3d6||
-||2d4|| 1d4|| 2d6||
-||2d6|| 1d8|| 3d6||
-||2d8|| 1d10|| 3d8||
-||2d10|| 2d6|| 4d8||
 
 //Exception:// Extra damage over and above a weapon’s normal damage is not multiplied when you score a critical hit.
 //×2:// The weapon deals double damage on a critical hit.
@@ -99,6 +86,23 @@ In other cases, a weapon can deal either of two types of damage. In a situation 
 
 ++++ [[# special]]Special
 Some weapons have special features. See the weapon descriptions for details. 
+[[/div]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
+++ [[# table-7-4-tiny-ant-large-weapon-damage]]Table 7–4: Tiny and Large Weapon Damage
+||~ Medium Weapon Damage||~ Tiny Weapon Damage||~ Large Weapon Damage||
+||1d2|| —|| 1d3||
+||1d3|| 1|| 1d4||
+||1d4|| 1d2|| 1d6||
+||1d6|| 1d3|| 1d8||
+||1d8|| 1d4|| 2d6||
+||1d10|| 1d6|| 2d8||
+||1d12|| 1d8|| 3d6||
+||2d4|| 1d4|| 2d6||
+||2d6|| 1d8|| 3d6||
+||2d8|| 1d10|| 3d8||
+||2d10|| 2d6|| 4d8||
+[[/div]]
+~~~~
 
 ++ [[# weapon-descriptions]]Weapon Descriptions
 Weapons found on Table 7–5 that have special options for the wielder (“you”) are described below. Splash weapons are described under Special Substances and Items. 
