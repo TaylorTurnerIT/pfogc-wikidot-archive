@@ -24,11 +24,10 @@ title:Glossary
 [[[Resistance to Energy]]]
 [[[Scent]]]
 [[[Spell Resistance]]]
+[[[Turn Resistance]]]
 
 
-[[# turn-resistance]]
-++++ Turn Resistance 
-Creatures with turn resistance gain a bonus on Will saves made against channeled energy. They add their bonus to any Will saves made to halve the damage and resist the effect. 
+
 [[# conditions]]
 ++ CONDITIONS 
 If more than one condition affects a character, apply them all. If certain effects can’t combine, apply the most severe effect. 
