@@ -19,41 +19,14 @@ title:Glossary
 [[[Energy Immunity]]]
 [[[Fear]]]
 [[[Invisibility]]]
+[[[Low-Light Vision]]]
+[[[Paralysis]]]
+[[[Resistance to Energy]]]
+[[[Scent]]]
 
 
 
 
-[[# low-light-vision]]
-++ Low-Light Vision 
-Characters with low-light vision have eyes that are so sensitive to light that they can see twice as far as normal in dim light. Low-light vision is color vision. A spellcaster with low-light vision can read a scroll as long as even the tiniest candle flame is next to him as a source oflight. 
-Characters with low-light vision can see outdoors on a moonlit night as well as they can during the day. 
-[[# paralysis]]
-++ Paralysis 
-Some monsters and spells have the supernatural or spell-like ability to paralyze their victims, immobilizing them through magical means. Paralysis from toxins is discussed in the Afflictions section. 
-A paralyzed character cannot move, speak, or take any physical action. He is rooted to the spot, frozen and helpless. 
-Not even friends can move his limbs. He may take purely mental actions, such as casting a spell with no components. 
-A winged creature flying in the air at the time that it becomes paralyzed cannot flap its wings and falls. A swimmer can’t swim and may drown. 
-[[# energy-resistance]]
-++ Resistance to Energy 
-A creature with resistance to energy has the ability (usually extraordinary) to ignore some damage of a certain type each round, but it does not have total immunity. 
-Each resistance ability is defined by what energy type it resists and how many points of damage are resisted. 
-It doesn’t matter whether the damage has a mundane or magical source. 
-When resistance completely negates the damage from an energy attack, the attack does not disrupt a spell. This resistance does not stack with the resistance that a spell might provide. 
-[[# scent]]
-++ Scent 
-This extraordinary ability lets a creature detect approaching enemies, sniff out hidden foes, and track by sense of smell. 
-A creature with the scent ability can detect opponents by sense of smell, generally within 30 feet. If the opponent is upwind, the range is 60 feet. If it is downwind, the range is 15 feet. Strong scents, such as smoke or rotting garbage, can be detected at twice the ranges noted above. 
-Overpowering scents, such as skunk musk or troglodyte stench, can be detected at three times these ranges. 
-The creature detects another creature’s presence but not its specif ic location. Noting the direction of the scent is a move action. If the creature moves within 5 feet (1 square) of the scent’s source, the creature can pinpoint that source. 
-A creature with the Survival skill and the scent ability can follow tracks by smell, making a Survival check to find or follow a track. A creature with the scent ability can attempt to follow tracks using Survival untrained. 
-The typical DC for a fresh trail is 10. The DC increases or decreases depending on how strong the quarry’s odor is, the number of creatures, and the age of the trail. For each hour that the trail is cold, the DC increases by 2. 
-The ability otherwise follows the rules for the Track feat. 
-Creatures tracking by scent ignore the effects of surface conditions and poor visibility. 
-Creatures with the scent ability can identify familiar odors just as humans do familiar sights. 
-Water, particularly running water, ruins a trail for airbreathing creatures. Water-breathing creatures that have the scent ability, however, can use it in the water easily. 
-False, powerful odors can easily mask other scents. 
-The presence of such an odor completely spoils the ability to properly detect or identify creatures, and the base 
-Survival DC to track becomes 20 rather than 10. 
 [[# spell-resistance]]
 ++ Spell Resistance 
 Spell resistance is the extraordinary ability to avoid being affected by spells. Some spells also grant spell resistance. 
