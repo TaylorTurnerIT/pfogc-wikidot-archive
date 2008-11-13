@@ -16,16 +16,12 @@ title:Glossary
 [[[Darkvision]]]
 [[[Death Attacks]]]
 [[[Energy Drain]]]
+[[[Energy Immunity]]]
 [[[Fear]]]
 
 
 
 
-
-
-
-[[# energy-immunity]]Energy Immunity 
-A creature with energy immunity never takes damage from that energy type. If a creature has f ire immunity, it also has vulnerability to cold. If a creature has cold immunity, it also has vulnerability to f ire. Vulnerability means the creature takes half again as much (+50%) damage as normal from that energy type, regardless of whether a saving throw is allowed or if the save is a success or failure. 
 [[# fear]]
 ++ Fear 
 Spells, magic items, and certain monsters can affect characters with fear. In most cases, the character makes a Will saving throw to resist this effect, and a failed roll means that the character is shaken, frightened, or panicked. 
