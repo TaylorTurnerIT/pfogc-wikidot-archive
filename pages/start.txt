@@ -14,6 +14,7 @@ title:Main
 [[[Nonplayer Characters]]]
 [[[Magic Items]]]
 [[[Glossary]]]
+[[[Tables]]]
 [[[Playtesting]]]
 [[[Designer Notes]]]
 [[[Open Game Content]]]
