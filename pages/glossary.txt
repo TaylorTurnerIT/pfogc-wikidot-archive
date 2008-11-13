@@ -52,7 +52,7 @@ title:Glossary
 * [[[conditions#incorporeal|Incorporeal]]]
 * [[[conditions#invisible|Invisible]]]
 * [[[conditions#nauseated|Nauseated]]]
-* [[[conditions#panicked|panicked]]]
+* [[[conditions#panicked|Panicked]]]
 * [[[conditions#paralyzed|Paralyzed]]]
 * [[[conditions#petrified|Petrified]]]
 * [[[conditions#pinned|Pinned]]]
