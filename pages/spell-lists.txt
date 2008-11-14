@@ -129,7 +129,7 @@ Ref lex saves, and attack rolls.
 **Summon Monster III:** Calls extraplanar creature to fight for you. 
 **Tiny HutS:** Creates shelter for 10 creatures. 
 
-++ [[# bard-4]]**4th-Level Bard Spells 
+++ [[# bard-4]]4th-Level Bard Spells 
 **Break Enchantment:** Frees subjects from enchantments, alterations, curses, and petrification. 
 **Cure Critical Wounds:** Cures 4d8 damage +1/level (max +20). 
 **Detect Scrying:** Alerts you to magical eavesdropping. 
@@ -193,7 +193,7 @@ Ref lex saves, and attack rolls.
 **VeilS:** Changes appearance of group of creatures. 
 
 
-+ [[# cleric-spells]CLERIC SPELLS 
++ [[# cleric-spells]]CLERIC SPELLS 
 ++ [[# cleric-0]]0-Level Cleric Spells (Orisons) 
 **Bleed:** Cause a stabilized creature to resume dying. 
 **Create Water:** Creates 2 gallons/level of pure water. 
@@ -235,7 +235,7 @@ Ref lex saves, and attack rolls.
 **Shield of Faith:** Aura grants +2 or higher def lection bonus. 
 **Summon Monster I:** Calls extraplanar creature to fight for you. 
 
-++ [[# cleric-2]]**2nd–Level Cleric Spells 
+++ [[# cleric-2]]2nd–Level Cleric Spells 
 **Aid:** +1 on attack rolls and saves against fear, 1d8 temporary hp +1/level (max +10). 
 **Align Weapon:** Weapon becomes good, evil, lawful, or chaotic. 
 **AuguryMF:** Learns whether an action will be good or bad. 
@@ -302,7 +302,7 @@ Ref lex saves, and attack rolls.
 **Water Walk:** Subject treads on water as if solid. 
 **Wind Wall:** Def lects arrows, smaller creatures, and gases. 
 
-++ [[# cleric-4]]**4th–Level Cleric Spells 
+++ [[# cleric-4]]4th–Level Cleric Spells 
 **Air Walk:** Subject treads on air as if solid (climb at 45-degree angle). 
 **Chaos Hammer:** Harms and slows lawful creatures (1d8/2 levels). 
 **Control WaterS:** Raises or lowers bodies of water. 
@@ -439,7 +439,7 @@ Astral Plane.
 **Summon Monster IX:** Calls extraplanar creature to fight for you. 
 **True ResurrectionM:** As resurrection, plus remains aren’t needed.
  
-+ [[# domains]Domains 
++ [[# domains]]Domains 
 **Each deity has a number of spheres of inf luence, ideals and concepts that they represent and champion. Their followers can draw upon these domains for additional powers and abilities. Each cleric chooses two of the domains granted by their deity upon taking their f irst level. Druids who forgo taking an animal companion can choose one domain from the following list:** air, animal, earth, f ire, plant, water, or weather (see the Classes Chapter). 
 Domains grant one ability at 1st level and a second ability at 8th level, as noted in their description. Unless otherwise noted, these abilities are activated by using a standard action. The cleric’s (or druid’s) level is used when determining the caster level of these effects. The DC for any save is equal to 10 + the spell’s level + the caster’s Charisma modif ier. In addition, each domain grants a number of bonus spells. These spells are prepared along with the cleric’s other spells for the day. A cleric gains the listed bonus spells from both of his domains. 
 
@@ -830,7 +830,7 @@ Level Ability
 **16th Control Weather (Sp):** You can cast control weather 1/ day.
 **20th Storm of Vengeance (Sp):** You can cast storm of vengeance 1/day. 
 
-+ [# druid-spells]]DRUID SPELLS 
++ [[# druid-spells]]DRUID SPELLS 
 ++ [[# druid-0]]0-Level Druid Spells (Orisons) 
 **Create Water:** Creates 2 gallons/level of pure water. 
 **Detect Magic:** Detects spells and magic items within 60 ft. 
@@ -868,7 +868,7 @@ Level Ability
 **Speak with Animals:** You can communicate with animals. 
 **Summon Nature’s Ally I:** Calls creature to fight. 
 
-++ [[# druid-2]]**2nd-Level Druid Spells 
+++ [[# druid-2]]2nd-Level Druid Spells 
 **Animal Messenger:** Sends a Tiny animal to a specific place. 
 **Animal Trance:** Fascinates 2d6 HD of animals. 
 **Barkskin:** Grants +2 (or higher) enhancement to natural armor. 
@@ -1038,7 +1038,7 @@ Level Ability
 **Restoration, Lesser:** Dispels magical ability penalty or repairs 1d4 ability damage. 
 **Virtue:** Subject gains 1 temporary hp. 
 
-++ [[# paladin-2]]**2nd-Level Paladin Spells 
+++ [[# paladin-2]]2nd-Level Paladin Spells 
 **Bull’s Strength:** Subject gains +4 to Str for 1 min./level. 
 **Delay Poison:** Stops poison from harming subject for 1 hour/ level. 
 **Eagle’s Splendor:** Subject gains +4 to Cha for 1 min./level. 
@@ -1214,7 +1214,7 @@ Level Ability
 **Magic Weapon:** Weapon gains +1 bonus. 
 **Reduce Person:** Humanoid creature halves in size. 
 
-++ [[# wizard-2]]**2nd-Level Sorcerer/Wizard Spells 
+++ [[# wizard-2]]2nd-Level Sorcerer/Wizard Spells 
 +++ Aburation 
 **Arcane LockM:** Magically locks a portal or chest. 
 **Obscure Object:** Masks object against scrying. 
