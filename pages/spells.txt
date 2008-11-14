@@ -1,4 +1,5 @@
 title:Spells
+[[div style="float:left; width: 30%; padding: 0 2%"]]
 [[[spell-lists#bard-spells|BARD SPELLS]]]
 * [[[spell-lists#bard-0|0-Level Bard Spells]]]
 * [[[spell-lists#bard-1|1st-Level Bard Spells]]]
@@ -54,7 +55,9 @@ title:Spells
 * [[[spell-lists#war-domain|War Domain]]]
 * [[[spell-lists#water-domain|Water Domain]]]
 * [[[spell-lists#weather-domain|Weather Domain]]]
+[[/div]]
 
+[[div style="float:left; width: 30%; padding: 0 2%"]]
 [[[spell-lists#druid-spells|DRUID SPELLS]]]
 * [[[spell-lists#druid-0|0-Level Druid Spells (Orisons)]]]
 * [[[spell-lists#druid-1|1st-Level Druid Spells]]]
@@ -78,7 +81,9 @@ title:Spells
 * [[[spell-lists#ranger-2|2nd-Level Ranger Spells]]]
 * [[[spell-lists#ranger-3|3rd-Level Ranger Spells]]]
 * [[[spell-lists#ranger-4|4th-Level Ranger Spells]]]
+[[/div]]
 
+[[div style="float:left; width: 30%; padding: 0 2%"]]
 [[[spell-lists#wizard-spells|SORCERER /WIZARD SPELLS]]]
 * [[[spell-lists#wizard-0|0-Level Sorcerer/Wizard Spells (Cantrips)]]]
 * [[[spell-lists#wizard-1|1st-Level Sorcerer/Wizard Spells]]]
@@ -101,7 +106,7 @@ title:Spells
 * [[[spell-lists#necromancy-school|Necromancy School]]]
 * [[[spell-lists#transmutation-school|Transmutation School]]]
 * [[[spell-lists#universal-school|Universal School]]]
-
+[[/div]]
 
 
 [[[Spell Lists]]]
