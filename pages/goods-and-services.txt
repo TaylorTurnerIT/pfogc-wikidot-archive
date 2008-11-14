@@ -1,6 +1,4 @@
 title:Goods And Services
-++ GOODS AND SERVICES  
-
 Beyond armor and weapons, there is a wide variety of gear  a character can carry, from rations to sustain him on long  travels, to rope, useful in countless circumstances. Most  of the common gear carried by a character is summarized  on Table 7–9.  
 
 ++ Adventuring Gear  
