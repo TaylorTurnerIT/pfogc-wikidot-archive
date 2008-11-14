@@ -11,7 +11,7 @@ The word “level” in the spell lists that follow always refers to caster leve
 **Creatures and Characters:** The words “creature” and “character” are used synonymously in the spell descriptions. 
 
 + [[# bard-spells]]BARD SPELLS 
-++ [[# bard-0]0-Level Bard Spells 
+++ [[# bard-0]]0-Level Bard Spells 
 **Dancing Lights:** Creates torches or other lights. 
 **Daze:** Humanoid creature of 4 HD or less loses next action. 
 **Detect Magic:** Detects spells and magic items within 60 ft. 
@@ -58,11 +58,8 @@ Will saves against sleep.
 **Unseen Servant:** Invisible force obeys your commands. 
 **Ventriloquism:** Throws voice for 1 min./level. 
 
-**Designer Notes:** Polymorph Problems 
-Of all the spells in the 3.5 rules set, none has caused more arguments or been more abused than polymorph. Such problems stem from two sources. First, the spell has never been very clearly worded. What abilities you gain and lose are always subject to question. For example, do you lose your human bonus feat when you take on another form? Second, the spell relies upon the balance of monster abilities to function. When you consider the fact that there are thousands of monsters to choose from, and some are more powerful than others of an equal Hit Dice, this problem becomes apparent. 
-To alleviate this problem, we have broken the spell down into a host of other spells that allow you to take on the form of creatures of a specific type. The spells themselves grant you bonuses to your ability scores and special abilities. This means that we can balance the spells against each other, rather than against all of the monsters ever printed. So while your abilities won’t exactly match those of the form you take, you will look like the creature and be able to do a number of the things the creature can do. Give these spells a try and let us know what you think. 
 
-++ [[# bard-2]]**2nd-Level Bard Spells 
+++ [[# bard-2]]2nd-Level Bard Spells 
 **Alter Self:** Assume form of a similar creature. 
 **Animal Messenger:** Sends a Tiny animal to a specific place. 
 **Animal Trance:** Fascinates 2d6 HD of animals. 
@@ -1725,9 +1722,10 @@ The hand can be directed to make a single attack against a foe within 30 feet, u
 **8th Metamagic Mastery (Su):** You can apply any one metamagic feat that you know to a spell you are about to cast. This does not alter the level of the spell or the casting time. You can use this ability once per day per two caster levels you possess. Any time you use this ability to apply a metamagic feat that increases the spell level by more than 1, you must use an additional daily usage for each level above 1 that the feat adds to the spell.
 **20th Mastery of All Schools (Su):** All of your spell DCs increase by +2 and you gain a +4 insight bonus on caster level checks made to overcome spell resistance.
 
-**Designer Notes:** Find the Path 
-You would think that a spell called find the path would be a perfect fit for the Pathfinder RPG, but nothing could be further from the truth. As written in the 3.5 rules set, this spell was a deal breaker. It sucked all the fun out of an adventure and its level was way too low for its abilities. After a bit of transmutation, the spell now allows you to find a major location, but not the whereabouts of the lich’s treasure vault. 
-While this is an improvement, we have been debating about pulling this spell altogether. How can you have a “lost” city when this spell would make it easy to find? We’ve let it live for now, but it only has a few hit points left. What do you think? 
+
+**Designer Notes:** Polymorph Problems 
+Of all the spells in the 3.5 rules set, none has caused more arguments or been more abused than polymorph. Such problems stem from two sources. First, the spell has never been very clearly worded. What abilities you gain and lose are always subject to question. For example, do you lose your human bonus feat when you take on another form? Second, the spell relies upon the balance of monster abilities to function. When you consider the fact that there are thousands of monsters to choose from, and some are more powerful than others of an equal Hit Dice, this problem becomes apparent. 
+To alleviate this problem, we have broken the spell down into a host of other spells that allow you to take on the form of creatures of a specific type. The spells themselves grant you bonuses to your ability scores and special abilities. This means that we can balance the spells against each other, rather than against all of the monsters ever printed. So while your abilities won’t exactly match those of the form you take, you will look like the creature and be able to do a number of the things the creature can do. Give these spells a try and let us know what you think. 
 
 **Designer Notes:** Find the Path 
 You would think that a spell called find the path would be a perfect fit for the Pathfinder RPG, but nothing could be further from the truth. As written in the 3.5 rules set, this spell was a deal breaker. It sucked all the fun out of an adventure and its level was way too low for its abilities. After a bit of transmutation, the spell now allows you to find a major location, but not the whereabouts of the lich’s treasure vault. 
