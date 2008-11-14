@@ -10,8 +10,8 @@ Hit Dice of creatures. Creatures with Hit Dice only from their race, not from cl
 The word “level” in the spell lists that follow always refers to caster level. 
 **Creatures and Characters:** The words “creature” and “character” are used synonymously in the spell descriptions. 
 
-BARD SPELLS 
-0-Level Bard Spells 
++ [[# bard-spells]]BARD SPELLS 
+++ [[# bard-0]0-Level Bard Spells 
 **Dancing Lights:** Creates torches or other lights. 
 **Daze:** Humanoid creature of 4 HD or less loses next action. 
 **Detect Magic:** Detects spells and magic items within 60 ft. 
@@ -30,7 +30,7 @@ Will saves against sleep.
 **Resistance:** Subject gains +1 on saving throws. 
 **Summon Instrument:** Summons one instrument of the caster’s choice. 
 
-1st-Level Bard Spells 
+++ [[# bard-1]]1st-Level Bard Spells 
 **Alarm:** Wards an area for 2 hours/level. 
 **Animate RopeS:** Makes a rope move at your command. 
 **Cause Fear:** One creature of 5 HD or less f lees for 1d4 rounds. 
@@ -62,7 +62,7 @@ Will saves against sleep.
 Of all the spells in the 3.5 rules set, none has caused more arguments or been more abused than polymorph. Such problems stem from two sources. First, the spell has never been very clearly worded. What abilities you gain and lose are always subject to question. For example, do you lose your human bonus feat when you take on another form? Second, the spell relies upon the balance of monster abilities to function. When you consider the fact that there are thousands of monsters to choose from, and some are more powerful than others of an equal Hit Dice, this problem becomes apparent. 
 To alleviate this problem, we have broken the spell down into a host of other spells that allow you to take on the form of creatures of a specific type. The spells themselves grant you bonuses to your ability scores and special abilities. This means that we can balance the spells against each other, rather than against all of the monsters ever printed. So while your abilities won’t exactly match those of the form you take, you will look like the creature and be able to do a number of the things the creature can do. Give these spells a try and let us know what you think. 
 
-**2nd-Level Bard Spells 
+++ [[# bard-2]]**2nd-Level Bard Spells 
 **Alter Self:** Assume form of a similar creature. 
 **Animal Messenger:** Sends a Tiny animal to a specific place. 
 **Animal Trance:** Fascinates 2d6 HD of animals. 
@@ -99,7 +99,7 @@ To alleviate this problem, we have broken the spell down into a host of other sp
 **Tongues:** Speak any language. 
 **Whispering Wind:** Sends a short message 1 mile/level. 
 
-3rd-Level Bard Spells 
+++ [[# bard-3]]3rd-Level Bard Spells 
 **Blink:** You randomly vanish and reappear for 1 round/level. 
 **Charm Monster:** Makes monster believe it is your ally. 
 **Clairaudience/Clairvoyance:** Hear or see at a distance for 1 min./level. 
@@ -132,7 +132,7 @@ Ref lex saves, and attack rolls.
 **Summon Monster III:** Calls extraplanar creature to fight for you. 
 **Tiny HutS:** Creates shelter for 10 creatures. 
 
-**4th-Level Bard Spells 
+++ [[# bard-4]]**4th-Level Bard Spells 
 **Break Enchantment:** Frees subjects from enchantments, alterations, curses, and petrification. 
 **Cure Critical Wounds:** Cures 4d8 damage +1/level (max +20). 
 **Detect Scrying:** Alerts you to magical eavesdropping. 
@@ -155,7 +155,7 @@ Ref lex saves, and attack rolls.
 **Summon Monster IV:** Calls extraplanar creature to fight for you. 
 **Zone of Silence:** Keeps eavesdroppers from overhearing conversations. 
 
-5th-Level Bard Spells 
+++ [[# bard-5]]5th-Level Bard Spells 
 **Cure Light Wounds, Mass:** Cures 1d8 damage +1/level for many creatures. 
 **Dispel Magic, Greater:** As dispel magic, but +20 on check. 
 **DreamS:** Sends message to anyone sleeping. 
@@ -173,7 +173,7 @@ Ref lex saves, and attack rolls.
 **Suggestion, Mass:** As suggestion, plus one subject/level. 
 **Summon Monster V:** Calls extraplanar creature to fight for you. 
 
-6th-Level Bard Spells 
+++ [[# bard-6]]6th-Level Bard Spells 
 **Analyze DweomerF:** Reveals magical aspects of subject. 
 **Animate ObjectsS:** Objects attack your foes. 
 **Cat’s Grace, Mass:** As cat’s grace, affects one subject/level. 
@@ -195,8 +195,9 @@ Ref lex saves, and attack rolls.
 **Sympathetic VibrationS:** Deals 2d10 damage/round to freestanding structure. 
 **VeilS:** Changes appearance of group of creatures. 
 
-CLERIC SPELLS 
-0-Level Cleric Spells (Orisons) 
+
++ [[# cleric-spells]CLERIC SPELLS 
+++ [[# cleric-0]]0-Level Cleric Spells (Orisons) 
 **Bleed:** Cause a stabilized creature to resume dying. 
 **Create Water:** Creates 2 gallons/level of pure water. 
 **Detect Magic:** Detects spells and magic items within 60 ft. 
@@ -210,7 +211,7 @@ CLERIC SPELLS
 **Stabilize:** Cause a dying creature to stabilize. 
 **Virtue:** Subject gains 1 temporary hp. 
 
-1st-Level Cleric Spells 
+++ [[# cleric-1]]1st-Level Cleric Spells 
 **Bane:** Enemies take –1 on attack rolls and saves against fear. 
 **Bless:** Allies gain +1 on attack rolls and saves against fear. 
 **Bless WaterM:** Makes holy water. 
@@ -237,7 +238,7 @@ CLERIC SPELLS
 **Shield of Faith:** Aura grants +2 or higher def lection bonus. 
 **Summon Monster I:** Calls extraplanar creature to fight for you. 
 
-**2nd–Level Cleric Spells 
+++ [[# cleric-2]]**2nd–Level Cleric Spells 
 **Aid:** +1 on attack rolls and saves against fear, 1d8 temporary hp +1/level (max +10). 
 **Align Weapon:** Weapon becomes good, evil, lawful, or chaotic. 
 **AuguryMF:** Learns whether an action will be good or bad. 
@@ -271,7 +272,7 @@ CLERIC SPELLS
 **Undetectable Alignment:** Conceals alignment for 24 hours. 
 **Zone of Truth:** Subjects within range cannot lie. 
 
-3rd–Level Cleric Spells 
+++ [[# cleric-3]]3rd–Level Cleric Spells 
 **Animate DeadM:** Creates undead skeletons and zombies. 
 **Bestow Curse:** –6 to an ability score; –4 on attack rolls, saves, and checks; or 50% chance of losing each action. 
 **Blindness/Deafness:** Makes subject blinded or deafened. 
@@ -304,7 +305,7 @@ CLERIC SPELLS
 **Water Walk:** Subject treads on water as if solid. 
 **Wind Wall:** Def lects arrows, smaller creatures, and gases. 
 
-**4th–Level Cleric Spells 
+++ [[# cleric-4]]**4th–Level Cleric Spells 
 **Air Walk:** Subject treads on air as if solid (climb at 45-degree angle). 
 **Chaos Hammer:** Harms and slows lawful creatures (1d8/2 levels). 
 **Control WaterS:** Raises or lowers bodies of water. 
@@ -333,7 +334,7 @@ CLERIC SPELLS
 **Tongues:** Speak any language. 
 **Unholy Blight:** Harms and sickens good creatures (1d8/2 levels). 
 
-5th–Level Cleric Spells 
+++ [[# cleric-5]]5th–Level Cleric Spells 
 **AtonementFMS:** Removes burden of misdeeds from subject. 
 **Break Enchantment:** Frees subjects from enchantments, alterations, curses, and petrification. 
 **Breath of Life:** Cures 5d8 damage +1/level and restores life to recently dead creatures. 
@@ -360,7 +361,7 @@ CLERIC SPELLS
 **UnhallowMS:** Designates location as unholy. 
 **Wall of Stone:** Creates a stone wall that can be shaped. 
 
-6th–Level Cleric Spells 
+++ [[# cleric-6]]6th–Level Cleric Spells 
 **Animate ObjectsS:** Objects attack your foes. 
 **Antilife Shell:** 10-ft. field hedges out living creatures. 
 **Banishment:** Banishes 2 HD/level of extraplanar creatures. 
@@ -388,7 +389,7 @@ CLERIC SPELLS
 **Wind Walk:** You and your allies turn vaporous and travel fast. 
 **Word of Recall:** Teleports you back to designated place. 
 
-7th–Level Cleric Spells 
+++ [[# cleric-7]]7th–Level Cleric Spells 
 **BlasphemyS:** Kills, paralyzes, weakens, or dazes nonevil subjects. 
 **Control Weather:** Changes weather in local area. 
 **Cure Serious Wounds, Mass:** Cures 3d8 damage +1/level for many creatures. 
@@ -408,7 +409,7 @@ CLERIC SPELLS
 **Symbol of WeaknessMS:** Triggered rune weakens nearby creatures. 
 **Word of ChaosS:** Kills, confuses, stuns, or deafens nonchaotic subjects. 
 
-8th–Level Cleric Spells 
+++ [[# cleric-8]]8th–Level Cleric Spells 
 **Antimagic FieldS:** Negates magic within 10 ft. 
 **Cloak of ChaosF:** +4 to AC, +4 resistance, and SR 25 against lawful spells. 
 **Create Greater UndeadMS:** Create shadows, wraiths, spectres, or devourers. 
@@ -427,7 +428,7 @@ CLERIC SPELLS
 **Symbol of InsanityMS:** Triggered rune renders nearby creatures insane. 
 **Unholy AuraF:** +4 to AC, +4 resistance, and SR 25 against good spells. 
 
-9th–Level Cleric Spells 
+++ [[# cleric-9]]9th–Level Cleric Spells 
 **Astral ProjectionMS:** Projects you and companions onto 
 Astral Plane. 
 **Energy Drain:** Subject gains 2d4 negative levels. 
@@ -441,11 +442,11 @@ Astral Plane.
 **Summon Monster IX:** Calls extraplanar creature to fight for you. 
 **True ResurrectionM:** As resurrection, plus remains aren’t needed.
  
-Domains 
++ [[# domains]Domains 
 **Each deity has a number of spheres of inf luence, ideals and concepts that they represent and champion. Their followers can draw upon these domains for additional powers and abilities. Each cleric chooses two of the domains granted by their deity upon taking their f irst level. Druids who forgo taking an animal companion can choose one domain from the following list:** air, animal, earth, f ire, plant, water, or weather (see the Classes Chapter). 
 Domains grant one ability at 1st level and a second ability at 8th level, as noted in their description. Unless otherwise noted, these abilities are activated by using a standard action. The cleric’s (or druid’s) level is used when determining the caster level of these effects. The DC for any save is equal to 10 + the spell’s level + the caster’s Charisma modif ier. In addition, each domain grants a number of bonus spells. These spells are prepared along with the cleric’s other spells for the day. A cleric gains the listed bonus spells from both of his domains. 
 
-Air Domain 
+++ [[# air-domain]]Air Domain 
 Caster 
 Level Ability
 **1st Lightning Arc (Su):** As a standard action you can unleash an arc of electricity targeting any foe within 30 feet as a ranged touch attack. The lightning arc deals 1d6 points of electricity damage +1 for every two caster levels you possess.
@@ -457,7 +458,7 @@ Level Ability
 **16th Control Weather (Sp):** You can cast control weather 1/ day.
 **20th Elemental Swarm (Sp):** You can cast elemental swarm 1/ day, summoning only air creatures. 
 
-Animal Domain 
+++ [[# animal-domain]]Animal Domain 
 Caster 
 Level Ability
 **1st Summon Companion (Su):** As a standard action, you can summon one animal to aid you as per summon nature’s ally I. The creature remains until you dismiss it, and you can never have more than one such creature in your service at one time. Once the creature dies or is dismissed, you must wait 1 hour before summoning another. At 6th level, and every four levels thereafter, you may summon a more powerful companion, increasing the summon nature’s ally spell by 1 (II at 6th level, III at 10th, IV at 14th, and V at 18th).
@@ -468,7 +469,7 @@ Level Ability
 **16th Antilife Shell (Sp):** You can cast antilife shell 3/day.
 **20th Shapechange (Sp):** You can cast shapechange 1/day. 
 
-Artifice Domain 
+++ [[# artifice-domain]]Artifice Domain 
 Caster 
 Level Ability
 **1st Artificer’s Touch (Su):** You can repair objects at will with a touch, as per mending. In addition, you can damage objects and constructs as a melee touch attack. This attack does not provoke an attack of opportunity. Objects and constructs take 1d6 points of damage +1 for every two caster levels you possess. Objects damaged in this way gain the broken condition (see the Glossary Chapter).
@@ -480,7 +481,7 @@ Level Ability
 **16th Animate Objects (Sp):** You can cast animate objects 3/ day.
 **20th Prismatic Sphere (Sp):** You can cast prismatic sphere 1/day. 
 
-Chaos Domain 
+++ [[# chaos-domain]]Chaos Domain 
 Caster 
 Level Ability
 **1st Touch of Chaos (Su):** You may imbue a target with chaos as a melee touch attack. For the next 3 rounds, any time the target rolls a d20, he must roll twice and take the less favorable result. This effect fades after 3 rounds or when the target fails an attack roll, save, skill, or ability check. Once a target has been affected by the touch of chaos, he is immune to its effects for 1 day.
@@ -492,7 +493,7 @@ Level Ability
 **16th Word of Chaos (Sp):** You can cast word of chaos 1/day.
 **20th Summon Monster IX (Sp):** You can cast summon monster IX 1/day to summon chaotic creatures. 
 
-Charm Domain 
+++ [[# charm-domain]]Charm Domain 
 Caster 
 Level Ability
 **1st Dazing Touch (Su):** You can cause a living creature to become dazed as a melee touch attack. This ability has no effect on creatures of a higher level than you or with more HD. Once a creature has been affected by dazing touch, it is immune to its effects for 1 day.
@@ -503,7 +504,7 @@ Level Ability
 **16th Insanity (Sp):** You can cast insanity 1/day.
 **20th Dominate Monster (Sp):** You can cast dominate monster 1/day. 
 
-Community Domain 
+++ [[# community-domain]]Community Domain 
 Caster 
 Level Ability
 **1st Calming Touch (Su):** You can touch a creature as a standard action to heal the target of 1d6 points of nonlethal damage + 1 point per caster level. This touch also removes the fatigued, shaken, and sickened conditions (but has no effect on more severe conditions).
@@ -514,7 +515,7 @@ Level Ability
 **16th Refuge (Sp):** You can cast refuge 1/day.
 **20th Mass Heal (Sp):** You can cast mass heal 1/day. 
 
-Darkness Domain 
+++ [[# darkness-domain]]Darkness Domain 
 Caster 
 Level Ability
 **1st Touch of Darkness (Su):** As a melee touch attack, you can cause a creature’s vision to become fraught with shadows and darkness, causing them to take a –2 penalty on attack rolls and saves against fear effects. This effect persists for 1 round per caster level. Touching a creature affected by this ability causes the duration to reset but does not stack. This touch also automatically extinguishes non-magical light sources such as torches and lanterns.
@@ -526,7 +527,7 @@ Level Ability
 **16th Power Word Blind (Sp):** You can cast power word blind 1/day.
 **20th Imprisonment (Sp):** You can cast imprisonment 1/day. 
 
-Death Domain 
+++ [[# death-domain]]Death Domain 
 Caster 
 Level Ability
 **1st Bleeding Touch (Su):** As a melee touch attack, you can cause a living creature to take 1d6 points of damage per round. This effect persists for 1 round per caster level or until stopped with a DC 15 Heal check or any spell or effect that heals damage. Touching a creature affected by this ability causes the duration to reset but does not stack. This is a bleed effect (see the Glossary Chapter).
@@ -537,7 +538,7 @@ Level Ability
 **16th Create Undead (Sp):** You can cast create undead 3/day.
 **20th Wail of the Banshee (Sp):** You can cast wail of the banshee 1/day. 
 
-Destruction Domain 
+++ [[# destruction-domain]]Destruction Domain 
 Caster 
 Level Ability
 **1st Destructive Smite (Su):** As a full-round action, you can make a single melee attack against an opponent with a bonus on damage equal to 1/2 your caster level (minimum 1). If the attack hits, all critical threats against the target are automatically confirmed for 1 round, including this attack.
@@ -548,7 +549,7 @@ Level Ability
 **16th Disintegrate (Sp):** You can cast disintegrate 1/day.
 **20th Implosion (Sp):** You can cast implosion 1/day. 
 
-Earth Domain 
+++ [[# earth-domain]]Earth Domain 
 Caster 
 Level Ability
 **1st Acid Dart (Su):** As a standard action, you can unleash an acid dart targeting any foe within 30 feet as a ranged touch attack. The acid dart deals 1d6 points of acid damage + 1 for every two caster levels you possess.
@@ -559,7 +560,7 @@ Level Ability
 **16th Earthquake (Sp):** You can cast earthquake 1/day.
 **20th Elemental Swarm (Sp):** You can cast elemental swarm 1/day, summoning only earth creatures. 
 
-Evil Domain 
+++ [[# evil-domain]]Evil Domain 
 Caster 
 Level Ability
 **1st Touch of Evil (Su):** You can cause a creature to become sickened as a melee touch attack. While sickened, the target is treated as good-aligned for the purposes of spells with the evil descriptor. This effect persists for 1 round against evil and neutral creatures. Against good creatures, this effect persists for 3 rounds. Once a creature has been affected by touch of evil, it is immune to its effects for 1 day.
@@ -570,7 +571,7 @@ Level Ability
 **16th Blasphemy (Sp):** You can cast blasphemy 1/day.
 **20th Summon Monster IX (Sp):** You can cast summon monster IX 1/day to summon evil creatures. 
 
-Fire Domain 
+++ [[# fire-domain]]Fire Domain 
 Caster 
 Level Ability
 **1st Fire Bolt (Su):** As a standard action, you can unleash a fire bolt targeting any foe within 30 feet as a ranged touch attack. The fire bolt deals 1d6 points of fire damage +1 for every two caster levels you possess.
@@ -581,7 +582,7 @@ Level Ability
 **16th Fire Storm (Sp):** You can cast fire storm 1/day.
 **20th Elemental Swarm (Sp):** You can cast elemental swarm 1/day, summoning only fire creatures. 
 
-Glory Domain 
+++ [[# glory-domain]]Glory Domain 
 Caster 
 Level Ability
 **1st Touch of Glory (Su):** You can touch a creature as a standard action, giving it a bonus to a single 
@@ -594,7 +595,7 @@ Level Ability
 **16th Resurrection (Sp):** You can cast resurrection 1/day.
 **20th Gate (Sp):** You can cast gate 1/day to summon good creatures. 
 
-Good Domain 
+++ [[# good-domain]]Good Domain 
 Caster 
 Level Ability
 **1st Touch of Good (Su):** You can touch a creature as a standard action giving it a bonus to a single attack roll, skill check, ability check, or saving throw equal to your caster level. This bonus lasts 3 rounds or until it is used. Once a creature has benefited from touch of good, it can gain no further benefit from this ability for 1 day.
@@ -605,7 +606,7 @@ Level Ability
 **16th Holy Word (Sp):** You can cast holy word 1/day.
 **20th Summon Monster IX (Sp):** You can cast summon monster IX 1/day to summon good creatures. 
 
-Healing Domain 
+++ [[# healing-domain]]Healing Domain 
 Caster 
 Level Ability
 **1st Rebuke Death (Su):** You can touch a creature as a standard action, healing it of 1d4 points of damage plus 1 for every two caster levels you possess. You can only use this ability on a creature that is below 0 hit points. If you touch an undead creature with this effect, it is shaken for a number of rounds equal to your caster level.
@@ -617,7 +618,7 @@ Level Ability
 **16th Greater Restoration (Sp):** You can cast greater restoration 1/day.
 **20th Mass Heal (Sp):** You can cast mass heal 1/day. 
 
-Knowledge Domain 
+++ [[# knowledge-domain]]Knowledge Domain 
 Caster 
 Level Ability
 **1st Lore Keeper (Su):** Add all Knowledge skills to your list of class skills. You can touch a creature to learn about its abilities and weaknesses as a melee touch attack. If successful, you gain information as if you had made the appropriate Knowledge skill check with a result equal to 10 + your caster level + your Intelligence modifier.
@@ -628,7 +629,7 @@ Level Ability
 **16th Legend Lore (Sp):** You can cast legend lore 1/day.
 **20th Foresight (Sp):** You can cast foresight 1/day. 
 
-Law Domain 
+++ [[# law-domain]]Law Domain 
 Caster 
 Level Ability
 **1st Touch of Law (Su):** As a standard action, you can touch a creature, giving it the ability to treat one d20 roll as if its natural result was an 11. This ability lasts 3 rounds or until it is used. This ability can be used after the die is rolled to change the result. Once a creature has benefited from touch of law, it can gain no further benefit from this ability for 1 day.
@@ -640,7 +641,7 @@ Level Ability
 **16th Dictum (Sp):** You can cast dictum 1/day.
 **20th Summon Monster IX (Sp):** You can cast summon monster IX 1/day to summon lawful creatures. 
 
-Liberation Domain 
+++ [[# liberation-domain]]Liberation Domain 
 Caster 
 Level Ability
 **1st Inspiring Word (Su):** As a standard action, you can speak an inspiring word to a creature within 30 ft. 
@@ -653,7 +654,7 @@ Level Ability
 **16th Refuge (Sp):** You can cast refuge 1/day.
 **20th Freedom (Sp):** You can cast freedom 1/day. 
 
-Luck Domain 
+++ [[# luck-domain]]Luck Domain 
 Caster 
 Level Ability
 **1st Bit of Luck (Su):** As a standard action, you can touch a creature, giving it a bit of luck. For the next 3 rounds, any time the target rolls a d20, he can roll twice and take the better result. The target must decide to use this ability before rolling the dice. 
@@ -665,7 +666,7 @@ Level Ability
 **16th Spell Turning (Sp):** You can cast spell turning 1/day.
 **20th Miracle (Sp):** You can cast miracle 1/day. 
 
-Madness Domain 
+++ [[# madness-domain]]Madness Domain 
 Caster 
 Level Ability
 **1st Vision of Madness (Su):** You can give a creature a vision of madness as a melee touch attack. Choose one of the following:** attack rolls, saving throws, or skill checks. The target receives a bonus to the chosen rolls equal to your Charisma modifier and a penalty to the other two types of rolls equal to your Charisma modifier. This effect fades after 3 rounds. Once a target has been affected by vision of madness, it has no effect on him for 1 day.
@@ -677,7 +678,7 @@ Level Ability
 **16th Insanity (Sp):** You can cast insanity 1/day.
 **20th Weird (Sp):** You can cast weird 1/day. 
 
-Magic Domain 
+++ [[# magic-domain]]Magic Domain 
 Caster 
 Level Ability
 **1st Hand of the Acolyte (Su):** As a standard action, you can summon a ghostly hand to do your bidding. 
@@ -690,7 +691,7 @@ This functions like mage hand with the following changes. When summoned, the han
 **16th Spell Turning (Sp):** You can cast spell turning 1/day.
 **20th Disjunction (Sp):** You can cast disjunction 1/day. 
 
-Nobility Domain 
+++ [[# nobility-domain]]Nobility Domain 
 Caster 
 Level Ability
 **1st Noble Blessing (Su):** You can touch a creature as a standard action, giving it a noble blessing. The target gains a +2 morale bonus on attack rolls, skill checks, ability checks, and saving throws. This effect lasts for a number of rounds equal to your caster level. Once a target has been affected by noble blessing, he can gain no further benefit from it for 1 day.
@@ -701,7 +702,7 @@ Level Ability
 **16th Repulsion (Sp):** You can cast repulsion 1/day.
 **20th Storm of Vengeance (Sp):** You can cast storm of vengeance 1/day. 
 
-Plant Domain 
+++ [[# plant-domain]]Plant Domain 
 Caster 
 Level Ability
 **1st Wooden Fist (Su):** Your unarmed strikes do not provoke attacks of opportunity and gain a bonus on damage rolls equal to 1/2 your caster level.
@@ -712,7 +713,7 @@ Level Ability
 **16th Animate Plants (Sp):** You can cast animate plants 1/ day.
 **20th Shambler (Sp):** You can cast shambler 1/day. 
 
-Protection Domain 
+++ [[# protection-domain]]Protection Domain 
 Caster 
 Level Ability
 **1st Resistant Touch (Su):** You gain a +1 resistance bonus on saving throws. This bonus increases by +1 for every 5 levels you possess. As a standard action, you can touch an ally and grant them your resistance bonus for 1 minute. When you use this ability, you lose your resistance bonus granted by this ability for 1 minute.
@@ -723,7 +724,7 @@ Level Ability
 **16th Repulsion (Sp):** You can cast repulsion 1/day.
 **20th Prismatic Sphere (Sp):** You can cast prismatic sphere 1/ day. 
 
-Repose Domain 
+++ [[# repose-domain]]Repose Domain 
 Caster 
 Level Ability
 **1st Gentle Rest (Su):** You can cause a living creature to fall asleep for 1 round as a melee touch attack. 
@@ -735,7 +736,7 @@ Level Ability
 **16th Destruction (Sp):** You can cast destruction 1/day.
 **20th Wail of the Banshee (Sp):** You can cast wail of the banshee 1/day. 
 
-Rune Domain 
+++ [[# rune-domain]]Rune Domain 
 Caster 
 Level Ability
 **1st Minor Rune (Su):** As a standard action, you can create a minor rune in any adjacent square. Any creature entering this square takes 1d6 points of damage + 1 for every two caster levels you possess. 
@@ -750,7 +751,7 @@ The rune is invisible and lasts a number of rounds equal to your caster level or
 **16th Symbol of Stunning (Sp):** You can cast symbol of stunning 1/day.
 **20th Symbol of Death (Sp):** You can cast symbol of death 3/ day. 
 
-Strength Domain 
+++ [[# strength-domain]]Strength Domain 
 Caster 
 Level Ability
 **1st Strength Surge (Su):** As a standard action, you can touch a creature, giving it great strength. For the next 3 rounds, the target may add an enhancement bonus equal to 1/2 your caster level on one melee attack roll or Strength check (minimum +1). The target must decide to use this ability before rolling the dice. This effect fades after 3 rounds or when the reroll is used. Once a target has been affected by strength surge, he can gain no further benefit from it for 1 day.
@@ -761,7 +762,7 @@ Level Ability
 **16th Mass Bull’s Strength (Sp):** You can cast mass bull’s strength 3/day.
 **20th Crushing Hand (Sp):** You can cast crushing hand 1/ day. 
 
-Sun Domain 
+++ [[# sun-domain]]Sun Domain 
 Caster 
 Level Ability
 **1st Sun’s Touch (Su):** You can smite an undead creature as a melee touch attack, dealing 1d8 points of positive energy damage +1 for every two caster levels you possess. This touch has no effect on living creatures.
@@ -772,7 +773,7 @@ Level Ability
 **16th Sunbeam (Sp):** You can cast sunbeam 1/day.
 **20th Prismatic Sphere (Sp):** You can cast prismatic sphere 1/ day. 
 
-Travel Domain 
+++ [[# travel-domain]]Travel Domain 
 Caster 
 Level Ability
 **1st Dimensional Hop (Su):** You can teleport up to 10 feet per caster level per day as a swift action. This teleportation must be used in 5-foot increments and such movement does not provoke attacks of opportunity. You can bring other willing creatures with you, but you must expend an equal amount of distance for each creature brought with you.
@@ -784,7 +785,7 @@ Level Ability
 **16th Greater Teleport (Sp):** You can cast greater teleport 1/ day.
 **20th Astral Projection (Sp):** You can cast astral projection 1/ day. 
 
-Trickery Domain 
+++ [[# trickery-domain]]Trickery Domain 
 Caster 
 Level Ability
 **1st Copy Cat (Su):** You can create an illusory double of yourself as a move action. This double functions as a single mirror image and lasts for a number of rounds equal to your caster level (unless dispelled or destroyed). You can have no more than one copy cat at a time. This ability does not stack with mirror image.
@@ -797,7 +798,7 @@ This ability otherwise functions like the spell veil.
 **16th Mass Invisibility (Sp):** You can cast mass invisibility 1/ day.
 **20th Time Stop (Sp):** You can cast time stop 1/day. 
 
-War Domain 
+++ [[# war-domain]]War Domain 
 Caster 
 Level Ability
 **1st Battle Smite (Su):** You can touch your deity’s favored weapon and give it the ability to deal a battle smite. For the next 3 rounds, anyone wielding the weapon may add an enhancement bonus on one damage roll equal to 1/2 your caster level for one attack roll. The target must decide to use this ability before rolling to attack. This effect fades after 3 rounds or when the battle smite is used. 
@@ -809,7 +810,7 @@ Level Ability
 **16th Blade Barrier (Sp):** You can cast blade barrier 3/day.
 **20th Power Word Kill (Sp):** You can cast power word kill 1/ day. 
 
-Water Domain 
+++ [[# water-domain]]Water Domain 
 Caster 
 Level Ability
 **1st Icicle (Su):** As a standard action, you can fire an icicle from your finger, targeting any foe within 30 feet as a ranged touch attack. The icicle deals 1d6 points of cold damage +1 for every two caster levels you possess.
@@ -820,7 +821,7 @@ Level Ability
 **16th Cone of Cold (Sp):** You can cast cone of cold 3/day.
 **20th Elemental Swarm (Sp):** You can cast elemental swarm 1/day, summoning only water creatures. 
 
-Weather Domain 
+++ [[# weather-domain]]Weather Domain 
 Caster 
 Level Ability
 **1st Storm Burst (Su):** As a standard action, you can create a storm burst targeting any foe within 30 feet as a ranged touch attack. The storm burst deals 1d6 points of nonlethal damage + 1 for every two caster levels you possess. In addition, the target is buffeted by winds and rain, causing it to take a –2 penalty on attack rolls for 1 round.
@@ -832,8 +833,8 @@ Level Ability
 **16th Control Weather (Sp):** You can cast control weather 1/ day.
 **20th Storm of Vengeance (Sp):** You can cast storm of vengeance 1/day. 
 
-DRUID SPELLS 
-0-Level Druid Spells (Orisons) 
++ [# druid-spells]]DRUID SPELLS 
+++ [[# druid-0]]0-Level Druid Spells (Orisons) 
 **Create Water:** Creates 2 gallons/level of pure water. 
 **Detect Magic:** Detects spells and magic items within 60 ft. 
 **Detect Poison:** Detects poison in one creature or object. 
@@ -847,7 +848,8 @@ DRUID SPELLS
 **Resistance:** Subject gains +1 bonus on saving throws. 
 **Stabilize:** Cause a dying creature to stabilize. 
 **Virtue:** Subject gains 1 temporary hp. 
-1st-Level Druid Spells 
+
+++ [[# druid-1]]1st-Level Druid Spells 
 **Calm Animals:** Calms (2d4 + level) HD of animals. 
 **Charm Animal:** Makes one animal your friend. 
 **Cure Light Wounds:** Cures 1d8 damage +1/level (max +5). 
@@ -868,7 +870,8 @@ DRUID SPELLS
 **Shillelagh:** Cudgel or quarterstaff becomes +1 weapon (1d10 damage) for 1 min./level. 
 **Speak with Animals:** You can communicate with animals. 
 **Summon Nature’s Ally I:** Calls creature to fight. 
-**2nd-Level Druid Spells 
+
+++ [[# druid-2]]**2nd-Level Druid Spells 
 **Animal Messenger:** Sends a Tiny animal to a specific place. 
 **Animal Trance:** Fascinates 2d6 HD of animals. 
 **Barkskin:** Grants +2 (or higher) enhancement to natural armor. 
@@ -895,7 +898,8 @@ DRUID SPELLS
 **Tree Shape:** You look exactly like a tree for 1 hour/level. 
 **Warp Wood:** Bends wood (shaft, handle, door, plank). 
 **Wood Shape:** Rearranges wooden objects to suit you. 
-3rd-Level Druid Spells 
+
+++ [[# druid-3]]3rd-Level Druid Spells 
 **Call Lightning:** Calls down lightning bolts (3d6 per bolt) from sky. 
 **Contagion:** Infects subject with chosen disease. 
 **Cure Moderate Wounds:** Cures 2d8 damage +1/level (max +10). 
@@ -918,7 +922,8 @@ DRUID SPELLS
 **Summon Nature’s Ally III:** Calls creature to fight. 
 **Water Breathing:** Subjects can breathe underwater. 
 **Wind Wall:** Def lects arrows, smaller creatures, and gases. 
-**4th-Level Druid Spells 
+
+++ [[# druid-4]]4th-Level Druid Spells 
 **Air Walk:** Subject treads on air as if solid (climb at 45-degree angle). 
 **Antiplant Shell:** Keeps animated plants at bay. 
 **BlightS:** Withers one plant or deals 1d6/level damage to plant creature. 
@@ -936,7 +941,8 @@ DRUID SPELLS
 **ScryingF:** Spies on subject from a distance. 
 **Spike Stones:** Creatures in area take 1d8 damage, may be slowed. 
 **Summon Nature’s Ally IV:** Calls creature to fight. 
-5th-Level Druid Spells 
+
+++ [[# druid-5]]5th-Level Druid Spells 
 **Animal Growth:** One animal/two levels doubles in size. 
 **AtonementFMS:** Removes burden of misdeeds from subject. 
 **AwakenM:** Animal or tree gains human intellect. 
@@ -956,7 +962,8 @@ DRUID SPELLS
 **UnhallowMS:** Designates location as unholy. 
 **Wall of Fire:** Deals 2d4 fire damage out to 10 ft. and 1d4 out to 20 ft. Passing through wall deals 2d6 damage +1/level. 
 **Wall of ThornsS:** Thorns damage anyone who tries to pass. 
-6th-Level Druid Spells 
+
+++ [[# druid-6]]6th-Level Druid Spells 
 **Antilife Shell:** 10-ft.-radius field hedges out living creatures. 
 **Bear’s Endurance, Mass:** As bear’s endurance, affects one subject/ level. 
 **Bull’s Strength, Mass:** As bull’s strength, affects one subject/ level. 
@@ -975,7 +982,8 @@ DRUID SPELLS
 **Summon Nature’s Ally VI:** Calls creature to fight. 
 **Transport via PlantsS:** Move instantly from one plant to another of the same kind. 
 **Wall of Stone:** Creates a stone wall that can be shaped. 
-7th-Level Druid Spells 
+
+++ [[# druid-7]]7th-Level Druid Spells 
 **Animate Plants:** One or more plants animate and fight for you. 
 **ChangestaffS:** Your staff becomes a treant on command. 
 **Control Weather:** Changes weather in local area. 
@@ -989,7 +997,8 @@ DRUID SPELLS
 **Transmute Metal to WoodS:** Metal within 40 ft. becomes wood. 
 **True SeeingM:** Lets you see all things as they really are. 
 **Wind Walk:** You and your allies turn vaporous and travel fast. 
-8th-Level Druid Spells 
+
+++ [[# druid-8]]8th-Level Druid Spells 
 **Animal Shapes:** One ally/level polymorphs into chosen animal. 
 **Control PlantsS:** Controls actions of one or more plant creatures. 
 **Cure Serious Wounds, Mass:** Cures 3d8 damage +1/level for many creatures. 
@@ -1001,7 +1010,8 @@ DRUID SPELLS
 **Sunburst:** Blinds all within 10 ft., deals 6d6 damage. 
 **WhirlwindS:** Cyclone deals damage and can pick up creatures. 
 **Word of Recall:** Teleports you back to designated place. 
-9th-Level Druid Spells 
+
+++ [[# druid-9]]9th-Level Druid Spells 
 **AntipathyS:** Object or location affected by spell repels certain creatures. 
 **Cure Critical Wounds, Mass:** Cures 4d8 damage +1/level for many creatures. 
 **Elemental Swarm:** Summons multiple elementals. 
@@ -1012,8 +1022,9 @@ DRUID SPELLS
 **Storm of Vengeance:** Storm rains acid, lightning, and hail. 
 **Summon Nature’s Ally IX:** Calls creature to fight. 
 **SympathyMS:** Object or location attracts certain creatures. 
-PALADIN SPELLS 
-1st-Level Paladin Spells 
+
++ [[# paladin-spells]]PALADIN SPELLS 
+++ [[# paladin-1]]1st-Level Paladin Spells 
 **Bless:** Allies gain +1 on attack rolls and +1 on saves against fear. 
 **Bless Water:** Makes holy water. 
 **Bless Weapon:** Weapon strikes true against evil foes. 
@@ -1029,7 +1040,8 @@ PALADIN SPELLS
 **Resistance:** Subject gains +1 on saving throws. 
 **Restoration, Lesser:** Dispels magical ability penalty or repairs 1d4 ability damage. 
 **Virtue:** Subject gains 1 temporary hp. 
-**2nd-Level Paladin Spells 
+
+++ [[# paladin-2]]**2nd-Level Paladin Spells 
 **Bull’s Strength:** Subject gains +4 to Str for 1 min./level. 
 **Delay Poison:** Stops poison from harming subject for 1 hour/ level. 
 **Eagle’s Splendor:** Subject gains +4 to Cha for 1 min./level. 
@@ -1039,7 +1051,8 @@ PALADIN SPELLS
 **Shield OtherF:** You take half of subject’s damage. 
 **Undetectable Alignment:** Conceals alignment for 24 hours. 
 **Zone of Truth:** Subjects within range cannot lie. 
-3rd-Level Paladin Spells 
+
+++ [[# paladin-3]]3rd-Level Paladin Spells 
 **Cure Moderate Wounds:** Cures 2d8 damage +1/level (max +10). 
 **Daylight:** 60-ft. radius of bright light. 
 **Discern Lies:** Reveals deliberate falsehoods. 
@@ -1051,7 +1064,8 @@ PALADIN SPELLS
 **Prayer:** Allies +1 bonus on most rolls, enemies –1 penalty. 
 **Remove Blindness/Deafness:** Cures normal or magical conditions. 
 **Remove Curse:** Frees object or person from curse. 
-**4th-Level Paladin Spells 
+
+++ [[# paladin-4]]4th-Level Paladin Spells 
 **Break Enchantment:** Frees subjects from enchantments, alterations, curses, and petrification. 
 **Cure Serious Wounds:** Cures 3d8 damage +1/level (max +15). 
 **Death Ward:** Grants immunity to death spells and negative energy effects. 
@@ -1061,8 +1075,9 @@ PALADIN SPELLS
 **Mark of Justice:** Designates action that will trigger curse on subject. 
 **Neutralize Poison:** Immunizes subject against poison, detoxifies venom in or on subject. 
 **RestorationM:** Restores level and ability score drains. 
-RANGER SPELLS 
-1st-Level Ranger Spells 
+
++ [[# ranger-spells]]RANGER SPELLS 
+++ [[# ranger-1]]1st-Level Ranger Spells 
 **Alarm:** Wards an area for 2 hours/level. 
 **Animal Messenger:** Sends a Tiny animal to a specific place. 
 **Calm Animals:** Calms (2d4 + level) HD of animals. 
@@ -1082,7 +1097,8 @@ RANGER SPELLS
 **Resist Energy:** Ignores 10 (or more) points of damage/attack from specified energy type. 
 **Speak with Animals:** You can communicate with animals. 
 **Summon Nature’s Ally I:** Calls animal to fight for you. 
-**2nd-Level Ranger Spells 
+
+++ [[# ranger-2]]2nd-Level Ranger Spells 
 **Barkskin:** Grants +2 (or higher) enhancement to natural armor. 
 **Bear’s Endurance:** Subject gains +4 to Con for 1 min./level. 
 **Cat’s Grace:** Subject gains +4 to Dex for 1 min./level. 
@@ -1095,7 +1111,8 @@ RANGER SPELLS
 **Spike Growth:** Creatures in area take 1d4 damage, may be slowed. 
 **Summon Nature’s Ally II:** Calls animal to fight for you. 
 **Wind Wall:** Def lects arrows, smaller creatures, and gases. 
-3rd-Level Ranger Spells 
+
+++ [[# ranger-3]]3rd-Level Ranger Spells 
 **Command PlantsS:** Sway the actions of one or more plant creatures. 
 **Cure Moderate Wounds:** Cures 2d8 damage +1/level (max +10). 
 **Darkvision:** See 60 ft. in total darkness. 
@@ -1109,7 +1126,8 @@ RANGER SPELLS
 **Summon Nature’s Ally III:** Calls animal to fight for you. 
 **Tree Shape:** You look exactly like a tree for 1 hour/level. 
 **Water Walk:** Subject treads on water as if solid. 
-**4th-Level Ranger Spells 
+
+++ [[# ranger-4]]4th-Level Ranger Spells 
 **Animal Growth:** One animal/two levels doubles in size. 
 **Commune with Nature:** Learn about terrain for 1 mile/level. 
 **Cure Serious Wounds:** Cures 3d8 damage +1/level (max +15). 
@@ -1117,77 +1135,79 @@ RANGER SPELLS
 **NondetectionM:** Hides subject from divination, scrying. 
 **Summon Nature’s Ally IV:** Calls animal to fight for you. 
 **Tree Stride:** Step from one tree to another far away. 
-SORCERER /WIZARD SPELLS 
-0-Level Sorcerer/Wizard Spells (Cantrips) 
-Aburation 
+
++ [[# wizard-spells]]SORCERER /WIZARD SPELLS 
+++ [[# wizard-0]]0-Level Sorcerer/Wizard Spells (Cantrips) 
++++ Aburation 
 **Resistance:** Subject gains +1 on saving throws. 
-Conjuration 
++++ Conjuration 
 **Acid Splash:** Orb deals 1d3 acid damage. 
-Divination 
++++ Divination 
 **Detect Poison:** Detects poison in one creature or small object. 
 **Detect Magic:** Detects spells and magic items within 60 ft. 
 **Read Magic:** Read scrolls and spellbooks. 
-Enchantment 
++++ Enchantment 
 **Daze:** Humanoid creature of 4 HD or less loses next action. 
-Evocation 
++++ Evocation 
 **Dancing Lights:** Creates torches or other lights. 
 **Flare:** Dazzles one creature (–1 on attack rolls). 
 **Light:** Object shines like a torch. 
 **Ray of Frost:** Ray deals 1d3 cold damage. 
-Illusion 
++++ Illusion 
 **Ghost Sound:** Figment sounds. 
-Necromancy 
++++ Necromancy 
 **Bleed:** Cause a stabilized creature to resume dying. 
 **Disrupt Undead:** Deals 1d6 damage to one undead. 
 **Touch of Fatigue:** Touch attack fatigues target. 
-Transmutation 
++++ Transmutation 
 **Mage Hand:** 5-pound telekinesis. 
 **Mending:** Makes minor repairs on an object. 
 **Message:** Whispered conversation at distance. 
 **Open/Close:** Opens or closes small or light things. 
-Universal 
++++ Universal 
 **Arcane Mark:** Inscribes a personal rune (visible or invisible). 
 **Prestidigitation:** Performs minor tricks. 
-1st-Level Sorcerer/Wizard Spells 
-Aburation 
+
+++ [[# wizard-1]]1st-Level Sorcerer/Wizard Spells 
++++ Aburation 
 **Alarm:** Wards an area for 2 hours/level. 
 **Endure Elements:** Exist comfortably in hot or cold environments. 
 **Hold Portal:** Holds door shut. 
 **Protection from Chaos/Evil/Good/Law:** +2 to AC and saves, counter mind control, hedge out elementals and outsiders. 
 **Shield:** Invisible disc gives +4 to AC, blocks magic missiles. 
-Conjuration 
++++ Conjuration 
 **Grease:** Makes 10-ft. square or one object slippery. 
 **Mage Armor:** Gives subject +4 armor bonus. 
 **Mount:** Summons riding horse for 2 hours/level. 
 **Obscuring Mist:** Fog surrounds you. 
 **Summon Monster I:** Calls extraplanar creature to fight for you. 
 **Unseen Servant:** Invisible force obeys your commands. 
-Divination 
++++ Divination 
 **Comprehend Languages:** You understand all spoken and written languages. 
 **Detect Secret Doors:** Reveals hidden doors within 60 ft. 
 **Detect Undead:** Reveals undead within 60 ft. 
 **Identify:** Determines properties of magic item. 
 **True Strike:** +20 on your next attack roll. 
-Enchantment 
++++ Enchantment 
 **Charm Person:** Makes one person your friend. 
 **Hypnotism:** Fascinates 2d4 HD of creatures. 
 **Sleep:** Puts 4 HD of creatures into magical slumber. 
-Evocation 
++++ Evocation 
 **Burning Hands:** 1d4/level fire damage (max 5d4). 
 **Floating Disk:** Creates 3-ft.-diameter horizontal disk that holds 100 lb./level. 
 **Magic Missile:** 1d4 +1 damage; +1 missile per two levels above 1st (max 5). 
 **Shocking Grasp:** Touch delivers 1d6/level electricity damage (max 5d6). 
-Illusion 
++++ Illusion 
 **Color Spray:** Knocks unconscious, blinds, and/or stuns weak creatures. 
 **Disguise Self:** Changes your appearance. 
 **Magic AuraS:** Alters object’s magic aura. 
 **Silent Image:** Creates minor illusion of your design. 
 **Ventriloquism:** Throws voice for 1 min./level. 
-Necromancy 
++++ Necromancy 
 **Cause Fear:** One creature of 5 HD or less f lees for 1d4 rounds. 
 **Chill Touch:** One touch/level deals 1d6 damage and possibly 1 Str damage. 
 **Ray of Enfeeblement:** Ray deals 1d6 +1 per two levels Str damage. 
-Transmutation 
++++ Transmutation 
 **Animate RopeS:** Makes a rope move at your command. 
 **Enlarge Person:** Humanoid creature doubles in size. 
 **Erase:** Mundane or magical writing vanishes. 
@@ -1196,36 +1216,36 @@ Transmutation
 **Jump:** Subject gets bonus on Acrobatics checks. 
 **Magic Weapon:** Weapon gains +1 bonus. 
 **Reduce Person:** Humanoid creature halves in size. 
-**2nd-Level Sorcerer/Wizard Spells 
-Aburation 
+
+++ [[# wizard-2]]**2nd-Level Sorcerer/Wizard Spells 
++++ Aburation 
 **Arcane LockM:** Magically locks a portal or chest. 
 **Obscure Object:** Masks object against scrying. 
 **Protection from Arrows:** Subject immune to most ranged attacks. 
 **Resist Energy:** Ignores first 10 (or more) points of damage/ attack from specified energy type. 
-Conjuration 
++++ Conjuration 
 **Acid Arrow:** Ranged touch attack; 2d4 damage for 1 round +1 round/three levels. 
 **Fog Cloud:** Fog obscures vision. 
 **Glitterdust:** Blinds creatures, outlines invisible creatures. 
 **Summon Monster II:** Calls extraplanar creature to fight for you. 
 **Summon Swarm:** Summons swarm of bats, rats, or spiders. 
 **Web:** Fills 20-ft.-radius spread with sticky spiderwebs. 
-Divination 
++++ Divination 
 **Detect Thoughts:** Allows “listening” to surface thoughts. 
 **Locate Object:** Senses direction toward object (specific or type). 
 **See Invisibility:** Reveals invisible creatures or objects. 
-Enchantment 
++++ Enchantment 
 **Daze Monster:** Living creature of 6 HD or less loses next action. 
 **Hideous Laughter:** Subject loses actions for 1 round/level. 
-**Touch of Idiocy:** Subject takes 1d6 points of Int, Wis, and 
-Cha damage. 
-Evocation 
+**Touch of Idiocy:** Subject takes 1d6 points of Int, Wis, and Cha damage. 
++++ Evocation 
 **Continual FlameM:** Makes a permanent, heatless torch. 
 **Darkness:** 20-ft. radius of supernatural shadow. 
 **Flaming Sphere:** Creates rolling ball of fire, 3d6 damage, lasts 1 round/level. 
 **Gust of WindS:** Blows away or knocks down smaller creatures. 
 **Scorching Ray:** Ranged touch attack deals 4d6 fire damage, +1 ray/four levels (max 3). 
 **Shatter:** Sonic vibration damages objects or crystalline creatures. 
-Illusion 
++++ Illusion 
 **Blur:** Attacks miss subject 20% of the time. 
 **Hypnotic Pattern:** Fascinates (2d4 + level) HD of creatures. 
 **Invisibility:** Subject is invisible for 1 min./level or until it attacks. 
@@ -1234,14 +1254,14 @@ Illusion
 **Mirror Image:** Creates decoy duplicates of you (1d4 +1 per three levels, max 8). 
 **Misdirection:** Misleads divinations for one creature or object. 
 **Phantom TrapMS:** Makes item seem trapped. 
-Necromancy 
++++ Necromancy 
 **Blindness/Deafness:** Makes subject blinded or deafened. 
 **Command Undead:** Undead creature obeys your commands. 
 **False Life:** Gain 1d10 temporary hp +1/level (max +10). 
 **Ghoul Touch:** Paralyzes one subject, which exudes stench that makes those nearby sickened. 
 **Scare:** Panics creatures of less than 6 HD. 
 **Spectral Hand:** Creates disembodied glowing hand to deliver touch attacks. 
-Transmutation 
++++ Transmutation 
 **Alter Self:** Assume form of a similar creature. 
 **Bear’s Endurance:** Subject gains +4 to Con for 1 min./level. 
 **Bull’s Strength:** Subject gains +4 to Str for 1 min./level. 
@@ -1256,142 +1276,142 @@ Transmutation
 **Rope Trick:** As many as eight creatures hide in extradimensional space. 
 **Spider Climb:** Grants ability to walk on walls and ceilings. 
 **Whispering Wind:** Sends a short message 1 mile/level. 
-3rd-Level Sorcerer/Wizard Spells 
-Aburation 
+
+++ [[# wizard-3]]3rd-Level Sorcerer/Wizard Spells 
++++ Aburation 
 **Dispel Magic:** Cancels magical spells and effects. 
 **Explosive Runes:** Deals 6d6 damage when read. 
 **Magic Circle against Chaos/Evil/Good/Law:** As protection spells, but 10-ft. radius and 10 min./level. 
 **NondetectionM:** Hides subject from divination, scrying. 
 **Protection from Energy:** Absorbs 12 points/level of damage from one kind of energy. 
-Conjuration 
++++ Conjuration 
 **Phantom SteedS:** Magic horse appears for 1 hour/level. 
 **Sepia Snake SigilMS:** Creates text symbol that immobilizes reader. 
 **Sleet Storm:** Hampers vision and movement. 
 **Stinking Cloud:** Nauseating vapors, 1 round/level. 
 **Summon Monster III:** Calls extraplanar creature to fight for you. 
-Divination 
++++ Divination 
 **Arcane Sight:** Magical auras become visible to you. 
 **Clairaudience/Clairvoyance:** Hear or see at a distance for 1 min./level. 
 **Tongues:** Speak any language. 
-Enchantment 
++++ Enchantment 
 **Deep Slumber:** Puts 10 HD of creatures to sleep. 
 **Heroism:** Gives +2 bonus on attack rolls, saves, skill checks. 
 **Hold Person:** Paralyzes one humanoid for 1 round/level. 
 **Rage:** Subjects gains +2 to Str and Con, +1 on Will saves, –2 to AC. 
 **Suggestion:** Compels subject to follow stated course of action. 
-Evocation 
++++ Evocation 
 **Daylight:** 60-ft. radius of bright light. 
 **Fireball:** 1d6 damage per level, 20-ft. radius. 
 **Lightning Bolt:** Electricity deals 1d6/level damage. 
 **Tiny HutS:** Creates shelter for ten creatures. 
 **Wind Wall:** Def lects arrows, smaller creatures, and gases. 
-Illusion 
++++ Illusion 
 **Displacement:** Attacks miss subject 50% of the time. 
 **Illusory ScriptMS:** Only intended reader can decipher. 
 **Invisibility Sphere:** Makes everyone within 10 ft. invisible. 
 **Major Image:** As silent image, plus sound, smell and thermal effects. 
-Necromancy 
++++ Necromancy 
 **Gentle Repose:** Preserves one corpse. 
 **Halt UndeadS:** Immobilizes undead for 1 round/level. 
 **Ray of Exhaustion:** Ray makes subject exhausted. 
 **Vampiric Touch:** Touch deals 1d6/two levels damage; caster gains damage as hp. 
-Transmutation 
++++ Transmutation 
 **Beast Shape I:** You take the form of a Small or Medium animal. 
 **Blink:** You randomly vanish and reappear for 1 round/ level. 
 **Flame Arrow:** Arrows deal +1d6 fire damage. 
 **Fly:** Subject f lies at speed of 60 ft. 
 **Gaseous Form:** Subject becomes insubstantial and can f ly slowly. 
-**Haste:** One creature/level moves faster, +1 on attack rolls, 
-AC, and Ref lex saves. 
+**Haste:** One creature/level moves faster, +1 on attack rolls, AC, and Ref lex saves. 
 **Keen Edge:** Doubles normal weapon’s threat range. 
 **Magic Weapon, Greater:** +1/four levels (max +5). 
 **Secret PageS:** Changes one page to hide its real content. 
 **Shrink ItemS:** Object shrinks to one-sixteenth size. 
-**Slow:** One subject/level takes only one action/round, –1 to 
-AC, Ref lex saves, and attack rolls. 
+**Slow:** One subject/level takes only one action/round, –1 to AC, Ref lex saves, and attack rolls. 
 **Water Breathing:** Subjects can breathe underwater. 
-**4th-Level Sorcerer/Wizard Spells 
-Aburation 
+
+++ [[# wizard-4]]4th-Level Sorcerer/Wizard Spells 
++++ Aburation 
 **Dimensional Anchor:** Bars extradimensional movement. 
 **Fire TrapM:** Opened object deals 1d4 damage +1/level. 
 **Globe of Invulnerability, Lesser:** Stops 1st- through 3rdlevel spell effects. 
 **Remove Curse:** Frees object or person from curse. 
 **StoneskinM:** Ignore 10 points of damage per attack. 
-Conjuration 
++++ Conjuration 
 **Black Tentacles:** Tentacles grapple all within 20 ft. spread. 
 **Dimension Door:** Teleports you short distance. 
 **Minor CreationS:** Creates one cloth or wood object. 
 **Secure ShelterS:** Creates sturdy cottage. 
 **Solid Fog:** Blocks vision and slows movement. 
 **Summon Monster IV:** Calls extraplanar creature to f ight for you. 
-Divination 
++++ Divination 
 **Arcane Eye:** Invisible f loating eye moves 30 ft./round. 
 **Detect Scrying:** Alerts you of magical eavesdropping. 
 **Locate Creature:** Indicates direction to familiar creature. 
 **ScryingF:** Spies on subject from a distance. 
-Enchantment 
++++ Enchantment 
 **Charm Monster:** Makes monster believe it is your ally. 
 **Confusion:** Subjects behave oddly for 1 round/level. 
 **Crushing Despair:** Subjects take –2 on attack rolls, damage rolls, saves, and checks. 
 **Geas, Lesser:** Commands subject of 7 HD or less. 
-Evocation 
++++ Evocation 
 **Fire Shield:** Creatures attacking you take fire damage; you’re protected from heat or cold. 
 **Ice Storm:** Hail deals 5d6 damage in cylinder 40 ft. across. 
 **Resilient SphereS:** Force globe protects but traps one subject. 
 **Shout:** Deafens all within cone and deals 5d6 sonic damage. 
 **Wall of Fire:** Deals 2d4 fire damage out to 10 ft. and 1d4 out to 20 ft. Passing through wall deals 2d6 damage +1/level. 
 **Wall of Ice:** Ice plane creates wall with 15 hp +1/level, or hemisphere can trap creatures inside. 
-Illusion 
++++ Illusion 
 **Hallucinatory Terrain:** Makes one type of terrain appear like another (field into forest, or the like). 
 **Illusory Wall:** Wall, f loor, or ceiling looks real, but anything can pass through. 
 **Invisibility, Greater:** As invisibility, but subject can attack and stay invisible. 
 **Phantasmal Killer:** Fearsome illusion kills subject or deals 3d6 damage. 
 **Rainbow PatternS:** Lights fascinate 24 HD of creatures. 
 **Shadow ConjurationS:** Mimics conjuration below 4th level, but only 20% real. 
-Necromancy 
++++ Necromancy 
 **Animate DeadM:** Creates undead skeletons and zombies. 
 **Bestow Curse:** –6 to an ability score; –4 on attack rolls, saves, and checks; or 50% chance of losing each action. 
 **Contagion:** Infects subject with chosen disease. 
 **Enervation:** Subject gains 1d4 negative levels. 
 **Fear:** Subjects within cone f lee for 1 round/level. 
-Transmutation 
++++ Transmutation 
 **Beast Shape II:** You take the form of a Tiny or Large animal. 
 **Elemental Body I:** Turns you into a Small elemental. 
 **Enlarge Person, Mass:** Enlarges several creatures. 
 **Mnemonic EnhancerFS:** Wizard only. Prepare extra spells or retain one just cast. 
 **Reduce Person, Mass:** Reduces several creatures. 
 **Stone Shape:** Sculpts stone into any shape. 
-5th-Level Sorcerer/Wizard Spells 
-Aburation 
+
+++ [[# wizard-5]]5th-Level Sorcerer/Wizard Spells 
++++ Aburation 
 **Break Enchantment:** Frees subjects from enchantments, alterations, curses, and petrification. 
 **Dismissal:** Forces a creature to return to native plane. 
 **Mage’s Private SanctumS:** Prevents anyone from viewing or scrying an area for 24 hours. 
-Conjuration 
++++ Conjuration 
 **Cloudkill:** Kills 3 HD or less; 4–6 HD save or die, 6+ HD take Con damage. 
 **Mage’s Faithful HoundS:** Phantom dog can guard, attack. 
 **Major CreationS:** As minor creation, plus stone and metal. 
-**Planar Binding, LesserS:** Traps extraplanar creature of 6 
-HD or less until it performs a task. 
+**Planar Binding, LesserS:** Traps extraplanar creature of 6 HD or less until it performs a task. 
 **Secret ChestFS:** Hides expensive chest on Ethereal Plane; you retrieve it at will. 
 **Summon Monster V:** Calls extraplanar creature to f ight for you. 
 **Teleport:** Instantly transports you as far as 100 miles/level. 
 **Wall of Stone:** Creates a stone wall that can be shaped. 
-Divination 
++++ Divination 
 **Contact Other Plane:** Lets you ask question of extraplanar entity. 
 **Prying EyesS:** 1d4 +1/level f loating eyes scout for you. 
 **Telepathic Bond:** Link lets allies communicate. 
-Enchantment 
++++ Enchantment 
 **Dominate Person:** Controls humanoid telepathically. 
 **Feeblemind:** Subject’s Int and Cha drop to 1. 
 **Hold Monster:** As hold person, but any creature. 
 **Mind FogS:** Subjects in fog get –10 to Wis and Will checks. 
 **Symbol of SleepM:** Triggered rune puts nearby creatures into catatonic slumber. 
-Evocation 
++++ Evocation 
 **Cone of Cold:** 1d6/level cold damage. 
 **Interposing HandS:** Hand provides cover against one opponent. 
 **Sending:** Delivers short message anywhere, instantly. 
 **Wall of Force:** Wall is immune to damage. 
-Illusion 
++++ Illusion 
 **DreamS:** Sends message to anyone sleeping. 
 **False VisionM:** Fools scrying with an illusion. 
 **Mirage Arcana:** As hallucinatory terrain, plus structures. 
@@ -1399,12 +1419,12 @@ Illusion
 **Persistent Image:** As major image, but no concentration required. 
 **Seeming:** Changes appearance of one person per two levels. 
 **Shadow EvocationS:** Mimics evocation below 5th level, but only 20% real. 
-Necromancy 
++++ Necromancy 
 **Blight:** Withers one plant or deals 1d6/level damage to plant creature. 
 **Magic JarFS:** Enables possession of another creature. 
 **Symbol of PainM:** Triggered rune wracks nearby creatures with pain. 
 **Waves of Fatigue:** Several targets become fatigued. 
-Transmutation 
++++ Transmutation 
 **Animal Growth:** One animal/two levels doubles in size. 
 **Baleful Polymorph:** Transforms subject into harmless animal. 
 **Beast Shape III:** You take the form of a Diminutive or Huge animal. 
@@ -1417,47 +1437,48 @@ Transmutation
 **TelekinesisS:** Moves object, attacks creature, or hurls object or creature. 
 **Transmute Mud to RockS:** Transforms two 10-ft. cubes per level. 
 **Transmute Rock to MudS:** Transforms two 10-ft. cubes per level. 
-Universal 
++++ Universal 
 **PermanencyMS:** Makes certain spells permanent. 
-6th-Level Sorcerer/Wizard Spells 
-Aburation 
+
+++ [[# wizard-6]]6th-Level Sorcerer/Wizard Spells 
++++ Aburation 
 **Antimagic FieldS:** Negates magic within 10 ft. 
 **Dispel Magic, Greater:** As dispel magic, but +20 on check. 
 **Globe of Invulnerability:** As lesser globe of invulnerability, plus 4th-level spell effects. 
 **Guards and WardsS:** Array of magic effects protect area. 
 **Repulsion:** Creatures can’t approach you. 
-Conjuration 
++++ Conjuration 
 **Acid Fog:** Fog deals acid damage. 
 **Planar BindingS:** As lesser planar binding, but up to 12 HD. 
 **Summon Monster VI:** Calls extraplanar creature to fight for you. 
 **Wall of IronMS:** 30 hp/four levels; can topple onto foes. 
-Divination 
++++ Divination 
 **Analyze DweomerF:** Reveals magical aspects of subject. 
 **Legend LoreMF:** Lets you learn tales about a person, place, or thing. 
 **True SeeingM:** Lets you see all things as they really are. 
-Enchantment 
++++ Enchantment 
 **Geas/Quest:** As lesser geas, plus it affects any creature. 
 **Heroism, Greater:** Gives +4 bonus on attack rolls, saves, skill checks; immunity to fear; temporary hp. 
 **Suggestion, Mass:** As suggestion, plus one subject/level. 
 **Symbol of PersuasionM:** Triggered rune charms nearby creatures. 
-Evocation 
++++ Evocation 
 **Chain Lightning:** 1d6/level damage; 1 secondary bolt/level each deals half damage. 
 **ContingencyF:** Sets trigger condition for another spell. 
 **Forceful HandS:** Hand pushes creatures away. 
 **Freezing SphereS:** Freezes water or deals cold damage. 
-Illusion 
++++ Illusion 
 **Mislead:** Turns you invisible and creates illusory double. 
 **Permanent Image:** Includes sight, sound, and smell. 
 **Programmed ImageM:** As major image, plus triggered by event. 
 **Shadow Walk:** Step into shadow to travel rapidly. 
 **VeilS:** Changes appearance of group of creatures. 
-Necromancy 
++++ Necromancy 
 **Circle of DeathM:** Kills 1d4/level HD of creatures. 
 **Create UndeadMS:** Creates ghouls, ghasts, mummies, or mohrgs. 
 **Eyebite:** Target becomes panicked, sickened, and comatose. 
 **Symbol of FearM:** Triggered rune panics nearby creatures. 
 **Undeath to DeathM:** Destroys 1d4/level HD of undead (max 20d4). 
-Transmutation 
++++ Transmutation 
 **Bear’s Endurance, Mass:** As bear’s endurance, affects one subject/level. 
 **Beast Shape IV:** You take the form of a Tiny or Large magical beast. 
 **Bull’s Strength, Mass:** As bull’s strength, affects one subject/ level. 
@@ -1475,12 +1496,13 @@ Transmutation
 **Plant Shape II:** Turns you into a Large plant. 
 **Stone to Flesh:** Restores petrified creature. 
 **TransformationMS:** You gain combat bonuses. 
-7th-Level Sorcerer/Wizard Spells 
-Aburation 
+
+++ [[# wizard-7]]7th-Level Sorcerer/Wizard Spells 
++++ Aburation 
 **Banishment:** Banishes 2 HD/level of extraplanar creatures. 
 **SequesterS:** Subject is invisible to sight and scrying; renders creature comatose. 
 **Spell Turning:** Ref lect 1d4+6 spell levels back at caster. 
-Conjuration 
++++ Conjuration 
 **Instant SummonsMS:** Prepared object appears in your hand. 
 **Mage’s Magnificent MansionFS:** Door leads to extradimensional mansion. 
 **Phase Door:** Creates an invisible passage through wood or stone. 
@@ -1488,32 +1510,32 @@ Conjuration
 **Summon Monster VII:** Calls extraplanar creature to fight for you. 
 **Teleport, Greater:** As teleport, but no range limit and no offtarget arrival. 
 **Teleport Object:** As teleport, but affects a touched object. 
-Divination 
++++ Divination 
 **Arcane Sight, Greater:** As arcane sight, but also reveals magic effects on creatures and objects. 
 **Scrying, Greater:** As scrying, but faster and longer. 
 **VisionM:** As legend lore, but quicker and strenuous. 
-Enchantment 
++++ Enchantment 
 **Hold Person, Mass:** As hold person, but all within 30 ft. 
 **Insanity:** Subject suffers continuous confusion. 
 **Power Word Blind:** Blinds creature with 200 hp or less. 
 **Symbol of StunningM:** Triggered rune stuns nearby creatures. 
-Evocation 
++++ Evocation 
 **Delayed Blast Fireball:** 1d6/level fire damage; you can postpone blast for up to 5 rounds. 
 **ForcecageM:** Cube or cage of force imprisons all inside. 
 **Grasping HandS:** Hand provides cover, pushes, or grapples. 
 **Mage’s SwordFS:** Floating magic blade strikes opponents. 
 **Prismatic Spray:** Rays hit subjects with variety of effects. 
-Illusion 
++++ Illusion 
 **Invisibility, Mass:** As invisibility, but affects all in range. 
 **Project Image:** Illusory double can talk and cast spells. 
 **Shadow Conjuration, GreaterS:** As shadow conjuration, but up to 6th level and 60% real. 
 **SimulacrumMS:** Creates partially real double of a creature. 
-Necromancy 
++++ Necromancy 
 **Control Undead:** Undead don’t attack you while under your command. 
 **Finger of Death:** Kills one subject. 
 **Symbol of WeaknessMS:** Triggered rune weakens nearby creatures. 
 **Waves of Exhaustion:** Several targets become exhausted. 
-Transmutation 
++++ Transmutation 
 **Control Weather:** Changes weather in local area. 
 **Ethereal JauntS:** You become ethereal for 1 round/level. 
 **Elemental Body IV:** Turns you into a Huge elemental. 
@@ -1523,25 +1545,26 @@ Transmutation
 **Polymorph, Greater:** Gives one willing subject a new, more powerful form. 
 **Reverse Gravity:** Objects and creatures fall upward. 
 **StatueS:** Subject can become a statue at will. 
-Universal 
++++ Universal 
 **Limited WishM:** Alters reality—within spell limits. 
-8th-Level Sorcerer/Wizard Spells 
-Aburation 
+
+++ [[# wizard-8]]8th-Level Sorcerer/Wizard Spells 
++++ Aburation 
 **Dimensional Lock:** Teleportation and interplanar travel blocked for one day/level. 
 **Mind Blank:** Subject is immune to mental/emotional magic and scrying. 
 **Prismatic Wall:** Wall’s colors have array of effects. 
 **Protection from SpellsMF:** Confers +8 resistance bonus. 
-Conjuration 
++++ Conjuration 
 **Incendiary Cloud:** Cloud deals 4d6 fire damage/round. 
 **Maze:** Traps subject in extradimensional maze. 
 **Planar Binding, GreaterS:** As lesser planar binding, but up to 18 HD. 
 **Summon Monster VIII:** Calls extraplanar creature to fight for you. 
 **Trap the SoulMFS:** Imprisons subject within gem. 
-Divination 
++++ Divination 
 **Discern Location:** Reveals exact location of creature or object. 
 **Moment of Prescience:** You gain an insight bonus on single attack roll, check, or save. 
 **Prying Eyes, GreaterS:** As prying eyes, but eyes have true seeing. 
-Enchantment 
++++ Enchantment 
 **AntipathyS:** Object or location affected by spell repels certain creatures. 
 **BindingMS:** Utilizes an array of techniques to imprison a creature. 
 **Charm Monster, Mass:** As charm monster, but all within 30 ft. 
@@ -1550,70 +1573,73 @@ Enchantment
 **Power Word Stun:** Stuns creature with 150 hp or less. 
 **Symbol of InsanityMS:** Triggered rune renders nearby creatures insane. 
 **SympathyFS:** Object or location attracts certain creatures. 
-Evocation 
++++ Evocation 
 **Clenched FistS:** Large hand provides cover, pushes, or attacks your foes. 
 **Polar Ray:** Ranged touch attack deals 1d6/level cold damage. 
 **Shout, Greater:** Devastating yell deals 10d6 sonic damage; stuns creatures, damages objects. 
 **Sunburst:** Blinds all within 10 ft., deals 6d6 damage. 
 **Telekinetic SphereS:** As resilient sphere, but you move sphere telekinetically. 
-Illusion 
++++ Illusion 
 **Scintillating Pattern:** Twisting colors confuse, stun, or render unconscious. 
 **Screen:** Illusion hides area from vision, scrying. 
 **Shadow Evocation, GreaterS:** As shadow evocation, but up to 7th level and 60% real. 
-Necromancy 
++++ Necromancy 
 **CloneMFS:** Duplicate awakens when original dies. 
 **Create Greater UndeadMS:** Creates shadows, wraiths, spectres, or devourers. 
 **Horrid Wilting:** Deals 1d6/level damage within 30 ft. 
 **Symbol of DeathMS:** Triggered rune slays nearby creatures. 
-Transmutation 
++++ Transmutation 
 **Form of the Dragon III:** Turns you into a Huge dragon. 
 **Giant Form II:** Turns you into a Huge giant. 
 **Iron BodyS:** Your body becomes living iron. 
 **Polymorph Any ObjectS:** Changes any subject into anything else. 
 **Temporal StasisM:** Puts subject into suspended animation. 
-9th-Level Sorcerer/Wizard Spells 
-Aburation 
+
+++ [[# wizard-9]]9th-Level Sorcerer/Wizard Spells 
++++ Aburation 
 **Freedom:** Releases creature from imprisonment. 
 **Imprisonment:** Entombs subject beneath the earth. 
 **Mage’s Disjunction:** Dispels magic, disenchants magic items. 
-**Designer Notes:** Find the Path 
-You would think that a spell called find the path would be a perfect fit for the Pathfinder RPG, but nothing could be further from the truth. As written in the 3.5 rules set, this spell was a deal breaker. It sucked all the fun out of an adventure and its level was way too low for its abilities. After a bit of transmutation, the spell now allows you to find a major location, but not the whereabouts of the lich’s treasure vault. 
-While this is an improvement, we have been debating about pulling this spell altogether. How can you have a “lost” city when this spell would make it easy to find? We’ve let it live for now, but it only has a few hit points left. What do you think? 
 **Prismatic Sphere:** As prismatic wall, but surrounds on all sides. 
-Conjuration 
++++ Conjuration 
 **GateMS:** Connects two planes for travel or summoning. 
 **RefugeM:** Alters item to transport its possessor to you. 
 **Summon Monster IX:** Calls extraplanar creature to fight for you. 
 **Teleportation CircleM:** Circle teleports any creature inside to designated spot. 
-Divination 
++++ Divination 
 **Foresight:** “Sixth sense” warns of impending danger. 
-Enchantment 
++++ Enchantment 
 **Dominate Monster:** As dominate person, but any creature. 
 **Hold Monster, Mass:** As hold monster, but all within 30 ft. 
 **Power Word Kill:** Kills one creature with 100 hp or less. 
-Evocation 
++++ Evocation 
 **Crushing HandS:** Large hand provides cover, pushes, or crushes your foes. 
 **Meteor Swarm:** Four exploding spheres each deal 6d6 fire damage. 
-Illusion 
++++ Illusion 
 **ShadesS:** As shadow conjuration, but up to 8th level and 80% real. 
 **Weird:** As phantasmal killer, but affects all within 30 ft. 
-Necromancy 
++++ Necromancy 
 **Astral ProjectionMS:** Projects you and companions onto 
-Astral Plane. 
++++ Astral Plane. 
 **Energy Drain:** Subject gains 2d4 negative levels. 
 **Soul BindF:** Traps newly dead soul to prevent resurrection. 
 **Wail of the Banshee:** Kills one creature/level. 
-Transmutation 
++++ Transmutation 
 **EtherealnessS:** Travel to Ethereal Plane with companions. 
 **ShapechangeF:** Transforms you into any creature, and change forms once per round. 
 **Time Stop:** You act freely for 1d4+1 rounds. 
-Universal 
++++ Universal 
 **WishM:** As limited wish, but with fewer limits. 
-Arca ne Schools 
+
++ [[# arcane-schools]]Arcane Schools 
 Most wizards chose one school of magic over all others. Due to their devotion, they gain a number of abilities based on the school of magic chosen. In addition, each school grants the specialist wizard a bonus ability so long as he did not prepare any spells of his opposition schools that day. Wizards without a favored school gain access to the universal school and do not gain a specialist bonus ability. 
+
 Arcane schools grant one ability at 1st level, 8th level, and 20th level, as noted in their description. Unless otherwise noted, these abilities are activated by using a standard action. 
+
 The wizard’s level is used when determining the caster level of these effects. The DC for any save is equal to 10 + the spell’s level + the caster’s Charisma modifier. Arcane school powers that mimic spells are spell-like abilities, while the others are supernatural. 
+
 In addition to these abilities, each school also grants a number of bonus spells. Whenever a wizard attains the listed level, he can choose one spell from his school to prepare every day as a bonus spell. Instead of gaining a spell of the listed level, the wizard can instead choose a spell of a lower level, which he can then prepare twice per day (except for 2nd level). 
+
 **A universalist can choose spells from any school. Once chosen, these spells cannot be changed.
 **2nd Level:** The wizard can cast any first level spell from his chosen school. This spell is prepared once per day for every two caster levels he possesses.
 **4th Level:** The wizard can cast any second level spell from his chosen school once per day.
@@ -1623,17 +1649,15 @@ In addition to these abilities, each school also grants a number of bonus spells
 **14th Level:** The wizard can cast any seventh level spell from his chosen school once per day.
 **16th Level:** The wizard can cast any eighth level spell from his chosen school once per day.
 **18th Level:** The wizard can cast any ninth level spell from his chosen school once per day. 
-Abjuration School 
+
+++ [[# abjuration-school]]Abjuration School 
 **Specialist Bonus:** You gain resistance 5 to an energy type of your choice, chosen when you prepare spells. This resistance can be changed each day. At 11th level, this resistance increases to 10. 
 Caster 
 Level Ability
-**1st Protective Ward (Su):** As a standard action, you can create a 10-foot-radius field of protective magic centered on you. All allies in this area receive a +1 def lection bonus to their AC for one round. This 
-**Designer Notes:** Find the Path 
-You would think that a spell called find the path would be a perfect fit for the Pathfinder RPG, but nothing could be further from the truth. As written in the 3.5 rules set, this spell was a deal breaker. It sucked all the fun out of an adventure and its level was way too low for its abilities. After a bit of transmutation, the spell now allows you to find a major location, but not the whereabouts of the lich’s treasure vault. 
-While this is an improvement, we have been debating about pulling this spell altogether. How can you have a “lost” city when this spell would make it easy to find? We’ve let it live for now, but it only has a few hit points left. What do you think? bonus increases by +1 for every 5 caster levels you possess.
+**1st Protective Ward (Su):** As a standard action, you can create a 10-foot-radius field of protective magic centered on you. All allies in this area receive a +1 def lection bonus to their AC for one round. This  bonus increases by +1 for every 5 caster levels you possess.
 **8th Energy Absorption (Su):** You gain an amount of energy absorption equal to 3 times your level per day. Whenever you take energy damage, apply resistance and immunity first and apply the rest to this absorption, reducing your daily total by that amount. Any damage in excess of your absorption is applied to you normally.
 **20th Elemental Immunity (Su):** Choose one element upon gaining 20th level. You are immune to damage from that element. 
-Conjuration School 
+++ [[# conjuration-school]]Conjuration School 
 **Specialist Bonus:** You gain a +2 armor bonus to your Armor 
 Class. This bonus increases by +1 for every 5 caster levels you possess, to a maximum of +6 at 20th level. 
 Caster 
@@ -1641,14 +1665,14 @@ Level Ability
 **1st Acid Dart (Su):** As a standard action, you can unleash an acid dart targeting any foe within 30 feet as a ranged touch attack. The acid dart deals 1d6 points of acid damage +1 for every two caster levels you possess.
 **8th Dimensional Steps (Su):** You can teleport up to 30 feet per caster level per day as a standard action. This teleportation must be used in 5-foot increments and such movement does not provoke an attack of opportunity. You can bring other willing creatures with you, but you must expend an equal amount of distance for each creature brought with you.
 **20th Summoning Master (Su):** Once per day, you can cast any summon monster spell that you have prepared, extending its duration to 1 day. Creatures summoned in this way have maximum hit points and gain a +2 insight bonus on ability checks, attack rolls, saving throws, and skill checks. 
-Divination School 
+++ [[# divination-school]]Divination School 
 **Specialist Bonus:** You can always act in the surprise round, but you are still considered f lat-footed until you take an action. 
 Caster 
 Level Ability
 **1st Diviner’s Fortune (Su):** You can touch a creature as a standard action, giving it an enhancement bonus to a single attack roll, skill check, ability check, or saving throw equal to your caster level. This bonus lasts 3 rounds or until used. Once a creature has benefitted from diviner’s fortune, it can gain no further benefit from this ability for 1 day.
 **8th Scrying Adept (Su):** You are always aware when you are being observed via magic, as if you had a permanent detect scrying. In addition, whenever you scry on a subject, treat the subject as one step more familiar to you. Very familiar subjects get a –10 penalty on their save to avoid your scrying attempts.
 **20th Near Omniscience (Su):** You are never surprised and cannot be caught f lat-footed. You can cast scrying at will and subjects get a –10 penalty on their save, regardless of how familiar they are to you. You can even use this ability to scry on areas protected from scrying, although the subjects get a +5 bonus on their save to resist. 
-Enchantment School 
+++ [[# enchantment-school]]Enchantment School 
 **Specialist Bonus:** You gain a +2 enhancement bonus on Bluff, 
 Diplomacy, and Intimidate skill checks. This bonus increases by +1 for every 5 caster levels you possess, to a maximum of +6 at 20th level. 
 Caster 
@@ -1657,7 +1681,7 @@ Level Ability
 **8th Aura of Despair (Su):** You can emit a 30-ft. aura of despair for a number of rounds per day equal to your caster level. Enemies within this aura take a –2 penalty on ability checks, attack rolls, damage rolls, saving throws, and skill checks. These rounds do not need to be consecutive.
 **20th Legendary Charm (Su):** You can cast dominate monster 1/day with a duration of permanent. You can only have one such creature in your service at a time. 
 If you cast this spell again, the first creature is immediately released. 
-Evocation School 
+++ [[# evocation-school]]Evocation School 
 **Specialist Bonus:** Whenever you cast an evocation spell that deals damage, it deals +1 damage. This bonus only applies once to a spell, not once per missile or ray. This damage is of the same type as the spell. This bonus increases by +1 for every 5 caster levels you possess, to a maximum of +5 at 20th level. 
 Caster 
 Level Ability
@@ -1665,7 +1689,7 @@ Level Ability
 **8th Elemental Wall (Su):** You can create a wall of energy that lasts for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive. This wall deals acid, cold, electricity, or fire damage, determined when you create it. The elemental wall otherwise functions like wall of fire.
 **20th Elemental Power (Su):** Creatures affected by your spells only receive 1/2 their energy resistance. 
 Creatures with energy immunity are instead treated as if they have resistance 20 against that energy. 
-Illusion School 
+++ [[# illusion-school]]Illusion School 
 **Specialist Bonus:** Any illusion spell you cast with a duration of “concentration” lasts an additional 2 rounds after you stop maintaining concentration. This bonus increases by 1 round for every 5 levels you possess, to a maximum of 6 rounds at 20th level. 
 Caster 
 Level Ability
@@ -1673,14 +1697,14 @@ Level Ability
 Dice than your caster level are dazzled for 1 round instead. Blind creatures are immune to this effect.
 **8th Invisibility Field (Su):** You can make yourself invisible as a swift action for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive. This otherwise functions as greater invisibility.
 **20th Master of Illusions (Su):** You can assume the form of any creature of your size as a standard action. You can make yourself appear to be carrying any sort of gear or clothing as well. You can also use this ability to exactly mimic any specific individual you have observed for more than 1 minute in the past day. This illusion includes all five senses and does not radiate magic if checked. True seeing and similar effects reveal that an illusion is present, but do not reveal your identity. 
-Necromancy School 
+++ [[# necromancy-school]]Necromancy School 
 **Specialist Bonus:** You can control 8 HD worth of undead creatures per caster level. If you prepare spells of your opposition schools, excess undead immediately become freewilled and do not return to your control when you regain this bonus. You choose which undead are released. 
 Caster 
 Level Ability
 **1st Grave Touch (Su):** As a standard action, you can make a melee touch attack that deals 1d6 points of cold damage + 1 for every two caster levels you possess. Creatures damaged by this attack automatically fail all stabilization checks made within 1 minute of your touch.
 **8th Animate (Su):** You can animate a number of skeletons and zombies per day with a total number of HD equal to your caster level. This ability otherwise functions as animate dead without the material component.
 **20th Deathless (Su):** You cease to age and your type changes to undead, granting you all undead immunities and weaknesses. You are immune to positive energy damage. 
-Transmutation School 
+++ [[# transmutation-school]]Transmutation School 
 **Specialist Bonus:** You gain a +1 enhancement bonus to one physical ability score (Strength, Dexterity, or Constitution). 
 This bonus increases by +1 for every 5 caster levels you possess, to a maximum of +5 at 20th level. You can change this bonus to a new ability score when you prepare spells. 
 Caster 
@@ -1689,12 +1713,22 @@ Level Ability
 **8th Change Shape (Su):** You can change your shape for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive. 
 This ability otherwise functions like beast shape II or elemental body I.
 **20th Fluid Form (Su):** As a swift action, you gain one of the following abilities:** blindsense with a range of 30 feet, burrow with a speed of 30 feet, climb with a speed of 60 feet, darkvision with a range of 120 feet, f ly with a speed of 120 feet, gaseous form, or swim with a speed of 60 feet. You can only have one of these abilities at any one time, but you can change the ability as often as you like. 
-Universal School 
+++ [[# universal-school]]Universal School 
 The universal school does not grant a specialist ability. 
 Caster 
 Level Ability
 **1st Hand of the Apprentice (Su):** As a standard action, you can summon a ghostly hand to do your bidding. 
+
 This functions like mage hand, with the following changes. When summoned, the hand can draw a weapon (including a magic weapon) on your person as a free action, so long as you are proficient in it. 
+
 The hand can be directed to make a single attack against a foe within 30 feet, using your base attack bonus, plus your Intelligence modifier on both attack and damage rolls. The hand does not threaten foes and does not make attacks of opportunity. You must concentrate on the hand each round or it winks out, returning any item held to you before it disappears.
 **8th Metamagic Mastery (Su):** You can apply any one metamagic feat that you know to a spell you are about to cast. This does not alter the level of the spell or the casting time. You can use this ability once per day per two caster levels you possess. Any time you use this ability to apply a metamagic feat that increases the spell level by more than 1, you must use an additional daily usage for each level above 1 that the feat adds to the spell.
 **20th Mastery of All Schools (Su):** All of your spell DCs increase by +2 and you gain a +4 insight bonus on caster level checks made to overcome spell resistance.
+
+**Designer Notes:** Find the Path 
+You would think that a spell called find the path would be a perfect fit for the Pathfinder RPG, but nothing could be further from the truth. As written in the 3.5 rules set, this spell was a deal breaker. It sucked all the fun out of an adventure and its level was way too low for its abilities. After a bit of transmutation, the spell now allows you to find a major location, but not the whereabouts of the lich’s treasure vault. 
+While this is an improvement, we have been debating about pulling this spell altogether. How can you have a “lost” city when this spell would make it easy to find? We’ve let it live for now, but it only has a few hit points left. What do you think? 
+
+**Designer Notes:** Find the Path 
+You would think that a spell called find the path would be a perfect fit for the Pathfinder RPG, but nothing could be further from the truth. As written in the 3.5 rules set, this spell was a deal breaker. It sucked all the fun out of an adventure and its level was way too low for its abilities. After a bit of transmutation, the spell now allows you to find a major location, but not the whereabouts of the lich’s treasure vault. 
+While this is an improvement, we have been debating about pulling this spell altogether. How can you have a “lost” city when this spell would make it easy to find? We’ve let it live for now, but it only has a few hit points left. What do you think?
