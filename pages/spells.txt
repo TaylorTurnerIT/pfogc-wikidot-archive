@@ -48,7 +48,104 @@ title:Spells
 [[[spells-a-b#bulls-strength|Bull’s Strength]]]
 [[[spells-a-b#bulls-strength-mass|Bull’s Strength, Mass]]]
 [[[spells-a-b#burning-hands|Burning Hands]]]
-
+[[# Call-Lightning]]Call Lightning
+[[# Call-Lightning-Storm]]Call Lightning Storm
+[[# Calm-Animals]]Calm Animals
+[[# Calm-Emotions]]Calm Emotions
+[[# Cats-Grace]]Cat ’s Grace
+[[# Cats-Grace-Mass]]Cat’s Grace, Mass
+[[# Cause-Fear]]Cause Fear
+[[# Chain-Lightning]]Chain Lightning
+[[# Chaos-Hammer]]Chaos Hammer
+[[# Charm-Animal]]Charm Animal
+[[# Charm-Monster]]Charm Monster
+[[# Charm-Monster-Mass]]Charm Monster, Mass
+[[# Charm-Person]]Charm Person
+[[# Chill-Metal]]Chill Metal
+[[# Chill-Touch]]Chill Touch
+[[# Circle-of-Death]]Circle of Death
+[[# Clairaudience-Clairvoyance]]Clairaudienc./Clairvoyance
+[[# Cloak-of-Chaos]]Cloak of Chaos
+[[# Cloudkill]]Cloudkill
+[[# Color-Spray]]Color Spray
+[[# Command]]Command
+[[# Command-Greater]]Command, Greater
+[[# Command-Undead]]Command Undead
+[[# Commune]]Commune
+[[# Commune-with-Nature]]Commune with Nature
+[[# Comprehend-Languages]]Comprehend Languages
+[[# Cone-of-Cold]]Cone of Cold
+[[# Confusion]]Confusion
+[[# Confusion-Lesser]]Confusion, Lesser
+[[# Contact-Other-Plane]]Contact Other Plane
+[[# Contagion]]Contagion
+[[# Contingency]]Contingency
+[[# Continual-Flame]]Continual Flame
+[[# Control-Undead]]Control Undead
+[[# Control-Weather]]Control Weather
+[[# Create-Food-and-Water]]Create Food and Water
+[[# Create-Water]]Create Water
+[[# Creeping-Doom]]Creeping Doom
+[[# Crushing-Despair]]Crushing Despair
+[[# Cure-Critical-Wounds]]Cure Critical Wounds
+[[# Cure-Critical-Wounds-Mass]]Cure Critical Wounds, Mass
+[[# Cure-Light-Wounds]]Cure Light Wounds
+[[# Cure-Light-Wounds-Mass]]Cure Light Wounds, Mass
+[[# Cure-Moderate-Wounds]]Cure Moderate Wounds
+[[# Cure-Moderate-Wounds, Mass]]Cure Moderate Wounds, Mass
+[[# Cure-Serious-Wounds]]Cure Serious Wounds
+[[# Cure-Serious Wounds-Mass]]Cure Serious Wounds, Mass
+[[# Curse-Water]]Curse Water
+[[# Dancing-Lights]]Dancing Lights
+[[# Darknes]]Darknes
+[[# Darkvision]]Darkvision
+[[# Daylight]]Daylight
+[[# Daze]]Daze
+[[# Daze-Monster]]Daze Monster
+[[# Death-Knell]]Death Knell
+[[# Death-Ward]]Death Ward
+[[# Deathwatch]]Deathwatch
+[[# Deep-Slumber]]Deep Slumber
+[[# Deeper-Darkness]]Deeper Darkness
+[[# Delay-Poison]]Delay Poison
+[[# Delayed-Blast-Fireball]]Delayed Blast Fireball
+[[# Demand]]Demand
+[[# Destruction]]Destruction
+[[# Detect-Chaos]]Detect Chaos
+[[# Detect-Evil]]Detect Evil
+[[# Detect-Good]]Detect Good
+[[# Detect-Law]]Detect Law
+[[# Detect-Magic]]Detect Magic
+[[# Detect-Poison]]Detect Poison
+[[# Detect-Scrying]]Detect Scrying
+[[# Detect-Secret-Doors]]Detect Secret Doors
+[[# Detect-Snares-and-Pits]]Detect Snares and Pits
+[[# Detect-Thoughts]]Detect Thoughts
+[[# Detect-Undead]]Detect Undead
+[[# Dimension-Door]]Dimension Door
+[[# Dimensional-Anchor]]Dimensional Anchor
+[[# Dimensional-Lock]]Dimensional Lock
+[[# Discern-Lies]]Discern Lies
+[[# Discern-Location]]Discern Location
+[[# Disguise-Self]]Disguise Self
+[[# Disintegrate]]Disintegrate
+[[# Dismissal]]Dismissal
+[[# Dispel-Chaos]]Dispel Chaos
+[[# Dispel-Evil]]Dispel Evil
+[[# Dispel-Good]]Dispel Good
+[[# Dispel-Law]]Dispel Law
+[[# Dispel-Magic]]Dispel Magic
+[[# Dispel-Magic-Greater]]Dispel Magic, Greater
+[[# Displacement]]Displacement
+[[# Disrupt-Undead]]Disrupt Undead
+[[# Disrupting-Weapon]]Disrupting Weapon
+[[# Divination]]Divination
+[[# Divine-Favor]]Divine Favor
+[[# Divine-Power]]Divine Power
+[[# Dominate-Animal]]Dominate Animal
+[[# Dominate-Monster]]Dominate Monster
+[[# Dominate-Person]]Dominate Person
+[[# Doom]]Doom
 
 
 [[[Spells A-B]]]
