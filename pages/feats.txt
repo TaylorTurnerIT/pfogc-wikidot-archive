@@ -1,5 +1,5 @@
 title:Feats
-Table 6–1: Feats
+++ [[#table-6-1-feats]]Table 6–1: Feats
 
 ||~ Feat||~ Prerequisites||~ Benefits||
 ||Acrobatic|| — ||+2 bonus on Acrobatics and Fly checks||
