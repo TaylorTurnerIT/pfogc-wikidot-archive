@@ -3,6 +3,8 @@ title:Tables
 [[[ability-scores#table-2-2|Table 2–2: Total Points]]]
 [[[ability-scores#table-2-3|Table 2–3: Ability Modifiers and Bonus Spells]]]
 
+[[[feats#table-6-1-feats|Table 6-1: Feats]]]
+
 [[[equipment#table-7-1-starting-character-wealth|Table 7-1: Starting Character Wealth]]]
 [[[equipment#table-7-2-coins|Table 7-2: Coins]]]
 [[[equipment#table-7-3-trade-goods|Table 7-3: Trade Goods]]]
