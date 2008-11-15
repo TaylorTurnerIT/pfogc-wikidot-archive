@@ -11,6 +11,7 @@ title:Main
 ----
 [[[Magic]]]
 [[[Spells]]]
+[[[Spell Lists and Domains]]]
 ----
 [[[Additional Rules]]]
 [[[Nonplayer Characters]]]
