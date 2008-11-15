@@ -440,7 +440,8 @@ Astral Plane.
 **True ResurrectionM:** As resurrection, plus remains aren’t needed.
  
 + [[# domains]]Domains 
-**Each deity has a number of spheres of inf luence, ideals and concepts that they represent and champion. Their followers can draw upon these domains for additional powers and abilities. Each cleric chooses two of the domains granted by their deity upon taking their f irst level. Druids who forgo taking an animal companion can choose one domain from the following list:** air, animal, earth, f ire, plant, water, or weather (see the Classes Chapter). 
+Each deity has a number of spheres of influence, ideals and concepts that they represent and champion. Their followers can draw upon these domains for additional powers and abilities. Each cleric chooses two of the domains granted by their deity upon taking their f irst level. Druids who forgo taking an animal companion can choose one domain from the following list: air, animal, earth, f ire, plant, water, or weather (see the Classes Chapter). 
+
 Domains grant one ability at 1st level and a second ability at 8th level, as noted in their description. Unless otherwise noted, these abilities are activated by using a standard action. The cleric’s (or druid’s) level is used when determining the caster level of these effects. The DC for any save is equal to 10 + the spell’s level + the caster’s Charisma modif ier. In addition, each domain grants a number of bonus spells. These spells are prepared along with the cleric’s other spells for the day. A cleric gains the listed bonus spells from both of his domains. 
 
 ++ [[# air-domain]]Air Domain 
@@ -449,8 +450,7 @@ Level Ability
 **1st Lightning Arc (Su):** As a standard action you can unleash an arc of electricity targeting any foe within 30 feet as a ranged touch attack. The lightning arc deals 1d6 points of electricity damage +1 for every two caster levels you possess.
 **2nd Obscuring Mist (Sp):** You can cast obscuring mist 1/day per 2 caster levels you possess.
 **4th Gust of Wind (Sp):** You can cast gust of wind 1/day.
-**8th Walk on Air (Su):** You can walk on air as if it were solid for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive. 
-**This ability otherwise functions as air walk.
+**8th Walk on Air (Su):** You can walk on air as if it were solid for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive. This ability otherwise functions as air walk.
 **12th Chain Lightning (Sp):** You can cast chain lightning 1/ day.
 **16th Control Weather (Sp):** You can cast control weather 1/ day.
 **20th Elemental Swarm (Sp):** You can cast elemental swarm 1/ day, summoning only air creatures. 
@@ -472,8 +472,7 @@ Level Ability
 **1st Artificer’s Touch (Su):** You can repair objects at will with a touch, as per mending. In addition, you can damage objects and constructs as a melee touch attack. This attack does not provoke an attack of opportunity. Objects and constructs take 1d6 points of damage +1 for every two caster levels you possess. Objects damaged in this way gain the broken condition (see the Glossary Chapter).
 **2nd Animate Rope (Sp):** You can cast animate rope 1/day per 2 caster levels you possess.
 **4th Wood Shape (Sp):** You can cast wood shape 1/day.
-**8th Creation (Su):** You can create nonmagical objects a number of times per day equal to your caster level. 
-**The volume of created items cannot exceed 1 cubic foot per caster level. Objects created out of vegetable matter, such as wood, last for 1 minute per caster level. Objects created out of precious materials (such as gold, silver, adamantine, or diamond) last 1 round. All other objects last 1 round per caster level. Created objects cannot be used as material components.
+**8th Creation (Su):** You can create nonmagical objects a number of times per day equal to your caster level.  The volume of created items cannot exceed 1 cubic foot per caster level. Objects created out of vegetable matter, such as wood, last for 1 minute per caster level. Objects created out of precious materials (such as gold, silver, adamantine, or diamond) last 1 round. All other objects last 1 round per caster level. Created objects cannot be used as material components.
 **12th Fabricate (Sp):** You can cast fabricate 1/day.
 **16th Animate Objects (Sp):** You can cast animate objects 3/ day.
 **20th Prismatic Sphere (Sp):** You can cast prismatic sphere 1/day. 
@@ -484,8 +483,7 @@ Level Ability
 **1st Touch of Chaos (Su):** You may imbue a target with chaos as a melee touch attack. For the next 3 rounds, any time the target rolls a d20, he must roll twice and take the less favorable result. This effect fades after 3 rounds or when the target fails an attack roll, save, skill, or ability check. Once a target has been affected by the touch of chaos, he is immune to its effects for 1 day.
 **2nd Protection from Law (Sp):** You can cast protection from law 1/day per 2 caster levels you possess.
 **4th Align Weapon (Sp):** You can cast align weapon 1/day, causing the weapon touched to become chaosaligned for the purpose of overcoming damage reduction.
-**8th Chaos Blade (Su):** You can cause one melee weapon you possess to gain the anarchic weapon property for a number of rounds equal to your caster level. 
-**These rounds do not need to be consecutive. If the weapon leaves your possession, it loses this ability.
+**8th Chaos Blade (Su):** You can cause one melee weapon you possess to gain the anarchic weapon property for a number of rounds equal to your caster level. These rounds do not need to be consecutive. If the weapon leaves your possession, it loses this ability.
 **12th Chaos Hammer (Sp):** You can cast chaos hammer 3/ day.
 **16th Word of Chaos (Sp):** You can cast word of chaos 1/day.
 **20th Summon Monster IX (Sp):** You can cast summon monster IX 1/day to summon chaotic creatures. 
@@ -518,8 +516,7 @@ Level Ability
 **1st Touch of Darkness (Su):** As a melee touch attack, you can cause a creature’s vision to become fraught with shadows and darkness, causing them to take a –2 penalty on attack rolls and saves against fear effects. This effect persists for 1 round per caster level. Touching a creature affected by this ability causes the duration to reset but does not stack. This touch also automatically extinguishes non-magical light sources such as torches and lanterns.
 **2nd Obscuring Mist (Sp):** You can cast obscuring mist 1/day per 2 caster levels you possess.
 **4th Blindness (Sp):** You can cast blindness 1/day.
-**8th Aura of Shadows (Su):** You can emit a 30-ft. aura of shadow for a number of rounds per day equal to your caster level. You and all of your allies in the area gain 20% concealment while inside this aura. 
-**These rounds do not need to be consecutive.
+**8th Aura of Shadows (Su):** You can emit a 30-ft. aura of shadow for a number of rounds per day equal to your caster level. You and all of your allies in the area gain 20% concealment while inside this aura. These rounds do not need to be consecutive.
 **12th Shadow Walk (Sp):** You can cast shadow walk 1/day.
 **16th Power Word Blind (Sp):** You can cast power word blind 1/day.
 **20th Imprisonment (Sp):** You can cast imprisonment 1/day. 
@@ -582,12 +579,10 @@ Level Ability
 ++ [[# glory-domain]]Glory Domain 
 Caster 
 Level Ability
-**1st Touch of Glory (Su):** You can touch a creature as a standard action, giving it a bonus to a single 
-**Charisma-based skill check or ability check equal to your caster level. This bonus lasts 3 rounds or until it is used. Once a creature has benefited from touch of glory, it gains no further benefit from this ability for 1 hour.
+**1st Touch of Glory (Su):** You can touch a creature as a standard action, giving it a bonus to a single Charisma-based skill check or ability check equal to your caster level. This bonus lasts 3 rounds or until it is used. Once a creature has benefited from touch of glory, it gains no further benefit from this ability for 1 hour.
 **2nd Shield of Faith (Sp):** You can cast shield of faith 1/day per 2 caster levels you possess.
 **4th Bless Weapon (Sp):** You can cast bless weapon 1/day.
-**8th Divine Presence (Su):** You can emit a 30-ft. aura of presence for a number of rounds per day equal to your caster level. Any creature attempting to strike or otherwise directly attack you or your allies in this area must make a Will save. The DC for this save is equal to 10 + 1/2 your caster level + your Charisma modifier. If the save fails, the opponent cannot follow through with the attack and the action is lost. These rounds do not need to be consecutive. 
-**If you or any of your allies attack an opponent, or leave the area, the effect ends for that individual.
+**8th Divine Presence (Su):** You can emit a 30-ft. aura of presence for a number of rounds per day equal to your caster level. Any creature attempting to strike or otherwise directly attack you or your allies in this area must make a Will save. The DC for this save is equal to 10 + 1/2 your caster level + your Charisma modifier. If the save fails, the opponent cannot follow through with the attack and the action is lost. These rounds do not need to be consecutive. If you or any of your allies attack an opponent, or leave the area, the effect ends for that individual.
 **12th Righteous Might (Sp):** You can cast righteous might 3/ day.
 **16th Resurrection (Sp):** You can cast resurrection 1/day.
 **20th Gate (Sp):** You can cast gate 1/day to summon good creatures. 
@@ -609,8 +604,7 @@ Level Ability
 **1st Rebuke Death (Su):** You can touch a creature as a standard action, healing it of 1d4 points of damage plus 1 for every two caster levels you possess. You can only use this ability on a creature that is below 0 hit points. If you touch an undead creature with this effect, it is shaken for a number of rounds equal to your caster level.
 **2nd Cure Light Wounds (Sp):** You can cast cure light wounds 1/day per 2 caster levels you possess.
 **4th Lesser Restoration (Sp):** You can cast lesser restoration 1/day.
-**8th Healer’s Blessing (Su):** You can emit a 30 ft. aura of healing for a number of rounds per day equal to your caster level. You and your allies within this aura gain fast healing equal to 1/4 your caster level as long as they remain in range. This fast healing only applies to damage caused after the aura began. 
-**These rounds do not need to be consecutive.
+**8th Healer’s Blessing (Su):** You can emit a 30 ft. aura of healing for a number of rounds per day equal to your caster level. You and your allies within this aura gain fast healing equal to 1/4 your caster level as long as they remain in range. This fast healing only applies to damage caused after the aura began. These rounds do not need to be consecutive.
 **12th Mass Cure Light Wounds (Sp):** You can cast mass cure light wounds 1/day.
 **16th Greater Restoration (Sp):** You can cast greater restoration 1/day.
 **20th Mass Heal (Sp):** You can cast mass heal 1/day. 
@@ -632,8 +626,7 @@ Level Ability
 **1st Touch of Law (Su):** As a standard action, you can touch a creature, giving it the ability to treat one d20 roll as if its natural result was an 11. This ability lasts 3 rounds or until it is used. This ability can be used after the die is rolled to change the result. Once a creature has benefited from touch of law, it can gain no further benefit from this ability for 1 day.
 **2nd Protection from Chaos (Sp):** You can cast protection from chaos 1/day per 2 caster levels you possess.
 **4th Align Weapon (Sp):** You can cast align weapon 1/day, causing the weapon touched to become lawfulaligned for the purpose of overcoming damage reduction.
-**8th Staff of Order (Su):** You can cause one melee weapon you possess to gain the axiomatic weapon property for a number of rounds equal to your caster level. 
-**These rounds do not need to be consecutive. If the weapon leaves your possession, it loses this ability.
+**8th Staff of Order (Su):** You can cause one melee weapon you possess to gain the axiomatic weapon property for a number of rounds equal to your caster level. These rounds do not need to be consecutive. If the weapon leaves your possession, it loses this ability.
 **12th Order’s Wrath (Sp):** You can cast order’s wrath 3/day.
 **16th Dictum (Sp):** You can cast dictum 1/day.
 **20th Summon Monster IX (Sp):** You can cast summon monster IX 1/day to summon lawful creatures. 
@@ -641,12 +634,10 @@ Level Ability
 ++ [[# liberation-domain]]Liberation Domain 
 Caster 
 Level Ability
-**1st Inspiring Word (Su):** As a standard action, you can speak an inspiring word to a creature within 30 ft. 
-**For the next round, the target adds a bonus to its attack rolls, skill checks, ability checks, and saving throws equal to your Charisma-bonus. Once a target has been affected by inspiring word, he can gain no further benefit from it for 1 day.
+**1st Inspiring Word (Su):** As a standard action, you can speak an inspiring word to a creature within 30 ft. For the next round, the target adds a bonus to its attack rolls, skill checks, ability checks, and saving throws equal to your Charisma-bonus. Once a target has been affected by inspiring word, he can gain no further benefit from it for 1 day.
 **2nd Remove Fear (Sp):** You can cast remove fear 1/day per 2 caster levels you possess.
 **4th Remove Paralysis (Sp):** You can cast remove paralysis 1/day.
-**8th Freedom’s Call (Su):** You can emit a 30-ft. aura of freedom for a number of rounds per day equal to your caster level. Allies within this aura are not affected by the confused, grappled, frightened, panicked, paralyzed, pinned, or shaken conditions 
-**This aura only suppresses these effects and they return once a creature leaves the aura or when the aura ends, if applicable. These rounds do not need to be consecutive.
+**8th Freedom’s Call (Su):** You can emit a 30-ft. aura of freedom for a number of rounds per day equal to your caster level. Allies within this aura are not affected by the confused, grappled, frightened, panicked, paralyzed, pinned, or shaken conditions. This aura only suppresses these effects and they return once a creature leaves the aura or when the aura ends, if applicable. These rounds do not need to be consecutive.
 **12th Greater Dispel Magic (Sp):** You can cast greater dispel magic 1/day.
 **16th Refuge (Sp):** You can cast refuge 1/day.
 **20th Freedom (Sp):** You can cast freedom 1/day. 
@@ -654,8 +645,7 @@ Level Ability
 ++ [[# luck-domain]]Luck Domain 
 Caster 
 Level Ability
-**1st Bit of Luck (Su):** As a standard action, you can touch a creature, giving it a bit of luck. For the next 3 rounds, any time the target rolls a d20, he can roll twice and take the better result. The target must decide to use this ability before rolling the dice. 
-**This effect fades after 3 rounds or when the reroll is used. Once a target has been affected by bit of luck, he can gain no further benefit from it for 1 day.
+**1st Bit of Luck (Su):** As a standard action, you can touch a creature, giving it a bit of luck. For the next 3 rounds, any time the target rolls a d20, he can roll twice and take the better result. The target must decide to use this ability before rolling the dice. This effect fades after 3 rounds or when the reroll is used. Once a target has been affected by bit of luck, he can gain no further benefit from it for 1 day.
 **2nd True Strike (Sp):** You can cast true strike 1/day per 2 caster levels you possess.
 **4th Blur (Sp):** You can cast blur 1/day.
 **8th Lucky Aura (Su):** You can emit a 30-ft. aura of luck for a number of rounds per day equal to your caster level. Allies within this aura automatically succeed on stabilization checks, checks made to overcome concealment, and gain a +2 luck bonus on all d20 rolls. If an attack roll or saving throw made by an ally in the aura results in a natural 1, it is not automatically considered a failure. These rounds do not need to be consecutive.
@@ -669,8 +659,7 @@ Level Ability
 **1st Vision of Madness (Su):** You can give a creature a vision of madness as a melee touch attack. Choose one of the following:** attack rolls, saving throws, or skill checks. The target receives a bonus to the chosen rolls equal to your Charisma modifier and a penalty to the other two types of rolls equal to your Charisma modifier. This effect fades after 3 rounds. Once a target has been affected by vision of madness, it has no effect on him for 1 day.
 **2nd Lesser Confusion (Sp):** You can cast lesser confusion 1/ day per 2 caster levels you possess.
 **4th Touch of Idiocy (Sp):** You can cast touch of idiocy 1/ day.
-**8th Aura of Madness (Su):** You can emit a 30-ft. aura of madness for a number of rounds per day equal to your caster level. Enemies within this aura are affected by confusion unless they make a Will save when they enter the area (or when the aura is created). The confusion effect ends immediately when the creature leaves the area or the aura expires. 
-**These rounds do not need to be consecutive.
+**8th Aura of Madness (Su):** You can emit a 30-ft. aura of madness for a number of rounds per day equal to your caster level. Enemies within this aura are affected by confusion unless they make a Will save when they enter the area (or when the aura is created). The confusion effect ends immediately when the creature leaves the area or the aura expires. These rounds do not need to be consecutive.
 **12th Phantasmal Killer (Sp):** You can cast phantasmal killer 3/day.
 **16th Insanity (Sp):** You can cast insanity 1/day.
 **20th Weird (Sp):** You can cast weird 1/day. 
@@ -679,8 +668,7 @@ Level Ability
 Caster 
 Level Ability
 **1st Hand of the Acolyte (Su):** As a standard action, you can summon a ghostly hand to do your bidding. 
-This functions like mage hand with the following changes. When summoned, the hand can draw a weapon (including a magic weapon) on your person as a free action, so long as you are proficient in it. 
-**The hand can be directed to make a single attack against a foe within 30 feet, using your base attack bonus, plus your Wisdom modifier on both attack and damage rolls. The hand does not threaten foes and does not make attacks of opportunity. You must concentrate on the hand each round or it winks out, returning any item held to you before it disappears.
+This functions like mage hand with the following changes. When summoned, the hand can draw a weapon (including a magic weapon) on your person as a free action, so long as you are proficient in it. The hand can be directed to make a single attack against a foe within 30 feet, using your base attack bonus, plus your Wisdom modifier on both attack and damage rolls. The hand does not threaten foes and does not make attacks of opportunity. You must concentrate on the hand each round or it winks out, returning any item held to you before it disappears.
 **2nd Detect Magic (Sp):** You can cast detect magic at will.
 **4th Magic Mouth (Sp):** You can cast magic mouth 1/day.
 **8th Dispelling Touch (Su):** You can use a targeted dispel magic as a melee touch attack. If you hit, roll to dispel the spells affecting the target normally. You can use this ability once per day for every two caster levels you possess.
@@ -724,8 +712,7 @@ Level Ability
 ++ [[# repose-domain]]Repose Domain 
 Caster 
 Level Ability
-**1st Gentle Rest (Su):** You can cause a living creature to fall asleep for 1 round as a melee touch attack. 
-**This ability has no effect on creatures of a higher level than you or with more HD. Undead creatures touched by you are slowed for a number of rounds equal to your Charisma modifier. Once a creature has been affected by gentle rest, it is immune to its effects for 1 day.
+**1st Gentle Rest (Su):** You can cause a living creature to fall asleep for 1 round as a melee touch attack. This ability has no effect on creatures of a higher level than you or with more HD. Undead creatures touched by you are slowed for a number of rounds equal to your Charisma modifier. Once a creature has been affected by gentle rest, it is immune to its effects for 1 day.
 **2nd Deathwatch (Sp):** You can cast deathwatch 1/day per 2 caster levels you possess.
 **4th Gentle Repose (Sp):** You can cast gentle repose 1/day.
 **8th Ward Against Death (Su):** You can emit a 30-ft. ward against death for a number of rounds per day equal to your caster level. Living creatures in this area are immune to death effects, energy drain, and effects that cause negative levels. This ward does not remove negative levels that a creature has already gained, but the negative levels have no effect while the creature is inside the warded area. These rounds do not need to be consecutive.
@@ -736,14 +723,10 @@ Level Ability
 ++ [[# rune-domain]]Rune Domain 
 Caster 
 Level Ability
-**1st Minor Rune (Su):** As a standard action, you can create a minor rune in any adjacent square. Any creature entering this square takes 1d6 points of damage + 1 for every two caster levels you possess. 
-This rune deals either acid, cold, electricity, or fire damage, decided when you create the rune. 
-The rune is invisible and lasts a number of rounds equal to your caster level or until discharged. 
-**You cannot create a rune in a square occupied by another creature.
+**1st Minor Rune (Su):** As a standard action, you can create a minor rune in any adjacent square. Any creature entering this square takes 1d6 points of damage + 1 for every two caster levels you possess. This rune deals either acid, cold, electricity, or fire damage, decided when you create the rune. The rune is invisible and lasts a number of rounds equal to your caster level or until discharged. You cannot create a rune in a square occupied by another creature.
 **2nd Erase (Sp):** You can cast erase 1/day per 2 caster levels you possess.
 **4th Secret Page (Sp):** You can cast secret page 1/day.
-**8th Major Rune (Su):** You can create a major rune in any adjacent square as a standard action. Any creature entering this square takes 1d6 points of damage for every two caster levels you possess. 
-**This rune deals acid, cold, electricity, or f ire damage, decided when you create the rune. The rune is invisible and lasts a number of rounds equal to your caster level or until discharged. You can create a number of major runes per day equal to your caster level. You can also place these runes on doorways, chests, or other objects that can be opened and closed, causing them to trigger when a creature opens the object. You cannot create a rune in a square occupied by another creature or on one of their possessions.
+**8th Major Rune (Su):** You can create a major rune in any adjacent square as a standard action. Any creature entering this square takes 1d6 points of damage for every two caster levels you possess. This rune deals acid, cold, electricity, or f ire damage, decided when you create the rune. The rune is invisible and lasts a number of rounds equal to your caster level or until discharged. You can create a number of major runes per day equal to your caster level. You can also place these runes on doorways, chests, or other objects that can be opened and closed, causing them to trigger when a creature opens the object. You cannot create a rune in a square occupied by another creature or on one of their possessions.
 **12th Greater Glyph of Warding (Sp):** You can cast greater glyph of warding 1/day.
 **16th Symbol of Stunning (Sp):** You can cast symbol of stunning 1/day.
 **20th Symbol of Death (Sp):** You can cast symbol of death 3/ day. 
@@ -776,8 +759,7 @@ Level Ability
 **1st Dimensional Hop (Su):** You can teleport up to 10 feet per caster level per day as a swift action. This teleportation must be used in 5-foot increments and such movement does not provoke attacks of opportunity. You can bring other willing creatures with you, but you must expend an equal amount of distance for each creature brought with you.
 **2nd Expeditious Retreat (Sp):** You can cast expeditious retreat 1/day per 2 caster levels you possess.
 **4th Levitate (Sp):** You can cast levitate 1/day.
-**8th Flight (Su):** You can f ly at your base speed for a number of rounds per day equal to your caster level. 
-**These rounds do not need to be consecutive. Your maneuverability while f lying in this manner is perfect, granting you a +8 racial bonus on Fly skill checks.
+**8th Flight (Su):** You can f ly at your base speed for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive. Your maneuverability while f lying in this manner is perfect, granting you a +8 racial bonus on Fly skill checks.
 **12th Dimension Door (Sp):** You can cast dimension door 3/ day.
 **16th Greater Teleport (Sp):** You can cast greater teleport 1/ day.
 **20th Astral Projection (Sp):** You can cast astral projection 1/ day. 
@@ -788,9 +770,7 @@ Level Ability
 **1st Copy Cat (Su):** You can create an illusory double of yourself as a move action. This double functions as a single mirror image and lasts for a number of rounds equal to your caster level (unless dispelled or destroyed). You can have no more than one copy cat at a time. This ability does not stack with mirror image.
 **2nd Disguise Self (Sp):** You can cast disguise self 1/day per 2 caster levels you possess.
 **4th Invisibility (Sp):** You can cast invisibility 1/day.
-**8th Master’s Illusion (Su):** You can create an illusion that hides the appearance of yourself and any number of allies within 30 feet for one round per caster level. 
-This ability otherwise functions like the spell veil. 
-**The rounds do not need to be consecutive.
+**8th Master’s Illusion (Su):** You can create an illusion that hides the appearance of yourself and any number of allies within 30 feet for one round per caster level. This ability otherwise functions like the spell veil. The rounds do not need to be consecutive.
 **12th Confusion (Sp):** You can cast confusion 3/day.
 **16th Mass Invisibility (Sp):** You can cast mass invisibility 1/ day.
 **20th Time Stop (Sp):** You can cast time stop 1/day. 
@@ -798,8 +778,7 @@ This ability otherwise functions like the spell veil.
 ++ [[# war-domain]]War Domain 
 Caster 
 Level Ability
-**1st Battle Smite (Su):** You can touch your deity’s favored weapon and give it the ability to deal a battle smite. For the next 3 rounds, anyone wielding the weapon may add an enhancement bonus on one damage roll equal to 1/2 your caster level for one attack roll. The target must decide to use this ability before rolling to attack. This effect fades after 3 rounds or when the battle smite is used. 
-**Once a wielder has used a battle smite, he can gain no further benefit from it for 1 day.
+**1st Battle Smite (Su):** You can touch your deity’s favored weapon and give it the ability to deal a battle smite. For the next 3 rounds, anyone wielding the weapon may add an enhancement bonus on one damage roll equal to 1/2 your caster level for one attack roll. The target must decide to use this ability before rolling to attack. This effect fades after 3 rounds or when the battle smite is used. Once a wielder has used a battle smite, he can gain no further benefit from it for 1 day.
 **2nd Magic Weapon (Sp):** You can cast magic weapon 1/day per 2 caster levels you possess.
 **4th Spiritual Weapon (Sp):** You can cast spiritual weapon 1/day.
 **8th Weapon Master (Su):** You gain the use of one combat feat for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive and you can change the feat chosen each time you use this ability. You must meet the prerequisites to use these feats.
@@ -824,8 +803,7 @@ Level Ability
 **1st Storm Burst (Su):** As a standard action, you can create a storm burst targeting any foe within 30 feet as a ranged touch attack. The storm burst deals 1d6 points of nonlethal damage + 1 for every two caster levels you possess. In addition, the target is buffeted by winds and rain, causing it to take a –2 penalty on attack rolls for 1 round.
 **2nd Obscuring Mist (Sp):** You can cast obscuring mist 1/day per 2 caster levels you possess.
 **4th Fog Cloud (Sp):** You can cast fog cloud 1/day.
-**8th Lightning Lord (Su):** You can call down a number of bolts of lightning per day equal to your caster level. 
-**You can call down as many bolts as you want with a single standard action, but no creature can be the target of more than one bolt and no two targets can be more than 30 feet apart. This ability otherwise functions as call lightning.
+**8th Lightning Lord (Su):** You can call down a number of bolts of lightning per day equal to your caster level. You can call down as many bolts as you want with a single standard action, but no creature can be the target of more than one bolt and no two targets can be more than 30 feet apart. This ability otherwise functions as call lightning.
 **12th Control Winds (Sp):** You can cast control winds 1/day.
 **16th Control Weather (Sp):** You can cast control weather 1/ day.
 **20th Storm of Vengeance (Sp):** You can cast storm of vengeance 1/day. 
@@ -1637,7 +1615,7 @@ The wizard’s level is used when determining the caster level of these effects.
 
 In addition to these abilities, each school also grants a number of bonus spells. Whenever a wizard attains the listed level, he can choose one spell from his school to prepare every day as a bonus spell. Instead of gaining a spell of the listed level, the wizard can instead choose a spell of a lower level, which he can then prepare twice per day (except for 2nd level). 
 
-**A universalist can choose spells from any school. Once chosen, these spells cannot be changed.
+A universalist can choose spells from any school. Once chosen, these spells cannot be changed.
 **2nd Level:** The wizard can cast any first level spell from his chosen school. This spell is prepared once per day for every two caster levels he possesses.
 **4th Level:** The wizard can cast any second level spell from his chosen school once per day.
 **6th Level:** The wizard can cast any third level spell from his chosen school once per day.
@@ -1714,11 +1692,7 @@ This ability otherwise functions like beast shape II or elemental body I.
 The universal school does not grant a specialist ability. 
 Caster 
 Level Ability
-**1st Hand of the Apprentice (Su):** As a standard action, you can summon a ghostly hand to do your bidding. 
-
-This functions like mage hand, with the following changes. When summoned, the hand can draw a weapon (including a magic weapon) on your person as a free action, so long as you are proficient in it. 
-
-The hand can be directed to make a single attack against a foe within 30 feet, using your base attack bonus, plus your Intelligence modifier on both attack and damage rolls. The hand does not threaten foes and does not make attacks of opportunity. You must concentrate on the hand each round or it winks out, returning any item held to you before it disappears.
+**1st Hand of the Apprentice (Su):** As a standard action, you can summon a ghostly hand to do your bidding. This functions like mage hand, with the following changes. When summoned, the hand can draw a weapon (including a magic weapon) on your person as a free action, so long as you are proficient in it. The hand can be directed to make a single attack against a foe within 30 feet, using your base attack bonus, plus your Intelligence modifier on both attack and damage rolls. The hand does not threaten foes and does not make attacks of opportunity. You must concentrate on the hand each round or it winks out, returning any item held to you before it disappears.
 **8th Metamagic Mastery (Su):** You can apply any one metamagic feat that you know to a spell you are about to cast. This does not alter the level of the spell or the casting time. You can use this ability once per day per two caster levels you possess. Any time you use this ability to apply a metamagic feat that increases the spell level by more than 1, you must use an additional daily usage for each level above 1 that the feat adds to the spell.
 **20th Mastery of All Schools (Su):** All of your spell DCs increase by +2 and you gain a +4 insight bonus on caster level checks made to overcome spell resistance.
 
