@@ -1,6 +1,5 @@
 title:Spells C D
-[[collapsible show="Call Lightning" hide="Call Lightning"]]
-----
+[[# Call-Lightning]]Call Lightning
 
 **School:** evocation [electricity]; Level druid 3 
 ++++ CASTING 
@@ -21,9 +20,8 @@ If you are outdoors and in a stormy area—a rain shower, clouds and wind, hot a
 This spell functions indoors or underground but not underwater.
 
 ----
-[[/collapsible]]
-[[collapsible show="Call Lightning Storm" hide="Call Lightning Storm"]]
-----
+
+[[# Call-Lightning-Storm]]Call Lightning Storm
 
 **School:** evocation [electricity]; Level druid 5 
 ++++ EFFECT 
@@ -32,9 +30,8 @@ This spell functions indoors or underground but not underwater.
 This spell functions like call lightning, except that each bolt deals 5d6 points of electricity damage (or 5d10 if created outdoors in a stormy area), and you may call a maximum of 15 bolts.
 
 ----
-[[/collapsible]]
-[[collapsible show="Calm Animals" hide="Calm Animals"]]
-----
+
+[[# Calm-Animals]]Calm Animals
 
 **School:** enchantment (compulsion) [mind-affecting]; Level druid 1, ranger 1 
 ++++ CASTING 
@@ -53,9 +50,8 @@ The affected creatures remain where they are and do not attack or flee.
 They are not helpless and defend themselves normally if attacked. Any threat breaks the spell on the threatened creatures.
 
 ----
-[[/collapsible]]
-[[collapsible show="Calm Emotions" hide="Calm Emotions"]]
-----
+
+[[# Calm-Emotions]]Calm Emotions
 
 **School:** enchantment (compulsion) [mind-affecting]; Level bard 2, cleric 2 
 ++++ CASTING 
@@ -74,11 +70,10 @@ This spell automatically suppresses (but does not dispel) any morale bonuses gra
 It also suppresses any fear effects and removes the confused condition from all targets. While the spell lasts, a suppressed spell or effect has no effect. When the calm emotions spell ends, the original spell or effect takes hold of the creature again, provided that its duration has not expired in the meantime.
 
 ----
-[[/collapsible]]
-[[collapsible show="Cat ’s Grace" hide="Cat ’s Grace"]]
-----
 
-**School:** transmutation; Level bard 2, druid 2, ranger 2, sorcere./ wizard 2 
+[[# Cats-Grace]]Cat ’s Grace
+
+**School:** transmutation; Level bard 2, druid 2, ranger 2, sorcerer/ wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (pinch of cat fur) 
@@ -92,11 +87,10 @@ The transmuted creature becomes more graceful, agile, and coordinated. The spell
 Dexterity modifier.
 
 ----
-[[/collapsible]]
-[[collapsible show="Cat’s Grace, Mass" hide="Cat’s Grace, Mass"]]
-----
 
-**School:** transmutation; Level bard 6, druid 6, sorcere./wizard 6 
+[[# Cats-Grace-Mass]]Cat’s Grace, Mass
+
+**School:** transmutation; Level bard 6, druid 6, sorcerer/wizard 6 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets one creature/level, no two of which can be more than 30 ft. apart 
@@ -104,11 +98,10 @@ Targets one creature/level, no two of which can be more than 30 ft. apart
 This spell functions like cat’s grace, except that it affects multiple creatures.
 
 ----
-[[/collapsible]]
-[[collapsible show="Cause Fear" hide="Cause Fear"]]
-----
 
-**School:** necromancy [fear, mind-affecting]; Level bard 1, cleric 1, sorcere./wizard 1 
+[[# Cause-Fear]]Cause Fear
+
+**School:** necromancy [fear, mind-affecting]; Level bard 1, cleric 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -123,11 +116,10 @@ The affected creature becomes frightened. If the subject succeeds on a Will save
 Cause fear counters and dispels remove fear.
 
 ----
-[[/collapsible]]
-[[collapsible show="Chain Lightning" hide="Chain Lightning"]]
-----
 
-**School:** evocation [electricity]; Level sorcere./wizard 6 
+[[# Chain-Lightning]]Chain Lightning
+
+**School:** evocation [electricity]; Level sorcerer/wizard 6 
 ++++ CASTING 
 **Casting Time:**  1 standard actio 
 **Components:**  V, S, F (a bit of fur; a piece of amber, glass, or a crystal rod; plus one silver pin for each of your caster levels) 
@@ -144,9 +136,8 @@ The bolt deals 1d6 points of electricity damage per caster level (maximum 20d6) 
 Each target can attempt a Reflex saving throw for half damage. You choose secondary targets as you like, but they must all be within 30 feet of the primary target, and no target can be struck more than once. You can choose to affect fewer secondary targets than the maximum.
 
 ----
-[[/collapsible]]
-[[collapsible show="Chaos Hammer" hide="Chaos Hammer"]]
-----
+
+[[# Chaos-Hammer]]Chaos Hammer
 
 **School:** evocation [chaotic]; Level cleric 4 
 ++++ CASTING 
@@ -165,9 +156,8 @@ The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to lawf
 The spell deals only half damage against creatures who are neither lawful nor chaotic, and they are not slowed. Such a creature can reduce the damage by half again (down to one-quarter) with a successful Will save.
 
 ----
-[[/collapsible]]
-[[collapsible show="Charm Animal" hide="Charm Animal"]]
-----
+
+[[# Charm-Animal]]Charm Animal
 
 **School:** enchantment (charm) [mind-affecting]; Level druid 1, ranger 1 
 ++++ EFFECT 
@@ -176,11 +166,10 @@ Target one animal
 This spell functions like charm person, except that it affects a creature of the animal type.
 
 ----
-[[/collapsible]]
-[[collapsible show="Charm Monster" hide="Charm Monster"]]
-----
 
-**School:** enchantment (charm) [mind-affecting]; Level bard 3, sorcere./ wizard 4 
+[[# Charm-Monster]]Charm Monster
+
+**School:** enchantment (charm) [mind-affecting]; Level bard 3, sorcerer/ wizard 4 
 ++++ EFFECT 
 Target one living creature 
 **Duration:** 1 day/level 
@@ -188,11 +177,10 @@ Target one living creature
 This spell functions like charm person, except that the effect is not restricted by creature type or size.
 
 ----
-[[/collapsible]]
-[[collapsible show="Charm Monster, Mass" hide="Charm Monster, Mass"]]
-----
 
-**School:** enchantment (charm) [mind-affecting]; Level bard 6, sorcere./ wizard 8 
+[[# Charm-Monster-Mass]]Charm Monster, Mass
+
+**School:** enchantment (charm) [mind-affecting]; Level bard 6, sorcerer/ wizard 8 
 ++++ CASTING 
 **Components:**  V 
 ++++ EFFECT 
@@ -202,11 +190,10 @@ Targets One or more creatures, no two of which can be more than 30 ft. apart
 This spell functions like charm monster, except that mass charm monster affects a number of creatures whose combined HD do not exceed twice your level, or at least one creature regardless of HD. If there are more potential targets than you can affect, you choose them one at a time until you choose a creature with too many HD.
 
 ----
-[[/collapsible]]
-[[collapsible show="Charm Person" hide="Charm Person"]]
-----
 
-**School:** enchantment (charm) [mind-affecting]; Level bard 1, sorcere./ wizard 1 
+[[# Charm-Person]]Charm Person
+
+**School:** enchantment (charm) [mind-affecting]; Level bard 1, sorcerer/ wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -221,9 +208,8 @@ This charm makes a humanoid creature regard you as its trusted friend and ally (
 The spell does not enable you to control the charmed person as if it were an automaton, but it perceives your words and actions in the most favorable way. You can try to give the subject orders, but you must win an opposed Charisma check to convince it to do anything it wouldn’t ordinarily do. (Retries are not allowed.) An affected creature never obeys suicidal or obviously harmful orders, but it might be convinced that something very dangerous is worth doing. Any act by you or your apparent allies that threatens the charmed person breaks the spell. You must speak the person’s language to communicate your commands, or else be good at pantomiming.
 
 ----
-[[/collapsible]]
-[[collapsible show="Chill Metal" hide="Chill Metal"]]
-----
+
+[[# Chill-Metal]]Chill Metal
 
 **School:** transmutation [cold]; Level druid 2 
 ++++ CASTING 
@@ -247,11 +233,10 @@ Any heat intense enough to damage the creature negates cold damage from the spel
 Chill metal counters and dispels heat metal.
 
 ----
-[[/collapsible]]
-[[collapsible show="Chill Touch" hide="Chill Touch"]]
-----
 
-**School:** necromancy; Level sorcere./wizard 1 
+[[# Chill-Touch]]Chill Touch
+
+**School:** necromancy; Level sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -262,19 +247,17 @@ Targets creature or creatures touched (up to one/level)
 **Saving Throw:** Fortitude partial or Will negates; see text; Spell 
 Resistance yes 
 ++++ DESCRIPTION 
-A touch from your hand, which glows with blue energy, disrupts the life force of living creatures. Each touch channels negative energy that deals 1d6 points of damage. The touched creature also takes 1 point of 
-Strength damage unless it makes a successful Fortitude saving throw.
+A touch from your hand, which glows with blue energy, disrupts the life force of living creatures. Each touch channels negative energy that deals 1d6 points of damage. The touched creature also takes 1 point of Strength damage unless it makes a successful Fortitude saving throw.
 
 You can use this melee touch attack up to one time per level.
 
 An undead creature you touch takes no damage of either sort, but it must make a successful Will saving throw or flee as if panicked for 1d4 rounds +1 round per caster level.
 
 ----
-[[/collapsible]]
-[[collapsible show="Circle of Death" hide="Circle of Death"]]
-----
 
-**School:** necromancy [death]; Level sorcere./wizard 6 
+[[# Circle-of-Death]]Circle of Death
+
+**School:** necromancy [death]; Level sorcerer/wizard 6 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a crushed black pearl worth 500 gp) 
@@ -289,11 +272,10 @@ A circle of death snuffs out the life force of living creatures, killing them in
 The spell slays 1d4 HD worth of living creatures per caster level (maximum 20d4). Creatures with the fewest HD are affected first; among creatures with equal HD, those who are closest to the burst’s point of origin are affected first. No creature of 9 or more HD can be affected, and Hit Dice that are not sufficient to affect a creature are wasted.
 
 ----
-[[/collapsible]]
-[[collapsible show="Clairaudienc./Clairvoyance" hide="Clairaudienc./Clairvoyance"]]
-----
 
-**School:** divination (scrying); Level bard 3, sorcere./wizard 3 
+[[# Clairaudience-Clairvoyance]]Clairaudienc./Clairvoyance
+
+**School:** divination (scrying); Level bard 3, sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  10 minutes 
 **Components:**  V, S, ./DF (a small horn or a glass eye) 
@@ -308,9 +290,8 @@ Clairaudienc./clairvoyance creates an invisible magical sensor at a specific loc
 If it is naturally pitch black, you can see in a 10- foot radius around the center of the spell’s effect. Clairaudienc./clairvoyance functions only on the plane of existence you are currently occupying.
 
 ----
-[[/collapsible]]
-[[collapsible show="Cloak of Chaos" hide="Cloak of Chaos"]]
-----
+
+[[# Cloak-of-Chaos]]Cloak of Chaos
 
 **School:** abjuration [chaotic]; Level cleric 8 
 ++++ CASTING 
@@ -336,11 +317,10 @@ Third, the abjuration blocks possession and mental influence, just as protection
 Finally, if a lawful creature succeeds on a melee attack against a warded creature, the offending attacker is confused for 1 round (Will save negates, as with the confusion spell, but against the save DC of cloak of chaos).
 
 ----
-[[/collapsible]]
-[[collapsible show="Cloudkill" hide="Cloudkill"]]
-----
 
-**School:** conjuration (creation); Level sorcere./wizard 5 
+[[# Cloudkill]]Cloudkill
+
+**School:** conjuration (creation); Level sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -361,11 +341,10 @@ Figure out the cloud’s new spread each round based on its new point of origin,
 Because the vapors are heavier than air, they sink to the lowest level of the land, even pouring down den or sinkhole openings. It cannot penetrate liquids, nor can it be cast underwater.
 
 ----
-[[/collapsible]]
-[[collapsible show="Color Spray" hide="Color Spray"]]
-----
 
-**School:** illusion (pattern) [mind-affecting]; Level sorcere./wizard 1 
+[[# Color-Spray]]Color Spray
+
+**School:** illusion (pattern) [mind-affecting]; Level sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (red, yellow, and blue powder or colored sand) 
@@ -381,9 +360,8 @@ A vivid cone of clashing colors springs forth from your hand, causing creatures 
 Sightless creatures are not affected by color spray.
 
 ----
-[[/collapsible]]
-[[collapsible show="Command" hide="Command"]]
-----
+
+[[# Command]]Command
 
 **School:** enchantment (compulsion) [language-dependent, mind- 
 Affecting]; Level cleric 1 
@@ -411,9 +389,8 @@ Halt: The subject stands in place for 1 round. It may not take any actions but i
 If the subject can’t carry out your command on its next turn, the spell automatically fails.
 
 ----
-[[/collapsible]]
-[[collapsible show="Command, Greater" hide="Command, Greater"]]
-----
+
+[[# Command-Greater]]Command, Greater
 
 **School:** enchantment (compulsion) [language-dependent, mindaffecting]; 
 Level cleric 5 
@@ -424,11 +401,10 @@ Targets one creature/level, no two of which can be more than 30 ft. apart
 This spell functions like command, except that up to one creature per level may be affected, and the activities continue beyond 1 round. At the start of each commanded creature’s action after the first, it gets another Will save to attempt to break free from the spell. Each creature must receive the same command.
 
 ----
-[[/collapsible]]
-[[collapsible show="Command Undead" hide="Command Undead"]]
-----
 
-**School:** necromancy; Level sorcere./wizard 2 
+[[# Command-Undead]]Command Undead
+
+**School:** necromancy; Level sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a shred of raw meat and a splinter of bone) 
@@ -451,9 +427,8 @@ Any act by you or your apparent allies that threatens the commanded undead (rega
 Your commands are not telepathic. The undead creature must be able to hear you.
 
 ----
-[[/collapsible]]
-[[collapsible show="Commune" hide="Commune"]]
-----
+
+[[# Commune]]Commune
 
 **School:** divination; Level cleric 5 
 ++++ CASTING 
@@ -471,9 +446,8 @@ The spell, at best, provides information to aid character decisions. The entitie
 If you lag, discuss the answers, or go off to do anything else, the spell ends.
 
 ----
-[[/collapsible]]
-[[collapsible show="Commune with Nature" hide="Commune with Nature"]]
-----
+
+[[# Commune-with-Nature]]Commune with Nature
 
 **School:** divination; Level druid 5, ranger 4 
 ++++ CASTING 
@@ -489,11 +463,10 @@ You become one with nature, attaining knowledge of the surrounding territory. Yo
 In outdoor settings, the spell operates in a radius of 1 mile per caster level. In natural underground settings—caves, caverns, and the like—the radius is limited to 100 feet per caster level. The spell does not function where nature has been replaced by construction or settlement, such as in dungeons and towns.
 
 ----
-[[/collapsible]]
-[[collapsible show="Comprehend Languages" hide="Comprehend Languages"]]
-----
 
-**School:** divination; Level bard 1, cleric 1, sorcere./wizard 1 
+[[# Comprehend-Languages]]Comprehend Languages
+
+**School:** divination; Level bard 1, cleric 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (pinch of soot and salt) 
@@ -509,11 +482,10 @@ Written material can be read at the rate of one page (250 words) per minute. Mag
 Comprehend languages can be made permanent with a permanency spell.
 
 ----
-[[/collapsible]]
-[[collapsible show="Cone of Cold" hide="Cone of Cold"]]
-----
 
-**School:** evocation [cold]; Level sorcere./wizard 5 
+[[# Cone-of-Cold]]Cone of Cold
+
+**School:** evocation [cold]; Level sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a small crystal or glass cone) 
@@ -527,11 +499,10 @@ Comprehend languages can be made permanent with a permanency spell.
 Cone of cold creates an area of extreme cold, originating at your hand and extending outward in a cone. It drains heat, dealing 1d6 points of cold damage per caster level (maximum 15d6).
 
 ----
-[[/collapsible]]
-[[collapsible show="Confusion" hide="Confusion"]]
-----
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 3, sorcere./wizard 4 
+[[# Confusion]]Confusion
+
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 3, sorcerer/wizard 4 
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (three nutshells) 
@@ -548,9 +519,8 @@ Roll on the following table at the beginning of each subject’s turn each round
 A confused character who can’t carry out the indicated action does nothing but babble incoherently. Attackers are not at any special advantage when attacking a confused character. Any confused character who is attacked automatically attacks its attackers on its next turn, as long as it is still confused when its turn comes. Note that a confused character will not make attacks of opportunity against any creature that it is not already devoted to attacking (either because of its most recent action or because it has just been attacked).
 
 ----
-[[/collapsible]]
-[[collapsible show="Confusion, Lesser" hide="Confusion, Lesser"]]
-----
+
+[[# Confusion-Lesser]]Confusion, Lesser
 
 **School:** enchantment (compulsion) [mind-affecting]; Level bard 1 
 Casting 
@@ -565,11 +535,10 @@ Description
 This spell causes a single creature to become confused for 1 round.
 
 ----
-[[/collapsible]]
-[[collapsible show="Contact Other Plane" hide="Contact Other Plane"]]
-----
 
-**School:** divination; Level sorcere./wizard 5 
+[[# Contact-Other-Plane]]Contact Other Plane
+
+**School:** divination; Level sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  10 minutes 
 **Components:**  V 
@@ -590,6 +559,7 @@ On rare occasions, this divination may be blocked by an act of certain deities o
 
 Avoid In./Cha Decrease: You must succeed on an Intelligence check against this DC to avoid a decrease in Intelligence and Charisma. If the check fails, your Intelligence and Charisma scores each fall to 8 for the stated duration, and you become unable to cast arcane spells. If you lose 
 Intelligence and Charisma, the effect strikes as soon as the first question is asked, and no answer is received. (The entries in parentheses are for questions that pertain to the appropriate Elemental Plane.) 
+
 Results of a Successful Contact d% is rolled for the result shown on the table: 
 True Answer: You get a true, one-word answer. Questions that cannot be answered in this way are answered randomly.
 
@@ -600,11 +570,10 @@ Lie: The entity intentionally lies to you.
 Random Answer: The entity tries to lie but doesn’t know the answer, so it makes one up.
 
 ----
-[[/collapsible]]
-[[collapsible show="Contagion" hide="Contagion"]]
-----
 
-**School:** necromancy [evil]; Level cleric 3, druid 3, sorcere./wizard 4 
+[[# Contagion]]Contagion
+
+**School:** necromancy [evil]; Level cleric 3, druid 3, sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -617,11 +586,10 @@ Target living creature touched
 The subject contracts one of the following diseases: blinding sickness, cackle fever, filth fever, mindfire, red ache, shakes, or slimy doom. Once contracted, use the standard DCs for any subsequent saving throws (use contagion’s normal save DC for the initial saving throw). For more information on these diseases, see the Glossary Chapter.
 
 ----
-[[/collapsible]]
-[[collapsible show="Contingency" hide="Contingency"]]
-----
 
-**School:** evocation; Level sorcere./wizard 6 
+[[# Contingency]]Contingency
+
+**School:** evocation; Level sorcerer/wizard 6 
 ++++ CASTING 
 **Casting Time:**  At least 10 minutes; see text 
 **Components:**  V, S, M (quicksilver and an eyelash of a spell-using creature), F (ivory statuette of you worth 1,500 gp) 
@@ -641,11 +609,10 @@ The conditions needed to bring the spell into effect must be clear, although the
 You can use only one contingency spell at a time; if a second is cast, the first one (if still active) is dispelled.
 
 ----
-[[/collapsible]]
-[[collapsible show="Continual Flame" hide="Continual Flame"]]
-----
 
-**School:** evocation [light]; Level cleric 3, sorcere./wizard 2 
+[[# Continual-Flame]]Continual Flame
+
+**School:** evocation [light]; Level cleric 3, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (ruby dust worth 50 gp) 
@@ -661,11 +628,10 @@ A flame, equivalent in brightness to a torch, springs forth from an object that 
 Light spells counter and dispel darkness spells of an equal or lower level.
 
 ----
-[[/collapsible]]
-[[collapsible show="Control Undead" hide="Control Undead"]]
-----
 
-**School:** necromancy; Level sorcere./wizard 7 
+[[# Control-Undead]]Control Undead
+
+**School:** necromancy; Level sorcerer/wizard 7 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a piece of bone and a piece of raw meat) 
@@ -680,11 +646,10 @@ This spell enables you to command undead creatures for a short period of time. Y
 Intelligent undead creatures remember that you controlled them.
 
 ----
-[[/collapsible]]
-[[collapsible show="Control Weather" hide="Control Weather"]]
-----
 
-**School:** transmutation; Level cleric 7, druid 7, sorcere./wizard 7 
+[[# Control-Weather]]Control Weather
+
+**School:** transmutation; Level cleric 7, druid 7, sorcerer/wizard 7 
 ++++ CASTING 
 **Casting Time:**  10 minutes; see text 
 **Components:**  V, S 
@@ -709,9 +674,8 @@ Control weather can do away with atmospheric phenomena (naturally occurring or o
 A druid casting this spell doubles the duration and affects a circle with a 3-mile radius.
 
 ----
-[[/collapsible]]
-[[collapsible show="Create Food and Water" hide="Create Food and Water"]]
-----
+
+[[# Create-Food-and-Water]]Create Food and Water
 
 **School:** conjuration (creation); Level cleric 3 
 ++++ CASTING 
@@ -726,9 +690,8 @@ A druid casting this spell doubles the duration and affects a circle with a 3-mi
 The food that this spell creates is simple fare of your choice—highly nourishing, if rather bland. Food so created decays and becomes inedible within 24 hours, although it can be kept fresh for another 24 hours by casting a purify food and water spell on it. The water created by this spell is just like clean rain water, and it doesn’t go bad as the food does.
 
 ----
-[[/collapsible]]
-[[collapsible show="Create Water" hide="Create Water"]]
-----
+
+[[# Create-Water]]Create Water
 
 **School:** conjuration (creation) [water]; Level cleric 0, druid 0, paladin 1 
 ++++ CASTING 
@@ -745,9 +708,8 @@ This spell generates wholesome, drinkable water, just like clean rain water. Wat
 Note: Conjuration spells can’t create substances or objects within a creature. Water weighs about 8 pounds per gallon. One cubic foot of water contains roughly 8 gallons and weighs about 60 pounds.
 
 ----
-[[/collapsible]]
-[[collapsible show="Creeping Doom" hide="Creeping Doom"]]
-----
+
+[[# Creeping-Doom]]Creeping Doom
 
 **School:** conjuration (summoning); Level druid 7 
 Casting 
@@ -764,11 +726,10 @@ This spell summons four massive swarms of biting and stinging insects. These swa
 You may summon the swarms so that they share the area of other creatures. As a standard action, you can command any number of the swarms to move toward any prey within 100 feet of you. You cannot command any swarm to move more than 100 feet away from you, and if you move more than 100 feet from any swarm, that swarm remains stationary, attacking any creatures in its area (but can be commanded again if you move within 100 feet).
 
 ----
-[[/collapsible]]
-[[collapsible show="Crushing Despair" hide="Crushing Despair"]]
-----
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 3, sorcere./wizard 4 
+[[# Crushing-Despair]]Crushing Despair
+
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 3, sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M 
@@ -784,27 +745,24 @@ An invisible cone of despair causes great sadness in the subjects. Each affected
 Crushing despair counters and dispels good hope.
 
 ----
-[[/collapsible]]
-[[collapsible show="Cure Critical Wounds" hide="Cure Critical Wounds"]]
-----
+
+[[# Cure-Critical-Wounds]]Cure Critical Wounds
 
 **School:** conjuration (healing); Level bard 4, cleric 4, druid 5 
 ++++ DESCRIPTION 
 This spell functions like cure light wounds, except that it cures 4d8 points of damage +1 point per caster level (maximum +20).
 
 ----
-[[/collapsible]]
-[[collapsible show="Cure Critical Wounds, Mass" hide="Cure Critical Wounds, Mass"]]
-----
+
+[[# Cure-Critical-Wounds-Mass]]Cure Critical Wounds, Mass
 
 **School:** conjuration (healing); Level cleric 8, druid 9 
 ++++ DESCRIPTION 
 This spell functions like mass cure light wounds, except that it cures 4d8 points of damage +1 point per caster level (maximum +40).
 
 ----
-[[/collapsible]]
-[[collapsible show="Cure Light Wounds" hide="Cure Light Wounds"]]
-----
+
+[[# Cure-Light-Wounds]]Cure Light Wounds
 
 **School:** conjuration (healing); Level bard 1, cleric 1, druid 1, paladin 1, ranger 2 
 ++++ CASTING 
@@ -821,9 +779,8 @@ When laying your hand upon a living creature, you channel positive energy that c
 Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can apply spell resistance, and can attempt a Will save to take half damage.
 
 ----
-[[/collapsible]]
-[[collapsible show="Cure Light Wounds, Mass" hide="Cure Light Wounds, Mass"]]
-----
+
+[[# Cure-Light-Wounds-Mass]]Cure Light Wounds, Mass
 
 **School:** conjuration (healing); Level bard 5, cleric 5, druid 6 
 ++++ CASTING 
@@ -841,45 +798,40 @@ Like other cure spells, mass cure light wounds deals damage to undead in its are
 Will save for half damage.
 
 ----
-[[/collapsible]]
-[[collapsible show="Cure Moderate Wounds" hide="Cure Moderate Wounds"]]
-----
+
+[[# Cure-Moderate-Wounds]]Cure Moderate Wounds
 
 **School:** conjuration (healing); Level bard 2, cleric 2, druid 3, paladin 3, ranger 3 
 ++++ DESCRIPTION 
 This spell functions like cure light wounds, except that it cures 2d8 points of damage +1 point per caster level (maximum +10).
 
 ----
-[[/collapsible]]
-[[collapsible show="Cure Moderate Wounds, Mass" hide="Cure Moderate Wounds, Mass"]]
-----
+
+[[# Cure-Moderate-Wounds, Mass]]Cure Moderate Wounds, Mass
 
 **School:** conjuration (healing); Level bard 6, cleric 6, druid 7 
 ++++ DESCRIPTION 
 This spell functions like mass cure light wounds, except that it cures 2d8 points of damage +1 point per caster level (maximum +30).
 
 ----
-[[/collapsible]]
-[[collapsible show="Cure Serious Wounds" hide="Cure Serious Wounds"]]
-----
+
+[[# Cure-Serious-Wounds]]Cure Serious Wounds
 
 **School:** conjuration (healing); Level bard 3, cleric 3, druid 4, paladin 4, ranger 4 
 ++++ DESCRIPTION 
 This spell functions like cure light wounds, except that it cures 3d8 points of damage +1 point per caster level (maximum +15).
 
 ----
-[[/collapsible]]
-[[collapsible show="Cure Serious Wounds, Mass" hide="Cure Serious Wounds, Mass"]]
-----
+
+[[# Cure-Serious Wounds-Mass]]Cure Serious Wounds, Mass
 
 **School:** conjuration (healing); Level cleric 7, druid 8 
 ++++ DESCRIPTION 
 This spell functions like mass cure light wounds, except that it cures 3d8 points of damage +1 point per caster level (maximum +35).
 
 ----
-[[/collapsible]]
-[[collapsible show="Curse Water" hide="Curse Water"]]
-----
+
+[[# Curse-Water]]Curse Water
 
 **School:** necromancy [evil];Level cleric 1 
 ++++ CASTING 
@@ -894,11 +846,10 @@ Target flask of water touched
 This spell imbues a flask (1 pint) of water with negative energy, turning it into unholy water. Unholy water damages good outsiders the way holy water damages undead and evil outsiders.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dancing Lights" hide="Dancing Lights"]]
-----
 
-**School:** evocation [light]; Level bard 0, sorcere./wizard 0 
+[[# Dancing-Lights]]Dancing Lights
+
+**School:** evocation [light]; Level bard 0, sorcerer/wizard 0 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -913,11 +864,10 @@ Depending on the version selected, you create up to four lights that resemble la
 Dancing lights can be made permanent with a permanency spell.
 
 ----
-[[/collapsible]]
-[[collapsible show="Darknes" hide="Darknes"]]
-----
 
-**School:** evocation [darkness]; Level bard 2, cleric 2, sorcere./wizard 2 
+[[# Darknes]]Darknes
+
+**School:** evocation [darkness]; Level bard 2, cleric 2, sorcerer/wizard 2 
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, ./DF (bat fur and a piece of coal) 
@@ -936,11 +886,10 @@ If darkness is cast on a small object that is then placed inside or under a ligh
 Darkness can be used to counter or dispel any light spell of equal or lower spell level.
 
 ----
-[[/collapsible]]
-[[collapsible show="Darkvision" hide="Darkvision"]]
-----
 
-**School:** transmutation; Level ranger 3, sorcere./wizard 2 
+[[# Darkvision]]Darkvision
+
+**School:** transmutation; Level ranger 3, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (either a pinch of dried carrot or an agate) 
@@ -957,11 +906,10 @@ Darkvision is black and white only but otherwise like normal sight.
 Darkvision can be made permanent with a permanency spell.
 
 ----
-[[/collapsible]]
-[[collapsible show="Daylight" hide="Daylight"]]
-----
 
-**School:** evocation [light]; Level bard 3, cleric 3, druid 3, paladin 3, sorcere./wizard 3 
+[[# Daylight]]Daylight
+
+**School:** evocation [light]; Level bard 3, cleric 3, druid 3, paladin 3, sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -980,11 +928,10 @@ Daylight brought into an area of magical darkness (or vice versa) is temporarily
 Daylight counters or dispels any darkness spell of equal or lower level, such as darkness.
 
 ----
-[[/collapsible]]
-[[collapsible show="Daze" hide="Daze"]]
-----
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 0, sorcere./wizard 0 
+[[# Daze]]Daze
+
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 0, sorcerer/wizard 0 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a pinch of wool or similar substance) 
@@ -997,11 +944,10 @@ Target one humanoid creature of 4 HD or less
 This enchantment clouds the mind of a humanoid creature with 4 or fewer Hit Dice so that it takes no actions. Humanoids of 5 or more HD are not affected. A dazed subject is not stunned, so attackers get no special advantage against it.
 
 ----
-[[/collapsible]]
-[[collapsible show="Daze Monster" hide="Daze Monster"]]
-----
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 2, sorcere./wizard 2 
+[[# Daze-Monster]]Daze Monster
+
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 2, sorcerer/wizard 2 
 ++++ EFFECT 
 **Range:** medium (100 ft. + 10 ft./level) 
 Target one living creature of 6 HD or less 
@@ -1009,9 +955,8 @@ Target one living creature of 6 HD or less
 This spell functions like daze, but daze monster can affect any one living creature of any type. Creatures of 7 or more HD are not affected.
 
 ----
-[[/collapsible]]
-[[collapsible show="Death Knell" hide="Death Knell"]]
-----
+
+[[# Death-Knell]]Death Knell
 
 **School:** necromancy [death, evil]; Level cleric 2 
 ++++ CASTING 
@@ -1028,9 +973,8 @@ You draw forth the ebbing life force of a creature and use it to fuel your own p
 Additionally, your effective caster level goes up by +1, improving spell effects dependent on caster level. This increase in effective caster level does not grant you access to more spells. These effects last for 10 minutes per HD of the subject creature.
 
 ----
-[[/collapsible]]
-[[collapsible show="Death Ward" hide="Death Ward"]]
-----
+
+[[# Death-Ward]]Death Ward
 
 **School:** necromancy; Level cleric 4, druid 5, paladin 4 
 Casting 
@@ -1049,9 +993,8 @@ This spell does not remove negative levels that the subject has already gained, 
 Death ward does not protect against other sorts of attacks, even if those attacks might be lethal.
 
 ----
-[[/collapsible]]
-[[collapsible show="Deathwatch" hide="Deathwatch"]]
-----
+
+[[# Deathwatch]]Deathwatch
 
 **School:** necromancy; Level cleric 1 
 ++++ CASTING 
@@ -1069,20 +1012,18 @@ Using the powers of necromancy, you can determine the condition of creatures nea
 Deathwatch sees through any spell or ability that allows creatures to feign death.
 
 ----
-[[/collapsible]]
-[[collapsible show="Deep Slumber" hide="Deep Slumber"]]
-----
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 3, sorcere./wizard 3 
+[[# Deep-Slumber]]Deep Slumber
+
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 3, sorcerer/wizard 3 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 ++++ DESCRIPTION 
 This spell functions like sleep, except that it affects 10 HD of creatures.
 
 ----
-[[/collapsible]]
-[[collapsible show="Deeper Darkness" hide="Deeper Darkness"]]
-----
+
+[[# Deeper-Darkness]]Deeper Darkness
 
 **School:** evocation [darkness]; Level cleric 3 
 Effect 
@@ -1093,9 +1034,8 @@ This spell functions as darkness, except that the object radiates darkness in a 
 Deeper Darkness can be used to counter or dispel any light spell of equal or lower spell level.
 
 ----
-[[/collapsible]]
-[[collapsible show="Delay Poison" hide="Delay Poison"]]
-----
+
+[[# Delay-Poison]]Delay Poison
 
 **School:** conjuration (healing); Level bard 2, cleric 2, druid 2, paladin 2, ranger 1 
 ++++ CASTING 
@@ -1110,11 +1050,10 @@ Target creature touched
 The subject becomes temporarily immune to poison. Any poison in its system or any poison to which it is exposed during the spell’s duration does not affect the subject until the spell’s duration has expired. Delay poison does not cure any damage that poison may have already done.
 
 ----
-[[/collapsible]]
-[[collapsible show="Delayed Blast Fireball" hide="Delayed Blast Fireball"]]
-----
 
-**School:** evocation [fire]; Level sorcere./wizard 7 
+[[# Delayed-Blast-Fireball]]Delayed Blast Fireball
+
+**School:** evocation [fire]; Level sorcerer/wizard 7 
 ++++ EFFECT 
 **Duration:** 5 rounds or less; see text 
 ++++ DESCRIPTION 
@@ -1123,11 +1062,10 @@ This spell functions like fireball, except that it is more powerful and can deto
 The glowing bead created by delayed blast fireball can detonate immediately if you desire, or you can choose to delay the burst for as many as 5 rounds. You select the amount of delay upon completing the spell, and that time cannot change once it has been set unless someone touches the bead. If you choose a delay, the glowing bead sits at its destination until it detonates. A creature can pick up and hurl the bead as a thrown weapon (range increment 10 feet). If a creature handles and moves the bead within 1 round of its detonation, there is a 25% chance that the bead detonates while being handled.
 
 ----
-[[/collapsible]]
-[[collapsible show="Demand" hide="Demand"]]
-----
 
-**School:** enchantment (compulsion) [mind-affecting]; Level sorcere./ wizard 8 
+[[# Demand]]Demand
+
+**School:** enchantment (compulsion) [mind-affecting]; Level sorcerer/ wizard 8 
 ++++ EFFECT 
 **Saving Throw:** Will partial; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -1136,9 +1074,8 @@ This spell functions like sending, but the message can also contain a suggestion
 The demand’s message to the creature must be 25 words or less, including the suggestion. The creature can also give a short reply immediately.
 
 ----
-[[/collapsible]]
-[[collapsible show="Destruction" hide="Destruction"]]
-----
+
+[[# Destruction]]Destruction
 
 **School:** necromancy [death]; Level cleric 7 
 ++++ CASTING 
@@ -1153,18 +1090,16 @@ Target one creature
 This spell instantly delivers 10 points of damage per caster level. If the spell slays the target, it consumes the remains utterly in holy (or unholy) fire (but not its equipment or possessions). If the target’s Fortitude saving throw succeeds, it instead takes 10d6 points of damage. The only way to restore life to a character who has failed to save against this spell (and was slain) is to use true resurrection, a carefully worded wish spell followed by resurrection, or miracle.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Chaos" hide="Detect Chaos"]]
-----
+
+[[# Detect-Chaos]]Detect Chaos
 
 **School:** divination; Level cleric 1 
 ++++ DESCRIPTION 
 This spell functions like detect evil, except that it detects the auras of chaotic creatures, clerics of chaotic deities, chaotic spells, and chaotic magic items, and you are vulnerable to an overwhelming chaotic aura if you are lawful.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Evil" hide="Detect Evil"]]
-----
+
+[[# Detect-Evil]]Detect Evil
 
 **School:** divination; Level cleric 1 
 ++++ CASTING 
@@ -1196,29 +1131,26 @@ Animals, traps, poisons, and other potential perils are not evil, and as such th
 Each round, you can turn to detect evil in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Good" hide="Detect Good"]]
-----
+
+[[# Detect-Good]]Detect Good
 
 **School:** divination; Level cleric 1 
 ++++ DESCRIPTION 
 This spell functions like detect evil, except that it detects the auras of good creatures, clerics or paladins of good deities, good spells, and good magic items, and you are vulnerable to an overwhelming good aura if you are evil. Healing potions, antidotes, and similar beneficial items are not good.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Law" hide="Detect Law"]]
-----
+
+[[# Detect-Law]]Detect Law
 
 **School:** divination; Level cleric 1 
 ++++ DESCRIPTION 
 This spell functions like detect evil, except that it detects the auras of lawful creatures, clerics of lawful deities, lawful spells, and lawful magic items, and you are vulnerable to an overwhelming lawful aura if you are chaotic.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Magic" hide="Detect Magic"]]
-----
 
-**School:** divination; Level bard 0, cleric 0, druid 0, sorcere./wizard 0 
+[[# Detect-Magic]]Detect Magic
+
+**School:** divination; Level bard 0, cleric 0, druid 0, sorcerer/wizard 0 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 Component: V, S 
@@ -1247,11 +1179,10 @@ Each round, you can turn to detect magic in a new area. The spell can penetrate 
 Detect magic can be made permanent with a permanency spell.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Poison" hide="Detect Poison"]]
-----
 
-**School:** divination; Level cleric 0, druid 0, paladin 1, ranger 1, sorcere./ wizard 0 
+[[# Detect-Poison]]Detect Poison
+
+**School:** divination; Level cleric 0, druid 0, paladin 1, ranger 1, sorcerer/ wizard 0 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -1267,11 +1198,10 @@ Wisdom check. A character with the Craft (alchemy) skill may try a DC 20 Craft (
 The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Scrying" hide="Detect Scrying"]]
-----
 
-**School:** divination; Level bard 4, sorcere./wizard 4 
+[[# Detect-Scrying]]Detect Scrying
+
+**School:** divination; Level bard 4, sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a piece of mirror and a miniature brass hearing trumpet) 
@@ -1287,11 +1217,10 @@ You immediately become aware of any attempt to observe you by means of a divinat
 If the scrying attempt originates within the area, you also know its location; otherwise, you and the scrier immediately make opposed caster level checks (1d20 + caster level). If you at least match the scrier’s result, you get a visual image of the scrier and an accurate sense of his direction and distance from you.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Secret Doors" hide="Detect Secret Doors"]]
-----
 
-**School:** divination; Level bard 1, sorcere./wizard 1 
+[[# Detect-Secret-Doors]]Detect Secret Doors
+
+**School:** divination; Level bard 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -1307,9 +1236,8 @@ You can detect secret doors, compartments, caches, and so forth. Only passages, 
 Each Additional Round: The mechanism or trigger for one particular secret portal closely examined by you. Each round, you can turn to detect secret doors in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Snares and Pits" hide="Detect Snares and Pits"]]
-----
+
+[[# Detect-Snares-and-Pits]]Detect Snares and Pits
 
 **School:** divination; Level druid 1, ranger 1 
 ++++ CASTING 
@@ -1333,11 +1261,10 @@ Each Additional Round: The general type and trigger for one particular hazard cl
 Each round, you can turn to detect snares and pits in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Thoughts" hide="Detect Thoughts"]]
-----
 
-**School:** divination [mind-affecting]; Level bard 2, sorcere./wizard 2 
+[[# Detect-Thoughts]]Detect Thoughts
+
+**School:** divination [mind-affecting]; Level bard 2, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a copper piece) 
@@ -1353,11 +1280,10 @@ You detect surface thoughts. The amount of information revealed depends on how l
 Each round, you can turn to detect thoughts in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
 ----
-[[/collapsible]]
-[[collapsible show="Detect Undead" hide="Detect Undead"]]
-----
 
-**School:** divination; Level cleric 1, paladin 1, sorcere./wizard 1 
+[[# Detect-Undead]]Detect Undead
+
+**School:** divination; Level cleric 1, paladin 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (earth from a grave) 
@@ -1384,11 +1310,10 @@ Overwhelming 1d6 days
 Each round, you can turn to detect undead in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dimension Door" hide="Dimension Door"]]
-----
 
-**School:** conjuration (teleportation); Level bard 4, sorcere./wizard 4 
+[[# Dimension-Door]]Dimension Door
+
+**School:** conjuration (teleportation); Level bard 4, sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V 
@@ -1408,11 +1333,10 @@ If you arrive in a place that is already occupied by a solid body, you and each 
 If there is no free space within 100 feet, you and each creature traveling with you take an additional 2d6 points of damage and are shunted to a free space within 1,000 feet. If there is no free space within 1,000 feet, you and each creature travelling with you take an additional 4d6 points of damage and the spell simply fails.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dimensional Anchor" hide="Dimensional Anchor"]]
-----
 
-**School:** abjuration; Level cleric 4, sorcere./wizard 4 
+[[# Dimensional-Anchor]]Dimensional Anchor
+
+**School:** abjuration; Level cleric 4, sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -1427,11 +1351,10 @@ A green ray springs from your outstretched hand. You must make a ranged touch at
 A dimensional anchor does not interfere with the movement of creatures already in ethereal or astral form when the spell is cast, nor does it block extradimensional perception or attack forms. Also, dimensional anchor does not prevent summoned creatures from disappearing at the end of a summoning spell.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dimensional Lock" hide="Dimensional Lock"]]
-----
 
-**School:** abjuration; Level cleric 8, sorcere./wizard 8 
+[[# Dimensional-Lock]]Dimensional Lock
+
+**School:** abjuration; Level cleric 8, sorcerer/wizard 8 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -1446,9 +1369,8 @@ You create a shimmering emerald barrier that completely blocks extradimensional 
 A dimensional lock does not interfere with the movement of creatures already in ethereal or astral form when the spell is cast, nor does it block extradimensional perception or attack forms. Also, the spell does not prevent summoned creatures from disappearing at the end of a summoning spell.
 
 ----
-[[/collapsible]]
-[[collapsible show="Discern Lies" hide="Discern Lies"]]
-----
+
+[[# Discern-Lies]]Discern Lies
 
 **School:** divination; Level cleric 4, paladin 3 
 ++++ CASTING 
@@ -1465,11 +1387,10 @@ Each round, you concentrate on one target, who must be within range. You know if
 Each round, you may concentrate on a different target.
 
 ----
-[[/collapsible]]
-[[collapsible show="Discern Location" hide="Discern Location"]]
-----
 
-**School:** divination; Level cleric 8, sorcere./wizard 8 
+[[# Discern-Location]]Discern Location
+
+**School:** divination; Level cleric 8, sorcerer/wizard 8 
 ++++ CASTING 
 **Casting Time:**  10 minutes 
 **Components:**  V, S, DF 
@@ -1484,11 +1405,10 @@ A discern location spell is among the most powerful means of locating creatures 
 To find a creature with the spell, you must have seen the creature or have some item that once belonged to it. To find an object, you must have touched it at least once.
 
 ----
-[[/collapsible]]
-[[collapsible show="Disguise Self" hide="Disguise Self"]]
-----
 
-**School:** illusion (glamer); Level bard 1, sorcere./wizard 1 
+[[# Disguise-Self]]Disguise Self
+
+**School:** illusion (glamer); Level bard 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -1502,11 +1422,10 @@ You make yourself—including clothing, armor, weapons, and equipment—look dif
 The spell does not provide the abilities or mannerisms of the chosen form, nor does it alter the perceived tactile (touch) or audible (sound) properties of you or your equipment. If you use this spell to create a disguise, you get a +10 bonus on the Disguise check. A creature that interacts with the glamer gets a Will save to recognize it as an illusion.
 
 ----
-[[/collapsible]]
-[[collapsible show="Disintegrate" hide="Disintegrate"]]
-----
 
-**School:** transmutation; Level sorcere./wizard 6 
+[[# Disintegrate]]Disintegrate
+
+**School:** transmutation; Level sorcerer/wizard 6 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a lodestone and a pinch of dust) 
@@ -1527,11 +1446,10 @@ A creature or object that makes a successful Fortitude save is partially affecte
 Only the first creature or object struck can be affected; that is, the ray affects only one target per casting.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dismissal" hide="Dismissal"]]
-----
 
-**School:** abjuration; Level cleric 4, sorcere./wizard 5 
+[[# Dismissal]]Dismissal
+
+**School:** abjuration; Level cleric 4, sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
@@ -1544,18 +1462,16 @@ Target one extraplanar creature
 This spell forces an extraplanar creature back to its proper plane if it fails a special Will save (DC = spell’s save DC – creature’s HD + your caster level). If the spell is successful, the creature is instantly whisked away, but there is a 20% chance of actually sending the subject to a plane other than its own.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dispel Chaos" hide="Dispel Chaos"]]
-----
+
+[[# Dispel-Chaos]]Dispel Chaos
 
 **School:** abjuration [lawful]; Level cleric 5, paladin 4 
 ++++ DESCRIPTION 
 This spell functions like dispel evil, except that you are surrounded by constant, blue, lawful energy, and the spell affects chaotic creatures and spells rather than evil ones.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dispel Evil" hide="Dispel Evil"]]
-----
+
+[[# Dispel-Evil]]Dispel Evil
 
 **School:** abjuration [good]; Level cleric 5, paladin 4 
 ++++ CASTING 
@@ -1574,29 +1490,26 @@ Second, on making a successful melee touch attack against an evil creature from 
 Third, with a touch you can automatically dispel any one enchantment spell cast by an evil creature or any one evil spell. Spells that can’t be dispelled by dispel magic also can’t be dispelled by dispel evil. Saving throws and spell resistance do not apply to this effect. This use discharges and ends the spell.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dispel Good" hide="Dispel Good"]]
-----
+
+[[# Dispel-Good]]Dispel Good
 
 **School:** abjuration [evil]; Level cleric 5 
 ++++ DESCRIPTION 
 This spell functions like dispel evil, except that you are surrounded by dark, wavering, unholy energy, and the spell affects good creatures and spells rather than evil ones.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dispel Law" hide="Dispel Law"]]
-----
+
+[[# Dispel-Law]]Dispel Law
 
 **School:** abjuration [chaotic]; Level cleric 5 
 ++++ DESCRIPTION 
 This spell functions like dispel evil, except that you are surrounded by flickering, yellow, chaotic energy, and the spell affects lawful creatures and spells rather than evil ones.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dispel Magic" hide="Dispel Magic"]]
-----
 
-**School:** abjuration; Level bard 3, cleric 3, druid 4, paladin 3, sorcere./ wizard 3 
+[[# Dispel-Magic]]Dispel Magic
+
+**School:** abjuration; Level bard 3, cleric 3, druid 4, paladin 3, sorcerer/ wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -1635,22 +1548,20 @@ You may choose to automatically succeed on dispel checks against any spell that 
 Counterspell: When dispel magic is used in this way, the spell targets a spellcaster and is cast as a counterspell. Unlike a true counterspell, however, dispel magic may not work; you must make a dispel check to counter the other spellcaster’s spell.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dispel Magic, Greater" hide="Dispel Magic, Greater"]]
-----
 
-**School:** abjuration; Level bard 5, cleric 6, druid 6, sorcere./wizard 6 
+[[# Dispel-Magic-Greater]]Dispel Magic, Greater
+
+**School:** abjuration; Level bard 5, cleric 6, druid 6, sorcerer/wizard 6 
 ++++ DESCRIPTION 
 This spell functions like dispel magic, except that the maximum caster level on your dispel check is +20 instead of +10.
 
 Additionally, greater dispel magic has a chance to dispel any effect that remove curse can remove, even if dispel magic can’t dispel that effect.
 
 ----
-[[/collapsible]]
-[[collapsible show="Displacement" hide="Displacement"]]
-----
 
-**School:** illusion (glamer); Level bard 3, sorcere./wizard 3 
+[[# Displacement]]Displacement
+
+**School:** illusion (glamer); Level bard 3, sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, M (a small loop of leather) 
@@ -1663,11 +1574,10 @@ Target creature touched
 The subject of this spell appears to be about 2 feet away from its true location. The creature benefits from a 50% miss chance as if it had total concealment. Unlike actual total concealment, displacement does not prevent enemies from targeting the creature normally. True seeing reveals its true location and negates the miss chance.
 
 ----
-[[/collapsible]]
-[[collapsible show="Disrupt Undead" hide="Disrupt Undead"]]
-----
 
-**School:** necromancy; Level sorcere./wizard 0 
+[[# Disrupt-Undead]]Disrupt Undead
+
+**School:** necromancy; Level sorcerer/wizard 0 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -1680,9 +1590,8 @@ The subject of this spell appears to be about 2 feet away from its true location
 You direct a ray of positive energy. You must make a ranged touch attack to hit, and if the ray hits an undead creature, it deals 1d6 points of damage to it.
 
 ----
-[[/collapsible]]
-[[collapsible show="Disrupting Weapon" hide="Disrupting Weapon"]]
-----
+
+[[# Disrupting-Weapon]]Disrupting Weapon
 
 **School:** transmutation; Level cleric 5 
 ++++ CASTING 
@@ -1697,9 +1606,8 @@ Targets one melee weapon
 This spell makes a melee weapon deadly to undead. Any undead creature with HD equal to or less than your caster level must succeed on a Will save or be destroyed utterly if struck in combat with this weapon. Spell resistance does not apply against the destruction effect.
 
 ----
-[[/collapsible]]
-[[collapsible show="Divination" hide="Divination"]]
-----
+
+[[# Divination]]Divination
 
 **School:** divination; Level cleric 4 
 ++++ CASTING 
@@ -1717,9 +1625,8 @@ The base chance for a correct divination is 70% + 1% per caster level, to a maxi
 As with augury, multiple divinations about the same topic by the same caster use the same dice result as the first divination spell and yield the same answer each time.
 
 ----
-[[/collapsible]]
-[[collapsible show="Divine Favor" hide="Divine Favor"]]
-----
+
+[[# Divine-Favor]]Divine Favor
 
 **School:** evocation; Level cleric 1, paladin 1 
 ++++ CASTING 
@@ -1733,9 +1640,8 @@ Target you
 Calling upon the strength and wisdom of a deity, you gain a +1 luck bonus on attack and weapon damage rolls for every three caster levels you have (at least +1, maximum +6). The bonus doesn’t apply to spell damage.
 
 ----
-[[/collapsible]]
-[[collapsible show="Divine Power" hide="Divine Power"]]
-----
+
+[[# Divine-Power]]Divine Power
 
 **School:** evocation; Level cleric 4 
 ++++ CASTING 
@@ -1749,9 +1655,8 @@ Target you
 Calling upon the divine power of your patron, you imbue yourself with strength and skill in combat. You gain a +1 luck bonus on attack rolls, weapon damage rolls, Strength checks, and Strength-based skill checks for every three caster levels you have (maximum +6). You also gain 1 temporary hit point per caster level. Whenever you make a full-attack action, you can make on additional attack at your full base attack bonus, plus any appropriate modifiers. This additional attack is not cumulative with similar effects, such as haste or weapons with the speed special ability.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dominate Animal" hide="Dominate Animal"]]
-----
+
+[[# Dominate-Animal]]Dominate Animal
 
 **School:** enchantment (compulsion) [mind-affecting]; Level druid 3 
 ++++ CASTING 
@@ -1768,22 +1673,20 @@ You can enchant an animal and direct it with simple commands such as “Attack,�
 Dominate animal establishes a mental link between you and the subject creature. The animal can be directed by silent mental command as long as it remains in range. You need not see the creature to control it. You do not receive direct sensory input from the creature, but you know what it is experiencing. Because you are directing the animal with your own intelligence, it may be able to undertake actions normally beyond its own comprehension. You need not concentrate exclusively on controlling the creature unless you are trying to direct it to do something it normally couldn’t do. Changing your instructions or giving a dominated creature a new command is the equivalent of redirecting a spell, so it is a move action.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dominate Monster" hide="Dominate Monster"]]
-----
 
-**School:** enchantment (compulsion) [mind-affecting]; Level sorcere./ wizard 9 
+[[# Dominate-Monster]]Dominate Monster
+
+**School:** enchantment (compulsion) [mind-affecting]; Level sorcerer/ wizard 9 
 ++++ EFFECT 
 Target one creature 
 ++++ DESCRIPTION 
 This spell functions like dominate person, except that the spell is not restricted by creature type.
 
 ----
-[[/collapsible]]
-[[collapsible show="Dominate Person" hide="Dominate Person"]]
-----
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 4, sorcere./wizard 5 
+[[# Dominate-Person]]Dominate Person
+
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 4, sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 round 
 **Components:**  V, S 
@@ -1813,9 +1716,8 @@ If you don’t spend at least 1 round concentrating on the spell each day, the s
 Protection from evil or a similar spell can prevent you from exercising control or using the telepathic link while the subject is so warded, but such an effect neither prevents the establishment of domination nor dispels it.
 
 ----
-[[/collapsible]]
-[[collapsible show="Doom" hide="Doom"]]
-----
+
+[[# Doom]]Doom
 
 **School:** necromancy [fear, mind-affecting]; Level cleric 1 
 ++++ CASTING 
@@ -1830,4 +1732,3 @@ Target one living creature
 This spell fills a single subject with a feeling of horrible dread that causes it to become shaken.
 
 ----
-[[/collapsible]]
