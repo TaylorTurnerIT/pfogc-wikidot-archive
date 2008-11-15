@@ -10,8 +10,8 @@ title:Main
 [[[Combat]]]
 ----
 [[[Magic]]]
-[[[Spells]]]
 [[[Spell Lists and Domains]]]
+[[[Spells]]]
 ----
 [[[Additional Rules]]]
 [[[Nonplayer Characters]]]
