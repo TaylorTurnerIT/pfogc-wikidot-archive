@@ -1,6 +1,6 @@
 title:Spells T Z
-[[collapsible show="Telepathic Bond" hide="Telepathic Bond"]]
 ----
+++ [[# Telepathic Bond]]Telepathic Bond
 
 **School:** divination; Level sorcere./wizard 5 
 ++++ CASTING 
@@ -13,19 +13,12 @@ Targets you plus one willing creature per three levels, no two of which can be m
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 You forge a telepathic bond among yourself and a number of willing creatures, each of which must have an Intelligence score of 3 or higher.
-
 Each creature included in the link is linked to all the others. The creatures can communicate telepathically through the bond regardless of language. No special power or influence is established as a result of the bond. Once the bond is formed, it works over any distance (although not from one plane to another).
-
 If desired, you may leave yourself out of the telepathic bond forged.
-
 This decision must be made at the time of casting.
-
 Telepathic bond can be made permanent with a permanency spell, though it only bonds two creatures per casting of permanency.
-
 ----
-[[/collapsible]]
-[[collapsible show="Teleport" hide="Teleport"]]
-----
+++ [[# Teleport]]Teleport
 
 **School:** conjuration (teleportation); Level sorcere./wizard 5 
 ++++ CASTING 
@@ -38,26 +31,16 @@ Target you and touched objects or other touched willing creatures
 **Saving Throw:** none and Will negates (object); Spell Resistance no and yes (object) 
 ++++ DESCRIPTION 
 This spell instantly transports you to a designated destination, which may be as distant as 100 miles per caster level. Interplanar travel is not possible.
-
 You can bring along objects as long as their weight doesn’t exceed your maximum load. You may also bring one additional willing Medium or smaller creature (carrying gear or objects up to its maximum load) or its equivalent (see below) per three caster levels. A Large creature counts as two Medium creatures, a Huge creature counts as two Large creatures, and so forth. All creatures to be transported must be in contact with one another, and at least one of those creatures must be in contact with you. As with all spells where the range is personal and the target is you, you need not make a saving throw, nor is spell resistance applicable to you. Only objects held or in use (attended) by another person receive saving throws and spell resistance.
-
 You must have some clear idea of the location and layout of the destination. The clearer your mental image, the more likely the teleportation works. Areas of strong physical or magical energy may make teleportation more hazardous or even impossible.
-
 To see how well the teleportation works, roll d% and consult the 
 Teleport table. Refer to the following information for definitions of the terms on the table.
-
 Familiarity: “Very familiar” is a place where you have been very often and where you feel at home. “Studied carefully” is a place you know well, either because you can currently see it, you’ve been there often, or you have used other means (such as scrying) to study the place for at least 1 hour. “Seen casually” is a place that you have seen more than once but with which you are not very familiar. “Viewed once” is a place that you have seen once, possibly using magic. “False destination” is a place that does not truly exist or if you are teleporting to an otherwise familiar location that no longer exists as such or has been so completely altered as to no longer be familiar to you. When traveling to a false destination, roll 1d20+80 to obtain results on the table, rather than rolling d%, since there is no real destination for you to hope to arrive at or even be off target from.
-
 On Target You appear where you want to be.
-
 Off Target You appear safely a random distance away from the destination in a random direction. Distance off target is 1d10x1d10% of the distance that was to be traveled. The direction off target is determined randomly.
-
 Similar Area You wind up in an area that’s visually or thematically similar to the target area.
-
 Generally, you appear in the closest similar place within range. If no such area exists within the spell’s range, the spell simply fails instead.
-
 Mishap: You and anyone else teleporting with you have gotten “scrambled.” You each take 1d10 points of damage, and you reroll on the chart to see where you wind up. For these rerolls, roll 1d20+80. Each time “Mishap” comes up, the characters take more damage and must reroll.
-
 Familiarity O n Target O ff Target Similar Area M ishap 
 Very familiar 01–97 98–99 100 — 
 Studied carefully 01–94 95–97 98–99 100 
@@ -65,9 +48,7 @@ Seen casually 01–88 89–94 95–98 99–100
 Viewed once 01–76 77–88 89–96 97–100 
 False destination (1d20+80) — — 81–92 93–100 
 ----
-[[/collapsible]]
-[[collapsible show="Teleport Object" hide="Teleport Object"]]
-----
+++ [[# Teleport Object]]Teleport Object
 
 **School:** conjuration (teleportation); Level sorcere./wizard 7 
 ++++ EFFECT 
@@ -76,23 +57,16 @@ Target one touched object of up to 50 lb./level and 3 cu. ft./level
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
 This spell functions like teleport, except that it teleports an object, not you. Creatures and magical forces cannot be teleported.
-
 If desired, the target object can be sent to a distant location on the 
 Ethereal Plane. In this case, the point from which the object was teleported remains faintly magical until the item is retrieved. A successful targeted dispel magic spell cast on that point brings the vanished item back from the Ethereal Plane.
-
 ----
-[[/collapsible]]
-[[collapsible show="Teleport, Greater" hide="Teleport, Greater"]]
-----
+++ [[# Teleport, Greater]]Teleport, Greater
 
 **School:** conjuration (teleportation); Level sorcere./wizard 7 
 ++++ DESCRIPTION 
 This spell functions like teleport, except that there is no range limit and there is no chance you arrive off target. In addition, you need not have seen the destination, but in that case you must have at least a reliable description of the place to which you are teleporting. If you attempt to teleport with insufficient information (or with misleading information), you disappear and simply reappear in your original location. Interplanar travel is not possible.
-
 ----
-[[/collapsible]]
-[[collapsible show="Teleportation Circle" hide="Teleportation Circle"]]
-----
+++ [[# Teleportation Circle]]Teleportation Circle
 
 **School:** conjuration (teleportation); Level sorcere./wizard 9 
 ++++ CASTING 
@@ -100,32 +74,21 @@ This spell functions like teleport, except that there is no range limit and ther
 **Components:**  V, M (amber dust to cover circle worth 1,000 gp) 
 ++++ EFFECT 
 **Range:** 0 ft.
-
 **Effect:** 5-ft.-radius circle that teleports those who activate it 
 **Duration:** 10 min./level (D) 
 **Saving Throw:** none; Spell Resistance yes 
 ++++ DESCRIPTION 
 You create a circle on the floor or other horizontal surface that teleports, as greater teleport, any creature who stands on it to a designated spot.
-
 Once you designate the destination for the circle, you can’t change it.
-
 The spell fails if you attempt to set the circle to teleport creatures into a solid object, to a place with which you are not familiar and have no clear description, or to another plane.
-
 The circle itself is subtle and nearly impossible to notice. If you intend to keep creatures from activating it accidentally, you need to mark the circle in some way.
-
 Teleportation circle can be made permanent with a permanency spell.
-
 A permanent teleportation circle that is disabled becomes inactive for 10 minutes, then can be triggered again as normal.
-
 Magic traps such as teleportation circle are hard to detect and disable.
-
 A rogue (only) can use the Perception skill to find the circle and Disable 
 Device to thwart it. The DC in each case is 25 + spell level, or 34 in the case of teleportation circle.
-
 ----
-[[/collapsible]]
-[[collapsible show="Temporal Stasis" hide="Temporal Stasis"]]
-----
+++ [[# Temporal Stasis]]Temporal Stasis
 
 **School:** transmutation; Level sorcere./wizard 8 
 ++++ CASTING 
@@ -138,11 +101,8 @@ Target creature touched
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
 You must succeed on a melee touch attack. You place the subject into a state of suspended animation. For the creature, time ceases to flow and its condition becomes fixed. The creature does not grow older. Its body functions virtually cease, and no force or effect can harm it. This state persists until the magic is removed (such as by a successful dispel magic spell or a freedom spell).
-
 ----
-[[/collapsible]]
-[[collapsible show="Time Stop" hide="Time Stop"]]
-----
+++ [[# Time Stop]]Time Stop
 
 **School:** transmutation; Level sorcere./wizard 9 
 ++++ CASTING 
@@ -154,15 +114,10 @@ Target you
 **Duration:** 1d4+1 rounds (apparent time); see text 
 ++++ DESCRIPTION 
 This spell seems to make time cease to flow for everyone but you. In fact, you speed up so greatly that all other creatures seem frozen, though they are actually still moving at their normal speeds. You are free to act for 1d4+1 rounds of apparent time. Normal and magical fire, cold, gas, and the like can still harm you. While the time stop is in effect, other creatures are invulnerable to your attacks and spells; you cannot target such creatures with any attack or spell. A spell that affects an area and has a duration longer than the remaining duration of the time stop have their normal effects on other creatures once the time stop ends. Most spellcasters use the additional time to improve their defenses, summon allies, or flee from combat.
-
 You cannot move or harm items held, carried, or worn by a creature stuck in normal time, but you can affect any item that is not in another creature’s possession.
-
 You are undetectable while time stop lasts. You cannot enter an area protected by an antimagic field while under the effect of time stop.
-
 ----
-[[/collapsible]]
-[[collapsible show="Tongues" hide="Tongues"]]
-----
+++ [[# Tongues]]Tongues
 
 **School:** divination; Level bard 2, cleric 4, sorcere./wizard 3 
 ++++ CASTING 
@@ -175,13 +130,9 @@ Target creature touched
 **Saving Throw:** Will negates (harmless); Spell Resistance no 
 ++++ DESCRIPTION 
 This spell grants the creature touched the ability to speak and understand the language of any intelligent creature, whether it is a racial tongue or a regional dialect. The subject can speak only one language at a time, although it may be able to understand several languages. Tongues does not enable the subject to speak with creatures who don’t speak. The subject can make itself understood as far as its voice carries. This spell does not predispose any creature addressed toward the subject in any way.
-
 Tongues can be made permanent with a permanency spell.
-
 ----
-[[/collapsible]]
-[[collapsible show="Touch of Fatigue" hide="Touch of Fatigue"]]
-----
+++ [[# Touch of Fatigue]]Touch of Fatigue
 
 **School:** necromancy; Level sorcere./wizard 0 
 ++++ CASTING 
@@ -194,15 +145,10 @@ Target creature touched
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
 You channel negative energy through your touch, fatiguing the target.
-
 You must succeed on a touch attack to strike a target. The subject is immediately fatigued for the spell’s duration.
-
 This spell has no effect on a creature that is already fatigued. Unlike with normal fatigue, the effect ends as soon as the spell’s duration expires.
-
 ----
-[[/collapsible]]
-[[collapsible show="Touch of Idiocy" hide="Touch of Idiocy"]]
-----
+++ [[# Touch of Idiocy]]Touch of Idiocy
 
 **School:** enchantment (compulsion) [mind-affecting]; Level sorcere./ wizard 2 
 ++++ CASTING 
@@ -216,13 +162,9 @@ Target living creature touched
 ++++ DESCRIPTION 
 With a touch, you reduce the target’s mental faculties. Your successful melee touch attack applies a 1d6 penalty to the target’s 
 Intelligence, Wisdom, and Charisma scores. This penalty can’t reduce any of these scores below 1.
-
 This spell’s effect may make it impossible for the target to cast some or all of its spells, if the requisite ability score drops below the minimum required to cast spells of that level.
-
 ----
-[[/collapsible]]
-[[collapsible show="Tree Shape" hide="Tree Shape"]]
-----
+++ [[# Tree Shape]]Tree Shape
 
 **School:** transmutation; Level druid 2, ranger 3 
 ++++ CASTING 
@@ -234,18 +176,12 @@ Target you
 **Duration:** 1 hour/level (D) 
 ++++ DESCRIPTION 
 By means of this spell, you are able to assume the form of a Large living tree or shrub or a Large dead tree trunk with a small number of limbs.
-
 The closest inspection cannot reveal that the tree in question is actually a magically concealed creature. To all normal tests you are, in fact, a tree or shrub, although a detect magic spell reveals a faint transmutation on the tree.
-
 While in tree form, you can observe all that transpires around you just as if you were in your normal form, and your hit points and save bonuses remain unaffected. You gain a +10 natural armor bonus to AC but have an effective 
 Dexterity score of 0 and a speed of 0 feet. You are immune to critical hits while in tree form. All clothing and gear carried or worn changes with you.
-
 You can dismiss tree shape as a free action (instead of as a standard action).
-
 ----
-[[/collapsible]]
-[[collapsible show="Tree Stride" hide="Tree Stride"]]
-----
+++ [[# Tree Stride]]Tree Stride
 
 **School:** conjuration (teleportation); Level druid 5, ranger 4 
 ++++ CASTING 
@@ -257,9 +193,7 @@ Target you
 **Duration:** 1 hour/level or until expended; see text 
 ++++ DESCRIPTION 
 You gain the ability to enter trees and move from inside one tree to inside another tree. The first tree you enter and all others you enter must be of the same kind, must be living, and must have girth at least equal to yours.
-
 By moving into an oak tree (for example), you instantly know the location of all other oak trees within transport range (see below) and may choose whether you want to pass into one or simply step back out of the tree you moved into. You may choose to pass to any tree of the appropriate kind within the transport range as shown on the following table.
-
 Type of Tree Transport Range 
 Oak, ash, yew 3,000 feet 
 Elm, linden 2,000 feet 
@@ -267,13 +201,9 @@ Other deciduous 1,500 feet
 Any coniferous 1,000 feet 
 All other trees 500 feet 
 You may move into a tree up to one time per caster level (passing from one tree to another counts only as moving into one tree). The spell lasts until the duration expires or you exit a tree. Each transport is a full-round action.
-
 You can, at your option, remain within a tree without transporting yourself, but you are forced out when the spell ends. If the tree in which you are concealed is chopped down or burned, you are slain if you do not exit before the process is complete.
-
 ----
-[[/collapsible]]
-[[collapsible show="True Resurrection" hide="True Resurrection"]]
-----
+++ [[# True Resurrection]]True Resurrection
 
 **School:** conjuration (healing); Level cleric 9 
 ++++ CASTING 
@@ -281,19 +211,12 @@ You can, at your option, remain within a tree without transporting yourself, but
 **Components:**  V, S, M, DF (diamond worth 25,000 gp) 
 ++++ DESCRIPTION 
 This spell functions like raise dead, except that you can resurrect a creature that has been dead for as long as 10 years per caster level.
-
 This spell can even bring back creatures whose bodies have been destroyed, provided that you unambiguously identify the deceased in some fashion (reciting the deceased’s time and place of birth or death is the most common method).
-
 Upon completion of the spell, the creature is immediately restored to full hit points, vigor, and health, with no loss of level (or Constitution points) or prepared spells.
-
 You can revive someone killed by a death effect or someone who has been turned into an undead creature and then destroyed. This spell can also resurrect elementals or outsiders, but it can’t resurrect constructs or undead creatures.
-
 Even true resurrection can’t restore to life a creature who has died of old age.
-
 ----
-[[/collapsible]]
-[[collapsible show="True Seeing" hide="True Seeing"]]
-----
+++ [[# True Seeing]]True Seeing
 
 **School:** divination; Level cleric 5, druid 7, sorcere./wizard 6 
 ++++ CASTING 
@@ -306,16 +229,11 @@ Target creature touched
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 You confer on the subject the ability to see all things as they actually are.
-
 The subject sees through normal and magical darkness, notices secret doors hidden by magic, sees the exact locations of creatures or objects under blur or displacement effects, sees invisible creatures or objects normally, sees through illusions, and sees the true form of polymorphed, changed, or transmuted things. Further, the subject can focus its vision to see into the Ethereal Plane (but not into extradimensional spaces). The range of true seeing conferred is 120 feet.
-
 True seeing, however, does not penetrate solid objects. It in no way confers 
 X-ray vision or its equivalent. It does not negate concealment, including that caused by fog and the like. True seeing does not help the viewer see through mundane disguises, spot creatures who are simply hiding, or notice secret doors hidden by mundane means. In addition, the spell effects cannot be further enhanced with known magic, so one cannot use true seeing through a crystal ball or in conjunction with clairaudienc./clairvoyance.
-
 ----
-[[/collapsible]]
-[[collapsible show="True Strike" hide="True Strike"]]
-----
+++ [[# True Strike]]True Strike
 
 **School:** divination; Level sorcere./wizard 1 
 ++++ CASTING 
@@ -327,11 +245,8 @@ Target you
 **Duration:** see text 
 ++++ DESCRIPTION 
 You gain temporary, intuitive insight into the immediate future during your next attack. Your next single attack roll (if it is made before the end of the next round) gains a +20 insight bonus. Additionally, you are not affected by the miss chance that applies to attackers trying to strike a concealed target.
-
 ----
-[[/collapsible]]
-[[collapsible show="Undeath to Death" hide="Undeath to Death"]]
-----
+++ [[# Undeath to Death]]Undeath to Death
 
 **School:** necromancy; Level cleric 6, sorcere./wizard 6 
 ++++ CASTING 
@@ -341,11 +256,8 @@ You gain temporary, intuitive insight into the immediate future during your next
 **Saving Throw:** Will negates 
 ++++ DESCRIPTION 
 This spell functions like circle of death, except that it destroys undead creatures as noted above.
-
 ----
-[[/collapsible]]
-[[collapsible show="Undetectable Alignment" hide="Undetectable Alignment"]]
-----
+++ [[# Undetectable Alignment]]Undetectable Alignment
 
 **School:** abjuration; Level bard 1, cleric 2, paladin 2 
 ++++ CASTING 
@@ -358,11 +270,8 @@ Target one creature or object
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
 An undetectable alignment spell conceals the alignment of an object or a creature from all forms of divination.
-
 ----
-[[/collapsible]]
-[[collapsible show="Unholy Aura" hide="Unholy Aura"]]
-----
+++ [[# Unholy Aura]]Unholy Aura
 
 **School:** abjuration [evil]; Level cleric 8 
 ++++ CASTING 
@@ -370,25 +279,17 @@ An undetectable alignment spell conceals the alignment of an object or a creatur
 **Components:**  V, S, F (A tiny reliquary worth 500 gp) 
 ++++ EFFECT 
 **Range:** 20 ft.
-
 Targets one creature/level in a 20-ft.-radius burst centered on you 
 **Duration:** 1 round/level (D) 
 **Saving Throw:** see text; Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 A malevolent darkness surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by good creatures, and weakening good creatures when they strike the subjects. This abjuration has four effects.
-
 First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike the effect of protection from good, this benefit applies against all attacks, not just against attacks by good creatures.
-
 Second, a warded creature gains spell resistance 25 against good spells and spells cast by good creatures.
-
 Third, the abjuration blocks possession and mental influence, just as protection from good does.
-
 Finally, if a good creature succeeds on a melee attack against a warded creature, the offending attacker takes 1d6 points of temporary Strength damage (Fortitude negates).
-
 ----
-[[/collapsible]]
-[[collapsible show="Unholy Blight" hide="Unholy Blight"]]
-----
+++ [[# Unholy Blight]]Unholy Blight
 
 **School:** evocation [evil]; Level cleric 4 
 ++++ CASTING 
@@ -401,18 +302,12 @@ Finally, if a good creature succeeds on a melee attack against a warded creature
 **Saving Throw:** Will partial; Spell Resistance yes 
 ++++ DESCRIPTION 
 You call up unholy power to smite your enemies. The power takes the form of a cold, cloying miasma of greasy darkness.
-
 Only good and neutral (not evil) creatures are harmed by the spell.
-
 The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to a good creature (or 1d6 per caster level, maximum 10d6, to a good outsider) and causes it to be sickened for 1d4 rounds. A successful 
 Will save reduces damage to half and negates the sickened effect. The effects cannot be negated by remove disease or heal, but remove curse is effective.
-
 The spell deals only half damage to creatures who are neither evil nor good, and they are not sickened. Such a creature can reduce the damage in half again (down to one-quarter) with a successful Will save.
-
 ----
-[[/collapsible]]
-[[collapsible show="Unseen Servant" hide="Unseen Servant"]]
-----
+++ [[# Unseen Servant]]Unseen Servant
 
 **School:** conjuration (creation); Level bard 1, sorcere./wizard 1 
 ++++ CASTING 
@@ -425,15 +320,10 @@ The spell deals only half damage to creatures who are neither evil nor good, and
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 An unseen servant is an invisible, mindless, shapeless force that performs simple tasks at your command. It can run and fetch things, open unstuck doors, and hold chairs, as well as clean and mend. The servant can perform only one activity at a time, but it repeats the same activity over and over again if told to do so as long as you remain within range. It can open only normal doors, drawers, lids, and the like. It has an effective Strength score of 2 (so it can lift 20 pounds or drag 100 pounds). It can trigger traps and such, but it can exert only 20 pounds of force, which is not enough to activate certain pressure plates and other devices. It can’t perform any task that requires a skill check with a DC higher than 10 or that requires a check using a skill that can’t be used untrained. Its speed is 15 feet.
-
 The servant cannot attack in any way; it is never allowed an attack roll.
-
 It cannot be killed, but it dissipates if it takes 6 points of damage from area attacks. (It gets no saves against attacks.) If you attempt to send it beyond the spell’s range (measured from your current position), the servant ceases to exist.
-
 ----
-[[/collapsible]]
-[[collapsible show="Vampiric touch" hide="Vampiric touch"]]
-----
+++ [[# Vampiric touch]]Vampiric touch
 
 **School:** necromancy; Level sorcere./wizard 3 
 ++++ CASTING 
@@ -446,11 +336,8 @@ Target living creature touched
 **Saving Throw:** none; Spell Resistance yes 
 ++++ DESCRIPTION 
 You must succeed on a melee touch attack. Your touch deals 1d6 points of damage per two caster levels (maximum 10d6). You gain temporary hit points equal to the damage you deal. You can’t gain more than the subject’s current hit points +10, which is enough to kill the subject. The temporary hit points disappear 1 hour later.
-
 ----
-[[/collapsible]]
-[[collapsible show="Ventriloquism" hide="Ventriloquism"]]
-----
+++ [[# Ventriloquism]]Ventriloquism
 
 **School:** illusion (figment); Level bard 1, sorcere./wizard 1 
 ++++ CASTING 
@@ -463,11 +350,8 @@ You must succeed on a melee touch attack. Your touch deals 1d6 points of damage 
 **Saving Throw:** Will disbelief (if interacted with); Spell Resistance no 
 ++++ DESCRIPTION 
 You can make your voice (or any sound that you can normally make vocally) seem to issue from someplace else. You can speak in any language you know. With respect to such voices and sounds, anyone who hears the sound and rolls a successful save recognizes it as illusory (but still hears it).
-
 ----
-[[/collapsible]]
-[[collapsible show="Virtue" hide="Virtue"]]
-----
+++ [[# Virtue]]Virtue
 
 **School:** transmutation; Level cleric 0, druid 0, paladin 1 
 ++++ CASTING 
@@ -477,26 +361,19 @@ You can make your voice (or any sound that you can normally make vocally) seem t
 **Range:** touch 
 Target creature touched 
 **Duration:** 1 min.
-
 **Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 The subject gains 1 temporary hit point.
-
 ----
-[[/collapsible]]
-[[collapsible show="Vision" hide="Vision"]]
-----
+++ [[# Vision]]Vision
 
 **School:** divination; Level sorcere./wizard 7 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 ++++ DESCRIPTION 
 This spell functions like legend lore, except that it works more quickly and produces some strain on you. You pose a question about some person, place, or object, then cast the spell. If the person or object is at hand or if you are in the place in question, you receive a vision about it by succeeding on a caster level check (1d20 +1 per caster level; maximum +25) against DC 20. If only detailed information on the person, place, or object is known, the DC is 25, and the information gained is incomplete. If only rumors are known, the DC is 30, and the information gained is vague.
-
 ----
-[[/collapsible]]
-[[collapsible show="Wail of the Banshee" hide="Wail of the Banshee"]]
-----
+++ [[# Wail of the Banshee]]Wail of the Banshee
 
 **School:** necromancy [death, sonic]; Level sorcere./wizard 9 
 ++++ CASTING 
@@ -509,11 +386,8 @@ Target one living creature/level within a 40-ft.-radius spread
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
 You emit a terrible scream that possibly kills creatures that hear it (except for yourself ). The spell affects up to one creature per caster level, inflicting 10 points of damage per caster level. Creatures closest to the point of origin are affected first.
-
 ----
-[[/collapsible]]
-[[collapsible show="Wall of Fire" hide="Wall of Fire"]]
-----
+++ [[# Wall of Fire]]Wall of Fire
 
 **School:** evocation [fire]; Level druid 5, sorcere./wizard 4 
 ++++ CASTING 
@@ -526,14 +400,10 @@ You emit a terrible scream that possibly kills creatures that hear it (except fo
 **Saving Throw:** none; Spell Resistance yes 
 ++++ DESCRIPTION 
 An immobile, blazing curtain of shimmering violet fire springs into existence. One side of the wall, selected by you, sends forth waves of heat, dealing 2d4 points of fire damage to creatures within 10 feet and 1d4 points of fire damage to those past 10 feet but within 20 feet. The wall deals this damage when it appears and on your turn each round to all creatures in the area. In addition, the wall deals 2d6 points of fire damage +1 point of fire damage per caster level (maximum +20) to any creature passing through it. The wall deals double damage to undead creatures.
-
 If you evoke the wall so that it appears where creatures are, each creature takes damage as if passing through the wall. If any 5-foot length of wall takes 20 points of cold damage or more in 1 round, that length goes out. (Do not divide cold damage by 4, as normal for objects.) 
 Wall of fire can be made permanent with a permanency spell. A permanent wall of fire that is extinguished by cold damage becomes inactive for 10 minutes, then reforms at normal strength.
-
 ----
-[[/collapsible]]
-[[collapsible show="Wall of Force" hide="Wall of Force"]]
-----
+++ [[# Wall of Force]]Wall of Force
 
 **School:** evocation [force]; Level sorcere./wizard 5 
 ++++ CASTING 
@@ -546,15 +416,10 @@ Wall of fire can be made permanent with a permanency spell. A permanent wall of 
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 A wall of force spell creates an invisible wall of force. The wall cannot move, it is immune to damage of all kinds, and it is unaffected by most spells, including dispel magic. Disintegrate immediately destroys it, as does a rod of cancellation, a sphere of annihilation, or a mage’s disjunction spell. Breath weapons and spells cannot pass through the wall in either direction, although dimension door, teleport, and similar effects can bypass the barrier. It blocks ethereal creatures as well as material ones (though ethereal creatures can usually get around the wall by floating under or over it through material floors and ceilings). Gaze attacks can operate through a wall of force.
-
 The caster can form the wall into a flat, vertical plane whose area is up to one 10-foot square per level. The wall must be continuous and unbroken when formed. If its surface is broken by any object or creature, the spell fails.
-
 Wall of force can be made permanent with a permanency spell.
-
 ----
-[[/collapsible]]
-[[collapsible show="Wall of Ice" hide="Wall of Ice"]]
-----
+++ [[# Wall of Ice]]Wall of Ice
 
 **School:** evocation [cold]; Level sorcere./wizard 4 
 ++++ CASTING 
@@ -568,24 +433,15 @@ Wall of force can be made permanent with a permanency spell.
 ++++ DESCRIPTION 
 This spell creates an anchored plane of ice or a hemisphere of ice, depending on the version selected. A wall of ice cannot form in an area occupied by physical objects or creatures. Its surface must be smooth and unbroken when created. Any creature adjacent to the wall when it is created may attempt a 
 Reflex save to disrupt the wall as it is being formed. A successful save indicates that the spell automatically fails. Fire can melt a wall of ice, and it deals full damage to the wall (instead of the normal half damage taken by objects).
-
 Suddenly melting a wall of ice creates a great cloud of steamy fog that lasts for 10 minutes.
-
 Ice Plane: A sheet of strong, hard ice appears. The wall is 1 inch thick per caster level. It covers up to a 10-foot-square area per caster level (so a 10th-level wizard can create a wall of ice 100 feet long and 10 feet high, a wall 50 feet long and 20 feet high, or any other combination of length and height that does not exceed 1,000 square feet). The plane can be oriented in any fashion as long as it is anchored. A vertical wall need only be anchored on the floor, while a horizontal or slanting wall must be anchored on two opposite sides.
-
 Each 10-foot square of wall has 3 hit points per inch of thickness. Creatures can hit the wall automatically. A section of wall whose hit points drop to 0 is breached. If a creature tries to break through the wall with a single attack, the 
 DC for the Strength check is 15 + caster level.
-
 Even when the ice has been broken through, a sheet of frigid air remains.
-
 Any creature stepping through it (including the one who broke through the wall) takes 1d6 points of cold damage +1 point per caster level (no save).
-
 Hemisphere: The wall takes the form of a hemisphere whose maximum radius is 3 feet + 1 foot per caster level. The hemisphere is as hard to break through as the ice plane form, but it does not deal damage to those who go through a breach.
-
 ----
-[[/collapsible]]
-[[collapsible show="Wall of Stone" hide="Wall of Stone"]]
-----
+++ [[# Wall of Stone]]Wall of Stone
 
 **School:** conjuration (creation) [earth]; Level cleric 5, druid 6, sorcere./ wizard 5 
 ++++ CASTING 
@@ -598,23 +454,14 @@ Hemisphere: The wall takes the form of a hemisphere whose maximum radius is 3 fe
 **Saving Throw:** see text; Spell Resistance no 
 ++++ DESCRIPTION 
 This spell creates a wall of rock that merges into adjoining rock surfaces.
-
 A wall of stone is 1 inch thick per four caster levels and composed of up to one 5-foot square per level. You can double the wall’s area by halving its thickness. The wall cannot be conjured so that it occupies the same space as a creature or another object.
-
 Unlike a wall of iron, you can create a wall of stone in almost any shape you desire. The wall created need not be vertical, nor rest upon any firm foundation; however, it must merge with and be solidly supported by existing stone. It can be used to bridge a chasm, for instance, or as a ramp. For this use, if the span is more than 20 feet, the wall must be arched and buttressed. This requirement reduces the spell’s area by half.
-
 The wall can be crudely shaped to allow crenellations, battlements, and so forth by likewise reducing the area.
-
 Like any other stone wall, this one can be destroyed by a disintegrate spell or by normal means such as breaking and chipping. Each 5-foot square of the wall has 15 hit points per inch of thickness and hardness 8. A section of wall whose hit points drop to 0 is breached. If a creature tries to break through the wall with a single attack, the DC for the Strength check is 20 + 2 per inch of thickness.
-
 It is possible, but difficult, to trap mobile opponents within or under a wall of stone, provided the wall is shaped so it can hold the creatures.
-
 Creatures can avoid entrapment with successful Reflex saves.
-
 ----
-[[/collapsible]]
-[[collapsible show="Warp Wood" hide="Warp Wood"]]
-----
+++ [[# Warp Wood]]Warp Wood
 
 **School:** transmutation; Level druid 2 
 ++++ CASTING 
@@ -627,22 +474,14 @@ Target 1 Small wooden object/level, all within a 20-ft. radius
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
 You cause wood to bend and warp, permanently destroying its straightness, form, and strength. A warped door springs open (or becomes stuck, requiring a Strength check to open, at your option).
-
 A boat or ship springs a leak. Warped ranged weapons are useless. A warped melee weapon causes a –4 penalty on attack rolls.
-
 You may warp one Small or smaller object or its equivalent per caster level. A Medium object counts as two Small objects, a Large object as four, a Huge object as eight, a Gargantuan object as sixteen, and a 
 Colossal object as thirty-two.
-
 Alternatively, you can unwarp wood (effectively warping it back to normal) with this spell. Make whole, on the other hand, does no good in repairing a warped item.
-
 You can combine multiple consecutive warp wood spells to warp (or unwarp) an object that is too large for you to warp with a single spell.
-
 Until the object is completely warped, it suffers no ill effects.
-
 ----
-[[/collapsible]]
-[[collapsible show="Water Breat hing" hide="Water Breat hing"]]
-----
+++ [[# Water Breat hing]]Water Breat hing
 
 **School:** transmutation; Level cleric 3, druid 3, sorcere./wizard 3 
 ++++ CASTING 
@@ -655,11 +494,8 @@ Target living creatures touched
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 The transmuted creatures can breathe water freely. Divide the duration evenly among all the creatures you touch. The spell does not make creatures unable to breathe air.
-
 ----
-[[/collapsible]]
-[[collapsible show="Water Wal k" hide="Water Wal k"]]
-----
+++ [[# Water Wal k]]Water Wal k
 
 **School:** transmutation [water]; Level cleric 3, ranger 3 
 ++++ CASTING 
@@ -672,13 +508,9 @@ Targets one touched creature/level
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 The transmuted creatures can tread on any liquid as if it were firm ground. Mud, oil, snow, quicksand, running water, ice, and even lava can be traversed easily, since the subjects’ feet hover an inch or two above the surface. Creatures crossing molten lava still take damage from the heat because they are near it. The subjects can walk, run, charge, or otherwise move across the surface as if it were normal ground.
-
 If the spell is cast underwater (or while the subjects are partially or wholly submerged in whatever liquid they are in), the subjects are borne toward the surface at 60 feet per round until they can stand on it.
-
 ----
-[[/collapsible]]
-[[collapsible show="Waves of Exhaustion" hide="Waves of Exhaustion"]]
-----
+++ [[# Waves of Exhaustion]]Waves of Exhaustion
 
 **School:** necromancy; Level sorcere./wizard 7 
 ++++ CASTING 
@@ -686,17 +518,13 @@ If the spell is cast underwater (or while the subjects are partially or wholly s
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** 60 ft.
-
 **Area:** cone-shaped burst 
 **Duration:** instantaneous 
 **Saving Throw:** no; Spell Resistance yes 
 ++++ DESCRIPTION 
 Waves of negative energy cause all living creatures in the spell’s area to become exhausted. This spell has no effect on a creature that is already exhausted.
-
 ----
-[[/collapsible]]
-[[collapsible show="Waves of Fatigue" hide="Waves of Fatigue"]]
-----
+++ [[# Waves of Fatigue]]Waves of Fatigue
 
 **School:** necromancy; Level sorcere./wizard 5 
 ++++ CASTING 
@@ -704,17 +532,13 @@ Waves of negative energy cause all living creatures in the spell’s area to bec
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** 30 ft.
-
 **Area:** cone-shaped burst 
 **Duration:** instantaneous 
 **Saving Throw:** no; Spell Resistance yes 
 ++++ DESCRIPTION 
 Waves of negative energy render all living creatures in the spell’s area fatigued. This spell has no effect on a creature that is already fatigued.
-
 ----
-[[/collapsible]]
-[[collapsible show="Web" hide="Web"]]
-----
+++ [[# Web]]Web
 
 **School:** conjuration (creation); Level sorcere./wizard 2 
 Casting 
@@ -727,32 +551,21 @@ Effect
 **Saving Throw:** Reflex negates; see text; Spell Resistance no 
 Description 
 Web creates a many-layered mass of strong, sticky strands. These strands trap those caught in them. The strands are similar to spider webs but far larger and tougher. These masses must be anchored to two or more solid and diametrically opposed points or else the web collapses upon itself and disappears. Creatures caught within a web become grappled by the sticky fibers. Attacking a creature in a web doesn’t cause you to become grappled.
-
 Anyone in the effect’s area when the spell is cast must make a Reflex save. If this save succeeds, the creature is inside the webs, but is otherwise unaffected. If the save fails, the creature gains the grappled condition, but can break free by making a combat maneuver check or Escape Artist check as a standard action against the DC of this spell. The entire area of the web is considered difficult terrain.
-
 If you have at least 5 feet of web between you and an opponent, it provides cover. If you have at least 20 feet of web between you, it provides total cover.
-
 The strands of a web spell are flammable. A magic flaming sword can slash them away as easily as a hand brushes away cobwebs. Any fire can set the webs alight and burn away one 5-foot square in 1 round. All creatures within flaming webs take 2d4 points of fire damage from the flames.
-
 Web can be made permanent with a permanency spell. A permanent web that is damaged (but not destroyed) regrows in 10 minutes.
-
 ----
-[[/collapsible]]
-[[collapsible show="Weird" hide="Weird"]]
-----
+++ [[# Weird]]Weird
 
 **School:** illusion (phantasm) [fear, mind-affecting]; Level sorcere./wizard 9 
 ++++ EFFECT 
 Targets any number of creatures, no two of which can be more than 30 ft. apart 
 ++++ DESCRIPTION 
 This spell functions like phantasmal killer, except it can affect more than one creature. Only the affected creatures see the phantasmal creatures attacking them, though you see the attackers as shadowy shapes.
-
 If a subject’s Fortitude save succeeds, it still takes 3d6 points of damage and is stunned for 1 round. The subject also takes 1d4 points of temporary Strength damage.
-
 ----
-[[/collapsible]]
-[[collapsible show="Whispering Wind" hide="Whispering Wind"]]
-----
+++ [[# Whispering Wind]]Whispering Wind
 
 **School:** transmutation [air]; Level bard 2, sorcere./wizard 2 
 ++++ CASTING 
@@ -765,17 +578,11 @@ If a subject’s Fortitude save succeeds, it still takes 3d6 points of damage an
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 You send a message or sound on the wind to a designated spot. The whispering wind travels to a specific location within range that is familiar to you, provided that it can find a way to the location. A whispering wind is as gentle and unnoticed as a zephyr until it reaches the location. It then delivers its whisper-quiet message or other sound. Note that the message is delivered regardless of whether anyone is present to hear it.
-
 The wind then dissipates.
-
 You can prepare the spell to bear a message of no more than twentyfive words, cause the spell to deliver other sounds for 1 round, or merely have the whispering wind seem to be a faint stirring of the air. You can likewise cause the whispering wind to move as slowly as 1 mile per hour or as quickly as 1 mile per 10 minutes.
-
 When the spell reaches its objective, it swirls and remains in place until the message is delivered. As with magic mouth, whispering wind cannot speak verbal components, use command words, or activate magical effects.
-
 ----
-[[/collapsible]]
-[[collapsible show="Wind Walk" hide="Wind Walk"]]
-----
+++ [[# Wind Walk]]Wind Walk
 
 **School:** transmutation [air]; Level cleric 6, druid 7 
 ++++ CASTING 
@@ -788,19 +595,12 @@ Targets you and one touched creature per three levels
 **Saving Throw:** no and Will negates (harmless); Spell Resistance no and yes (harmless) 
 ++++ DESCRIPTION 
 You alter the substance of your body to a cloudlike vapor (as the gaseous form spell) and move through the air, possibly at great speed. You can take other creatures with you, each of which acts independently.
-
 Normally, a wind walker flies at a speed of 10 feet with perfect maneuverability.
-
 If desired by the subject, a magical wind wafts a wind walker along at up to 600 feet per round (60 mph) with poor maneuverability. Wind walkers are not invisible but rather appear misty and translucent. If fully clothed in white, they are 80% likely to be mistaken for clouds, fog, vapors, or the like.
-
 A wind walker can regain its physical form as desired and later resume the cloud form. Each change to and from vaporous form takes 5 rounds, which counts toward the duration of the spell (as does any time spent in physical form). As noted above, you can dismiss the spell, and you can even dismiss it for individual wind walkers and not others.
-
 For the last minute of the spell’s duration, a wind walker in cloud form automatically descends 60 feet per round (for a total of 600 feet), though it may descend faster if it wishes. This descent serves as a warning that the spell is about to end.
-
 ----
-[[/collapsible]]
-[[collapsible show="Wind Wall" hide="Wind Wall"]]
-----
+++ [[# Wind Wall]]Wind Wall
 
 **School:** evocation [air]; Level cleric 3, druid 3, ranger 2, sorcere./wizard 3 
 ++++ CASTING 
@@ -813,13 +613,9 @@ For the last minute of the spell’s duration, a wind walker in cloud form autom
 **Saving Throw:** none; see text; Spell Resistance yes 
 ++++ DESCRIPTION 
 An invisible vertical curtain of wind appears. It is 2 feet thick and of considerable strength. It is a roaring blast sufficient to blow away any bird smaller than an eagle, or tear papers and similar materials from unsuspecting hands. (A Reflex save allows a creature to maintain its grasp on an object.) Tiny and Small flying creatures cannot pass through the barrier. Loose materials and cloth garments fly upward when caught in a wind wall. Arrows and bolts are deflected upward and miss, while any other normal ranged weapon passing through the wall has a 30% miss chance. (A giant-thrown boulder, a siege engine projectile, and other massive ranged weapons are not affected.) Gases, most gaseous breath weapons, and creatures in gaseous form cannot pass through the wall (although it is no barrier to incorporeal creatures).
-
 While the wall must be vertical, you can shape it in any continuous path along the ground that you like. It is possible to create cylindrical or square wind walls to enclose specific points.
-
 ----
-[[/collapsible]]
-[[collapsible show="Wish" hide="Wish"]]
-----
+++ [[# Wish]]Wish
 
 **School:** universal; Level sorcere./wizard 9 
 Casting 
@@ -832,17 +628,12 @@ Target, Effect, Area see text
 **Saving Throw:** none, see text; Spell Resistance yes 
 Description 
 Wish is the mightiest spell a wizard or sorcerer can cast. By simply speaking aloud, you can alter reality to better suit you. Even wish, however, has its limits. A wish can produce any one of the following effects. - Duplicate any wizard or sorcerer spell of 8th level or lower, provided the spell is not of a school prohibited to you. - Duplicate any wizard or sorcerer spell of 7th level or lower even if it’s of a prohibited school. - Duplicate any other spell of 6th level or lower, provided the spell is not of a school prohibited to you. - Duplicate any other spell of 5th level or lower even if it’s of a prohibited school. - Undo the harmful effects of many other spells, such as gea./quest or insanity. - Grant a creature a +1 inherent bonus to an ability score by permanently reducing another ability score. Two to five wish spells cast in immediate succession can grant a creature a +2 to +5 inherent bonus to an ability score (two wishes for a +2 inherent bonus, three for a +3 inherent bonus, and so on). Inherent bonuses are instantaneous, so they cannot be dispelled. Note: An inherent bonus may not exceed +5 for a single ability score, and inherent bonuses to a particular ability score do not stack, so only the best one applies. An ability score reduced in this way cannot be restored except through casting another wish (causing another ability score to drop). - Remove injuries and afflictions. A single wish can aid one creature per caster level, and all subjects are cured of the same kind of affliction. For example, you could heal all the damage you and your companions have taken, or remove all poison effects from everyone in the party, but not do both with the same wish. - Revive the dead. A wish can bring a dead creature back to life by duplicating a resurrection spell. A wish can revive a dead creature whose body has been destroyed, but the task takes two wishes, one to recreate the body and another to infuse the body with life again. A wish cannot prevent a character who was brought back to life from gaining a permanent negative level. - Transport travelers. A wish can lift one creature per caster level from anywhere on any plane and place those creatures anywhere else on any plane regardless of local conditions. An unwilling target gets a Will save to negate the effect, and spell resistance (if any) applies. - Undo misfortune. A wish can undo a single recent event. The wish forces a reroll of any roll made within the last round (including your last turn). Reality reshapes itself to accommodate the new result. For example, a wish could undo an opponent’s successful save, a foe’s successful critical hit (either the attack roll or the critical roll), a friend’s failed save, and so on. The reroll, however, may be as bad as or worse than the original roll. An unwilling target gets a Will save to negate the effect, and spell resistance (if any) applies.
-
 You may try to use a wish to produce greater effects than these, but doing so is dangerous. (The wish may pervert your intent into a literal but undesirable fulfillment or only a partial fulfillment.) 
 Duplicated spells allow saves and spell resistance as normal (but save 
 DCs are for 9th-level spells).
-
 When a wish duplicates a spell with a material component that costs more than 10,000 gp, you must provide that component (in addition to the 25,000 gp diamond component for this spell).
-
 ----
-[[/collapsible]]
-[[collapsible show="Wood Shape" hide="Wood Shape"]]
-----
+++ [[# Wood Shape]]Wood Shape
 
 **School:** transmutation; Level druid 2 
 ++++ CASTING 
@@ -855,11 +646,8 @@ Target one touched piece of wood no larger than 10 cu. ft. + 1 cu. ft./level
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
 Wood shape enables you to form one existing piece of wood into any shape that suits your purpose. While it is possible to make crude coffers, doors, and so forth, fine detail isn’t possible. There is a 30% chance that any shape that includes moving parts simply doesn’t work.
-
 ----
-[[/collapsible]]
-[[collapsible show="Word of Recall" hide="Word of Recall"]]
-----
+++ [[# Word of Recall]]Word of Recall
 
 **School:** conjuration (teleportation); Level cleric 6, druid 8 
 ++++ CASTING 
@@ -872,13 +660,9 @@ Target you and touched objects or other willing creatures
 **Saving Throw:** none or Will negates (harmless, object); Spell Resistance no or yes (harmless, object) 
 ++++ DESCRIPTION 
 Word of recall teleports you instantly back to your sanctuary when the word is uttered. You must designate the sanctuary when you prepare the spell, and it must be a very familiar place. The actual point of arrival is a designated area no larger than 10 feet by 10 feet. You can be transported any distance within a plane but cannot travel between planes. You can transport, in addition to yourself, any objects you carry, as long as their weight doesn’t exceed your maximum load. You may also bring one additional willing Medium or smaller creature (carrying gear or objects up to its maximum load) or its equivalent per three caster levels. A Large creature counts as two Medium creatures, a Huge creature counts as two Large creatures, and so forth. All creatures to be transported must be in contact with one another, and at least one of those creatures must be in contact with you. Exceeding this limit causes the spell to fail.
-
 An unwilling creature can’t be teleported by word of recall. Likewise, a creature’s Will save (or spell resistance) prevents items in its possession from being teleported. Unattended, nonmagical objects receive no saving throw.
-
 ----
-[[/collapsible]]
-[[collapsible show="Zone of Silence" hide="Zone of Silence"]]
-----
+++ [[# Zone of Silence]]Zone of Silence
 
 **School:** illusion (glamer); Level bard 4 
 ++++ CASTING 
@@ -890,11 +674,8 @@ An unwilling creature can’t be teleported by word of recall. Likewise, a creat
 **Duration:** 1 hour/level (D) 
 ++++ DESCRIPTION 
 By casting zone of silence, you manipulate sound waves in your immediate vicinity so that you and those within the spell’s area can converse normally, yet no one outside can hear your voices or any other noises from within, including language-dependent or sonic spell effects. This effect is centered on you and moves with you. Anyone who enters the zone immediately becomes subject to its effects, but those who leave are no longer affected. Note, however, that a successful Perception check to read lips can still reveal what’s said inside a zone of silence.
-
 ----
-[[/collapsible]]
-[[collapsible show="Zone of Truth" hide="Zone of Truth"]]
-----
+++ [[# Zone of Truth]]Zone of Truth
 
 **School:** enchantment (compulsion) [mind-affecting]; Level cleric 2, paladin 2 
 ++++ CASTING 
@@ -906,5 +687,4 @@ By casting zone of silence, you manipulate sound waves in your immediate vicinit
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates; Spell Resistance yes 
 ++++ DESCRIPTION 
-Creatures within the emanation area (or those who enter it) can’t speak any deliberate and intentional lies. Each potentially affected creature is allowed a save to avoid the effects when the spell is cast or when the creature first enters the emanation area. Affected creatures are aware of this enchantment. Therefore, they may avoid answering questions to which they would normally respond with a lie, or they may be evasive as long as they remain within the boundaries of the truth. Creatures who leave the area are free to speak as they choose.   
-[[/collapsible]]
+Creatures within the emanation area (or those who enter it) can’t speak any deliberate and intentional lies. Each potentially affected creature is allowed a save to avoid the effects when the spell is cast or when the creature first enters the emanation area. Affected creatures are aware of this enchantment. Therefore, they may avoid answering questions to which they would normally respond with a lie, or they may be evasive as long as they remain within the boundaries of the truth. Creatures who leave the area are free to speak as they choose.
