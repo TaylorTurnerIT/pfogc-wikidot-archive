@@ -94,7 +94,7 @@ title:Spells
 [[[spells-c-d#Cure-Moderate-Wounds|Cure Moderate Wounds]]]
 [[[spells-c-d#Cure-Moderate-Wounds-Mass|Cure Moderate Wounds, Mass]]]
 [[[spells-c-d#Cure-Serious-Wounds|Cure Serious Wounds]]]
-[[[spells-c-d#Cure-Serious Wounds-Mass|Cure Serious Wounds, Mass]]]
+[[[spells-c-d#Cure-Serious-Wounds-Mass|Cure Serious Wounds, Mass]]]
 [[[spells-c-d#Curse-Water|Curse Water]]]
 [[[spells-c-d#Dancing-Lights|Dancing Lights]]]
 [[[spells-c-d#Darknes|Darknes]]]
