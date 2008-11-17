@@ -1,8 +1,8 @@
 title:Spells H L
-[[collapsible show="Hallucinatory Terrain" hide="Hallucinatory Terrain"]]
 ----
+++ [[# Hallucinatory-Terrain]]Hallucinatory Terrain
 
-**School:** illusion (glamer); Level bard 4, sorcere./wizard 4 
+**School:** illusion (glamer); Level bard 4, sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  10 minutes 
 **Components:**  V, S, M (a stone, a twig, and a green leaf ) 
@@ -13,11 +13,8 @@ title:Spells H L
 **Saving Throw:** Will disbelief (if interacted with); Spell Resistance no 
 ++++ DESCRIPTION 
 You make natural terrain look, sound, and smell like some other sort of natural terrain. Structures, equipment, and creatures within the area are not hidden or changed in appearance.
-
 ----
-[[/collapsible]]
-[[collapsible show="Harm" hide="Harm"]]
-----
+++ [[# Harm]]Harm
 
 **School:** necromancy; Level cleric 6 
 ++++ CASTING 
@@ -30,15 +27,11 @@ Target creature touched
 **Saving Throw:** Will half; see text; Spell Resistance yes 
 ++++ DESCRIPTION 
 Harm charges a subject with negative energy that deals 10 points of damage per caster level (to a maximum of 150 points at 15th level). If the creature successfully saves, harm deals half this amount, but it cannot reduce the target’s hit points to less than 1.
-
 If used on an undead creature, harm acts like heal.
-
 ----
-[[/collapsible]]
-[[collapsible show="Haste" hide="Haste"]]
-----
+++ [[# Haste]]Haste
 
-**School:** transmutation; Level bard 3, sorcere./wizard 3 
+**School:** transmutation; Level bard 3, sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a shaving of licorice root) 
@@ -49,18 +42,12 @@ Targets one creature/level, no two of which can be more than 30 ft. apart
 **Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 The transmuted creatures move and act more quickly than normal. This extra speed has several effects.
-
 When making a full attack action, a hasted creature may make one extra attack with any weapon he is holding. The attack is made using the creature’s full base attack bonus, plus any modifiers appropriate to the situation. (This effect is not cumulative with similar effects, such as that provided by a weapon of speed, nor does it actually grant an extra action, so you can’t use it to cast a second spell or otherwise take an extra action in the round.) 
 A hasted creature gains a +1 bonus on attack rolls and a +1 dodge bonus to AC and Reflex saves. Any condition that makes you lose your Dexterity bonus to Armor Class (if any) also makes you lose dodge bonuses.
-
 All of the hasted creature’s modes of movement (including land movement, burrow, climb, fly, and swim) increase by 30 feet, to a maximum of twice the subject’s normal speed using that form of movement. This increase counts as an enhancement bonus, and it affects the creature’s jumping distance as normal for increased speed.
-
 Multiple haste effects don’t stack. Haste dispels and counters slow.
-
 ----
-[[/collapsible]]
-[[collapsible show="Heal" hide="Heal"]]
-----
+++ [[# Heal]]Heal
 
 **School:** conjuration (healing); Level cleric 6, druid 7 
 ++++ CASTING 
@@ -73,15 +60,10 @@ Target creature touched
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 Heal enables you to channel positive energy into a creature to wipe away injury and afflictions. It immediately ends any and all of the following adverse conditions affecting the target: ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, feebleminded, insanity, nauseated, sickened, stunned, and poisoned. It also cures 10 hit points of damage per level of the caster, to a maximum of 150 points at 15th level.
-
 Heal does not remove negative levels or restore permanently drained ability score points.
-
 If used against an undead creature, heal instead acts like harm.
-
 ----
-[[/collapsible]]
-[[collapsible show="Heal , Mass" hide="Heal , Mass"]]
-----
+++ [[# Heal-Mass]]Heal , Mass
 
 **School:** conjuration (healing); Level cleric 9 
 ++++ EFFECT 
@@ -89,11 +71,8 @@ If used against an undead creature, heal instead acts like harm.
 Targets one or more creatures, no two of which can be more than 30 ft. apart 
 ++++ DESCRIPTION 
 This spell functions like heal, except as noted above. The maximum number of hit points restored to each creature is 250.
-
 ----
-[[/collapsible]]
-[[collapsible show="Heal Mount" hide="Heal Mount"]]
-----
+++ [[# Heal-Mount]]Heal Mount
 
 **School:** conjuration (healing); Level paladin 3 
 ++++ CASTING 
@@ -106,11 +85,8 @@ Target your mount touched
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 This spell functions like heal, but it affects only the paladin’s special mount (typically a warhorse).
-
 ----
-[[/collapsible]]
-[[collapsible show="Heat Metal" hide="Heat Metal"]]
-----
+++ [[# Heat-Metal]]Heat Metal
 
 **School:** transmutation [fire]; Level druid 2 
 ++++ CASTING 
@@ -123,20 +99,13 @@ Target metal equipment of one creature per two levels, no two of which can be mo
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
 Heat metal makes metal extremely warm. Unattended, nonmagical metal gets no saving throw. Magical metal is allowed a saving throw against the spell. An item in a creature’s possession uses the creature’s saving throw bonus unless its own is higher.
-
 A creature takes fire damage if its equipment is heated. It takes full damage if its armor is affected or if it is holding, touching, wearing, or carrying metal weighing one-fifth of its weight. The creature takes minimum damage (1 or 2 points) if it’s not wearing metal armor and the metal that it’s carrying weighs less than one-fifth of its weight.
-
 On the first round of the spell, the metal becomes warm and uncomfortable to touch but deals no damage. The same effect also occurs on the last round of the spell’s duration. During the second (and also the next-to-last) round, intense heat causes pain and damage. In the third, fourth, and fifth rounds, the metal is searing hot, causing more damage, as shown on the table below.
-
 Round M etal Temperature D amage 1 Warm None 2 Hot 1d4 points 3–5 Searing 2d4 points 6 Hot 1d4 points 7 Warm None 
 Any cold intense enough to damage the creature negates fire damage from the spell (and vice versa) on a point-for-point basis. If cast underwater, heat metal deals half damage and boils the surrounding water.
-
 Heat metal counters and dispels chill metal.
-
 ----
-[[/collapsible]]
-[[collapsible show="Heroes’ Feast" hide="Heroes’ Feast"]]
-----
+++ [[# Heroes-Feast]]Heroes’ Feast
 
 **School:** conjuration [creation]; Level bard 6, cleric 6 
 Casting 
@@ -149,15 +118,11 @@ Effect
 **Saving Throw:** none; Spell Resistance no 
 Description 
 You bring forth a great feast, including a magnificent table, chairs, service, and food and drink. The feast takes 1 hour to consume, and the beneficial effects do not set in until this hour is over. Every creature partaking of the feast is cured of all sickness and nausea, receives the benefits of both neutralize poison and remove disease, and gains 1d8 temporary hit points +1 point per two caster levels (maximum +10) after imbibing the nectar-like beverage that is part of the feast. The ambrosial food that is consumed grants each creature that partakes a +1 morale bonus on attack rolls and Will saves and a +4 morale bonus on saving throws against poison and fear effects for 12 hours.
-
 If the feast is interrupted for any reason, the spell is ruined and all effects of the spell are negated.
-
 ----
-[[/collapsible]]
-[[collapsible show="Heroism" hide="Heroism"]]
-----
+++ [[# Heroism]]Heroism
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 2, sorcere./wizard 3 
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 2, sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -168,22 +133,16 @@ Target creature touched
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 This spell imbues a single creature with great bravery and morale in battle. The target gains a +2 morale bonus on attack rolls, saves, and skill checks.
-
 ----
-[[/collapsible]]
-[[collapsible show="Heroism, Greater" hide="Heroism, Greater"]]
-----
+++ [[# Heroism-Greater]]Heroism, Greater
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 5, sorcere./wizard 6 
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 5, sorcerer/wizard 6 
 ++++ EFFECT 
 **Duration:** 1 min./level 
 ++++ DESCRIPTION 
 This spell functions like heroism, except the creature gains a +4 morale bonus on attack rolls, saves, and skill checks, immunity to fear effects, and temporary hit points equal to your caster level (maximum 20).
-
 ----
-[[/collapsible]]
-[[collapsible show="Hide from Animals" hide="Hide from Animals"]]
-----
+++ [[# Hide-from-Animals]]Hide from Animals
 
 **School:** abjuration; Level druid 1, ranger 1 
 ++++ CASTING 
@@ -196,11 +155,8 @@ Targets one creature touched/level
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
 ++++ DESCRIPTION 
 Animals cannot see, hear, or smell the warded creatures. Even extraordinary or supernatural sensory capabilities, such as blindsense, blindsight, scent, and tremorsense, cannot detect or locate warded creatures. Animals simply act as though the warded creatures are not there. If a warded character touches an animal or attacks any creature, even with a spell, the spell ends for all recipients.
-
 ----
-[[/collapsible]]
-[[collapsible show="Hide from Undead" hide="Hide from Undead"]]
-----
+++ [[# Hide-from-Undead]]Hide from Undead
 
 **School:** abjuration; Level cleric 1 
 ++++ CASTING 
@@ -213,15 +169,11 @@ Targets one touched creature/level
 **Saving Throw:** Will negates (harmless); see text; Spell Resistance yes 
 ++++ DESCRIPTION 
 Undead cannot see, hear, or smell the warded creatures. Even extraordinary or supernatural sensory capabilities, such as blindsense, blindsight, scent, and tremorsense, cannot detect or locate warded creatures. Nonintelligent undead creatures are automatically affected and act as though the warded creatures are not there. An intelligent undead creature gets a single Will saving throw. If it fails, the subject can’t see any of the warded creatures. If it has reason to believe unseen opponents are present, however, it can attempt to find or strike them.
-
 If a warded creature attempts to turn or command undead, touches an undead creature, or attacks any creature (even with a spell), the spell ends for all recipients.
-
 ----
-[[/collapsible]]
-[[collapsible show="Hideous Laughter" hide="Hideous Laughter"]]
-----
+++ [[# Hideous-Laughter]]Hideous Laughter
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 1, sorcere./wizard 2 
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 1, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (tiny fruit tarts and a feather) 
@@ -232,13 +184,9 @@ Target one creature; see text
 **Saving Throw:** Will negates; Spell Resistance yes 
 ++++ DESCRIPTION 
 This spell afflicts the subject with uncontrollable laughter. It collapses into gales of manic laughter, falling prone. The subject can take no actions while laughing, but is not considered helpless. After the spell ends, it can act normally.
-
 A creature with an Intelligence score of 2 or lower is not affected. A creature whose type is different from the caster’s receives a +4 bonus on its saving throw, because humor doesn’t “translate” well.
-
 ----
-[[/collapsible]]
-[[collapsible show="Hold Animal" hide="Hold Animal"]]
-----
+++ [[# Hold-Animal]]Hold Animal
 
 **School:** enchantment (compulsion) [mind-affecting]; Level druid 2, ranger 2 
 ++++ CASTING 
@@ -247,37 +195,28 @@ A creature with an Intelligence score of 2 or lower is not affected. A creature 
 Target one animal 
 ++++ DESCRIPTION 
 This spell functions like hold person, except that it affects an animal instead of a humanoid.
-
 ----
-[[/collapsible]]
-[[collapsible show="Hold Monster" hide="Hold Monster"]]
-----
+++ [[# Hold-Monster]]Hold Monster
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 4, sorcere./wizard 5 
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 4, sorcerer/wizard 5 
 ++++ CASTING 
 **Components:** : V, S, ./DF (one hard metal bar or rod, which can be as small as a three-penny nail) 
 ++++ EFFECT 
 Target one living creature 
 ++++ DESCRIPTION 
 This spell functions like hold person, except that it affects any living creature that fails its Will save.
-
 ----
-[[/collapsible]]
-[[collapsible show="Hold Monster, Mass" hide="Hold Monster, Mass"]]
-----
+++ [[# Hold-Monster-Mass]]Hold Monster, Mass
 
-**School:** enchantment (compulsion) [mind-affecting]; Level sorcere./ wizard 9 
+**School:** enchantment (compulsion) [mind-affecting]; Level sorcerer/ wizard 9 
 ++++ EFFECT 
 Targets one or more creatures, no two of which can be more than 30 ft. apart 
 ++++ DESCRIPTION 
 This spell functions like hold person, except that it affects multiple creatures and holds any living creature that fails its Will save.
-
 ----
-[[/collapsible]]
-[[collapsible show="Hold Person" hide="Hold Person"]]
-----
+++ [[# Hold-Person]]Hold Person
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 2, cleric 2, sorcere./wizard 3 
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 2, cleric 2, sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a small, straight piece of iron) 
@@ -288,26 +227,19 @@ Target one humanoid creature
 **Saving Throw:** Will negates; see text; Spell Resistance yes 
 ++++ DESCRIPTION 
 The subject becomes paralyzed and freezes in place. It is aware and breathes normally but cannot take any actions, even speech. Each round on its turn, the subject may attempt a new saving throw to end the effect. This is a full-round action that does not provoke attacks of opportunity.
-
 A winged creature who is paralyzed cannot flap its wings and falls. A swimmer can’t swim and may drown.
-
 ----
-[[/collapsible]]
-[[collapsible show="Hold Person, Mass" hide="Hold Person, Mass"]]
-----
+++ [[# Hold-Person-Mass]]Hold Person, Mass
 
-**School:** enchantment (compulsion) [mind-affecting]; Level sorcere./ wizard 7 
+**School:** enchantment (compulsion) [mind-affecting]; Level sorcerer/ wizard 7 
 ++++ EFFECT 
 Targets one or more humanoid creatures, no two of which can be more than 30 ft. apart 
 ++++ DESCRIPTION 
 This spell functions like hold person, except as noted above.
-
 ----
-[[/collapsible]]
-[[collapsible show="Hold Portal" hide="Hold Portal"]]
-----
+++ [[# Hold-Portal]]Hold Portal
 
-**School:** abjuration; Level sorcere./wizard 1 
+**School:** abjuration; Level sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 Component V 
@@ -318,13 +250,9 @@ Target one portal, up to 20 sq. ft./level
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 This spell magically holds shut a door, gate, window, or shutter of wood, metal, or stone. The magic affects the portal just as if it were securely closed and normally locked. A knock spell or a successful dispel magic spell can negate a hold portal spell.
-
 For a portal affected by this spell, add 5 to the normal DC for forcing open the portal.
-
 ----
-[[/collapsible]]
-[[collapsible show="Holy Aura" hide="Holy Aura"]]
-----
+++ [[# Holy-Aura]]Holy Aura
 
 **School:** abjuration [good]; Level cleric 8 
 ++++ CASTING 
@@ -332,27 +260,18 @@ For a portal affected by this spell, add 5 to the normal DC for forcing open the
 **Components:**  V, S, F (a tiny reliquary worth 500 gp) 
 ++++ EFFECT 
 **Range:** 20 ft.
-
 Targets one creature/level in a 20-ft.-radius burst centered on you 
 **Duration:** 1 round/level (D) 
 **Saving Throw:** see text; Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 A brilliant divine radiance surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by evil creatures, and causing evil creatures to become blinded when they strike the subjects.
-
 This abjuration has four effects.
-
 First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike protection from evil, this benefit applies against all attacks, not just against attacks by evil creatures.
-
 Second, each warded creature gains spell resistance 25 against evil spells and spells cast by evil creatures.
-
 Third, the abjuration blocks possession and mental influence, just as protection from evil does.
-
 Finally, if an evil creature succeeds on a melee attack against a warded creature, the offending attacker is blinded (Fortitude save negates, as blindnes./deafness, but against holy aura’s save DC).
-
 ----
-[[/collapsible]]
-[[collapsible show="Holy Smite" hide="Holy Smite"]]
-----
+++ [[# Holy-Smite]]Holy Smite
 
 **School:** evocation [good]; Level cleric 4 
 ++++ CASTING 
@@ -365,16 +284,11 @@ Finally, if an evil creature succeeds on a melee attack against a warded creatur
 **Saving Throw:** Will partial; see text; Spell Resistance yes 
 ++++ DESCRIPTION 
 You draw down holy power to smite your enemies. Only evil and neutral creatures are harmed by the spell; good creatures are unaffected.
-
 The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to each evil creature in the area (or 1d6 points of damage per caster level, maximum 10d6, to an evil outsider) and causes it to become blinded for 1 round. A successful Will saving throw reduces damage to half and negates the blinded effect.
-
 The spell deals only half damage to creatures who are neither good nor evil, and they are not blinded. Such a creature can reduce that damage by half (down to one-quarter of the roll) with a successful 
 Will save.
-
 ----
-[[/collapsible]]
-[[collapsible show="Holy Sword" hide="Holy Sword"]]
-----
+++ [[# Holy-Sword]]Holy Sword
 
 **School:** evocation [good]; Level paladin 4 
 ++++ CASTING 
@@ -387,15 +301,11 @@ Target melee weapon touched
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 This spell allows you to channel holy power into your sword, or any other melee weapon you choose. The weapon acts as a +5 holy weapon (+5 enhancement bonus on attack and damage rolls, extra 2d6 damage against evil opponents). It also emits a magic circle against evil effect (as the spell). If the magic circle ends, the sword creates a new one on your turn as a free action. The spell is automatically canceled 1 round after the weapon leaves your hand. You cannot have more than one holy sword at a time.
-
 If this spell is cast on a magic weapon, the powers of the spell supersede any that the weapon normally has, rendering the normal enhancement bonus and powers of the weapon inoperative for the duration of the spell. This spell is not cumulative with bless weapon or any other spell that might modify the weapon in any way. This spell does not work on artifacts. A masterwork weapon’s bonus to attack does not stack with an enhancement bonus to attack.
-
 ----
-[[/collapsible]]
-[[collapsible show="Horrid Wilting" hide="Horrid Wilting"]]
-----
+++ [[# Horrid-Wilting]]Horrid Wilting
 
-**School:** necromancy; Level sorcere./wizard 8 
+**School:** necromancy; Level sorcerer/wizard 8 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a bit of sponge) 
@@ -406,13 +316,10 @@ Targets living creatures, no two of which can be more than 60 ft. apart
 **Saving Throw:** Fortitude half; Spell Resistance yes 
 ++++ DESCRIPTION 
 This spell evaporates moisture from the body of each subject living creature, dealing 1d6 points of damage per caster level (maximum 20d6). This spell is especially devastating to water elementals and plant creatures, which instead take 1d8 points of damage per caster level (maximum 20d8).
-
 ----
-[[/collapsible]]
-[[collapsible show="Hypnotic Pattern" hide="Hypnotic Pattern"]]
-----
+++ [[# Hypnotic-Pattern]]Hypnotic Pattern
 
-**School:** illusion (pattern) [mind-affecting]; Level bard 2, sorcere./ wizard 2 
+**School:** illusion (pattern) [mind-affecting]; Level bard 2, sorcerer/ wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V (bard only), S, M (a stick of incense or a crystal rod); see text 
@@ -423,15 +330,11 @@ This spell evaporates moisture from the body of each subject living creature, de
 **Saving Throw:** Will negates; Spell Resistance yes 
 ++++ DESCRIPTION 
 A twisting pattern of subtle, shifting colors weaves through the air, fascinating creatures within it. Roll 2d4 and add your caster level (maximum 10) to determine the total number of Hit Dice of creatures affected. Creatures with the fewest HD are affected first; and, among creatures with equal HD, those who are closest to the spell’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted. Affected creatures become fascinated by the pattern of colors. Sightless creatures are not affected.
-
 A wizard or sorcerer need not utter a sound to cast this spell, but a bard must perform as a verbal component.
-
 ----
-[[/collapsible]]
-[[collapsible show="Hypnotism" hide="Hypnotism"]]
-----
+++ [[# Hypnotism]]Hypnotism
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 1, sorcere./wizard 1 
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 round 
 **Components:**  V, S 
@@ -442,21 +345,14 @@ A wizard or sorcerer need not utter a sound to cast this spell, but a bard must 
 **Saving Throw:** Will negates; Spell Resistance yes 
 ++++ DESCRIPTION 
 Your gestures and droning incantation fascinate nearby creatures, causing them to stop and stare blankly at you. In addition, you can use their rapt attention to make your suggestions and requests seem more plausible. Roll 2d4 to see how many total Hit Dice of creatures you affect. Creatures with fewer HD are affected before creatures with more HD. Only creatures that can see or hear you are affected, but they do not need to understand you to be fascinated.
-
 If you use this spell in combat, each target gains a +2 bonus on its saving throw. If the spell affects only a single creature not in combat at the time, the saving throw has a penalty of –2.
-
 While the subject is fascinated by this spell, it reacts as though it were two steps more friendly in attitude. This allows you to make a single request of the affected creature (provided you can communicate with it).
-
 The request must be brief and reasonable. Even after the spell ends, the creature retains its new attitude toward you, but only with respect to that particular request.
-
 A creature that fails its saving throw does not remember that you enspelled it.
-
 ----
-[[/collapsible]]
-[[collapsible show="Ice Storm" hide="Ice Storm"]]
-----
+++ [[# Ice-Storm]]Ice Storm
 
-**School:** evocation [cold]; Level druid 4, sorcere./wizard 4 
+**School:** evocation [cold]; Level druid 4, sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (dust and water) 
@@ -467,50 +363,38 @@ A creature that fails its saving throw does not remember that you enspelled it.
 **Saving Throw:** none; Spell Resistance yes 
 ++++ DESCRIPTION 
 Great magical hailstones pound down for 1 full round, dealing 3d6 points of bludgeoning damage and 2d6 points of cold damage to every creature in the area. A –4 penalty applies to each Perception check made within the ice storm’s effect, and all land movement within its area is at half speed. At the end of the duration, the hail disappears, leaving no aftereffects (other than the damage dealt).
-
 ----
-[[/collapsible]]
-[[collapsible show="Identify" hide="Identify"]]
-----
+++ [[# Identify]]Identify
 
-**School:** divination; Level bard 1, sorcere./wizard 1 
+**School:** divination; Level bard 1, sorcerer/wizard 1 
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (wine stirred with an owl’s feather) 
 Effect 
 **Range:** 60 ft.
-
 **Area:** cone-shaped emanation 
 **Duration:** 3 rounds/level (D) 
 Saving Throw: none; Spell Resistance: no 
 Description 
 This spell functions as detect magic, except that it gives you a +10 enhancement bonus on Appraise checks made to identify the properties and command words of magic items in your possession. This spell does not allow you to identify artifacts.
-
 ----
-[[/collapsible]]
-[[collapsible show="Illusory Wall" hide="Illusory Wall"]]
-----
+++ [[# Illusory-Wall]]Illusory Wall
 
-**School:** illusion (figment); Level sorcere./wizard 4 
+**School:** illusion (figment); Level sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** image 1 ft. by 10 ft. by 10 ft.
-
 **Duration:** permanent 
 **Saving Throw:** Will disbelief (if interacted with); Spell Resistance no 
 ++++ DESCRIPTION 
 This spell creates the illusion of a wall, floor, ceiling, or similar surface.
-
 It appears absolutely real when viewed, but physical objects can pass through it without difficulty. When the spell is used to hide pits, traps, or normal doors, any detection abilities that do not require sight work normally. touch or a probing search reveals the true nature of the surface, though such measures do not cause the illusion to disappear.
-
 Pathfinder RPG: Spells 11 
 ----
-[[/collapsible]]
-[[collapsible show="Imbue with Spell Ability" hide="Imbue with Spell Ability"]]
-----
+++ [[# Imbue-with-Spell-Ability]]Imbue with Spell Ability
 
 **School:** evocation; Level cleric 4 
 ++++ CASTING 
@@ -523,18 +407,12 @@ Target creature touched; see text
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
 You transfer some of your currently prepared spells, and the ability to cast them, to another creature. Only a creature with an Intelligence score of at least 5 and a Wisdom score of at least 9 can receive this bestowal. Only cleric spells from the schools of abjuration, divination, and conjuration (healing) can be transferred. The number and level of spells that the subject can be granted depends on its Hit Dice; even multiple castings of imbue with spell ability can’t exceed this limit.
-
 HD of Recipient Spells Imbued 2 or lower One 1st-level spell 3–4 One or two 1st-level spells 5 or higher One or two 1st-level spells and one 2nd-level spell 
 The transferred spell’s variable characteristics (range, duration, area, and the like) function according to your level, not the level of the recipient.
-
 Once you cast imbue with spell ability, you cannot prepare a new 4thlevel spell to replace it until the recipient uses the imbued spells or is slain, or until you dismiss the imbue with spell ability spell. In the meantime, you remain responsible to your deity or your principles for the use to which the spell is put. If the number of 4th-level spells you can cast decreases, and that number drops below your current number of active imbue with spell ability spells, the more recently cast imbued spells are dispelled.
-
 To cast a spell with a verbal component, the subject must be able to speak. To cast a spell with a somatic component, it must have humanlike hands. To cast a spell with a material component or focus, it must have the materials or focus.
-
 ----
-[[/collapsible]]
-[[collapsible show="Implosion" hide="Implosion"]]
-----
+++ [[# Implosion]]Implosion
 
 **School:** evocation; Level cleric 9 
 ++++ CASTING 
@@ -547,15 +425,11 @@ Target one corporeal creatur./round
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
 This spell causes a destructive resonance in a corporeal creature’s body. Each round you concentrate (including the first), you can cause one creature to collapse in on itself, inflicting 10 points of damage per caster level. If you break concentration the spell immediately ends, however, any implosions that have already happened remain in effect.
-
 You can target a particular creature only once with each casting of the spell. Implosion has no effect on creatures in gaseous form or on incorporeal creatures.
-
 ----
-[[/collapsible]]
-[[collapsible show="Imprisonment" hide="Imprisonment"]]
-----
+++ [[# Imprisonment]]Imprisonment
 
-**School:** abjuration; Level sorcere./wizard 9 
+**School:** abjuration; Level sorcerer/wizard 9 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -566,13 +440,10 @@ Target creature touched
 **Saving Throw:** Will negates; see text; Spell Resistance yes 
 ++++ DESCRIPTION 
 When you cast imprisonment and touch a creature, it is entombed in a state of suspended animation (see the temporal stasis spell) in a small sphere far beneath the surface of the earth. The subject remains there unless a freedom spell is cast at the locale where the imprisonment took place. Magical search by a crystal ball, a locate object spell, or some other similar divination does not reveal the fact that a creature is imprisoned, but discern location does. A wish or miracle spell will not free the recipient, but will reveal where it is entombed. If you know the target’s name and some facts about its life, the target takes a –4 penalty on its save.
-
 ----
-[[/collapsible]]
-[[collapsible show="Incendiary Cloud" hide="Incendiary Cloud"]]
-----
+++ [[# Incendiary-Cloud]]Incendiary Cloud
 
-**School:** conjuration (creation) [fire]; Level sorcere./wizard 8 
+**School:** conjuration (creation) [fire]; Level sorcerer/wizard 8 
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -583,35 +454,23 @@ Effect
 Saving Throw: Reflex half, see text; Spell Resistance: no 
 Description 
 An incendiary cloud spell creates a cloud of roiling smoke shot through with white-hot embers. The smoke obscures all sight as a fog cloud does.
-
 In addition, the white-hot embers within the cloud deal 6d6 points of fire damage to everything within the cloud on your turn each round. All targets can make Reflex saves each round to take half damage.
-
 As with a cloudkill spell, the smoke moves away from you at 10 feet per round. Figure out the smoke’s new spread each round based on its new point of origin, which is 10 feet farther away from where you were when you cast the spell. By concentrating, you can make the cloud (actually its point of origin) move as much as 60 feet each round. Any portion of the cloud that would extend beyond your maximum range dissipates harmlessly, reducing the remainder’s spread thereafter.
-
 As with fog cloud, wind disperses the smoke, and the spell can’t be cast underwater.
-
 ----
-[[/collapsible]]
-[[collapsible show="Inflict Critical Wounds" hide="Inflict Critical Wounds"]]
-----
+++ [[# Inflict-Critical-Wounds]]Inflict Critical Wounds
 
 **School:** necromancy; Level cleric 4 
 ++++ DESCRIPTION 
 This spell functions like inflict light wounds, except that you deal 4d8 points of damage +1 point per caster level (maximum +20).
-
 ----
-[[/collapsible]]
-[[collapsible show="Inflict Critical Wounds, Mass" hide="Inflict Critical Wounds, Mass"]]
-----
+++ [[# Inflict Critical Wounds, Mass]]Inflict Critical Wounds, Mass
 
 **School:** necromancy; Level cleric 8 
 ++++ DESCRIPTION 
 This spell functions like mass inflict light wounds, except that it deals 4d8 points of damage +1 point per caster level (maximum +40).
-
 ----
-[[/collapsible]]
-[[collapsible show="Inflict Light Wounds" hide="Inflict Light Wounds"]]
-----
+++ [[# Inflict-Light-Wounds]]Inflict Light Wounds
 
 **School:** necromancy; Level cleric 1 
 ++++ CASTING 
@@ -624,13 +483,9 @@ Target creature touched
 **Saving Throw:** Will half; Spell Resistance yes 
 ++++ DESCRIPTION 
 When laying your hand upon a creature, you channel negative energy that deals 1d8 points of damage +1 point per caster level (maximum +5).
-
 Since undead are powered by negative energy, this spell cures such a creature of a like amount of damage, rather than harming it.
-
 ----
-[[/collapsible]]
-[[collapsible show="Inflict Light Wounds, Mass" hide="Inflict Light Wounds, Mass"]]
-----
+++ [[# Inflict-Light-Wounds-Mass]]Inflict Light Wounds, Mass
 
 **School:** necromancy; Level cleric 5 
 ++++ CASTING 
@@ -643,51 +498,35 @@ Target one creature/level, no two of which can be more than 30 ft. apart
 **Saving Throw:** Will half; Spell Resistance yes 
 ++++ DESCRIPTION 
 Negative energy spreads out in all directions from the point of origin, dealing 1d8 points of damage +1 point per caster level (maximum +25) to nearby living enemies.
-
 Like other inflict spells, mass inflict light wounds cures undead in its area rather than damaging them. A cleric capable of spontaneously casting inflict spells can also spontaneously cast mass inflict spells.
-
 ----
-[[/collapsible]]
-[[collapsible show="Inflict Moderate Wounds" hide="Inflict Moderate Wounds"]]
-----
+++ [[# Inflict-Moderate-Wounds]]Inflict Moderate Wounds
 
 **School:** necromancy; Level cleric 2 
 ++++ DESCRIPTION 
 This spell functions like inflict light wounds, except that you deal 2d8 points of damage +1 point per caster level (maximum +10).
-
 ----
-[[/collapsible]]
-[[collapsible show="Inflict Moderate Wounds, Mass" hide="Inflict Moderate Wounds, Mass"]]
-----
+++ [[# Inflict-Moderate-Wounds-Mass]]Inflict Moderate Wounds, Mass
 
 **School:** necromancy; Level cleric 6 
 ++++ DESCRIPTION 
 This spell functions like mass inflict light wounds, except that it deals 2d8 points of damage +1 point per caster level (maximum +30).
-
 ----
-[[/collapsible]]
-[[collapsible show="Inflict Serious Wounds" hide="Inflict Serious Wounds"]]
-----
+++ [[# Inflict-Serious-Wounds]]Inflict Serious Wounds
 
 **School:** necromancy; Level cleric 3 
 ++++ DESCRIPTION 
 This spell functions like inflict light wounds, except that you deal 3d8 points of damage +1 point per caster level (maximum +15).
-
 ----
-[[/collapsible]]
-[[collapsible show="Inflict Serious Wounds, Mass" hide="Inflict Serious Wounds, Mass"]]
-----
+++ [[# Inflict-Serious-Wounds-Mass]]Inflict Serious Wounds, Mass
 
 **School:** necromancy; Level cleric 7 
 ++++ DESCRIPTION 
 This spell functions like mass inflict light wounds, except that it deals 3d8 points of damage +1 point per caster level (maximum +35).
-
 ----
-[[/collapsible]]
-[[collapsible show="Insanity" hide="Insanity"]]
-----
+++ [[# Insanity]]Insanity
 
-**School:** enchantment (compulsion) [mind-affecting]; Level sorcere./ wizard 7 
+**School:** enchantment (compulsion) [mind-affecting]; Level sorcerer/ wizard 7 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -698,13 +537,9 @@ Target one living creature
 **Saving Throw:** Will negates; Spell Resistance yes 
 ++++ DESCRIPTION 
 The affected creature suffers from a continuous confusion effect, as the spell.
-
 Remove curse does not remove insanity. Greater restoration, heal, limited wish, miracle, or wish can restore the creature.
-
 ----
-[[/collapsible]]
-[[collapsible show="Insect Plague" hide="Insect Plague"]]
-----
+++ [[# Insect-Plague]]Insect Plague
 
 **School:** conjuration (summoning); Level cleric 5, druid 5 
 ++++ CASTING 
@@ -717,13 +552,10 @@ Remove curse does not remove insanity. Greater restoration, heal, limited wish, 
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 You summon a number of swarms of locusts (one per three levels, to a maximum of six swarms at 18th level). The swarms must be summoned so that each one is adjacent to at least one other swarm (that is, the swarms must fill one contiguous area). You may summon the locust swarms so that they share the area of other creatures. Each swarm attacks any creatures occupying its area. The swarms are stationary after being summoned, and won’t pursue creatures that flee.
-
 ----
-[[/collapsible]]
-[[collapsible show="Invisibility" hide="Invisibility"]]
-----
+++ [[# Invisibility]]Invisibility
 
-**School:** illusion (glamer); Level bard 2, sorcere./wizard 2 
+**School:** illusion (glamer); Level bard 2, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (an eyelash encased in gum arabic) 
@@ -735,18 +567,13 @@ Target you or a creature or object weighing no more than 100 lb./level
 Spell Resistance yes (harmless) or yes (harmless, object) 
 ++++ DESCRIPTION 
 The creature or object touched becomes invisible, vanishing from sight. If the recipient is a creature carrying gear, that vanishes, too. If you cast the spell on someone else, neither you nor your allies can see the subject, unless you can normally see invisible things or you employ magic to do so.
-
 Items dropped or put down by an invisible creature become visible; items picked up disappear if tucked into the clothing or pouches worn by the creature. Light, however, never becomes invisible, although a source of light can become so (thus, the effect is that of a light with no visible source). Any part of an item that the subject carries but that extends more than 10 feet from it becomes visible 
 Of course, the subject is not magically silenced, and certain other conditions can render the recipient detectable (such as stepping in a puddle). The spell ends if the subject attacks any creature. For purposes of this spell, an attack includes any spell targeting a foe or whose area or effect includes a foe. Exactly who is a foe depends on the invisible character’s perceptions. Actions directed at unattended objects do not break the spell. Causing harm indirectly is not an attack. Thus, an invisible being can open doors, talk, eat, climb stairs, summon monsters and have them attack, cut the ropes holding a rope bridge while enemies are on the bridge, remotely trigger traps, open a portcullis to release attack dogs, and so forth. If the subject attacks directly, however, it immediately becomes visible along with all its gear. Spells such as bless that specifically affect allies but not foes are not attacks for this purpose, even when they include foes in their area.
-
 Invisibility can be made permanent (on objects only) with a permanency spell.
-
 ----
-[[/collapsible]]
-[[collapsible show="Invisibility, Greater" hide="Invisibility, Greater"]]
-----
+++ [[# Invisibility-Greater]]Invisibility, Greater
 
-**School:** illusion (glamer); Level bard 4, sorcere./wizard 4 
+**School:** illusion (glamer); Level bard 4, sorcerer/wizard 4 
 ++++ CASTING 
 **Components:** : V, S 
 ++++ EFFECT 
@@ -755,25 +582,18 @@ Target you or creature touched
 **Saving Throw:** Will negates (harmless) 
 ++++ DESCRIPTION 
 This spell functions like invisibility, except that it doesn’t end if the subject attacks.
-
 ----
-[[/collapsible]]
-[[collapsible show="Invisibility, Mass" hide="Invisibility, Mass"]]
-----
+++ [[# Invisibility-Mass]]Invisibility, Mass
 
-**School:** illusion (glamer); Level sorcere./wizard 7 
+**School:** illusion (glamer); Level sorcerer/wizard 7 
 ++++ EFFECT 
 **Range:** long (400 ft. + 40 ft./level) 
 Targets any number of creatures, no two of which can be more than 180 ft. apart 
 ++++ DESCRIPTION 
 This spell functions like invisibility, except that the effect is mobile with the group and is broken when anyone in the group attacks.
-
 Individuals in the group cannot see each other. The spell is broken for any individual who moves more than 180 feet from the nearest member of the group. If only two individuals are affected, the one moving away from the other one loses its invisibility. If both are moving away from each other, they both become visible when the distance between them exceeds 180 feet.
-
 ----
-[[/collapsible]]
-[[collapsible show="Invisibility Purge" hide="Invisibility Purge"]]
-----
+++ [[# Invisibility-Purge]]Invisibility Purge
 
 **School:** evocation; Level cleric 3 
 ++++ CASTING 
@@ -785,28 +605,20 @@ Target you
 **Duration:** 1 min./level (D) 
 ++++ DESCRIPTION 
 You surround yourself with a sphere of power with a radius of 5 feet per caster level that negates all forms of invisibility.
-
 Anything invisible becomes visible while in the area.
-
 ----
-[[/collapsible]]
-[[collapsible show="Invisibility Sphere" hide="Invisibility Sphere"]]
-----
+++ [[# Invisibility-Sphere]]Invisibility Sphere
 
-**School:** illusion (glamer); Level bard 3, sorcere./wizard 3 
+**School:** illusion (glamer); Level bard 3, sorcerer/wizard 3 
 ++++ CASTING 
 **Components:** : V, S, M 
 ++++ EFFECT 
 **Area:** 10-ft.-radius emanation around the creature or object touched 
 ++++ DESCRIPTION 
 This spell functions like invisibility, except that this spell confers invisibility upon all creatures within 10 feet of the recipient. The center of the effect is mobile with the recipient.
-
 Those affected by this spell can see each other and themselves as if unaffected by the spell. Any affected creature moving out of the area becomes visible, but creatures moving into the area after the spell is cast do not become invisible. Affected creatures (other than the recipient) who attack negate the invisibility only for themselves. If the spell recipient attacks, the invisibility sphere ends.
-
 ----
-[[/collapsible]]
-[[collapsible show="Ironwood" hide="Ironwood"]]
-----
+++ [[# Ironwood]]Ironwood
 
 **School:** transmutation; Level druid 6 
 ++++ CASTING 
@@ -814,25 +626,18 @@ Those affected by this spell can see each other and themselves as if unaffected 
 **Components:**  V, S, F (wood to be transformed) 
 ++++ EFFECT 
 **Range:** 0 ft.
-
 **Effect:** an ironwood object weighing up to 5 lb./level 
 **Duration:** 1 day/level (D) 
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 Ironwood is a magical substance created by druids from normal wood.
-
 While remaining natural wood in almost every way, ironwood is as strong, heavy, and resistant to fire as steel. Spells that affect metal or iron do not function on ironwood. Spells that affect wood do affect ironwood, although ironwood does not burn. Using this spell with wood shape or a wood-related Craft check, you can fashion wooden items that function as steel items. Thus, wooden plate armor and wooden swords can be created that are as durable as their normal steel counterparts.
-
 These items are freely usable by druids.
-
 Further, if you make only half as much ironwood as the spell would normally allow, any weapon, shield, or suit of armor so created is treated as a magic item with a +1 enhancement bonus.
-
 ----
-[[/collapsible]]
-[[collapsible show="Irresistible Dance" hide="Irresistible Dance"]]
-----
+++ [[# Irresistible-Dance]]Irresistible Dance
 
-**School:** enchantment (compulsion) [mind-affecting]; Level bard 6, sorcere./wizard 8 
+**School:** enchantment (compulsion) [mind-affecting]; Level bard 6, sorcerer/wizard 8 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V 
@@ -844,13 +649,10 @@ Target living creature touched
 ++++ DESCRIPTION 
 The subject feels an undeniable urge to dance and begins doing so, complete with foot shuffling and tapping. The spell effect makes it impossible for the subject to do anything other than caper and prance in place. The effect imposes a –4 penalty to Armor Class and a –10 penalty on Reflex saves, and it negates any AC bonus granted by a shield the target holds. The dancing subject provokes attacks of opportunity each round on its turn. A successful 
 Will save reduces the duration of this effect to 1 round.
-
 ----
-[[/collapsible]]
-[[collapsible show="Jump" hide="Jump"]]
-----
+++ [[# Jump]]Jump
 
-**School:** transmutation; Level druid 1, ranger 1, sorcere./wizard 1 
+**School:** transmutation; Level druid 1, ranger 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a grasshopper’s hind leg) 
@@ -861,13 +663,10 @@ Target creature touched
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
 ++++ DESCRIPTION 
 The subject gets a +10 enhancement bonus on Acrobatics checks made to attempt high jumps or long jumps. The enhancement bonus increases to +20 at caster level 5th, and to +30 (the maximum) at caster level 9th.
-
 ----
-[[/collapsible]]
-[[collapsible show="Keen Edge" hide="Keen Edge"]]
-----
+++ [[# Keen-Edge]]Keen Edge
 
-**School:** transmutation; Level sorcere./wizard 3 
+**School:** transmutation; Level sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -878,17 +677,12 @@ Targets one weapon or fifty projectiles, all of which must be in contact with ea
 **Saving Throw:** Will negates (harmless, object); Spell Resistance yes (harmless, object) 
 ++++ DESCRIPTION 
 This spell makes a weapon magically keen, improving its ability to deal telling blows. This transmutation doubles the threat range of the weapon.
-
 A threat range of 20 becomes 19–20, a threat range of 19–20 becomes 17–20, and a threat range of 18–20 becomes 15–20. The spell can be cast only on piercing or slashing weapons. If cast on arrows or crossbow bolts, the keen edge on a particular projectile ends after one use, whether or not the missile strikes its intended target. Treat shuriken as arrows, rather than as thrown weapons, for the purpose of this spell.
-
 Multiple effects that increase a weapon’s threat range (such as the keen special weapon property and the Improved Critical feat) don’t stack. You can’t cast this spell on a natural weapon, such as a claw.
-
 ----
-[[/collapsible]]
-[[collapsible show="Knock" hide="Knock"]]
-----
+++ [[# Knock]]Knock
 
-**School:** transmutation; Level sorcere./wizard 2 
+**School:** transmutation; Level sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V 
@@ -899,15 +693,10 @@ Target one door, box, or chest with an area of up to 10 sq. ft./level
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 The knock spell opens stuck, barred, locked, held, or arcane locked doors.
-
 When you complete the casting of this spell, make a caster level check against the DC of the lock with a +10 bonus. If successful, knock opens up to two means of closure. This spell opens secret doors, as well as locked or trick-opening boxes or chests. It also loosens welds, shackles, or chains (provided they serve to hold closures shut). If used to open a arcane locked door, the spell does not remove the arcane lock but simply suspends its functioning for 10 minutes. In all other cases, the door does not relock itself or become stuck again on its own. Knock does not raise barred gates or similar impediments (such as a portcullis), nor does it affect ropes, vines, and the like. The effect is limited by the area.
-
 Each spell can undo as many as two means of preventing egress.
-
 ----
-[[/collapsible]]
-[[collapsible show="Know Direction" hide="Know Direction"]]
-----
+++ [[# Know-Direction]]Know Direction
 
 **School:** divination; Level bard 0, druid 0 
 ++++ CASTING 
@@ -919,15 +708,11 @@ Target you
 **Duration:** instantaneous 
 ++++ DESCRIPTION 
 You instantly know the direction of north from your current position.
-
 The spell is effective in any environment in which “north” exists, but it may not work in extraplanar settings. Your knowledge of north is correct at the moment of casting, but you can get lost again within moments if you don’t find some external reference point to help you keep track of direction.
-
 ----
-[[/collapsible]]
-[[collapsible show="Legend Lore" hide="Legend Lore"]]
-----
+++ [[# Legend-Lore]]Legend Lore
 
-**School:** divination; Level bard 4, sorcere./wizard 6 
+**School:** divination; Level bard 4, sorcerer/wizard 6 
 ++++ CASTING 
 **Casting Time:**  see text 
 **Components:**  V, S, M (incense worth 250 gp), F (four pieces of ivory worth 50 gp each) 
@@ -937,18 +722,13 @@ Target you
 **Duration:** see text 
 ++++ DESCRIPTION 
 Legend lore brings to your mind legends about an important person, place, or thing. If the person or thing is at hand, or if you are in the place in question, the casting time is only 1d4x10 minutes. If you have only detailed information on the person, place, or thing, the casting time is 1d10 days, and the resulting lore is less complete and specific (though it often provides enough information to help you find the person, place, or thing, thus allowing a better legend lore result next time). If you know only rumors, the casting time is 2d6 weeks, and the resulting lore is vague and incomplete (though it often directs you to more detailed information, thus allowing a better legend lore result next time).
-
 During the casting, you cannot engage in other than routine activities: eating, sleeping, and so forth. When completed, the divination brings legends (if any) about the person, place, or things to your mind. These may be legends that are still current, legends that have been forgotten, or even information that has never been generally known. If the person, place, or thing is not of legendary importance, you gain no information. As a rule of thumb, characters who are 11th level and higher are “legendary,” as are the sorts of creatures they contend with, the major magic items they wield, and the places where they perform their key deeds.
-
 Lesse r (Spell Name) 
 Any spell whose name begins with lesser is alphabetized in this chapter according to the spell name. Thus, the description of a lesser spell appears near the description of the spell on which it is based. Spell chains that have lesser spells in them include those based on the spells confusion, geas, globe of invulnerability, planar ally, planar binding, and restoration.
-
 ----
-[[/collapsible]]
-[[collapsible show="Levitate" hide="Levitate"]]
-----
+++ [[# Levitate]]Levitate
 
-**School:** transmutation; Level sorcere./wizard 2 
+**School:** transmutation; Level sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, F (a leather loop or golden wire bent into a cup shape) 
@@ -959,15 +739,11 @@ Target you or one willing creature or one object (total weight up to 100 lb./lev
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 Levitate allows you to move yourself, another creature, or an object up and down as you wish. A creature must be willing to be levitated, and an object must be unattended or possessed by a willing creature. You can mentally direct the recipient to move up or down as much as 20 feet each round; doing so is a move action. You cannot move the recipient horizontally, but the recipient could clamber along the face of a cliff, for example, or push against a ceiling to move laterally (generally at half its base land speed).
-
 A levitating creature that attacks with a melee or ranged weapon finds itself increasingly unstable; the first attack has a –1 penalty on attack rolls, the second –2, and so on, to a maximum penalty of –5. A full round spent stabilizing allows the creature to begin again at –1.
-
 ----
-[[/collapsible]]
-[[collapsible show="Light" hide="Light"]]
-----
+++ [[# Light]]Light
 
-**School:** evocation [light]; Level bard 0, cleric 0, druid 0, sorcere./ wizard 0 
+**School:** evocation [light]; Level bard 0, cleric 0, druid 0, sorcerer/ wizard 0 
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, ./DF (a firefly) 
@@ -978,35 +754,26 @@ Target object touched
 **Saving Throw:** none; Spell Resistance no 
 Description 
 This spell causes an object to glow like a torch, shedding bright light in a 20-foot radius (and dim light for an additional 20 feet) from the point you touch. The effect is immobile, but it can be cast on a movable object.
-
 Light can be used to counter or dispel any darkness spell of equal or lower spell level.
-
 ----
-[[/collapsible]]
-[[collapsible show="Lightning Bolt" hide="Lightning Bolt"]]
-----
+++ [[# Lightning-Bolt]]Lightning Bolt
 
-**School:** evocation [electricity]; Level sorcere./wizard 3 
+**School:** evocation [electricity]; Level sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (fur and a glass rod) 
 ++++ EFFECT 
 **Range:** 120 ft.
-
 **Area:** 120-ft. line 
 **Duration:** instantaneous 
 **Saving Throw:** Reflex half; Spell Resistance yes 
 ++++ DESCRIPTION 
 You release a powerful stroke of electrical energy that deals 1d6 points of electricity damage per caster level (maximum 10d6) to each creature within its area. The bolt begins at your fingertips.
-
 The lightning bolt sets fire to combustibles and damages objects in its path. It can melt metals with a low melting point, such as lead, gold, copper, silver, or bronze. If the damage caused to an interposing barrier shatters or breaks through it, the bolt may continue beyond the barrier if the spell’s range permits; otherwise, it stops at the barrier just as any other spell effect does.
-
 ----
-[[/collapsible]]
-[[collapsible show="Limited Wish" hide="Limited Wish"]]
-----
+++ [[# Limited-Wish]]Limited Wish
 
-**School:** universal; Level sorcere./wizard 7 
+**School:** universal; Level sorcerer/wizard 7 
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (diamond worth 1,500 gp) 
@@ -1016,35 +783,25 @@ Target, Effect, Area see text
 **Duration:** see text 
 **Saving Throw:** none, see text; Spell Resistance yes 
 Description 
-A limited wish lets you create nearly any type of effect. For example, a limited wish can do any of the following things. - Duplicate any sorcere./wizard spell of 6th level or lower, provided the spell is not of a school prohibited to you. - Duplicate any non-sorcere./wizard of 5th level or lower, provided the spell is not of a school prohibited to you. - Duplicate any sorcere./wizard spell of 5th level or lower, even if it’s of a prohibited school. - Duplicate any non-sorcere./wizard spell of 4th level or lower, even if it’s of a prohibited school. - Undo the harmful effects of many spells, such as gea./quest or insanity. - Produce any other effect whose power level is in line with the above effects, such as a single creature automatically hitting on its next attack or taking a –7 penalty on its next saving throw.
-
+A limited wish lets you create nearly any type of effect. For example, a limited wish can do any of the following things. - Duplicate any sorcerer/wizard spell of 6th level or lower, provided the spell is not of a school prohibited to you. - Duplicate any non-sorcerer/wizard of 5th level or lower, provided the spell is not of a school prohibited to you. - Duplicate any sorcerer/wizard spell of 5th level or lower, even if it’s of a prohibited school. - Duplicate any non-sorcerer/wizard spell of 4th level or lower, even if it’s of a prohibited school. - Undo the harmful effects of many spells, such as gea./quest or insanity. - Produce any other effect whose power level is in line with the above effects, such as a single creature automatically hitting on its next attack or taking a –7 penalty on its next saving throw.
 A duplicated spell allows saving throws and spell resistance as normal, but the save DC is for a 7th-level spell. When a limited wish spell duplicates a spell with a material component that costs more than 1,000 gp, you must provide that component (in addition to the 1,500 gp diamond component for this spell).
-
 ----
-[[/collapsible]]
-[[collapsible show="Locate Creature" hide="Locate Creature"]]
-----
+++ [[# Locate-Creature]]Locate Creature
 
-**School:** divination; Level bard 4, sorcere./wizard 4 
+**School:** divination; Level bard 4, sorcerer/wizard 4 
 ++++ CASTING 
 **Components:** : V, S, M (fur from a bloodhound) 
 ++++ EFFECT 
 **Duration:** 10 min./level 
 ++++ DESCRIPTION 
 This spell functions like locate object, except this spell locates a known or familiar creature. You slowly turn and sense when you are facing in the direction of the creature to be located, provided it is within range.
-
 You also know in which direction the creature is moving, if any.
-
 The spell can locate a creature of a specific kind or a specific creature known to you. It cannot find a creature of a certain type. To find a kind of creature, you must have seen such a creature up close (within 30 feet) at least once.
-
 Running water blocks the spell. It cannot detect objects. It can be fooled by mislead, nondetection, and polymorph spells.
-
 ----
-[[/collapsible]]
-[[collapsible show="Locate Object" hide="Locate Object"]]
-----
+++ [[# Locate-Object]]Locate Object
 
-**School:** divination; Level bard 2, cleric 3, sorcere./wizard 2 
+**School:** divination; Level bard 2, cleric 3, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a forked twig) 
@@ -1055,13 +812,9 @@ Running water blocks the spell. It cannot detect objects. It can be fooled by mi
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
 You sense the direction of a well-known or clearly visualized object. You can search for general items, in which case you locate the nearest one of its kind if more than one is within range. Attempting to find a certain item requires a specific and accurate mental image; if the image is not close enough to the actual object, the spell fails. You cannot specify a unique item unless you have observed that particular item firsthand (not through divination).
-
 The spell is blocked by even a thin sheet of lead. Creatures cannot be found by this spell. Polymorph any object fools it.
-
 ----
-[[/collapsible]]
-[[collapsible show="Longstrider" hide="Longstrider"]]
-----
+++ [[# Longstrider]]Longstrider
 
 **School:** transmutation; Level druid 1, ranger 1 
 ++++ CASTING 
@@ -1073,13 +826,9 @@ Target you
 **Duration:** 1 hour/level (D) 
 ++++ DESCRIPTION 
 This spell gives you a +10 foot enhancement bonus to your base speed.
-
 It has no effect on other modes of movement, such as burrow, climb, fly, or swim.
-
 ----
-[[/collapsible]]
-[[collapsible show="Lullaby" hide="Lullaby"]]
-----
+++ [[# Lullaby]]Lullaby
 
 **School:** enchantment (compulsion) [mind-affecting]; Level bard 0 
 ++++ CASTING 
@@ -1092,6 +841,4 @@ It has no effect on other modes of movement, such as burrow, climb, fly, or swim
 **Saving Throw:** Will negates; Spell Resistance yes 
 ++++ DESCRIPTION 
 Any creature within the area that fails a Will save becomes drowsy and inattentive, taking a –5 penalty on Perception checks and a –2 penalty on Will saves against sleep effects while the lullaby is in effect. Lullaby lasts for as long as the caster concentrates, plus up to 1 round per caster level thereafter.
-
 ----
-[[/collapsible]]
