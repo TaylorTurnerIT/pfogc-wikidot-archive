@@ -1,4 +1,6 @@
 title:Spells
+[[div style="float:left; width: 21%; padding: 0 2%"]]
+++ Spells (A)
 [[[spells-a-b#acid-arrow|Acid Arrow]]]
 [[[spells-a-b#acid-fog|Acid Fog]]]
 [[[spells-a-b#aid|Aid]]]
@@ -23,6 +25,7 @@ title:Spells
 [[[spells-a-b#arcane-sight-greater|Arcane Sight, Greater]]]
 [[[spells-a-b#augury|Augury]]]
 [[[spells-a-b#awaken|Awaken]]]
+++ Spells (B)
 [[[spells-a-b#baleful-polymorph|Baleful Polymorph]]]
 [[[spells-a-b#bane|Bane]]]
 [[[spells-a-b#banishment|Banishment]]]
@@ -48,6 +51,7 @@ title:Spells
 [[[spells-a-b#bulls-strength|Bull’s Strength]]]
 [[[spells-a-b#bulls-strength-mass|Bull’s Strength, Mass]]]
 [[[spells-a-b#burning-hands|Burning Hands]]]
+++ Spells (C)
 [[[spells-c-d#Call-Lightning|Call Lightning]]]
 [[[spells-c-d#Call-Lightning-Storm|Call Lightning Storm]]]
 [[[spells-c-d#Calm-Animals|Calm Animals]]]
@@ -96,6 +100,7 @@ title:Spells
 [[[spells-c-d#Cure-Serious-Wounds|Cure Serious Wounds]]]
 [[[spells-c-d#Cure-Serious-Wounds-Mass|Cure Serious Wounds, Mass]]]
 [[[spells-c-d#Curse-Water|Curse Water]]]
+++ Spells (D)
 [[[spells-c-d#Dancing-Lights|Dancing Lights]]]
 [[[spells-c-d#Darknes|Darknes]]]
 [[[spells-c-d#Darkvision|Darkvision]]]
@@ -146,6 +151,9 @@ title:Spells
 [[[spells-c-d#Dominate-Monster|Dominate Monster]]]
 [[[spells-c-d#Dominate-Person|Dominate Person]]]
 [[[spells-c-d#Doom|Doom]]]
+[[/div]]
+[[div style="float:left; width: 21%; padding: 0 2%"]]
+++ Spells (E)
 [[[spells-e-g#Eagles-Splendor|Eagle’s Splendor]]]
 [[[spells-e-g#Eagles-Splendor-Mass|Eagle’s Splendor, Mass]]]
 [[[spells-e-g#Elemental-Body-I|Elemental Body I]]]
@@ -165,6 +173,7 @@ title:Spells
 [[[spells-e-g#Expeditious-Retreat|Expeditious Retreat]]]
 [[[spells-e-g#Explosive-Runes|Explosive Runes]]]
 [[[spells-e-g#Eyebite|Eyebite]]]
+++ Spells (F)
 [[[spells-e-g#Faerie-Fire|Faerie Fire]]]
 [[[spells-e-g#False-Life|False Life]]]
 [[[spells-e-g#False-Vision|False Vision]]]
@@ -196,6 +205,7 @@ title:Spells
 [[[spells-e-g#Foxs-Cunning-Mass|Fox’s Cunning , Mass]]]
 [[[spells-e-g#Freedom|Freedom]]]
 [[[spells-e-g#Freedom-of-Movement|Freedom of Movement]]]
+++ Spells (G)
 [[[spells-e-g#Gaseous-Form|Gaseous Form]]]
 [[[spells-e-g#Geas-Quest|Geas/Quest]]]
 [[[spells-e-g#Geas-Lesser|Geas, Lesser]]]
@@ -212,6 +222,7 @@ title:Spells
 [[[spells-e-g#Good-Hope|Good Hope]]]
 [[[spells-e-g#Grease|Grease]]]
 [[[spells-e-g#Guidance|Guidance]]]
+++ Spells (H)
 [[[spells-h-l#Hallucinatory-Terrain|Hallucinatory Terrain]]]
 [[[spells-h-l#Harm|Harm]]]
 [[[spells-h-l#Haste|Haste]]]
@@ -237,6 +248,7 @@ title:Spells
 [[[spells-h-l#Horrid-Wilting|Horrid Wilting]]]
 [[[spells-h-l#Hypnotic-Pattern|Hypnotic Pattern]]]
 [[[spells-h-l#Hypnotism|Hypnotism]]]
+++ Spells (I)
 [[[spells-h-l#Ice-Storm|Ice Storm]]]
 [[[spells-h-l#Identify|Identify]]]
 [[[spells-h-l#Illusory-Wall|Illusory Wall]]]
@@ -261,10 +273,15 @@ title:Spells
 [[[spells-h-l#Invisibility-Sphere|Invisibility Sphere]]]
 [[[spells-h-l#Ironwood|Ironwood]]]
 [[[spells-h-l#Irresistible-Dance|Irresistible Dance]]]
+++ Spells (J)
 [[[spells-h-l#Jump|Jump]]]
+++ Spells (K)
 [[[spells-h-l#Keen-Edge|Keen Edge]]]
 [[[spells-h-l#Knock|Knock]]]
 [[[spells-h-l#Know-Direction|Know Direction]]]
+[[/div]]
+[[div style="float:left; width: 21%; padding: 0 2%"]]
+++ Spells (L)
 [[[spells-h-l#Legend-Lore|Legend Lore]]]
 [[[spells-h-l#Levitate|Levitate]]]
 [[[spells-h-l#Light|Light]]]
@@ -274,6 +291,7 @@ title:Spells
 [[[spells-h-l#Locate-Object|Locate Object]]]
 [[[spells-h-l#Longstrider|Longstrider]]]
 [[[spells-h-l#Lullaby|Lullaby]]]
+++ Spells (M)
 [[[spells-m-p#Mage-Armor|Mage Armor]]]
 [[[spells-m-p#Mage-Hand|Mage Hand]]]
 [[[spells-m-p#Mages-Disjunction|Mage’s Disjunction]]]
@@ -307,8 +325,10 @@ title:Spells
 [[[spells-m-p#Moment-of-Prescience|Moment of Prescience]]]
 [[[spells-m-p#Mount|Mount]]]
 [[[spells-m-p#Move-Earth|Move Earth]]]
+++ Spells (N)
 [[[spells-m-p#Neutralize-Poison|Neutralize Poison]]]
 [[[spells-m-p#Nondetection|Nondetection]]]
+++ Spells (O)
 [[[spells-m-p#Obscure-Object|Obscure Object]]]
 [[[spells-m-p#Obscuring-Mist|Obscuring Mist]]]
 [[[spells-m-p#Open-Close|Open/Close]]]
@@ -316,6 +336,7 @@ title:Spells
 [[[spells-m-p#Overland-Flight|Overland Flight]]]
 [[[spells-m-p#Owls-Wisdom|Owl’s Wisdom]]]
 [[[spells-m-p#Owls-Wisdom-Mass|Owl’s Wisdom, Mass]]]
+++ Spells (P)
 [[[spells-m-p#Passwall|Passwall]]]
 [[[spells-m-p#Pass-without-Trace|Pass without Trace]]]
 [[[spells-m-p#Permanent-Image|Permanent Image]]]
@@ -350,6 +371,7 @@ title:Spells
 [[[spells-m-p#Protection-from-Spells|Protection from Spells]]]
 [[[spells-m-p#Purify-Food-and-Drink|Purify Food and Drink]]]
 [[[spells-m-p#Pyrotechnics|Pyrotechnics]]]
+++ Spells (R)
 [[[spells-r-s#Rage|Rage]]]
 [[[spells-r-s#Raise-Dead|Raise Dead]]]
 [[[spells-r-s#Ray-of-Enfeeblement|Ray of Enfeeblement]]]
@@ -379,6 +401,9 @@ title:Spells
 [[[spells-r-s#Righteous-Might|Righteous Might]]]
 [[[spells-r-s#Rope-Trick|Rope Trick]]]
 [[[spells-r-s#Rusting-Grasp|Rusting Grasp]]]
+[[/div]]
+[[div style="float:left; width: 21%; padding: 0 2%"]]
+++ Spells (S)
 [[[spells-r-s#Sanctuary|Sanctuary]]]
 [[[spells-r-s#Scare|Scare]]]
 [[[spells-r-s#Scintillating-Pattern|Scintillating Pattern]]]
@@ -459,6 +484,7 @@ title:Spells
 [[[spells-r-s#Summon-Swarm|Summon Swarm]]]
 [[[spells-r-s#Sunbeam|Sunbeam]]]
 [[[spells-r-s#Sunburst|Sunburst]]]
+++ Spells (T)
 [[[spells-t-z#Telepathic-Bond|Telepathic Bond]]]
 [[[spells-t-z#Teleport|Teleport]]]
 [[[spells-t-z#Teleport-Object|Teleport Object]]]
@@ -474,15 +500,18 @@ title:Spells
 [[[spells-t-z#True-Resurrection|True Resurrection]]]
 [[[spells-t-z#True-Seeing|True Seeing]]]
 [[[spells-t-z#True-Strike|True Strike]]]
+++ Spells (U)
 [[[spells-t-z#Undeath-to-Death|Undeath to Death]]]
 [[[spells-t-z#Undetectable-Alignment|Undetectable Alignment]]]
 [[[spells-t-z#Unholy-Aura|Unholy Aura]]]
 [[[spells-t-z#Unholy-Blight|Unholy Blight]]]
 [[[spells-t-z#Unseen-Servant|Unseen Servant]]]
+++ Spells (V)
 [[[spells-t-z#Vampiric-touch|Vampiric touch]]]
 [[[spells-t-z#Ventriloquism|Ventriloquism]]]
 [[[spells-t-z#Virtue|Virtue]]]
 [[[spells-t-z#Vision|Vision]]]
+++ Spells (W)
 [[[spells-t-z#Wail-of-the-Banshee|Wail of the Banshee]]]
 [[[spells-t-z#Wall-of-Fire|Wall of Fire]]]
 [[[spells-t-z#Wall-of-Force|Wall of Force]]]
@@ -501,10 +530,11 @@ title:Spells
 [[[spells-t-z#Wish|Wish]]]
 [[[spells-t-z#Wood-Shape|Wood Shape]]]
 [[[spells-t-z#Word-of-Recall|Word of Recall]]]
+++ Spells (Z)
 [[[spells-t-z#Zone-of-Silence|Zone of Silence]]]
 [[[spells-t-z#Zone-of-Truth|Zone of Truth]]]
-
-
+[[/div]]
+~~~~
 [[[Spells A-B]]]
 [[[Spells C-D]]]
 [[[Spells E-G]]]
