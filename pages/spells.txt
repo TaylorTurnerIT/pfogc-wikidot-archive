@@ -535,10 +535,3 @@ title:Spells
 [[[spells-t-z#Zone-of-Truth|Zone of Truth]]]
 [[/div]]
 ~~~~
-[[[Spells A-B]]]
-[[[Spells C-D]]]
-[[[Spells E-G]]]
-[[[Spells H-L]]]
-[[[Spells M-P]]]
-[[[Spells R-S]]]
-[[[Spells T-Z]]]
