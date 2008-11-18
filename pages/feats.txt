@@ -2,23 +2,23 @@ title:Feats
 ++ [[# table-6-1-feats]]Table 6–1: Feats
 
 ||~ Feat||~ Prerequisites||~ Benefits||
-||Acrobatic|| — ||+2 bonus on Acrobatics and Fly checks||
-||Agile Maneuvers|| —|| Use your Dex bonus when calculating your CMB||
-||Alertness|| —|| +2 bonus on Perception and Sense Motive checks||
-||Animal Affinity|| —|| +2 bonus on Handle Animal and Ride checks||
-||Arcane Armor Training^^1^^|| Light Armor Proficiency, caster level 3rd|| Reduce your arcane spell failure chance||
-||Arcane Armor Mastery^^1^^|| Arcane Armor Training, Medium Armor Proficiency, caster level 7th|| Further reduce your arcane spell failure chance||
-||Arcane Strike^^1^^|| Ability to cast arcane spells|| +1 damage and weapons are considered magic||
-||Armor Proficiency, Light|| —|| No penalties on attack rolls while wearing light armor||
-||Armor Proficiency, Medium|| Light Armor Proficiency|| No penalties on attack rolls while wearing medium armor||
-||Armor Proficiency, Heavy|| Medium Armor Proficiency|| No penalties on attack rolls while wearing heavy armor||
-||Athletic|| —|| +2 bonus on Climb and Swim checks||
-||Augment Summoning|| Spell Focus (conjuration)|| Summoned creatures gain a +4 Str and Con||
-||Blind-Fight^^1^^|| —|| Reroll miss chances for concealment||
-||Caught Off-Guard^^1^^|| Base attack bonus +4|| No penalties for improvised melee weapons||
-||Combat Casting|| —|| +4 bonus on Spellcraft checks for defensive casting||
-||Combat Expertise^^1^^|| Int 13|| Trade attack bonus for AC bonus||
-||Improved Disarm^^1^^|| Combat Expertise|| +2 bonus on disarm attempts, no attack of opportunity||
+||[[[feat-descriptions#acrobatic|Acrobatic]]]|| — ||+2 bonus on Acrobatics and Fly checks||
+||[[[feat-descriptions#agile-maneuvers|Agile Maneuvers]]]|| —|| Use your Dex bonus when calculating your CMB||
+||[[[feat-descriptions#alertness|Alertness]]]|| —|| +2 bonus on Perception and Sense Motive checks||
+||[[[feat-descriptions#animal-affinity|Animal Affinity]]]|| —|| +2 bonus on Handle Animal and Ride checks||
+||[[[feat-descriptions#arcane-armor-training|Arcane Armor Training]]]^^[#combat-feat-footnote 1]^^|| Light Armor Proficiency, caster level 3rd|| Reduce your arcane spell failure chance||
+||[[[feat-descriptions#arcane-armor-mastery|Arcane Armor Mastery]]]^^1^^|| Arcane Armor Training, Medium Armor Proficiency, caster level 7th|| Further reduce your arcane spell failure chance||
+||[[[feat-descriptions#arcane-strike|Arcane Strike]]]^^1^^|| Ability to cast arcane spells|| +1 damage and weapons are considered magic||
+||[[[feat-descriptions#armor-proficiency-light|Armor Proficiency, Light]]]|| —|| No penalties on attack rolls while wearing light armor||
+||[[[feat-descriptions#armor-proficiency-medium|Armor Proficiency, Medium]]]|| Light Armor Proficiency|| No penalties on attack rolls while wearing medium armor||
+||[[[feat-descriptions#armor-proficiency-heavy|Armor Proficiency, Heavy]]]|| Medium Armor Proficiency|| No penalties on attack rolls while wearing heavy armor||
+||[[[feat-descriptions#athletic|Athletic]]]|| —|| +2 bonus on Climb and Swim checks||
+||[[[feat-descriptions#augment-summoning|Augment Summoning]]]|| Spell Focus (conjuration)|| Summoned creatures gain a +4 Str and Con||
+||[[[feat-descriptions#blind-fight|Blind-Fight]]]^^1^^|| —|| Reroll miss chances for concealment||
+||[[[feat-descriptions#caught-off-guard|Caught Off-Guard]]]^^1^^|| Base attack bonus +4|| No penalties for improvised melee weapons||
+||[[[feat-descriptions#combat-casting|Combat Casting]]]|| —|| +4 bonus on Spellcraft checks for defensive casting||
+||[[[feat-descriptions#combat-expertise|Combat Expertise]]]^^1^^|| Int 13|| Trade attack bonus for AC bonus||
+||> [[[feat-descriptions#improved-disarm|Improved Disarm]]]^^1^^|| Combat Expertise|| +2 bonus on disarm attempts, no attack of opportunity||
 ||Improved Feint^^1^^|| Combat Expertise|| Feint as a move action||
 ||Improved Trip^^1^^|| Combat Expertise|| +2 bonus on trip attempts, no attack of opportunity||
 ||Whirlwind Attack^^1^^|| Dex 13, Combat Expertise, Spring Attack, base attack bonus +4|| Make one melee attack against all foes within reach||
@@ -144,7 +144,7 @@ title:Feats
 ||Silent Spell|| —|| Cast spell without verbal components||
 ||Still Spell|| —|| Cast spell without somatic components||
 ||Widen Spell|| —|| Double spell area||
-||||||^^1^^ This is a combat feat and can be selected as a fighter bonus feat||
+||||||[[[# combat-feat-footnote]]^^1^^ This is a combat feat and can be selected as a fighter bonus feat||
 
 
 [[div style="-moz-column-count: 4;-moz-column-gap: 20px;column-count: 4;column-gap: 20px;"]]
