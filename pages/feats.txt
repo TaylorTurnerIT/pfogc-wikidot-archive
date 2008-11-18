@@ -144,7 +144,7 @@ title:Feats
 ||Silent Spell|| —|| Cast spell without verbal components||
 ||Still Spell|| —|| Cast spell without somatic components||
 ||Widen Spell|| —|| Double spell area||
-||||||[[# combat-feat-footnote]]^^[#combat-feat-footnote 1]^^ This is a combat feat and can be selected as a fighter bonus feat||
+||||||[[# combat-feat-footnote]]^^1^^ This is a combat feat and can be selected as a fighter bonus feat||
 
 
 [[div style="-moz-column-count: 4;-moz-column-gap: 20px;column-count: 4;column-gap: 20px;"]]
