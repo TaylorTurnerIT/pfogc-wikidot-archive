@@ -1,5 +1,13 @@
 title:Skills
 +++ [[[Skill Basics]]]
+[[[skills#acquiring-skills]]]
+[[[skills#skill-checks]]]
+[[[skills#skill-summary]]]
+[[[skills#designer-notes-prestige-skills]]]
+[[[skills#table-5-1-skill-points]]]
+[[[skills#table-5-2-skill-check-bonuses]]]
+[[[skills#table-5-3-altered-skills]]]
+[[[skills#table-5-4-new-skills]]]
 
 +++ [[[Skill Descriptions]]]
 [[[Acrobatics]]]
