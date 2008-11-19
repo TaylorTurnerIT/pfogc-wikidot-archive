@@ -3,6 +3,11 @@ title:Tables
 [[[ability-scores#table-2-2|Table 2–2: Total Points]]]
 [[[ability-scores#table-2-3|Table 2–3: Ability Modifiers and Bonus Spells]]]
 
+[[[skill-basics#table-5-1-skill-points|Table 5-1: Skill Points]]]
+[[[skill-basics#table-5-2-skill-check-bonuses|Table 5-2: Skill Check Bonuses]]]
+[[[skill-basics#table-5-3-altered-skills|Table 5-3: Altered Skills]]]
+[[[skill-basics#table-5-4-new-skills|Table 5-4: New Skills]]]
+
 [[[feats#table-6-1-feats|Table 6-1: Feats]]]
 
 [[[equipment#table-7-1-starting-character-wealth|Table 7-1: Starting Character Wealth]]]
