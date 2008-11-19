@@ -1,4 +1,5 @@
 title:Equipment
+[[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[Wealth and Money]]]
 * [[[wealth-and-money#basic-clothes|Basic Clothes]]]
 * [[[wealth-and-money#coins|Coins]]]
@@ -82,9 +83,9 @@ title:Equipment
  * [[[weapons#waraxe-dwarven|Waraxe,Dwarven]]]
  * [[[weapons#whip|Whip]]]
 * [[[weapons#masterwork-weapons|MasterworkWeapons]]]
-
+[[/div]]
+[[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[Armor]]]
-
 * [[[armor#cost|Cost]]]
 * [[[armor#armor-shield-bonus|Armor/Shield Bonus]]]
 * [[[armor#max-dex-bonus|Maximum Dex Bonus]]]
@@ -124,4 +125,8 @@ title:Equipment
 * [[[armor#table-7-6-armor-and-shields|Table 7–6: Armor and Shields]]]
 * [[[armor#table-7-7-armor-for-unusual-creatures|Table 7–7: Armor for Unusual Creatures]]]
 * [[[armor#table-7-8-donning-armor|Table 7–8 Donning Armor]]]
+[[/div]]
+[[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[Goods and Services]]]
+[[/div]]
+~~~~
