@@ -212,6 +212,6 @@ title:Equipment
 * [[[goods-and-services#Road-or-Gate-Toll|Road or Gate Toll]]]
 * [[[goods-and-services#Ships-Passage|Ships Passage]]]
 * [[[goods-and-services#Spell|Spell]]] 
-* [[[goods-and-services#table-7-9-goods-and-services]]]Table 7–9: Goods and Services	
+* [[[goods-and-services#table-7-9-goods-and-services|Table 7–9: Goods and Services]]]
 [[/div]]
 ~~~~
