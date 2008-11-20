@@ -1,4 +1,5 @@
 title:Skills
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 +++ [[[Skill Basics]]]
 [[[skill-basics#acquiring-skills|Acquiring Skills]]]
 [[[skill-basics#skill-checks|Skill Checks]]]
@@ -8,7 +9,8 @@ title:Skills
 [[[skill-basics#table-5-2-skill-check-bonuses|Table 5-2: Skill Check Bonuses]]]
 [[[skill-basics#table-5-3-altered-skills|Table 5-3: Altered Skills]]]
 [[[skill-basics#table-5-4-new-skills|Table 5-4: New Skills]]]
-
+[[/div]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 +++ [[[Skill Descriptions]]]
 [[[Acrobatics]]]
 [[[Appraise]]]
@@ -36,3 +38,4 @@ title:Skills
 [[[Survival]]]
 [[[Swim]]]
 [[[Use Magic Device]]]
+[[/div]]
