@@ -35,6 +35,8 @@ title:Feats
 || || ||||[[[new-feats#exhausting-critical|Exhausting Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, Tiring Critical, base attack bonus +15||Your critical hits cause opponents to become exhausted||
 || ||||||[[[new-feats#sickening-critical|Sickening Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +11||Your critical hits cause opponents to become sickened||
 || ||||||[[[new-feats#staggering-critical|Staggering Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13||Opponents you critically hit are staggered||
+|| ||||||[[[new-feats#stunning-critical|Stunning Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +17||Opponents you critically hit are stunned||
+|| ||||||[[[new-feats#tiring-critical|Tiring Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13||Opponents you critically hit are fatigued||
 ||||||||[[[feat-descriptions#dazzling-display|Dazzling Display]]]^^[#combat-feat-footnote 1]^^|| Weapon Focus|| Intimidate all foes within 30 feet||
 || ||||||[[[feat-descriptions#stunning-defense|Stunning Defense]]]^^[#combat-feat-footnote 1]^^|| Dazzling Display, base attack bonus +6|| Intimidated foes are flat-footed||
 || || ||||[[[feat-descriptions#deadly-stroke|Deadly Stroke]]]^^[#combat-feat-footnote 1]^^|| Greater Weapon Focus, Stunned Defense, base attack bonus +11|| Deal double damage plus 1 Con bleed||
@@ -138,6 +140,8 @@ title:Feats
 ||||||||[[[feat-descriptions#spell-penetration|Spell Penetration]]]|| —|| +2 bonus on level checks to beat spell resistance||
 || ||||||[[[feat-descriptions#greater-spell-penetration|Greater Spell Penetration]]]|| Spell Penetration|| +4 bonus on level checks to beat spell resistance||
 ||||||||[[[feat-descriptions#stealthy|Stealthy]]]|| —|| +2 bonus on Escape Artist and Stealth checks||
+||||||||[[[new-feats#step-up|Step Up]]]^^[#combat-feat-footnote 1]^^||  —||Follow foe on 5 ft. step||
+||||||||[[[new-feats#strike-back|Strike Back]]]^^[#combat-feat-footnote 1]^^||  Base attack bonus +11||Strike at foes who have reach||
 ||||||||[[[feat-descriptions#throw-anything|Throw Anything]]]^^[#combat-feat-footnote 1]^^|| —|| No penalties for improvised ranged weapons||
 ||||||||[[[feat-descriptions#toughness|Toughness]]]|| —|| +3 hit points, +1 per Hit Die||
 ||||||||[[[feat-descriptions#turning-smite|Turning Smite]]]|| Channel energy class feature|| Add a turning attempt to your attack||
