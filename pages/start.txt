@@ -1,5 +1,5 @@
 title:Main
-[[basicsRacesDescription|Basics, Races and Description]]
+[[[basicsRacesDescription|Basics, Races and Description]]]
 
 [[[Ability Scores]]]
 [[[Races]]]
