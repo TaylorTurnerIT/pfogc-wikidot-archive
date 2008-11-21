@@ -19,10 +19,18 @@ title:Feats
 ||||||||[[[feat-descriptions#combat-casting|Combat Casting]]]|| —|| +4 bonus on Spellcraft checks for defensive casting||
 ||||||||[[[feat-descriptions#combat-expertise|Combat Expertise]]]^^[#combat-feat-footnote 1]^^|| Int 13|| Trade attack bonus for AC bonus||
 || ||||||[[[feat-descriptions#improved-disarm|Improved Disarm]]]^^[#combat-feat-footnote 1]^^|| Combat Expertise|| +2 bonus on disarm attempts, no attack of opportunity||
+|| || ||||[[[new-feats#greater-disarm|Greater Disarm]]]||^^[#combat-feat-footnote 1]^^|| Improved Disarm, base attack bonus +6||You can knock weapons far from an enemy’s grasp||
 || ||||||[[[feat-descriptions#improved-feint|Improved Feint]]]^^[#combat-feat-footnote 1]^^|| Combat Expertise|| Feint as a move action||
+|| || ||||[[[new-feats#greater-feint|Greater Feint]]]^^[#combat-feat-footnote 1]^^|| Improved Feint, base attack bonus +6||You are skilled at making enemies overreact to your maneuvers||
 || ||||||[[[feat-descriptions#improved-trip|Improved Trip]]]^^[#combat-feat-footnote 1]^^|| Combat Expertise|| +2 bonus on trip attempts, no attack of opportunity||
 || ||||||[[[feat-descriptions#whirlwind-attack|Whirlwind Attack]]]^^[#combat-feat-footnote 1]^^|| Dex 13, Combat Expertise, Spring Attack, base attack bonus +4|| Make one melee attack against all foes within reach||
 ||||||||[[[feat-descriptions#combat-reflexes|Combat Reflexes]]]^^[#combat-feat-footnote 1]^^|| —|| Make additional attacks of opportunity||
+||||||||[[[new-feats#critical-focus|Critical Focus]]]^^[#combat-feat-footnote 1]^^|| Base attack bonus +9|| +4 bonus to confirm critical hits||
+|| ||||||[[[new-feats#bleeding-focus|Bleeding Focus]]]^^[#combat-feat-footnote 1]^^|| Critical focus, base attack bonus +11|| Your critical hits cause opponents to bleed profusely||
+|| ||||||[[[new-feats#blinding-focus|Blinding Focus]]]^^[#combat-feat-footnote 1]^^|| Critical Focus, base attack bonus +15|| Your critical hits blind your opponents||
+|| ||||||[[[new-feats#critical-mastery|Critical Mastery]]]^^[#combat-feat-footnote 1]^^||Critical Focus, any two critical feats, 14th-level fighter|| Your critical hits cause two additional effects||
+|| ||||||[[[new-feats#deafening-critical|Deafening Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13|| Critical Focus, base attack bonus +13||
+|| || ||||[[]new-feats#exhausting-critical|Exhausting Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, Tiring Critical, base attack bonus +15||Your critical hits cause opponents to become exhausted||
 ||||||||[[[feat-descriptions#dazzling-display|Dazzling Display]]]^^[#combat-feat-footnote 1]^^|| Weapon Focus|| Intimidate all foes within 30 feet||
 || ||||||[[[feat-descriptions#stunning-defense|Stunning Defense]]]^^[#combat-feat-footnote 1]^^|| Dazzling Display, base attack bonus +6|| Intimidated foes are flat-footed||
 || || ||||[[[feat-descriptions#deadly-stroke|Deadly Stroke]]]^^[#combat-feat-footnote 1]^^|| Greater Weapon Focus, Stunned Defense, base attack bonus +11|| Deal double damage plus 1 Con bleed||
@@ -30,8 +38,10 @@ title:Feats
 ||||||||[[[feat-descriptions#deceitful|Deceitful]]]|| —|| +2 bonus on Bluff and Disguise checks||
 ||||||||[[[feat-descriptions#defensive-combat-training|Defensive Combat Training]]]^^[#combat-feat-footnote 1]^^|| —|| +4 to DC of combat maneuvers||
 ||||||||[[[feat-descriptions#deft-hands|Deft Hands]]]|| —|| +2 bonus on Disable Device and Sleight of Hand checks||
+||||||||[[[new-feats#disruptive|Disruptive]]]||6th-level fighter||Your training makes it difficult for enemy spellcasters to safely cast spells near you||
 ||||||||[[[feat-descriptions#dodge|Dodge]]]^^[#combat-feat-footnote 1]^^|| Dex 13|| +1 dodge bonus to AC||
 || ||||||[[[feat-descriptions#mobility|Mobility]]]^^[#combat-feat-footnote 1]^^|| Dodge|| +4 AC against attacks of opportunity from movement||
+|| ||||||[[[new-feats#advance|Advance]]]^^[#combat-feat-footnote 1]^^| Dex 13, Dodge, Mobility|| Reach a foe without provoking attacks of opportunity||
 || || ||||[[[feat-descriptions#spring-attack|Spring Attack]]]^^[#combat-feat-footnote 1]^^|| Mobility, base attack bonus +4|| Move before and after melee attack||
 || ||||||[[[feat-descriptions#wind-stance|Wind Stance]]]^^[#combat-feat-footnote 1]^^|| Dodge, base attack bonus +6|| Gain 20% concealment if you move||
 || || ||||[[[feat-descriptions#lightning-stance|Lightning Stance]]]^^[#combat-feat-footnote 1]^^|| Dex 17, Wind Stance, base attack bonus +11|| Gain 50% concealment if you double move||
@@ -43,6 +53,7 @@ title:Feats
 ||||||||[[[feat-descriptions#extra-lay-on-hands|Extra Lay on Hands]]]|| Lay on hands class feature|| Use lay on hands two additional times per day||
 ||||||||[[[feat-descriptions#extra-rage|Extra Rage]]]|| Rage class feature|| Gain 6 rage points||
 ||||||||[[[feat-descriptions#extra-turning|Extra Turning]]]|| Channel energy class feature|| Channel energy two additional times per day||
+||||||||[[[new-feats#fleet|Fleet]]]|| — ||Your base speed increases by 5 feet||
 ||||||||[[[feat-descriptions#great-fortitude|Great Fortitude]]]|| —|| +2 on Fortitude saves||
 ||||||||[[[feat-descriptions#improved-counterspell|Improved Counterspell]]]|| —|| Counterspell with any spell of the same school||
 ||||||||[[[feat-descriptions#improved-critical|Improved Critical]]]^^[#combat-feat-footnote 1]^^|| Proficiency with weapon, base attack bonus +8|| Double the threat range of one weapon||
@@ -69,9 +80,11 @@ title:Feats
 || || ||||[[[feat-descriptions#spirited-charge|Spirited Charge]]]^^[#combat-feat-footnote 1]^^|| Ride-By Attack|| Double damage on a mounted charge||
 || ||||||[[[feat-descriptions#trample|Trample]]]^^[#combat-feat-footnote 1]^^|| Mounted Combat|| Overrun targets while mounted||
 ||||||||[[[feat-descriptions#natural-spell|Natural Spell]]]|| Wis 13, wild shape class feature|| Case spells while using wild shape||
+||||||||[[[new-feats#nimble-moves|Nimble Moves]]]|| Dex 13|| Ignore 5 ft. of difficult terrain per round||
+|| ||||||[[[new-feats#acrobatic-steps|Acrobatic Steps]]]|| Dex 15, Nimble Moves|| Ignore 15 ft. of difficult terrain per round||
 ||||||||[[[feat-descriptions#overhand-chop|Overhand Chop]]]^^[#combat-feat-footnote 1]^^|| —|| Add double Str bonus with a 2-handed weapon||
 || ||||||[[[feat-descriptions#backswing|Backswing]]]^^[#combat-feat-footnote 1]^^|| Overhand Chop, base attack bonus +6|| Deal extra damage with a 2-handed weapon||
-|| || ||||[[[feat-descriptions#devestating-blow|Devastating Blow]]]^^[#combat-feat-footnote 1]^^|| Backswing, base attack bonus +11|| Make one attack an automatic critical hit||
+|| || ||||[[[feat-descriptions#devastating-blow|Devastating Blow]]]^^[#combat-feat-footnote 1]^^|| Backswing, base attack bonus +11|| Make one attack an automatic critical hit||
 ||||||||[[[feat-descriptions#persuasive|Persuasive]]]|| —|| +2 bonus on Diplomacy and Intimidate checks||
 ||||||||[[[feat-descriptions#point-blank-shot|Point Blank Shot]]]^^[#combat-feat-footnote 1]^^|| —|| +1 attack and damage on targets within 30 feet||
 || ||||||[[[feat-descriptions#far-shot|Far Shot]]]^^[#combat-feat-footnote 1]^^|| Point Blank Shot|| Decrease ranged penalties by half||
@@ -85,6 +98,7 @@ title:Feats
 || ||||||[[[feat-descriptions#cleave|Cleave]]]^^[#combat-feat-footnote 1]^^|| Power Attack|| Make an additional attack if the first one hits||
 || || ||||[[[feat-descriptions#great-cleave|Great Cleave]]]^^[#combat-feat-footnote 1]^^|| Cleave, base attack bonus +4|| Make an additional attack after each attack hits||
 ||||||||[[[feat-descriptions#improved-bull-rush|Improved Bull Rush]]]^^[#combat-feat-footnote 1]^^|| Power Attack|| +2 bonus on bull rush attempts, no attack of opportunity||
+|| ||||||[[[new-feats#greater-bull-rush|Greater Bull Rush]]]^^[#combat-feat-footnote 1]^^|| Improved Bull Rush, base attack bonus +6|| Your bull rush attacks throw enemies off balance||
 || ||||||[[[feat-descriptions#improved-overrun|Improved Overrun]]]^^[#combat-feat-footnote 1]^^|| Power Attack|| +2 bonus on overrun attempts, no attack of opportunity||
 || ||||||[[[feat-descriptions#improved-sunder|Improved Sunder]]]^^[#combat-feat-footnote 1]^^|| Power Attack|| +2 bonus on sunder attempts, no attack of opportunity||
 ||||||||[[[feat-descriptions#quick-draw|Quick Draw]]]^^[#combat-feat-footnote 1]^^|| Base attack bonus +1|| Draw weapon as a free action||
