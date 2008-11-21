@@ -162,7 +162,7 @@ Whenever you successfully trip an opponent, that opponent provokes an attack of 
 ++++ Normal
 Creatures that are knocked prone do not provoke attacks of opportunity.
 ----
-++ [[#Improved-Greater-Fortitude]]Improved Greater Fortitude
+++ [[# Improved-Greater-Fortitude]]Improved Greater Fortitude
 You can draw upon an inner reserve to resist diseases, poisons, and other grievous harm.
 ++++ Prerequisites
 Great Fortitude.
