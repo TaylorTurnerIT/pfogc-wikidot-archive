@@ -64,7 +64,7 @@ Your training makes it difficult for enemy spellcasters to safely cast spells ne
 ++++ Benefit
 The DC to cast spells defensively increases by 4 for all enemies within your threatened area. This increase only applies if you are aware of the enemy’s location and are capable of taking an attack of opportunity. If you can only take one attack of opportunity per round and have already used that attack, this increase does not apply.
 ----
-++[[# Exhausting-Critical]]Exhausting Critical (Combat, Critical)
+++ [[# Exhausting-Critical]]Exhausting Critical (Combat, Critical)
 Your critical hits cause opponents to become exhausted.
 ++++ Prerequisites
 Critical Focus, Tiring Critical, base attack bonus +15.
