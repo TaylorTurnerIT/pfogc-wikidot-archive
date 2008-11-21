@@ -9,37 +9,53 @@ Whenever you move, you may ignore up to 15 feet of difficult terrain each round.
 ----
 ++ [[# Advance]]Advance (Combat)
 You can move up to a foe with reach without provoking an attack.
-++++ Prerequisites: Dex 15, Dodge, Mobility.
-++++ Benefit: You do not provoke attacks of opportunity by moving through a creature’s threatened area, so long as you end your movement adjacent to that creature. This benefit only applies to one creature. If your move takes you through the threatened area of two or more creatures, you still provoke an attack of opportunity from the other creatures (even if you end your turn adjacent to more than one).
+++++ Prerequisites
+Dex 15, Dodge, Mobility.
+++++ Benefit
+You do not provoke attacks of opportunity by moving through a creature’s threatened area, so long as you end your movement adjacent to that creature. This benefit only applies to one creature. If your move takes you through the threatened area of two or more creatures, you still provoke an attack of opportunity from the other creatures (even if you end your turn adjacent to more than one).
 ----
 ++ [[# Bleeding-Critical]]Bleeding Critical (Combat, Critical)
 Your critical hits cause opponents to bleed profusely.
-++++ Prerequisites: Critical Focus, base attack bonus +11.
-++++ Benefit: Whenever you score a critical hit with a slashing or piercing weapon, your opponent takes 2d6 points of bleed damage each round on their turn, in addition to the damage dealt by the critical hit. Bleed damage can be stopped by a DC 15 Heal skill check or through any magical healing. The effects of this feat stack.
-++++ Special: You can only apply the effects of one critical feat to a given critical hit unless you possess Critical Mastery.
+++++ Prerequisites
+Critical Focus, base attack bonus +11.
+++++ Benefit
+Whenever you score a critical hit with a slashing or piercing weapon, your opponent takes 2d6 points of bleed damage each round on their turn, in addition to the damage dealt by the critical hit. Bleed damage can be stopped by a DC 15 Heal skill check or through any magical healing. The effects of this feat stack.
+++++ Special
+You can only apply the effects of one critical feat to a given critical hit unless you possess Critical Mastery.
 ----
 ++ [[# Blinding-Critical]]Blinding Critical (Combat, Critical)
 Your critical hits blind your opponents.
-++++ Prerequisites: Critical Focus, base attack bonus +15.
-++++ Benefit: Whenever you score a critical hit, your opponent is permanently blinded. A successful Fortitude save reduces the blindness to 1 round. The DC of this Fortitude save is equal to 10 + your base attack bonus. This feat has no effect on creatures that do not rely on eyes for sight or creatures with more than two eyes (although multiple critical hits might cause blindness, depending on GM discretion). This blindness can be cured by heal, regeneration, remove blindness, or a similar ability.
-++++ Special: You can only apply the effects of one critical feat to a given critical hit unless you possess Critical Mastery.
+++++ Prerequisites
+Critical Focus, base attack bonus +15.
+++++ Benefit
+Whenever you score a critical hit, your opponent is permanently blinded. A successful Fortitude save reduces the blindness to 1 round. The DC of this Fortitude save is equal to 10 + your base attack bonus. This feat has no effect on creatures that do not rely on eyes for sight or creatures with more than two eyes (although multiple critical hits might cause blindness, depending on GM discretion). This blindness can be cured by heal, regeneration, remove blindness, or a similar ability.
+++++ Special
+You can only apply the effects of one critical feat to a given critical hit unless you possess Critical Mastery.
 ----
 ++ [[# Critical-Focus]]Critical Focus (Combat)
 You are trained in the arts of causing pain.
-++++ Prerequisites: Base attack bonus +9.
-++++ Benefit: You receive a +4 circumstance bonus on attack rolls made to confirm critical hits.
+++++ Prerequisites
+Base attack bonus +9.
+++++ Benefit
+You receive a +4 circumstance bonus on attack rolls made to confirm critical hits.
 ----
 ++ [[# Critical-Mastery]]Critical Mastery (Combat)
 Your critical hits cause two additional effects.
-++++ Prerequisites: Critical Focus, any two critical feats, 14th-level fighter.
-++++ Benefit: Whenever you score a critical hit, you can apply the effects of two critical feats in addition to the damage dealt.
-++++ Normal: You can only apply the effects of one critical feat to a given critical hit in addition to the damage dealt.
+++++ Prerequisites
+Critical Focus, any two critical feats, 14th-level fighter.
+++++ Benefit
+Whenever you score a critical hit, you can apply the effects of two critical feats in addition to the damage dealt.
+++++ Normal
+You can only apply the effects of one critical feat to a given critical hit in addition to the damage dealt.
 ----
 ++ [[# Deafening-Critical]]Deafening Critical (Combat, Critical)
 Your critical hits cause enemies to lose their hearing.
-++++ Prerequisites: Critical Focus, base attack bonus +13.
-++++ Benefit: Whenever you score a critical hit, your opponent is permanently deafened. A successful Fortitude save reduces the deafness to 1 round. The DC of this Fortitude save is equal to 10 + your base attack bonus. This feat has no effect on deaf creatures. This deafness can be cured by heal, regeneration, remove deafness, or a similar ability.
-++++ Special: You can only apply the effects of one critical feat to a given critical hit unless you possess Critical Mastery.
+++++ Prerequisites
+Critical Focus, base attack bonus +13.
+++++ Benefit
+Whenever you score a critical hit, your opponent is permanently deafened. A successful Fortitude save reduces the deafness to 1 round. The DC of this Fortitude save is equal to 10 + your base attack bonus. This feat has no effect on deaf creatures. This deafness can be cured by heal, regeneration, remove deafness, or a similar ability.
+++++ Special
+You can only apply the effects of one critical feat to a given critical hit unless you possess Critical Mastery.
 ----
 ++ [[# Disruptive]]Disruptive (Combat)
 Your training makes it difficult for enemy spellcasters to safely cast spells near you.
