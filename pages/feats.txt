@@ -19,24 +19,24 @@ title:Feats
 ||||||||[[[feat-descriptions#combat-casting|Combat Casting]]]|| —|| +4 bonus on Spellcraft checks for defensive casting||
 ||||||||[[[feat-descriptions#combat-expertise|Combat Expertise]]]^^[#combat-feat-footnote 1]^^|| Int 13|| Trade attack bonus for AC bonus||
 || ||||||[[[feat-descriptions#improved-disarm|Improved Disarm]]]^^[#combat-feat-footnote 1]^^|| Combat Expertise|| +2 bonus on disarm attempts, no attack of opportunity||
-|| || ||||[[[new-feats#greater-disarm|Greater Disarm]]]||^^[#combat-feat-footnote 1]^^|| Improved Disarm, base attack bonus +6||You can knock weapons far from an enemy’s grasp||
+|| || ||||[[[new-feats#greater-disarm|Greater Disarm]]]^^[#combat-feat-footnote 1]^^|| Improved Disarm, base attack bonus +6||You can knock weapons far from an enemy’s grasp||
 || ||||||[[[feat-descriptions#improved-feint|Improved Feint]]]^^[#combat-feat-footnote 1]^^|| Combat Expertise|| Feint as a move action||
 || || ||||[[[new-feats#greater-feint|Greater Feint]]]^^[#combat-feat-footnote 1]^^|| Improved Feint, base attack bonus +6||You are skilled at making enemies overreact to your maneuvers||
 || ||||||[[[feat-descriptions#improved-trip|Improved Trip]]]^^[#combat-feat-footnote 1]^^|| Combat Expertise|| +2 bonus on trip attempts, no attack of opportunity||
 || || ||||[[[new-feats#greater-trip|Greater Trip]]]^^[#combat-feat-footnote 1]^^|| Improved Trip, base attack bonus +6||Your trips provoke attacks of opportunity||
 || ||||||[[[feat-descriptions#whirlwind-attack|Whirlwind Attack]]]^^[#combat-feat-footnote 1]^^|| Dex 13, Combat Expertise, Spring Attack, base attack bonus +4|| Make one melee attack against all foes within reach||
 ||||||||[[[feat-descriptions#combat-reflexes|Combat Reflexes]]]^^[#combat-feat-footnote 1]^^|| —|| Make additional attacks of opportunity||
-|| ||||||[[[new-feats#shall-not-pass|Shall Not Pass]]]||^^[#combat-feat-footnote 1]^^||Combat Reflexes|| Your opportunity attack stops opponents||
+|| ||||||[[[new-feats#shall-not-pass|Shall Not Pass]]]^^[#combat-feat-footnote 1]^^||Combat Reflexes|| Your opportunity attack stops opponents||
 ||||||||[[[new-feats#critical-focus|Critical Focus]]]^^[#combat-feat-footnote 1]^^|| Base attack bonus +9|| +4 bonus to confirm critical hits||
 || ||||||[[[new-feats#bleeding-focus|Bleeding Focus]]]^^[#combat-feat-footnote 1]^^|| Critical focus, base attack bonus +11|| Your critical hits cause opponents to bleed profusely||
 || ||||||[[[new-feats#blinding-focus|Blinding Focus]]]^^[#combat-feat-footnote 1]^^|| Critical Focus, base attack bonus +15|| Your critical hits blind your opponents||
 || ||||||[[[new-feats#critical-mastery|Critical Mastery]]]^^[#combat-feat-footnote 1]^^||Critical Focus, any two critical feats, 14th-level fighter|| Your critical hits cause two additional effects||
 || ||||||[[[new-feats#deafening-critical|Deafening Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13|| Critical Focus, base attack bonus +13||
-|| || ||||[[[new-feats#exhausting-critical|Exhausting Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, Tiring Critical, base attack bonus +15||Your critical hits cause opponents to become exhausted||
-|| ||||||[[[new-feats#sickening-critical|Sickening Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +11||Your critical hits cause opponents to become sickened||
-|| ||||||[[[new-feats#staggering-critical|Staggering Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13||Opponents you critically hit are staggered||
-|| ||||||[[[new-feats#stunning-critical|Stunning Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +17||Opponents you critically hit are stunned||
-|| ||||||[[[new-feats#tiring-critical|Tiring Critical]]]||^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13||Opponents you critically hit are fatigued||
+|| || ||||[[[new-feats#exhausting-critical|Exhausting Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, Tiring Critical, base attack bonus +15||Your critical hits cause opponents to become exhausted||
+|| ||||||[[[new-feats#sickening-critical|Sickening Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +11||Your critical hits cause opponents to become sickened||
+|| ||||||[[[new-feats#staggering-critical|Staggering Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13||Opponents you critically hit are staggered||
+|| ||||||[[[new-feats#stunning-critical|Stunning Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +17||Opponents you critically hit are stunned||
+|| ||||||[[[new-feats#tiring-critical|Tiring Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13||Opponents you critically hit are fatigued||
 ||||||||[[[feat-descriptions#dazzling-display|Dazzling Display]]]^^[#combat-feat-footnote 1]^^|| Weapon Focus|| Intimidate all foes within 30 feet||
 || ||||||[[[feat-descriptions#stunning-defense|Stunning Defense]]]^^[#combat-feat-footnote 1]^^|| Dazzling Display, base attack bonus +6|| Intimidated foes are flat-footed||
 || || ||||[[[feat-descriptions#deadly-stroke|Deadly Stroke]]]^^[#combat-feat-footnote 1]^^|| Greater Weapon Focus, Stunned Defense, base attack bonus +11|| Deal double damage plus 1 Con bleed||
@@ -48,7 +48,7 @@ title:Feats
 || ||||||[[[new-feats#spellbreaker|Spellbreaker]]]||Disruptive, 10th-level fighter||You can strike enemies that fail to cast defensively||
 ||||||||[[[feat-descriptions#dodge|Dodge]]]^^[#combat-feat-footnote 1]^^|| Dex 13|| +1 dodge bonus to AC||
 || ||||||[[[feat-descriptions#mobility|Mobility]]]^^[#combat-feat-footnote 1]^^|| Dodge|| +4 AC against attacks of opportunity from movement||
-|| ||||||[[[new-feats#advance|Advance]]]^^[#combat-feat-footnote 1]^^| Dex 13, Dodge, Mobility|| Reach a foe without provoking attacks of opportunity||
+|| ||||||[[[new-feats#advance|Advance]]]^^[#combat-feat-footnote 1]^^|| Dex 13, Dodge, Mobility|| Reach a foe without provoking attacks of opportunity||
 || || ||||[[[feat-descriptions#spring-attack|Spring Attack]]]^^[#combat-feat-footnote 1]^^|| Mobility, base attack bonus +4|| Move before and after melee attack||
 || ||||||[[[feat-descriptions#wind-stance|Wind Stance]]]^^[#combat-feat-footnote 1]^^|| Dodge, base attack bonus +6|| Gain 20% concealment if you move||
 || || ||||[[[feat-descriptions#lightning-stance|Lightning Stance]]]^^[#combat-feat-footnote 1]^^|| Dex 17, Wind Stance, base attack bonus +11|| Gain 50% concealment if you double move||
@@ -116,7 +116,7 @@ title:Feats
 || || || ||[[[new-feats#greater-overrun|Greater Overrun]]]^^[#combat-feat-footnote 1]^^||Improved Overrun, base attack bonus +6||Enemies must dive to avoid your dangerous move||
 || || ||||[[[feat-descriptions#improved-sunder|Improved Sunder]]]^^[#combat-feat-footnote 1]^^|| Power Attack|| +2 bonus on sunder attempts, no attack of opportunity||
 || || || ||[[[new-feats#greater-sunder|Greater Sunder]]]^^[#combat-feat-footnote 1]^^||Improved Sunder, base attack bonus +6||Excess damage on sunder is applied to opponent||
-||||||||[[[new-feats#powerful-critical||Powerful Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, Improved Critical, base attack bonus +13||Increase the damage multiplier of your critical hits||
+||||||||[[[new-feats#powerful-critical|Powerful Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, Improved Critical, base attack bonus +13||Increase the damage multiplier of your critical hits||
 ||||||||[[[feat-descriptions#quick-draw|Quick Draw]]]^^[#combat-feat-footnote 1]^^|| Base attack bonus +1|| Draw weapon as a free action||
 ||||||||[[[feat-descriptions#rapid-reload|Rapid Reload]]]^^[#combat-feat-footnote 1]^^|| —|| Reload crossbow quickly||
 ||||||||[[[feat-descriptions#razor-sharp-chair-leg|Razor Sharp Chair Leg]]]^^[#combat-feat-footnote 1]^^|| Caught Off Guard or Throw Anything, base attack bonus +8|| Make an improvised weapon deadly||
