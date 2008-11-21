@@ -318,3 +318,5 @@ title:Feats
 [[[feat-descriptions#widen-spell| Widen Spell ]]]
 [[[feat-descriptions#wind-stance| Wind Stance ]]]
 [[/div]]
+
+[[[New Feats]]]
