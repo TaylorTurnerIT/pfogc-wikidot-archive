@@ -1,14 +1,11 @@
 title:Main
 [[[basicsRacesDescription|Basics, Races and Description]]]
 
-[[[Ability Scores]]]
-[[[Races]]]
 [[[Classes]]]
 [[[Skills]]]
 [[[Feats]]]
 ----
 [[[Equipment]]]
-[[[Description]]]
 [[[Combat]]]
 ----
 [[[Magic]]]
