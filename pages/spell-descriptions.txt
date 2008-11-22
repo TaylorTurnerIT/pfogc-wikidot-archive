@@ -2,3 +2,6 @@ title:Spell Descriptions
 [[include spells-a-b]]
 [[include spells-c-d]]
 [[include spells-e-g]]
+[[include spells-h-l]]
+[[include spells-m-p]]
+[[include spells-r-s]]
