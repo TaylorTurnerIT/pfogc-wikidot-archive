@@ -1055,3 +1055,4 @@ This spell functions like bull’s strength, except that it affects multiple cre
 **Saving Throw:** Reflex half; Spell Resistance yes 
 ++++ DESCRIPTION 
 A cone of searing flame shoots from your fingertips. Any creature in the area of the flames takes 1d4 points of fire damage per caster level (maximum 5d4). Flammable materials burn if the flames touch them. A character can extinguish burning items as a fullround action.
+----
