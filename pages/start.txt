@@ -8,6 +8,7 @@ title:Main
 [[[Equipment]]]
 ----
 [[[Combat]]]
+[[[Glossary|Condition Summary]]]
 ----
 [[[Magic]]]
 [[[Spell Lists and Domains]]]
@@ -16,7 +17,7 @@ title:Main
 [[[Additional Rules]]]
 [[[Nonplayer Characters]]]
 
-[[[Glossary]]]
+
 [[[Tables]]]
 [[[Playtesting]]]
 [[[Designer Notes]]]
