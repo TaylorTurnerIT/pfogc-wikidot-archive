@@ -1,9 +1,11 @@
 title:Special Abilities
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 [[[ability-types|Special Abilities]]]
 * [[[ability-types#extraordinary-abilities|Extraordinary Abilities (Ex)]]]
 * [[[ability-types#spell-like-abilities|Spell-Like Abilities (Sp)]]]
 * [[[ability-types#supernatural-abilities|Supernatural Abilities (Su)]]]
-
+[[/div]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 [[[Ability Descriptions]]]
 [[[ability-descriptions#ability-score-bonuses-and-damage|Ability Score Bonuses and Damage]]]
 * [[[ability-descriptions#ability-bonuses|Ability Score Bonuses]]]
@@ -27,3 +29,4 @@ title:Special Abilities
 [[[ability-descriptions#scent|Scent]]]
 [[[ability-descriptions#spell-resistance|Spell Resistance]]]
 [[[ability-descriptions#turn-resistance|Turn Resistance]]]
+[[/div]]
