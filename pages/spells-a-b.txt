@@ -3,7 +3,7 @@ title:Spells A B
 ++ [[# acid-arrow]]Acid Arrow
 
 
-**School:** conjuration (creation) [acid]; Level sorcere./wizard 2 
+**School:** conjuration (creation) [acid]; Level sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (rhubarb leaf and an adder’s stomach), F (a dart) 
@@ -22,7 +22,7 @@ The arrow deals 2d4 points of acid damage with no splash damage. For every three
 ++ [[# acid-fog]]Acid Fog
 
 
-**School:** conjuration (creation) [acid]; Level sorcere./wizard 6 
+**School:** conjuration (creation) [acid]; Level sorcerer/wizard 6 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (powdered peas and an animal hoof ) 
@@ -82,7 +82,7 @@ DC 25 Handle Animal check.
 ++ [[# alarm]]Alarm
 
 
-**School:** abjuration; Level bard 1, ranger 1, sorcere./wizard 1 
+**School:** abjuration; Level bard 1, ranger 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a tiny bell and a piece of very fine silver wire) 
@@ -110,10 +110,10 @@ Alarm can be made permanent with a permanency spell.
 
 
 **School:** transmutation [see text]; Level druid 2, ranger 2 
-Casting 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-Effect 
+++++ EFFECT 
 **Range:** touch 
 **Target:**living creature touched 
 **Duration:** 1 min/level 
@@ -149,11 +149,11 @@ When you make a weapon good, evil, lawful, or chaotic, align weapon is a good, e
 ++ [[# alter-self]]Alter Self
 
 
-**School:** transmutation (polymorph); Level bard 2, sorcere./wizard 2 
-Casting 
+**School:** transmutation (polymorph); Level bard 2, sorcerer/wizard 2 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a piece of the creature whose form you plan to assume) 
-Effect 
+++++ EFFECT 
 **Range:** personal 
 **Target:**you 
 **Duration:** 1 min/level (D) 
@@ -170,7 +170,7 @@ Medium creature: If the form you take is that of a Medium humanoid, you gain a +
 ++ [[# analyze-dweomer]]Analyze Dweomer
 
 
-**School:** divination; Level bard 6, sorcere./wizard 6 
+**School:** divination; Level bard 6, sorcerer/wizard 6 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, F (a ruby and gold lens worth 1,500 gp) 
@@ -191,11 +191,11 @@ Analyze dweomer does not function when used on an artifact.
 ++ [[# animal-growth]]Animal Growth
 
 
-**School:** transmutation; Level druid 5, ranger 4, sorcere./wizard 5 
-Casting 
+**School:** transmutation; Level druid 5, ranger 4, sorcerer/wizard 5 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
-Effect 
+++++ EFFECT 
 **Range:** medium (100 ft. + 10 ft./level) 
 **Target:**one animal (Gargantuan or smaller) 
 **Duration:** 1 min/level 
@@ -219,10 +219,10 @@ Multiple magical effects that increase size do not stack.
 
 
 **School:** enchantment (compulsion) [mind-affecting]; Level bard 2, druid 2, ranger 1 
-Casting 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a morsel of food the animal likes) 
-Effect 
+++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:**one Tiny animal 
 **Duration:** 1 day/level 
@@ -240,10 +240,10 @@ During this period of waiting, the messenger allows others to approach it and re
 
 
 **School:** transmutation (polymorph); Level druid 8 
-Casting 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-Effect 
+++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets up to one willing creature per level, all within 30 ft. of each other.
 
@@ -276,7 +276,7 @@ A magical beast, a dire animal, or an animal trained to attack or guard is allow
 ++ [[# animate-dead]]Animate Dead
 
 
-**School:** necromancy [evil]; Level cleric 3, sorcere./wizard 4 
+**School:** necromancy [evil]; Level cleric 3, sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (an onyx gem worth at least 25 gp per Hit Die of the undead) 
@@ -370,7 +370,7 @@ The antiplant shell spell creates an invisible, mobile barrier that keeps all cr
 ++ [[# arcane-eye]]Arcane Eye
 
 
-**School:** divination (scrying); Level sorcere./wizard 4 
+**School:** divination (scrying); Level sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  10 minutes 
 **Components:**  V, S, M (a bit of bat fur) 
@@ -393,11 +393,11 @@ You must concentrate to use an arcane eye. If you do not concentrate, the eye is
 ++ [[# arcane-lock]]Arcane Lock
 
 
-**School:** abjuration; Level sorcere./wizard 2 
-Casting 
+**School:** abjuration; Level sorcerer/wizard 2 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (gold dust worth 25 gp) 
-Effect 
+++++ EFFECT 
 **Range:** touch 
 **Target:**door, chest, or portal touched, up to 30 sq. ft./level in size 
 **Duration:** permanent 
@@ -410,7 +410,7 @@ An arcane lock spell cast upon a door, chest, or portal magically locks it. You 
 ++ [[# arcane-mark]]Arcane Mark
 
 
-**School:** universal; Level sorcere./wizard 0 
+**School:** universal; Level sorcerer/wizard 0 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -435,7 +435,7 @@ Arcane mark must be cast on an object prior to casting instant summons on the sa
 ++ [[# arcane-sight]]Arcane Sight
 
 
-**School:** divination; Level sorcere./wizard 3 
+**School:** divination; Level sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -459,7 +459,7 @@ Arcane sight can be made permanent with a permanency spell.
 ++ [[# arcane-sight-greater]]Arcane Sight, Greater
 
 
-**School:** divination; Level sorcere./wizard 7 
+**School:** divination; Level sorcerer/wizard 7 
 This spell functions like arcane sight, except that you automatically know which spells or magical effects are active upon any individual or object you see.
 
 Unlike arcane sight, this spell cannot be made permanent with a permanency spell.
@@ -492,10 +492,10 @@ The augury can see into the future only about half an hour, so anything that mig
 
 
 **School:** transmutation; Level druid 5 
-Casting 
+++++ CASTING 
 **Casting Time:**  24 hours 
 **Components:**  V, S, DF, M (herbs and oils worth 2,000 gp) 
-Effect 
+++++ EFFECT 
 **Range:** touch 
 **Target:**animal or tree touched 
 **Duration:** instantaneous 
@@ -517,11 +517,11 @@ Intelligence greater than 2.
 ++ [[# baleful-polymorph]]Baleful Polymorph
 
 
-**School:** transmutation (polymorph); Level druid 5, sorcere./wizard 5 
-Casting 
+**School:** transmutation (polymorph); Level druid 5, sorcerer/wizard 5 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
-Effect 
+++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:**one creature 
 **Duration:** permanent 
@@ -541,10 +541,10 @@ Incorporeal or gaseous creatures are immune to baleful polymorph, and a creature
 
 
 **School:** enchantment (compulsion) [fear, mind-affecting]; Level cleric 1 
-Casting 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-Effect 
+++++ EFFECT 
 **Range:** 50 ft.
 
 **Area:** all enemies within 50 ft.
@@ -561,7 +561,7 @@ Bane counters and dispels bless.
 ++ [[# banishment]]Banishment
 
 
-**School:** abjuration; Level cleric 6, sorcere./wizard 7 
+**School:** abjuration; Level cleric 6, sorcerer/wizard 7 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, F (any item that is distasteful to the subject) 
@@ -601,11 +601,11 @@ The enhancement bonus provided by barkskin stacks with the target’s natural ar
 ++ [[# bears-endurance]]Bear’s Endurance
 
 
-**School:** transmutation; Level cleric 2, druid 2, ranger 2, sorcere./wizard 2 
+**School:** transmutation; Level cleric 2, druid 2, ranger 2, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-Effect 
+++++ EFFECT 
 **Range:** touch 
 **Target:**creature touched 
 **Duration:** 1 min./level 
@@ -620,7 +620,7 @@ Hit points gained by a temporary increase in Constitution score are not temporar
 ++ [[# bears-endurance-mass]]Bear’s Endurance, Mass
 
 
-**School:** transmutation; Level cleric 6, druid 6, sorcere./wizard 6 
+**School:** transmutation; Level cleric 6, druid 6, sorcerer/wizard 6 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets one creature/level, no two of which can be more than 30 ft. apart 
@@ -633,10 +633,10 @@ Mass bear’s endurance works like bear ’s endurance, except that it affects m
 
 
 **School:** transmutation (polymorph); Level wizar./sorcerer 3 
-Casting 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a piece of the creature whose form you plan to assume) 
-Effect 
+++++ EFFECT 
 **Range:** personal 
 **Target:**you 
 **Duration:** 1 min/level (D) 
@@ -700,8 +700,8 @@ Large magical beast: If the form you take is that of a Large magical beast, you 
 ++ [[# bestow-curse]]Bestow Curse
 
 
-**School:** necromancy; Level cleric 3, sorcere./wizard 4 
-Casting 
+**School:** necromancy; Level cleric 3, sorcerer/wizard 4 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 ++++ EFFECT 
@@ -723,11 +723,11 @@ Bestow curse counters remove curse.
 ++ [[# black-tentacles]]Black Tentacles
 
 
-**School:** conjuration (creation); Level sorcere./wizard 4 
-Casting 
+**School:** conjuration (creation); Level sorcerer/wizard 4 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (octopus or squid tentacle) 
-Effect 
+++++ EFFECT 
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** 20-ft.-radius spread 
 **Duration:** 1 round/level (D) 
@@ -769,11 +769,11 @@ A blade barrier provides cover (+4 bonus to AC, +2 bonus on Reflex saves) agains
 ++ [[# bleed]]Bleed
 
 
-**School:** necromancy; Level cleric 0, sorcere./wizard 0 
-Casting 
+**School:** necromancy; Level cleric 0, sorcerer/wizard 0 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
-Effect 
+++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:**one living creature 
 **Duration:** instantaneous 
@@ -824,7 +824,7 @@ This transmutation imbues a flask (1 pint) of water with positive energy, turnin
 
 
 **School:** transmutation; Level paladin 1 
-Casting 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 ++++ EFFECT 
@@ -842,7 +842,7 @@ In addition, all critical hit rolls against evil foes are automatically successf
 ++ [[# blindness-deafness]]Blindness/Deafness
 
 
-**School:** necromancy; Level bard 2, cleric 3, sorcere./wizard 2 
+**School:** necromancy; Level bard 2, cleric 3, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V 
@@ -859,11 +859,11 @@ You call upon the powers of unlife to render the subject blinded or deafened, as
 ++ [[# blink]]Blink
 
 
-**School:** transmutation; Level bard 3, sorcere./wizard 3 
-Casting 
+**School:** transmutation; Level bard 3, sorcerer/wizard 3 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
-Effect 
+++++ EFFECT 
 **Range:** personal 
 **Target:**you 
 **Duration:** 1 round/level (D) 
@@ -896,7 +896,7 @@ Force effects and abjurations affect you normally. Their effects extend onto the
 ++ [[# blur]]Blur
 
 
-**School:** illusion (glamer); Level bard 2, sorcere./wizard 2 
+**School:** illusion (glamer); Level bard 2, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V 
@@ -917,7 +917,7 @@ Opponents that cannot see the subject ignore the spell’s effect (though fighti
 ++ [[# break-enchantment]]Break Enchantment
 
 
-**School:** abjuration; Level bard 4, cleric 5, paladin 4, sorcere./wizard 5 
+**School:** abjuration; Level bard 4, cleric 5, paladin 4, sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 minute 
 **Components:**  V, S 
@@ -941,10 +941,10 @@ If the effect comes from some permanent magic item, break enchantment does not r
 
 
 **School:** conjuration (healing); Level cleric 5 
-Casting 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
-Effect 
+++++ EFFECT 
 **Range:** touch 
 **Target:**creature touched 
 **Duration:** instantaneous 
@@ -966,7 +966,7 @@ Like cure spells, breath of life deals damage to undead creatures rather than cu
 ++ [[# bulls-strength]]Bull’s Strength
 
 
-**School:** transmutation; Level cleric 2, druid 2, paladin 2, sorcere./ wizard 2 
+**School:** transmutation; Level cleric 2, druid 2, paladin 2, sorcerer/ wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a few hairs, or a pinch of dung, from a bull) 
@@ -983,7 +983,7 @@ The subject becomes stronger. The spell grants a +4 enhancement bonus to Strengt
 ++ [[# bulls-strength-mass]]Bull’s Strength, Mass
 
 
-**School:** transmutation; Level cleric 6, druid 6, sorcere./wizard 6 
+**School:** transmutation; Level cleric 6, druid 6, sorcerer/wizard 6 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets one creature/level, no two of which can be more than 30 ft. apart 
@@ -995,7 +995,7 @@ This spell functions like bull’s strength, except that it affects multiple cre
 ++ [[# burning-hands]]Burning Hands
 
 
-**School:** evocation [fire]; Level sorcere./wizard 1 
+**School:** evocation [fire]; Level sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
