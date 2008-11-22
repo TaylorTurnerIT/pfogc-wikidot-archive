@@ -7,6 +7,7 @@ title:Special Abilities
 [[/div]]
 [[div style="float:left; width: 45%; padding: 0 2%"]]
 [[[Ability Descriptions]]]
+
 [[[ability-descriptions#ability-score-bonuses-and-damage|Ability Score Bonuses and Damage]]]
 * [[[ability-descriptions#ability-bonuses|Ability Score Bonuses]]]
 * [[[ability-descriptions#ability-damage|Ability Damage and Drain]]]
