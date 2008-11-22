@@ -1,4 +1,4 @@
-title:Basicsracesdescription
+title:Basics, Races and Description
 [[div style="float:left; width: 25%; padding: 0 2%"]]
 ++ Basics
 [[[Ability Scores]]]
