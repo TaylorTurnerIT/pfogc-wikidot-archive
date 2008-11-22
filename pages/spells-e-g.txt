@@ -8,7 +8,7 @@ title:Spells E G
 **Components:**  V, S, ./DF (feathers or droppings from an eagle) 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:** creature touched 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -20,7 +20,7 @@ Charisma, adding the usual benefits to Charisma-based skill checks and other use
 **School:** transmutation; Level bard 6, cleric 6, sorcerer/wizard 6 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target One creature/level, no two of which can be more than 30 ft. apart 
+**Target:** One creature/level, no two of which can be more than 30 ft. apart 
 ++++ DESCRIPTION 
 This spell functions like eagle’s splendor, except that it affects multiple creatures.
 ----
@@ -32,7 +32,7 @@ Casting
 **Components:**  V, S, M (the element you plan to assume) 
 Effect 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1 min/level (D) 
 Description 
 When you cast this spell, you can assume the form of a Small air, earth, fire or water elemental. The abilities you gain depend upon the type of elemental you change into. Elemental abilities based on size, such as burn, vortex, and whirlwind, use the size of the elemental you transform into to determine their effect.
@@ -100,7 +100,7 @@ When you use a summoning spell to summon an air, earth, fire, or water creature,
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:** creature touched 
 **Duration:** 24 hours 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -143,7 +143,7 @@ An undead creature struck by the ray gains 1d4x5 temporary hit points for 1 hour
 **Components:**  V, S, M (powdered iron) 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one humanoid creature 
+**Target:** one humanoid creature 
 **Duration:** 1 min./level (D) 
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -159,7 +159,7 @@ Enlarge person can be made permanent with a permanency spell.
 
 **School:** transmutation; Level sorcerer/wizard 4 
 ++++ EFFECT 
-Target One humanoid creature/level, no two of which can be more than 30 ft. apart 
+**Target:** One humanoid creature/level, no two of which can be more than 30 ft. apart 
 ++++ DESCRIPTION 
 This spell functions like enlarge person, except that it affects multiple creatures.
 ----
@@ -209,7 +209,7 @@ HD or with a Wisdom score of 16 or higher becomes hostile.
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1 min./level (D) 
 ++++ DESCRIPTION 
 A magical field appears around you, glowing with a chaotic blast of multicolored hues. This field deflects incoming arrows, rays, and other ranged attacks. Each ranged attack directed at you for which the attacker must make an attack roll has a 20% miss chance (similar to the effects of concealment). Other attacks that simply work at a distance are not affected.
@@ -222,7 +222,7 @@ A magical field appears around you, glowing with a chaotic blast of multicolored
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one scroll or two pages 
+**Target:** one scroll or two pages 
 **Duration:** instantaneous 
 **Saving Throw:** see text; Spell Resistance no 
 ++++ DESCRIPTION 
@@ -238,7 +238,7 @@ Magic writing must be touched to be erased, and you also must succeed on a caste
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1 min./level (D) 
 ++++ DESCRIPTION 
 This spell increases your base land speed by 30 feet. This adjustment is treated as an enhancement bonus. There is no effect on other modes of movement, such as burrow, climb, fly, or swim. As with any effect that increases your speed, this spell affects your jumping distance (see the Acrobatics skill).
@@ -251,7 +251,7 @@ This spell increases your base land speed by 30 feet. This adjustment is treated
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** touch 
-Target one touched object weighing no more than 10 lb.
+**Target:** one touched object weighing no more than 10 lb.
 **Duration:** permanent until discharged (D) 
 **Saving Throw:** see text; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -268,7 +268,7 @@ Casting
 **Components:**  V, S 
 Effect 
 **Range:** Close (25 ft. + 5 ft./2 levels) 
-Target one living creature 
+**Target:** one living creature 
 **Duration:** 1 round/level 
 Saving Throw: Fortitude negates; Spell Resistance: yes 
 Description 
@@ -303,7 +303,7 @@ A pale glow surrounds and outlines the subjects. Outlined subjects shed light as
 **Components:**  V, S, M (a drop of blood) 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1 hour/level or until discharged; see text 
 ++++ DESCRIPTION 
 You harness the power of unlife to grant yourself a limited ability to avoid death. While this spell is in effect, you gain temporary hit points equal to 1d10 +1 per caster level (maximum +10).
@@ -362,7 +362,7 @@ Feather fall works only upon free-falling objects. It does not affect a sword bl
 **Components:**  V, S, M (a handful of clay, crystal, or glass spheres) 
 ++++ EFFECT 
 **Range:** medium (100 ft. + 10 ft./level) 
-Target one creature 
+**Target:** one creature 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates; see text; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -377,7 +377,7 @@ Casting
 **Components:**  V, S, F (a set of divination counters) 
 Effect 
 **Range:** personal or touch 
-Target you or creature touched 
+**Target:** you or creature touched 
 **Duration:** 10 min/level 
 **Saving Throw:** none or Will negates (harmless); Spell Resistance no or yes (harmless) 
 Description 
@@ -393,7 +393,7 @@ This divination is keyed to the recipient, not its companions, and its effect do
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1 min./level 
 ++++ DESCRIPTION 
 You gain intuitive insight into the workings of traps. You can use the 
@@ -409,7 +409,7 @@ Note that find traps grants no ability to disable the traps that you may find.
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one creature 
+**Target:** one creature 
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude partial; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -423,7 +423,7 @@ This spell instantly delivers 10 points of damage per caster level. If the targe
 **Components:**  V, S, M (phosphorus for the warm shield; a firefly or glowworm for the chill shield) 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1 round/level (D) 
 ++++ DESCRIPTION 
 This spell wreathes you in flame and causes damage to each creature that attacks you in melee. The flames also protect you from either coldbased or fire-based attacks (your choice).
@@ -454,7 +454,7 @@ When a fire storm spell is cast, the whole area is shot through with sheets of r
 **Components:**  V, S, M (gold dust worth 25 gp) 
 ++++ EFFECT 
 **Range:** touch 
-Target object touched 
+**Target:** object touched 
 **Duration:** permanent until discharged (D) 
 **Saving Throw:** Reflex half; see text; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -490,7 +490,7 @@ The fireball sets fire to combustibles and damages objects in the area. It can m
 **Components:**  V, S, M (a drop of oil and a small piece of flint) 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target fifty projectiles, all of which must be in contact with each other at the time of casting 
+**Target:** fifty projectiles, all of which must be in contact with each other at the time of casting 
 **Duration:** 10 min./level 
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
@@ -565,7 +565,7 @@ This cantrip creates a burst of light. If you cause the light to burst directly 
 **Components:**  V, S, M (lime, water, and earth) 
 ++++ EFFECT 
 **Range:** medium (100 ft. + 10 ft./level) 
-Target one creature 
+**Target:** one creature 
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -580,7 +580,7 @@ Only creatures made of flesh are affected by this spell.
 **Components:**  V, S, F (a wing feather) 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:** creature touched 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -645,7 +645,7 @@ Windowless Cell: This version of the spell produces a 10-foot cube with no way i
 **Components:**  V, S, ./DF (a hummingbird’s feather) 
 ++++ EFFECT 
 **Range:** personal or touch 
-Target see text 
+**Target:** see text 
 **Duration:** 10 min./level 
 **Saving Throw:** none or Will negates (harmless); Spell Resistance no or yes (harmless) 
 ++++ DESCRIPTION 
@@ -660,9 +660,9 @@ Casting
 **Components:**  V, S, M (a scale of the dragon type you plan to assume) 
 Effect 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1 min/level (D) 
-Save see below; SR no 
+**Save:** see below; SR no 
 Description 
 When you cast this spell you assume the form of a Medium chromatic or metallic dragon. You gain the following abilities: a +4 enhancement bonus to Strength, a +2 enhancement bonus to Constitution, a +4 natural armor bonus, fly 60 feet (poor), darkvision 60 feet, a breath weapon, and resistance to one element. You also gain one bite (1d8), two claws (1d6), and two wing attacks (1d4). Your breath weapon and resistance depend on the type of dragon that you transform into. You can only use the breath weapon once per casting of this spell. All breath weapons deal 6d8 points of damage and allow a Reflex save for half damage. In addition, some of the dragon types grant additional abilities as noted below.
 Black dragon: 60-foot line of acid, resist acid 20, swim 60 feet 
@@ -697,7 +697,7 @@ DR 1./magic, frightful presence (DC equal to the DC for this spell), and immunit
 **Components:**  V, S, ./DF (hairs or dung from a fox) 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:** creature touched 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -709,7 +709,7 @@ Intelligence-based skill checks and other uses of the Intelligence modifier. Wiz
 **School:** transmutation; Level bard 6, sorcerer/wizard 6 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one creature/level, no two of which can be more than 30 ft. apart 
+**Target:** one creature/level, no two of which can be more than 30 ft. apart 
 ++++ DESCRIPTION 
 This spell functions like fox’s cunning, except that it affects multiple creatures.
 ----
@@ -721,7 +721,7 @@ This spell functions like fox’s cunning, except that it affects multiple creat
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) or see text 
-Target one creature 
+**Target:** one creature 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -736,7 +736,7 @@ To free a creature from imprisonment or maze, you must know its name and backgro
 **Components:**  V, S, M (a leather strip bound to the target), DF 
 ++++ EFFECT 
 **Range:** personal or touch 
-Target you or creature touched 
+**Target:** you or creature touched 
 **Duration:** 10 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -751,7 +751,7 @@ The spell also allows the subject to move and attack normally while underwater, 
 **Components:**  S, ./DF (a bit of gauze and a wisp of smoke) 
 ++++ EFFECT 
 **Range:** touch 
-Target willing corporeal creature touched 
+**Target:** willing corporeal creature touched 
 **Duration:** 2 min./level (D) 
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
@@ -766,7 +766,7 @@ Level bard 6, cleric 6, sorcerer/wizard 6
 Casting 
 **Casting Time:**  10 minutes 
 Effect 
-Target one living creature 
+**Target:** one living creature 
 **Saving Throw:** none; Spell Resistance yes 
 Description 
 This spell functions similarly to lesser geas, except that it affects a creature of any HD and allows no saving throw.
@@ -783,7 +783,7 @@ Level bard 3, sorcerer/wizard 4
 **Components:**  V 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one living creature with 7 HD or less 
+**Target:** one living creature with 7 HD or less 
 **Duration:** 1 day/level or until discharged (D) 
 **Saving Throw:** Will negates; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -801,7 +801,7 @@ A lesser geas (and all ability score penalties) can be ended by break enchantmen
 **Components:**  V, S, ./DF (salt and a copper piece for each eye of the corpse) 
 ++++ EFFECT 
 **Range:** touch 
-Target corpse touched 
+**Target:** corpse touched 
 **Duration:** 1 day/level 
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
@@ -833,7 +833,7 @@ Ghost sound can enhance the effectiveness of a silent image spell.Ghost sound ca
 **Components:**  V, S, M (cloth from a ghoul or earth from a ghoul’s lair) 
 ++++ EFFECT 
 **Range:** touch 
-Target living humanoid touched 
+**Target:** living humanoid touched 
 **Duration:** 1d6+2 rounds 
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -848,7 +848,7 @@ Casting
 **Components:**  V, S, M (a piece of the creature whose form you plan to assume) 
 Effect 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1 min/level (D) 
 Description 
 When you cast this spell you can assume the form of any Large creature of the giant type. You gain the following abilities: a +6 enhancement bonus to Strength, a –2 penalty to Dexterity, a +4 enhancement bonus to Constitution, a +4 natural armor bonus, low-light vision, and a +10 foot enhancement bonus to your speed. If the form you assume has any of the following abilities, you gain the listed ability: darkvision 60 feet, rend (2d6 damage), regeneration 5, rock catching, and rock throwing (range 60 feet, 2d6 damage). If the creature has immunity or resistance to any elements, you gain resistance 20 to those elements. If the creature has vulnerability to an element, you gain that vulnerability.
@@ -867,7 +867,7 @@ This spell functions as giant form I except that it also allows you to assume th
 **Components:**  S 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 10 min./level (D) 
 ++++ DESCRIPTION 
 Your speech becomes fluent and more believable. You gain a +20 bonus on Bluff checks made to convince another of the truth of your words.
@@ -884,7 +884,7 @@ Effect
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** creatures and objects within 10-ft.-radius spread 
 **Duration:** 1 round/level 
-Save Will negates (blinding only); SR no 
+**Save:** Will negates (blinding only); SR no 
 Description 
 A cloud of golden particles covers everyone and everything in the area, causing creatures to become blinded and visibly outlining invisible things for the duration of the spell. All within the area are covered by the dust, which cannot be removed and continues to sparkle until it fades. Each round at the end of their turn blinded creatures may attempt new saving throws to end the blindness effect.
 Any creature covered by the dust takes a –40 penalty on Stealth checks.
@@ -948,9 +948,9 @@ Casting
 **Components:**  V, S, M (butter) 
 Effect 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one object or 10-ft. square 
+**Target:** one object or 10-ft. square 
 **Duration:** 1 min/level (D) 
-Save see text; SR no 
+**Save:** see text; SR no 
 Description 
 A grease spell covers a solid surface with a layer of slippery grease. Any creature in the area when the spell is cast must make a successful Reflex save or fall. A creature can walk within or through the area of grease at half normal speed with a DC 10 Acrobatics check. Failure means it can’t move that round (and must then make a Reflex save or fall), while failure by 5 or more means it falls (see the Acrobatics skill for details).
 Creatures that move no more than 5 feet in 1 round do not need to make this check and are not considered flat-footed.
@@ -969,7 +969,7 @@ Any spell whose name begins with greater is alphabetized in this chapter accordi
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:** creature touched 
 **Duration:** 1 minute or until discharged 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
 ++++ DESCRIPTION 
