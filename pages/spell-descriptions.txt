@@ -1,0 +1,4 @@
+title:Spell Descriptions
+[[include spells-a-b]]
+[[include spells-c-d]]
+[[include spells-e-g]]
