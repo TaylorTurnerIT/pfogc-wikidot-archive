@@ -1,4 +1,4 @@
-title:Spells C D
+title:Spells (C-D)
 ++ [[# Call-Lightning]]Call Lightning
 
 **School:** evocation [electricity]
