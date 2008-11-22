@@ -1,6 +1,5 @@
 title:Main
 [[[basicsRacesDescription|Basics, Races and Description]]]
-
 [[[Classes]]]
 [[[Skills]]]
 [[[Feats]]]
