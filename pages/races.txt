@@ -86,7 +86,7 @@ the days when orcs and humans clashed endlessly, many who found themselves caugh
 **Languages:** Half-orcs begin play speaking Common and Orc. Half-orcs with high Intelligence scores can choose any of the following: Draconic, Giant, Gnoll, Goblin, and Abyssal.
 **Favored Class:** The favored class of half-orcs is barbarian or druid. This choice must be made at 1st level and cannot be changed.
 
-+ [[#halflings]]Halflings
++ [[# halflings]]Halflings
 Living alongside many other civilized races, halflings are an accepted part of most societies. Although their role varies greatly from citizen to slave, it’s their spirit and
 sense of community that sets them apart. Half lings care a great deal about their families and other close relations, making them great friends as well as bitter enemies to those who have wronged them. While some halflings prefer to settle in one location, usually with others of their kind and extended families, others feel a greater sense of wanderlust and move from place to place as their moods and the situations dictate. Halflings have a relatively optimistic outlook, being able to find the bright side of nearly any situation. This, combined with their uncanny luck, makes them relatively fearless, willing to risk their lives for the chance of adventure.
 
