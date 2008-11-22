@@ -1,13 +1,14 @@
 title:Spells T Z
 ++ [[# Telepathic-Bond]]Telepathic Bond
 
-**School:** divination; Level sorcerer/wizard 5 
+**School:** divination
+**Level:** sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (two eggshells from two different creatures) 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Targets you plus one willing creature per three levels, no two of which can be more than 30 ft. apart 
+**Targets:** you plus one willing creature per three levels, no two of which can be more than 30 ft. apart 
 **Duration:** 10 min./level (D) 
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
@@ -19,13 +20,14 @@ Telepathic bond can be made permanent with a permanency spell, though it only bo
 ----
 ++ [[# Teleport]]Teleport
 
-**School:** conjuration (teleportation); Level sorcerer/wizard 5 
+**School:** conjuration (teleportation)
+**Level:** sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V 
 ++++ EFFECT 
 **Range:** personal and touch 
-Target you and touched objects or other touched willing creatures 
+**Target:** you and touched objects or other touched willing creatures 
 **Duration:** instantaneous 
 **Saving Throw:** none and Will negates (object); Spell Resistance no and yes (object) 
 ++++ DESCRIPTION 
@@ -49,10 +51,11 @@ False destination (1d20+80) — — 81–92 93–100
 ----
 ++ [[# Teleport-Object]]Teleport Object
 
-**School:** conjuration (teleportation); Level sorcerer/wizard 7 
+**School:** conjuration (teleportation)
+**Level:** sorcerer/wizard 7 
 ++++ EFFECT 
 **Range:** touch 
-Target one touched object of up to 50 lb./level and 3 cu. ft./level 
+**Target:** one touched object of up to 50 lb./level and 3 cu. ft./level 
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
 This spell functions like teleport, except that it teleports an object, not you. Creatures and magical forces cannot be teleported.
@@ -61,13 +64,15 @@ Ethereal Plane. In this case, the point from which the object was teleported rem
 ----
 ++ [[# Teleport-Greater]]Teleport, Greater
 
-**School:** conjuration (teleportation); Level sorcerer/wizard 7 
+**School:** conjuration (teleportation)
+**Level:** sorcerer/wizard 7 
 ++++ DESCRIPTION 
 This spell functions like teleport, except that there is no range limit and there is no chance you arrive off target. In addition, you need not have seen the destination, but in that case you must have at least a reliable description of the place to which you are teleporting. If you attempt to teleport with insufficient information (or with misleading information), you disappear and simply reappear in your original location. Interplanar travel is not possible.
 ----
 ++ [[# Teleportation-Circle]]Teleportation Circle
 
-**School:** conjuration (teleportation); Level sorcerer/wizard 9 
+**School:** conjuration (teleportation)
+**Level:** sorcerer/wizard 9 
 ++++ CASTING 
 **Casting Time:**  10 minutes 
 **Components:**  V, M (amber dust to cover circle worth 1,000 gp) 
@@ -89,13 +94,14 @@ Device to thwart it. The DC in each case is 25 + spell level, or 34 in the case 
 ----
 ++ [[# Temporal-Stasis]]Temporal Stasis
 
-**School:** transmutation; Level sorcerer/wizard 8 
+**School:** transmutation
+**Level:** sorcerer/wizard 8 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (powdered diamond, emerald, ruby, and sapphire dust worth 5,000 gp) 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:** creature touched 
 **Duration:** permanent 
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -103,13 +109,14 @@ You must succeed on a melee touch attack. You place the subject into a state of 
 ----
 ++ [[# Time-Stop]]Time Stop
 
-**School:** transmutation; Level sorcerer/wizard 9 
+**School:** transmutation
+**Level:** sorcerer/wizard 9 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1d4+1 rounds (apparent time); see text 
 ++++ DESCRIPTION 
 This spell seems to make time cease to flow for everyone but you. In fact, you speed up so greatly that all other creatures seem frozen, though they are actually still moving at their normal speeds. You are free to act for 1d4+1 rounds of apparent time. Normal and magical fire, cold, gas, and the like can still harm you. While the time stop is in effect, other creatures are invulnerable to your attacks and spells; you cannot target such creatures with any attack or spell. A spell that affects an area and has a duration longer than the remaining duration of the time stop have their normal effects on other creatures once the time stop ends. Most spellcasters use the additional time to improve their defenses, summon allies, or flee from combat.
@@ -118,13 +125,14 @@ You are undetectable while time stop lasts. You cannot enter an area protected b
 ----
 ++ [[# Tongues]]Tongues
 
-**School:** divination; Level bard 2, cleric 4, sorcerer/wizard 3 
+**School:** divination
+**Level:** bard 2, cleric 4, sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, ./DF (a clay model of a ziggurat) 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:** creature touched 
 **Duration:** 10 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance no 
 ++++ DESCRIPTION 
@@ -133,13 +141,14 @@ Tongues can be made permanent with a permanency spell.
 ----
 ++ [[# Touch-of-Fatigue]]Touch of Fatigue
 
-**School:** necromancy; Level sorcerer/wizard 0 
+**School:** necromancy
+**Level:** sorcerer/wizard 0 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a drop of sweat) 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:** creature touched 
 **Duration:** 1 round/level 
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -149,13 +158,14 @@ This spell has no effect on a creature that is already fatigued. Unlike with nor
 ----
 ++ [[# Touch-of-Idiocy]]Touch of Idiocy
 
-**School:** enchantment (compulsion) [mind-affecting]; Level sorcerer/ wizard 2 
+**School:** enchantment (compulsion) [mind-affecting]
+**Level:** sorcerer/ wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** touch 
-Target living creature touched 
+**Target:** living creature touched 
 **Duration:** 10 min./level 
 **Saving Throw:** no; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -165,13 +175,14 @@ This spell’s effect may make it impossible for the target to cast some or all 
 ----
 ++ [[# Tree-Shape]]Tree Shape
 
-**School:** transmutation; Level druid 2, ranger 3 
+**School:** transmutation
+**Level:** druid 2, ranger 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1 hour/level (D) 
 ++++ DESCRIPTION 
 By means of this spell, you are able to assume the form of a Large living tree or shrub or a Large dead tree trunk with a small number of limbs.
@@ -182,13 +193,14 @@ You can dismiss tree shape as a free action (instead of as a standard action).
 ----
 ++ [[# Tree-Stride]]Tree Stride
 
-**School:** conjuration (teleportation); Level druid 5, ranger 4 
+**School:** conjuration (teleportation)
+**Level:** druid 5, ranger 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** 1 hour/level or until expended; see text 
 ++++ DESCRIPTION 
 You gain the ability to enter trees and move from inside one tree to inside another tree. The first tree you enter and all others you enter must be of the same kind, must be living, and must have girth at least equal to yours.
@@ -204,7 +216,8 @@ You can, at your option, remain within a tree without transporting yourself, but
 ----
 ++ [[# True-Resurrection]]True Resurrection
 
-**School:** conjuration (healing); Level cleric 9 
+**School:** conjuration (healing)
+**Level:** cleric 9 
 ++++ CASTING 
 **Casting Time:** : 10 minutes 
 **Components:**  V, S, M, DF (diamond worth 25,000 gp) 
@@ -217,13 +230,14 @@ Even true resurrection can’t restore to life a creature who has died of old ag
 ----
 ++ [[# True-Seeing]]True Seeing
 
-**School:** divination; Level cleric 5, druid 7, sorcerer/wizard 6 
+**School:** divination
+**Level:** cleric 5, druid 7, sorcerer/wizard 6 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (an eye ointment that costs 250 gp) 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:** creature touched 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -234,20 +248,22 @@ X-ray vision or its equivalent. It does not negate concealment, including that c
 ----
 ++ [[# True-Strike]]True Strike
 
-**School:** divination; Level sorcerer/wizard 1 
+**School:** divination
+**Level:** sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, F (small wooden replica of an archery target) 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:** you 
 **Duration:** see text 
 ++++ DESCRIPTION 
 You gain temporary, intuitive insight into the immediate future during your next attack. Your next single attack roll (if it is made before the end of the next round) gains a +20 insight bonus. Additionally, you are not affected by the miss chance that applies to attackers trying to strike a concealed target.
 ----
 ++ [[# Undeath-to-Death]]Undeath to Death
 
-**School:** necromancy; Level cleric 6, sorcerer/wizard 6 
+**School:** necromancy
+**Level:** cleric 6, sorcerer/wizard 6 
 ++++ CASTING 
 **Components:** : V, S, ./DF (diamond powder worth 500 gp) 
 ++++ EFFECT 
@@ -258,13 +274,14 @@ This spell functions like circle of death, except that it destroys undead creatu
 ----
 ++ [[# Undetectable-Alignment]]Undetectable Alignment
 
-**School:** abjuration; Level bard 1, cleric 2, paladin 2 
+**School:** abjuration
+**Level:** bard 1, cleric 2, paladin 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one creature or object 
+**Target:** one creature or object 
 **Duration:** 24 hours 
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
@@ -272,13 +289,14 @@ An undetectable alignment spell conceals the alignment of an object or a creatur
 ----
 ++ [[# Unholy-Aura]]Unholy Aura
 
-**School:** abjuration [evil]; Level cleric 8 
+**School:** abjuration [evil]
+**Level:** cleric 8 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, F (A tiny reliquary worth 500 gp) 
 ++++ EFFECT 
 **Range:** 20 ft.
-Targets one creature/level in a 20-ft.-radius burst centered on you 
+**Targets:** one creature/level in a 20-ft.-radius burst centered on you 
 **Duration:** 1 round/level (D) 
 **Saving Throw:** see text; Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -290,7 +308,8 @@ Finally, if a good creature succeeds on a melee attack against a warded creature
 ----
 ++ [[# Unholy-Blight]]Unholy Blight
 
-**School:** evocation [evil]; Level cleric 4 
+**School:** evocation [evil]
+**Level:** cleric 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -308,7 +327,8 @@ The spell deals only half damage to creatures who are neither evil nor good, and
 ----
 ++ [[# Unseen-Servant]]Unseen Servant
 
-**School:** conjuration (creation); Level bard 1, sorcerer/wizard 1 
+**School:** conjuration (creation)
+**Level:** bard 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a piece of string and a bit of wood) 
@@ -324,13 +344,14 @@ It cannot be killed, but it dissipates if it takes 6 points of damage from area 
 ----
 ++ [[# Vampiric-touch]]Vampiric touch
 
-**School:** necromancy; Level sorcerer/wizard 3 
+**School:** necromancy
+**Level:** sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** touch 
-Target living creature touched 
+**Target:** living creature touched 
 **Duration:** instantaneou./1 hour; see text 
 **Saving Throw:** none; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -338,7 +359,8 @@ You must succeed on a melee touch attack. Your touch deals 1d6 points of damage 
 ----
 ++ [[# Ventriloquism]]Ventriloquism
 
-**School:** illusion (figment); Level bard 1, sorcerer/wizard 1 
+**School:** illusion (figment)
+**Level:** bard 1, sorcerer/wizard 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, F (parchment rolled into cone) 
@@ -352,13 +374,14 @@ You can make your voice (or any sound that you can normally make vocally) seem t
 ----
 ++ [[# Virtue]]Virtue
 
-**School:** transmutation; Level cleric 0, druid 0, paladin 1 
+**School:** transmutation
+**Level:** cleric 0, druid 0, paladin 1 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:** creature touched 
 **Duration:** 1 min.
 **Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -366,7 +389,8 @@ The subject gains 1 temporary hit point.
 ----
 ++ [[# Vision]]Vision
 
-**School:** divination; Level sorcerer/wizard 7 
+**School:** divination
+**Level:** sorcerer/wizard 7 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 ++++ DESCRIPTION 
@@ -374,13 +398,14 @@ This spell functions like legend lore, except that it works more quickly and pro
 ----
 ++ [[# Wail-of-the-Banshee]]Wail of the Banshee
 
-**School:** necromancy [death, sonic]; Level sorcerer/wizard 9 
+**School:** necromancy [death, sonic]
+**Level:** sorcerer/wizard 9 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one living creature/level within a 40-ft.-radius spread 
+**Target:** one living creature/level within a 40-ft.-radius spread 
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -388,7 +413,8 @@ You emit a terrible scream that possibly kills creatures that hear it (except fo
 ----
 ++ [[# Wall-of-Fire]]Wall of Fire
 
-**School:** evocation [fire]; Level druid 5, sorcerer/wizard 4 
+**School:** evocation [fire]
+**Level:** druid 5, sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a piece of phosphorus) 
@@ -404,7 +430,8 @@ Wall of fire can be made permanent with a permanency spell. A permanent wall of 
 ----
 ++ [[# Wall-of-Force]]Wall of Force
 
-**School:** evocation [force]; Level sorcerer/wizard 5 
+**School:** evocation [force]
+**Level:** sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (powdered quartz) 
@@ -420,7 +447,8 @@ Wall of force can be made permanent with a permanency spell.
 ----
 ++ [[# Wall-of-Ice]]Wall of Ice
 
-**School:** evocation [cold]; Level sorcerer/wizard 4 
+**School:** evocation [cold]
+**Level:** sorcerer/wizard 4 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a piece of quartz or rock crystal) 
@@ -442,7 +470,8 @@ Hemisphere: The wall takes the form of a hemisphere whose maximum radius is 3 fe
 ----
 ++ [[# Wall-of-Stone]]Wall of Stone
 
-**School:** conjuration (creation) [earth]; Level cleric 5, druid 6, sorcerer/ wizard 5 
+**School:** conjuration (creation) [earth]
+**Level:** cleric 5, druid 6, sorcerer/ wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a small block of granite) 
@@ -462,13 +491,14 @@ Creatures can avoid entrapment with successful Reflex saves.
 ----
 ++ [[# Warp-Wood]]Warp Wood
 
-**School:** transmutation; Level druid 2 
+**School:** transmutation
+**Level:** druid 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target 1 Small wooden object/level, all within a 20-ft. radius 
+**Target:** 1 Small wooden object/level, all within a 20-ft. radius 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
@@ -482,13 +512,14 @@ Until the object is completely warped, it suffers no ill effects.
 ----
 ++ [[# Water-Breathing]]Water Breathing
 
-**School:** transmutation; Level cleric 3, druid 3, sorcerer/wizard 3 
+**School:** transmutation
+**Level:** cleric 3, druid 3, sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (short reed or piece of straw) 
 ++++ EFFECT 
 **Range:** touch 
-Target living creatures touched 
+**Target:** living creatures touched 
 **Duration:** 2 hours/level; see text 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -496,13 +527,14 @@ The transmuted creatures can breathe water freely. Divide the duration evenly am
 ----
 ++ [[# Water-Walk]]Water Walk
 
-**School:** transmutation [water]; Level cleric 3, ranger 3 
+**School:** transmutation [water]
+**Level:** cleric 3, ranger 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
 ++++ EFFECT 
 **Range:** touch 
-Targets one touched creature/level 
+**Targets:** one touched creature/level 
 **Duration:** 10 min./level (D) 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -511,7 +543,8 @@ If the spell is cast underwater (or while the subjects are partially or wholly s
 ----
 ++ [[# Waves-of-Exhaustion]]Waves of Exhaustion
 
-**School:** necromancy; Level sorcerer/wizard 7 
+**School:** necromancy
+**Level:** sorcerer/wizard 7 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -525,7 +558,8 @@ Waves of negative energy cause all living creatures in the spell’s area to bec
 ----
 ++ [[# Waves-of-Fatigue]]Waves of Fatigue
 
-**School:** necromancy; Level sorcerer/wizard 5 
+**School:** necromancy
+**Level:** sorcerer/wizard 5 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -539,16 +573,17 @@ Waves of negative energy render all living creatures in the spell’s area fatig
 ----
 ++ [[# Web]]Web
 
-**School:** conjuration (creation); Level sorcerer/wizard 2 
+**School:** conjuration (creation)
+**Level:** sorcerer/wizard 2 
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (spider web) 
-Effect 
+++++ EFFECT 
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** webs in a 20-ft.-radius spread 
 **Duration:** 10 min./level (D) 
 **Saving Throw:** Reflex negates; see text; Spell Resistance no 
-Description 
+++++ DESCRIPTION 
 Web creates a many-layered mass of strong, sticky strands. These strands trap those caught in them. The strands are similar to spider webs but far larger and tougher. These masses must be anchored to two or more solid and diametrically opposed points or else the web collapses upon itself and disappears. Creatures caught within a web become grappled by the sticky fibers. Attacking a creature in a web doesn’t cause you to become grappled.
 Anyone in the effect’s area when the spell is cast must make a Reflex save. If this save succeeds, the creature is inside the webs, but is otherwise unaffected. If the save fails, the creature gains the grappled condition, but can break free by making a combat maneuver check or Escape Artist check as a standard action against the DC of this spell. The entire area of the web is considered difficult terrain.
 If you have at least 5 feet of web between you and an opponent, it provides cover. If you have at least 20 feet of web between you, it provides total cover.
@@ -557,16 +592,18 @@ Web can be made permanent with a permanency spell. A permanent web that is damag
 ----
 ++ [[# Weird]]Weird
 
-**School:** illusion (phantasm) [fear, mind-affecting]; Level sorcerer/wizard 9 
+**School:** illusion (phantasm) [fear, mind-affecting]
+**Level:** sorcerer/wizard 9 
 ++++ EFFECT 
-Targets any number of creatures, no two of which can be more than 30 ft. apart 
+**Targets:** any number of creatures, no two of which can be more than 30 ft. apart 
 ++++ DESCRIPTION 
 This spell functions like phantasmal killer, except it can affect more than one creature. Only the affected creatures see the phantasmal creatures attacking them, though you see the attackers as shadowy shapes.
 If a subject’s Fortitude save succeeds, it still takes 3d6 points of damage and is stunned for 1 round. The subject also takes 1d4 points of temporary Strength damage.
 ----
 ++ [[# Whispering-Wind]]Whispering Wind
 
-**School:** transmutation [air]; Level bard 2, sorcerer/wizard 2 
+**School:** transmutation [air]
+**Level:** bard 2, sorcerer/wizard 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
@@ -583,13 +620,14 @@ When the spell reaches its objective, it swirls and remains in place until the m
 ----
 ++ [[# Wind-Walk]]Wind Walk
 
-**School:** transmutation [air]; Level cleric 6, druid 7 
+**School:** transmutation [air]
+**Level:** cleric 6, druid 7 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
 ++++ EFFECT 
 **Range:** touch 
-Targets you and one touched creature per three levels 
+**Targets:** you and one touched creature per three levels 
 **Duration:** 1 hour/level (D); see text 
 **Saving Throw:** no and Will negates (harmless); Spell Resistance no and yes (harmless) 
 ++++ DESCRIPTION 
@@ -601,7 +639,8 @@ For the last minute of the spell’s duration, a wind walker in cloud form autom
 ----
 ++ [[# Wind-Wall]]Wind Wall
 
-**School:** evocation [air]; Level cleric 3, druid 3, ranger 2, sorcerer/wizard 3 
+**School:** evocation [air]
+**Level:** cleric 3, druid 3, ranger 2, sorcerer/wizard 3 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a tiny fan and an exotic feather) 
@@ -616,16 +655,17 @@ While the wall must be vertical, you can shape it in any continuous path along t
 ----
 ++ [[# Wish]]Wish
 
-**School:** universal; Level sorcerer/wizard 9 
+**School:** universal
+**Level:** sorcerer/wizard 9 
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (diamond worth 25,000 gp) 
-Effect 
+++++ EFFECT 
 **Range:** see text 
-Target, Effect, Area see text 
+**Target, Effect, Area:** see text 
 **Duration:** see text 
 **Saving Throw:** none, see text; Spell Resistance yes 
-Description 
+++++ DESCRIPTION 
 Wish is the mightiest spell a wizard or sorcerer can cast. By simply speaking aloud, you can alter reality to better suit you. Even wish, however, has its limits. A wish can produce any one of the following effects. - Duplicate any wizard or sorcerer spell of 8th level or lower, provided the spell is not of a school prohibited to you. - Duplicate any wizard or sorcerer spell of 7th level or lower even if it’s of a prohibited school. - Duplicate any other spell of 6th level or lower, provided the spell is not of a school prohibited to you. - Duplicate any other spell of 5th level or lower even if it’s of a prohibited school. - Undo the harmful effects of many other spells, such as gea./quest or insanity. - Grant a creature a +1 inherent bonus to an ability score by permanently reducing another ability score. Two to five wish spells cast in immediate succession can grant a creature a +2 to +5 inherent bonus to an ability score (two wishes for a +2 inherent bonus, three for a +3 inherent bonus, and so on). Inherent bonuses are instantaneous, so they cannot be dispelled. Note: An inherent bonus may not exceed +5 for a single ability score, and inherent bonuses to a particular ability score do not stack, so only the best one applies. An ability score reduced in this way cannot be restored except through casting another wish (causing another ability score to drop). - Remove injuries and afflictions. A single wish can aid one creature per caster level, and all subjects are cured of the same kind of affliction. For example, you could heal all the damage you and your companions have taken, or remove all poison effects from everyone in the party, but not do both with the same wish. - Revive the dead. A wish can bring a dead creature back to life by duplicating a resurrection spell. A wish can revive a dead creature whose body has been destroyed, but the task takes two wishes, one to recreate the body and another to infuse the body with life again. A wish cannot prevent a character who was brought back to life from gaining a permanent negative level. - Transport travelers. A wish can lift one creature per caster level from anywhere on any plane and place those creatures anywhere else on any plane regardless of local conditions. An unwilling target gets a Will save to negate the effect, and spell resistance (if any) applies. - Undo misfortune. A wish can undo a single recent event. The wish forces a reroll of any roll made within the last round (including your last turn). Reality reshapes itself to accommodate the new result. For example, a wish could undo an opponent’s successful save, a foe’s successful critical hit (either the attack roll or the critical roll), a friend’s failed save, and so on. The reroll, however, may be as bad as or worse than the original roll. An unwilling target gets a Will save to negate the effect, and spell resistance (if any) applies.
 You may try to use a wish to produce greater effects than these, but doing so is dangerous. (The wish may pervert your intent into a literal but undesirable fulfillment or only a partial fulfillment.) 
 Duplicated spells allow saves and spell resistance as normal (but save 
@@ -634,13 +674,14 @@ When a wish duplicates a spell with a material component that costs more than 10
 ----
 ++ [[# Wood-Shape]]Wood Shape
 
-**School:** transmutation; Level druid 2 
+**School:** transmutation
+**Level:** druid 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
 ++++ EFFECT 
 **Range:** touch 
-Target one touched piece of wood no larger than 10 cu. ft. + 1 cu. ft./level 
+**Target:** one touched piece of wood no larger than 10 cu. ft. + 1 cu. ft./level 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
@@ -648,13 +689,14 @@ Wood shape enables you to form one existing piece of wood into any shape that su
 ----
 ++ [[# Word-of-Recall]]Word of Recall
 
-**School:** conjuration (teleportation); Level cleric 6, druid 8 
+**School:** conjuration (teleportation)
+**Level:** cleric 6, druid 8 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V 
 ++++ EFFECT 
 **Range:** unlimited 
-Target you and touched objects or other willing creatures 
+**Target:** you and touched objects or other willing creatures 
 **Duration:** instantaneous 
 **Saving Throw:** none or Will negates (harmless, object); Spell Resistance no or yes (harmless, object) 
 ++++ DESCRIPTION 
@@ -663,7 +705,8 @@ An unwilling creature can’t be teleported by word of recall. Likewise, a creat
 ----
 ++ [[# Zone-of-Silence]]Zone of Silence
 
-**School:** illusion (glamer); Level bard 4 
+**School:** illusion (glamer)
+**Level:** bard 4 
 ++++ CASTING 
 **Casting Time:**  1 round 
 **Components:**  V, S 
@@ -676,7 +719,8 @@ By casting zone of silence, you manipulate sound waves in your immediate vicinit
 ----
 ++ [[# Zone-of-Truth]]Zone of Truth
 
-**School:** enchantment (compulsion) [mind-affecting]; Level cleric 2, paladin 2 
+**School:** enchantment (compulsion) [mind-affecting]
+**Level:** cleric 2, paladin 2 
 ++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
