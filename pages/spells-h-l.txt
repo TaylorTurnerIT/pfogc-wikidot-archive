@@ -1,5 +1,4 @@
 title:Spells H L
-----
 ++ [[# Hallucinatory-Terrain]]Hallucinatory Terrain
 
 **School:** illusion (glamer); Level bard 4, sorcerer/wizard 4 
