@@ -1,5 +1,6 @@
 title:Scent
-[[# scent]]This extraordinary ability lets a creature detect approaching enemies, sniff out hidden foes, and track by sense of smell. 
+++ [[# scent]]Scent
+This extraordinary ability lets a creature detect approaching enemies, sniff out hidden foes, and track by sense of smell. 
 
 A creature with the scent ability can detect opponents by sense of smell, generally within 30 feet. If the opponent is upwind, the range is 60 feet. If it is downwind, the range is 15 feet. Strong scents, such as smoke or rotting garbage, can be detected at twice the ranges noted above.  Overpowering scents, such as skunk musk or troglodyte stench, can be detected at three times these ranges. 
 
