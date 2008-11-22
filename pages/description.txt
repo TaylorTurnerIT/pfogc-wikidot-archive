@@ -233,7 +233,7 @@ There are three movement scales, as follows:
 ||+10|| x4|| x4|| x4||
 
 
-++ [[$ table-8-5-carrying-loads]]Table 8–5: Carrying Loads
+++ [[# table-8-5-carrying-loads]]Table 8–5: Carrying Loads
 
 ||~ ||~ ||~ ||||||~ Speed||
 ||~ Load||~ Max Dex||~ Check Penalty||~ (30 ft.)||~ (20 ft.)||~ Run||
