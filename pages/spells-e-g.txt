@@ -27,10 +27,10 @@ This spell functions like eagle’s splendor, except that it affects multiple cr
 ++ [[# Elemental-Body-I]]Elemental Body I
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 4 
-++++ Casting 
+++++ CASTING 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (the element you plan to assume) 
-++++ Effect 
+++++ EFFECT 
 **Range:** personal 
 **Target:** you 
 **Duration:** 1 min/level (D) 
@@ -166,7 +166,7 @@ This spell functions like enlarge person, except that it affects multiple creatu
 ++ [[# Entangle]]Entangle
 
 **School:** transmutation; Level druid 1, ranger 1 
-Casting 
+++++ CASTING
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
 Effect 
@@ -263,7 +263,7 @@ Disable Device to thwart them. The DC in each case is 25 + spell level, or 28 fo
 ++ [[# Eyebite]]Eyebite
 
 **School:** necromancy; Level bard 6, sorcerer/wizard 6 
-Casting 
+++++ CASTING
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 Effect 
@@ -372,7 +372,7 @@ Charisma scores each drop to 1. The affected creature is unable to use Intellige
 ++ [[# Find-the-Path]]Find the Path
 
 **School:** divination; Level bard 6, cleric 6, druid 6 
-Casting 
+++++ CASTING
 **Casting Time:**  3 rounds 
 **Components:**  V, S, F (a set of divination counters) 
 Effect 
@@ -435,7 +435,7 @@ Chill Shield: The flames are cool to the touch. You take only half damage from f
 ++ [[# Fire-Storm]]Fire Storm
 
 **School:** evocation [fire]; Level cleric 8, druid 7 
-Casting 
+++++ CASTING
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 Effect 
@@ -622,7 +622,7 @@ The spell does not function underwater.
 ++ [[# Forcecage]]Forcecage
 
 **School:** evocation [force]; Level sorcerer/wizard 7 
-Casting 
+++++ CASTING
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M 
 Effect 
@@ -655,7 +655,7 @@ When another creature is the subject of the spell, you receive warnings about th
 ++ [[# Form-of-the-Dragon-I]]Form of the Dragon I
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 6 
-Casting 
+++++ CASTING
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a scale of the dragon type you plan to assume) 
 Effect 
@@ -763,7 +763,7 @@ A gaseous creature can’t run, but it can fly at a speed of 10 feet and it auto
 
 **School:** enchantment (compulsion) [language-dependent, mindaffecting]; 
 Level bard 6, cleric 6, sorcerer/wizard 6 
-Casting 
+++++ CASTING
 **Casting Time:**  10 minutes 
 Effect 
 **Target:** one living creature 
@@ -843,7 +843,7 @@ Additionally, the paralyzed subject exudes a carrion stench that causes all livi
 ++ [[# Giant-Form-I]]Giant Form I
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 7 
-Casting 
+++++ CASTING
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (a piece of the creature whose form you plan to assume) 
 Effect 
@@ -877,7 +877,7 @@ If a magical effect is used against you that would detect your lies or force you
 ++ [[# Glitterdust]]Glitterdust
 
 **School:** conjuration (creation); Level bard 2, sorcerer/wizard 2 
-Casting 
+++++ CASTING
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (ground mica) 
 Effect 
@@ -943,7 +943,7 @@ Good hope counters and dispels crushing despair.
 ++ [[# Grease]]Grease
 
 **School:** conjuration (creation); Level bard 1, sorcerer/wizard 1 
-Casting 
+++++ CASTING
 **Casting Time:**  1 standard action 
 **Components:**  V, S, M (butter) 
 Effect 
