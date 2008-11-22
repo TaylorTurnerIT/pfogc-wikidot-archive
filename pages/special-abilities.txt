@@ -1,8 +1,8 @@
 title:Special Abilities
 [[[abilities|Special Abilities]]]
-* [[[abilities#extraordinary-abilities|Extraordinary Abilities (Ex)]]]
-* [[[abilities#spell-like-abilities|Spell-Like Abilities (Sp)]]]
-* [[[abilities#supernatural-abilities|Supernatural Abilities (Su)]]]
+* [[[ability-types#extraordinary-abilities|Extraordinary Abilities (Ex)]]]
+* [[[ability-types#spell-like-abilities|Spell-Like Abilities (Sp)]]]
+* [[[ability-types#supernatural-abilities|Supernatural Abilities (Su)]]]
 
 [[[Ability Score Bonuses and Damage]]]
 * [[[ability-score-bonuses-and-damage#ability-bonuses|Ability Score Bonuses]]]
