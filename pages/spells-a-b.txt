@@ -45,7 +45,7 @@ Acid fog creates a billowing mass of misty vapors similar to that produced by a 
 **Components:**  V, S, DF 
 ++++ EFFECT 
 **Range:** touch 
-Target living creature touched 
+**Target:**living creature touched 
 **Duration:** 1 min./level 
 **Saving Throw:** none; Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -62,7 +62,7 @@ Aid grants the target a +1 morale bonus on attack rolls and saves against fear e
 **Components:**  V, S, DF 
 ++++ EFFECT 
 **Range:** touch 
-Target creature (Gargantuan or smaller) touched 
+**Target:**creature (Gargantuan or smaller) touched 
 **Duration:** 10 min./level 
 **Saving Throw:** none; Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -115,10 +115,10 @@ Casting
 **Components:**  V, S, DF 
 Effect 
 **Range:** touch 
-Target living creature touched 
+**Target:**living creature touched 
 **Duration:** 1 min/level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
-Description 
+++++ DESCRIPTION 
 Align fang makes one natural weapon of the subject good, evil, lawful, or chaotic, as you choose. A natural weapon that is aligned can bypass the damage reduction of certain creatures. This spell has no effect on a natural weapon that already has an alignment.
 
 When you make a natural weapon good, evil, lawful, or chaotic, align fang is a good, evil, lawful, or chaotic spell, respectively.
@@ -134,7 +134,7 @@ When you make a natural weapon good, evil, lawful, or chaotic, align fang is a g
 **Components:**  V, S, DF 
 ++++ EFFECT 
 **Range:** touch 
-Target weapon touched or fifty projectiles (all of which must be in contact with each other at the time of casting) 
+**Target:**weapon touched or fifty projectiles (all of which must be in contact with each other at the time of casting) 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates (harmless, object); Spell Resistance yes (harmless, object) 
 DEScription 
@@ -155,9 +155,9 @@ Casting
 **Components:**  V, S, M (a piece of the creature whose form you plan to assume) 
 Effect 
 **Range:** personal 
-Target you 
+**Target:**you 
 **Duration:** 1 min/level (D) 
-Description 
+++++ DESCRIPTION 
 When you cast this spell, you can assume the form of any Small or 
 Medium creature of the humanoid type. If the form you assume has any of the following abilities, you gain the listed ability: swim 30 feet, darkvision 60 feet, low-light vision, and scent.
 
@@ -197,10 +197,10 @@ Casting
 **Components:**  V, S 
 Effect 
 **Range:** medium (100 ft. + 10 ft./level) 
-Target one animal (Gargantuan or smaller) 
+**Target:**one animal (Gargantuan or smaller) 
 **Duration:** 1 min/level 
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
-Description 
+++++ DESCRIPTION 
 The target animal grows to twice its normal size and eight times its normal weight. This alteration changes the animal’s size category to the next largest, grants it a +8 size bonus to Strength and a +4 size bonus to Constitution (and thus an extra 2 hit points per HD), and imposes a –2 size penalty to Dexterity. The creature’s existing natural armor bonus increases by 2. The size change also affects the animal’s modifier to AC and attack rolls and its base damage. The animal’s space and reach change as appropriate to the new size, but its speed does not change.
 
 If insufficient room is available for the desired growth, the creature attains the maximum possible size and may make a Strength check (using its increased Strength) to burst any enclosures in the process. If it fails, it is constrained without harm by the materials enclosing it—the spell cannot be used to crush a creature by increasing its size.
@@ -224,7 +224,7 @@ Casting
 **Components:**  V, S, M (a morsel of food the animal likes) 
 Effect 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one Tiny animal 
+**Target:**one Tiny animal 
 **Duration:** 1 day/level 
 **Saving Throw:** none; see text; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -249,7 +249,7 @@ Targets up to one willing creature per level, all within 30 ft. of each other.
 
 **Duration:** 1 hour/level (D) 
 **Saving Throw:** none, see text; Spell Resistance yes (harmless) 
-Description 
+++++ DESCRIPTION 
 As beast shape III, except you change the form of up to one willing creature per caster level into an animal of your choice; the spell has no effect on unwilling creatures. All creatures must take the same kind of animal form. Recipients remain in the animal form until the spell expires or until you dismiss it for all recipients. In addition, an individual subject may choose to resume its normal form as a full-round action; doing so ends the spell for that subject alone.
 
 
@@ -399,10 +399,10 @@ Casting
 **Components:**  V, S, M (gold dust worth 25 gp) 
 Effect 
 **Range:** touch 
-Target door, chest, or portal touched, up to 30 sq. ft./level in size 
+**Target:**door, chest, or portal touched, up to 30 sq. ft./level in size 
 **Duration:** permanent 
 **Saving Throw:** none; Spell Resistance no 
-Description 
+++++ DESCRIPTION 
 An arcane lock spell cast upon a door, chest, or portal magically locks it. You can freely pass your own arcane lock without affecting it. If the locked object has a lock, the DC to open that lock increases by 10 while it remains attached to the object. If the object does not have a lock, this spell creates one that can only be opened with a DC 20 Disable Device skill check. A door or object secured with this spell can be opened only by breaking in or with a successful dispel magic or knock spell. Add 10 to the normal DC to break open a door or portal affected by this spell. A knock spell does not remove an arcane lock; it only suppresses the effect for 10 minutes.
 
 
@@ -441,7 +441,7 @@ Arcane mark must be cast on an object prior to casting instant summons on the sa
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:**you 
 **Duration:** 1 min./level (D) 
 ++++ DESCRIPTION 
 This spell makes your eyes glow blue and allows you to see magical auras within 120 feet of you. The effect is similar to that of a detect magic spell, but arcane sight does not require concentration and discerns aura location and power more quickly.
@@ -475,7 +475,7 @@ Unlike arcane sight, this spell cannot be made permanent with a permanency spell
 **Components:**  V, S, M (incense worth at least 25 gp), F (a set of marked sticks or bones worth at least 25 gp) 
 ++++ EFFECT 
 **Range:** personal 
-Target you 
+**Target:**you 
 **Duration:** instantaneous 
 ++++ DESCRIPTION 
 An augury can tell you whether a particular action will bring good or bad results for you in the immediate future.
@@ -497,10 +497,10 @@ Casting
 **Components:**  V, S, DF, M (herbs and oils worth 2,000 gp) 
 Effect 
 **Range:** touch 
-Target animal or tree touched 
+**Target:**animal or tree touched 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates; Spell Resistance yes 
-Description 
+++++ DESCRIPTION 
 You awaken a tree or animal to humanlike sentience. To succeed, you must make a Will save (DC 10 + the animal’s current HD, or the HD the tree will have once awakened). The awakened animal or tree is friendly toward you. You have no special empathy or connection with a creature you awaken, although it serves you in specific tasks or endeavors if you communicate your desires to it. If you cast awaken again, any previously awakened creatures remain friendly to you, but they no longer undertake tasks for you unless it is in their best interests.
 
 An awakened tree has characteristics as if it were an animated object, except that it gains the plant type and its Intelligence, Wisdom, and Charisma scores are each 3d6. An awakened plant gains the ability to move its limbs, roots, vines, creepers, and so forth, and it has senses similar to a human’s.
@@ -523,11 +523,11 @@ Casting
 **Components:**  V, S 
 Effect 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one creature 
+**Target:**one creature 
 **Duration:** permanent 
 Saving Throw: Fortitude negates, Will partial, see text; Spell 
 Resistance: yes 
-Description 
+++++ DESCRIPTION 
 As beast shape III, except that you change the subject into a Small or smaller animal of no more than 1 HD. If the new form would prove fatal to the creature, such as an aquatic creature not in water, the subject gets a +4 bonus on the save.
 
 If the spell succeeds, the subject must also make a Will save. If this second save fails, the creature loses its extraordinary, supernatural, and spell-like abilities, loses its ability to cast spells (if it had the ability), and gains the alignment, special abilities, and Intelligence, Wisdom, and 
@@ -551,7 +551,7 @@ Effect
 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates; Spell Resistance yes 
-Description 
+++++ DESCRIPTION 
 Bane fills your enemies with fear and doubt. Each affected creature takes a –1 penalty on attack rolls and a –1 penalty on saving throws against fear effects.
 
 Bane counters and dispels bless.
@@ -588,10 +588,10 @@ Certain rare items might work twice as well as a normal item for the purpose of 
 **Components:**  V, S, DF 
 ++++ EFFECT 
 **Range:** touch 
-Target living creature touched 
+**Target:**living creature touched 
 **Duration:** 10 min./level 
 **Saving Throw:** none; Spell Resistance yes (harmless) 
-Description 
+++++ DESCRIPTION 
 Barkskin toughens a creature’s skin. The effect grants a +2 enhancement bonus to the creature’s existing natural armor bonus. This enhancement bonus increases by 1 for every three caster levels above 3rd, to a maximum of +5 at caster level 12th.
 
 The enhancement bonus provided by barkskin stacks with the target’s natural armor bonus, but not with other enhancement bonuses to natural armor. A creature without natural armor has an effective natural armor bonus of +0.
@@ -607,7 +607,7 @@ The enhancement bonus provided by barkskin stacks with the target’s natural ar
 **Components:**  V, S, DF 
 Effect 
 **Range:** touch 
-Target creature touched 
+**Target:**creature touched 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -638,9 +638,9 @@ Casting
 **Components:**  V, S, M (a piece of the creature whose form you plan to assume) 
 Effect 
 **Range:** personal 
-Target you 
+**Target:**you 
 **Duration:** 1 min/level (D) 
-Description 
+++++ DESCRIPTION 
 When you cast this spell, you can assume the form of any Small or 
 Medium creature of the animal type. If the form you assume has any of the following abilities, you gain the listed ability: climb 30 feet, fly 30 feet (average maneuverability), swim 30 feet, darkvision 60 feet, lowlight vision, and scent.
 
@@ -654,7 +654,7 @@ Medium animal: If the form you take is that of a Medium animal, you gain a +2 en
 
 
 **School:** transmutation (polymorph); Level wizar./sorcerer 4 
-Description 
+++++ DESCRIPTION 
 This spell functions as beast shape I, except that it also allows you to assume the form of a Tiny or Large creature of the animal type. If the form you assume has any of the following abilities, you gain the listed ability: climb 60 feet, fly 60 feet (good maneuverability), swim 60 feet, darkvision 60 feet, low-light vision, scent, improved grab, pounce, and trip.
 
 Tiny animal: If the form you take is that of a Tiny animal, you gain a +4 enhancement bonus to your Dexterity, a –2 penalty to your Strength, and a +1 natural armor bonus.
@@ -667,7 +667,7 @@ Large animal: If the form you take is that of a Large animal, you gain a +4 enha
 
 
 **School:** transmutation (polymorph); Level wizar./sorcerer 5 
-Description 
+++++ DESCRIPTION 
 This spell functions as beast shape II, except that it also allows you to assume the form of a Diminutive or Huge creature of the animal type.
 
 This spell also allows you to take on the form of a Small or Medium creature of the magical beast type. If the form you assume has any of the following abilities, you gain the listed ability: burrow 30 feet, climb 90 feet, fly 90 feet (good maneuverability), swim 90 feet, blindsense 30 feet, darkvision 60 feet, low-light vision, scent, constrict, ferocity, improved grab, jet, poison, pounce, rake, trample, trip, and web.
@@ -687,7 +687,7 @@ Medium magical beast: If the form you take is that of a Medium magical beast, yo
 
 
 **School:** transmutation (polymorph); Level wizar./sorcerer 6 
-Description 
+++++ DESCRIPTION 
 This spell functions as beast shape III except that it also allows you to assume the form of a Tiny or Large creature of the magical beast type. If the form you assume has any of the following abilities you gain the listed ability: burrow 60 feet, climb 90 feet, fly 120 feet (good maneuverability), swim 120 feet, blindsense 60 feet, darkvision 90 feet, low-light vision, scent, tremorsense 60 feet, breath weapon, constrict, ferocity, improved grab, jet, poison, pounce, rake, rend, roar, spikes, trample, trip, and web. If the creature has immunity or resistance to any elements, you gain resistance 20 to those elements. If the creature has vulnerability to an element, you gain that vulnerability.
 
 Tiny magical beast: If the form you take is that of a Tiny magical beast, you gain a –2 penalty to your Strength, a +8 enhancement bonus to your 
@@ -706,7 +706,7 @@ Casting
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:**creature touched 
 **Duration:** permanent 
 **Saving Throw:** Will negates; Spell Resistance yes 
 Decription 
@@ -732,7 +732,7 @@ Effect
 **Area:** 20-ft.-radius spread 
 **Duration:** 1 round/level (D) 
 Saving Throw: none; Spell Resistance: no 
-Description 
+++++ DESCRIPTION 
 This spell causes a field of rubbery black tentacles to appear, burrowing up from the floor and reaching for any creature in the area.
 
 Every creature within the area of the spell is the target of a combat maneuver check made to grapple each round at the beginning of your turn, including the round that black tentacles is cast. Creatures that enter the area of effect are also automatically attacked. The tentacles do not provoke attacks of opportunity. When determining the tentacles’ combat maneuver bonus, the tentacles use your caster level as their base attack bonus and receive a +4 bonus due to their Strength and a +1 size bonus.
@@ -775,10 +775,10 @@ Casting
 **Components:**  V, S 
 Effect 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Target one living creature 
+**Target:**one living creature 
 **Duration:** instantaneous 
 Saving Throw: Will negates; Spell Resistance: yes 
-Description 
+++++ DESCRIPTION 
 You cause a living creature that is below 0 hit points, but stabilized, to resume dying. Upon casting this spell, you target a living creature that has –1 or fewer hit points. That creature begins dying, taking 1 point of damage per round. The creature can be stabilized later normally. This spell causes a creature that is dying to take 1 point of damage.
 
 
@@ -812,7 +812,7 @@ Bless counters and dispels bane.
 **Components:**  V, S, M (5 pounds of powdered silver worth 25 gp) 
 ++++ EFFECT 
 **Range:** touch 
-Target flask of water touched 
+**Target:**flask of water touched 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 ++++ DESCRIPTION 
@@ -829,7 +829,7 @@ Casting
 **Components:**  V, S 
 ++++ EFFECT 
 **Range:** touch 
-Target weapon touched 
+**Target:**weapon touched 
 **Duration:** 1 min./level 
 **Saving Throw:** none; Spell Resistance no 
 ++++ DESCRIPTION 
@@ -848,7 +848,7 @@ In addition, all critical hit rolls against evil foes are automatically successf
 **Components:**  V 
 ++++ EFFECT 
 **Range:** medium (100 ft. + 10 ft./level) 
-Target one living creature 
+**Target:**one living creature 
 **Duration:** permanent (D) 
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 ++++ DESCRIPTION 
@@ -865,9 +865,9 @@ Casting
 **Components:**  V, S 
 Effect 
 **Range:** personal 
-Target you 
+**Target:**you 
 **Duration:** 1 round/level (D) 
-Description 
+++++ DESCRIPTION 
 You “blink” quickly back and forth between the Material Plane and the 
 Ethereal Plane, and look as though you’re winking in and out of reality at random. Blink has several effects, as follows.
 
@@ -902,7 +902,7 @@ Force effects and abjurations affect you normally. Their effects extend onto the
 **Components:**  V 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:**creature touched 
 **Duration:** 1 min./level (D) 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
@@ -946,11 +946,11 @@ Casting
 **Components:**  V, S 
 Effect 
 **Range:** touch 
-Target creature touched 
+**Target:**creature touched 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (harmless) or Will half, see text; Spell 
 Resistance yes (harmless) or yes, see text 
-Description 
+++++ DESCRIPTION 
 This spell cures 5d8 points of damage +1 point per caster level (maximum +25).
 
 Unlike other spells that heal damage, breath of life can bring recently slain creatures back to life. If cast upon a creature that has died within 1 round, apply the healing from this spell to the creature. If this healing brings the creature up to –9 or fewer hit points, it comes back to life and stabilizes at its new hit point total. If the healing fails to bring the creature’s hit point total up past –10 hit points, the creature remains dead.
@@ -972,7 +972,7 @@ Like cure spells, breath of life deals damage to undead creatures rather than cu
 **Components:**  V, S, ./DF (a few hairs, or a pinch of dung, from a bull) 
 ++++ EFFECT 
 **Range:** touch 
-Target creature touched 
+**Target:**creature touched 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 ++++ DESCRIPTION 
