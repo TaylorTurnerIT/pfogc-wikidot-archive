@@ -1,5 +1,6 @@
 title:Resistance To Energy
-[[# energy-resistance]]A creature with resistance to energy has the ability (usually extraordinary) to ignore some damage of a certain type each round, but it does not have total immunity. 
+++ [[# energy-resistance]]Resistance to Energy
+A creature with resistance to energy has the ability (usually extraordinary) to ignore some damage of a certain type each round, but it does not have total immunity. 
 
 Each resistance ability is defined by what energy type it resists and how many points of damage are resisted. 
 
