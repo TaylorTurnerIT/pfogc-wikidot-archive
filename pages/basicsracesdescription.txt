@@ -18,6 +18,13 @@ title:Basics, Races and Description
 [[div style="float:left; width: 25%; padding: 0 2%"]]
 ++ Races
 [[[Races]]]
+* [[[races#dwarves|Dwarves]]]
+* [[[races#elves|Elves]]]
+* [[[races#gnomes|Gnomes]]]
+* [[[races#half-elves|Half-elves]]]
+* [[[races#half-orcs|Half-orcs]]]
++ [[[races#halflings|Halflings]]]
+* [[[races#humans|Humans]]]
 [[/div]]
 [[div style="float:left; width: 25%; padding: 0 2%"]]
 ++ Description
