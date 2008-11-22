@@ -5,3 +5,4 @@ title:Spell Descriptions
 [[include spells-h-l]]
 [[include spells-m-p]]
 [[include spells-r-s]]
+[[include spells-t-z]]
