@@ -1,45 +1,40 @@
 title:Web Enhancement
-Animate Objects 
+++ [[# Animate-Objects]]Animate Objects 
 **School:** transmutation
-**Level:**bard 6, cleric 6 casting 
+**Level:**bard 6, cleric 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
-
 ++++ EFFECT 
 **Range:** medium (100 ft. + 10 ft./level) 
-
-Targets one Small object per caster level; see text 
+**Targets:** one Small object per caster level; see text 
 **Duration:** 1 round/level 
-**Saving Throw:** none; Spell Resistance no 
-
+**Saving Throw:** none
+**Spell Resistance:** no 
 ++++ DESCRIPTION 
-
 You imbue inanimate objects with mobility and a semblance of life. Each such animated object then immediately attacks whomever or whatever you initially designate. 
 
 An animated object can be of any nonmagical material. 
 
-You may animate one Small or smaller object or an equivalent number of larger objects per caster level. A Medium object counts as two Small or smaller objects, a Large object as four, a Huge object as eight, a Gargantuan object as 16, and a 
-
-Colossal object as 32. You can change the designated target or targets as a move action, as if directing an active spell. 
+You may animate one Small or smaller object or an equivalent number of larger objects per caster level. A Medium object counts as two Small or smaller objects, a Large object as four, a Huge object as eight, a Gargantuan object as 16, and a Colossal object as 32. You can change the designated target or targets as a move action, as if directing an active spell. 
 
 This spell cannot affect objects carried or worn by a creature. 
 
 Animate objects can be made permanent with a permanency spell. 
 
-Animate Rope 
+++ [[# Animate-Rope]]Animate Rope 
 **School:** transmutation
-**Level:**bard 1, sorcerer/wizard 1 casting 
+**Level:**bard 1, sorcerer/wizard 1
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
-
 ++++ EFFECT 
 **Range:** medium (100 ft. + 10 ft./level) 
 **Target:** one ropelike object, length up to 50 ft. + 5 ft./level; see text 
 **Duration:** 1 round/level 
-**Saving Throw:** none; Spell Resistance no 
-
+**Saving Throw:** none
+**Spell Resistance:** no 
 ++++ DESCRIPTION 
-
 You can animate a nonliving ropelike object. The maximum length assumes a rope with a 1-inch diameter. 
 
 Reduce the maximum length by 50% for every additional inch of thickness, and increase it by 50% for each reduction of the rope’s diameter by half. 
@@ -56,20 +51,19 @@ This spell grants a +2 bonus on any Use Rope checks you make when using the tran
 
 The spell cannot affect objects carried or worn by a creature. 
 
-Antimagic Field 
+++ [[# Antimagic-Field]]Antimagic Field 
 **School:** abjuration
-**Level:**cleric 8, sorcerer/wizard 6 casting 
+**Level:**cleric 8, sorcerer/wizard 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M/DF (pinch of powdered iron or iron filings) 
-
 ++++ EFFECT 
 **Range:** 10 ft. 
 **Area:** 10-ft.-radius emanation, centered on you 
 **Duration:** 10 min./level (D) 
-**Saving Throw:** none; Spell Resistance see text 
-
+**Saving Throw:** none
+**Spell Resistance:** see text 
 ++++ DESCRIPTION 
-
 An invisible barrier surrounds you and moves with you. The space within this barrier is impervious to most magical effects, including spells, spell-like abilities, and supernatural abilities. 
 
 Likewise, it prevents the functioning of any magic items or spells within its confines. 
@@ -84,55 +78,45 @@ Two or more antimagic fields sharing any of the same space have no effect on eac
 
 Should a creature be larger than the area enclosed by the barrier, any part of it that lies outside the barrier is unaffected by the field. 
 
-Antipathy 
+++ [[# Antipathy]]Antipathy 
 **School:** enchantment (compulsion) [mind-affecting]
-**Level:**druid 9, sorcerer/wizard 8 casting 
+**Level:**druid 9, sorcerer/wizard 8
+++++ CASTING
 **Casting Time:** 1 hour 
 **Components:** V, S, M/DF (a lump of alum soaked in vinegar) 
-
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one location (up to a 10-ft. cube/level) or one object 
 **Duration:** 2 hours/level (D) 
-**Saving Throw:** Will partial; Spell Resistance yes 
-
+**Saving Throw:** Will partial
+**Spell Resistance:** yes 
 ++++ DESCRIPTION 
-
 You cause an object or location to emanate magical vibrations that repel either a specific kind of intelligent creature or creatures of a particular alignment, as defined by you. The kind of creature to be affected must be named specifically. A creature subtype is not specific enough. Likewise, the specific alignment to be repelled must be named. 
 
 Creatures of the designated kind or alignment feel an urge to leave the area or to avoid the affected item. 
 
-A compulsion forces them to abandon the area or item, shunning it and never willingly returning to it while the spell is in effect. A creature that makes a successful saving throw can stay in the area or touch the item but feels uncomfortable doing so. This distracting discomfort reduces the creature’s 
-
-Dexterity score by 4 points. 
+A compulsion forces them to abandon the area or item, shunning it and never willingly returning to it while the spell is in effect. A creature that makes a successful saving throw can stay in the area or touch the item but feels uncomfortable doing so. This distracting discomfort reduces the creature’s Dexterity score by 4 points. 
 
 Antipathy counters and dispels sympathy. 
 
-Astral Pro jection 
+++ [[# Astral-Projection]]Astral Projection 
 **School:** necromancy
 **Level:**cleric 9, sorcerer/wizard 9 
-
-Casting 
+++++ CASTING 
 **Casting Time:** 30 minutes 
 **Components:** V, S, M (1,000 gp jacinth) 
-**Effect:** 
+++++ EFFECT 
 **Range:** touch 
-
-Targets you plus one additional willing creature touched per two caster levels 
+**Targets:** you plus one additional willing creature touched per two caster levels 
 **Duration:** see text 
-**Saving Throw:** none; Spell Resistance yes 
-
-Description 
-
+**Saving Throw:** none
+**Spell Resistance:** yes 
+++++ DESCRIPTION 
 By freeing your spirit from your physical body, this spell allows you to project an astral body onto another plane altogether. 
 
 You can bring the astral forms of other willing creatures with you, provided that these subjects are linked in a circle with you at the time of the casting. These fellow travelers are dependent upon you and must accompany you at all times. If something happens to you during the journey, your companions are stranded wherever you left them. 
 
-You project your astral self onto the Astral Plane, leaving your physical body behind on the Material Plane in a state of suspended animation. The spell projects an astral copy of you and all you wear or carry onto the Astral Plane. Since the Astral 
-
-Plane touches upon other planes, you can travel astrally to any of these other planes as you will. To enter one, you leave the 
-
-Astral Plane, forming a new physical body (and equipment) on the plane of existence you have chosen to enter. 
+You project your astral self onto the Astral Plane, leaving your physical body behind on the Material Plane in a state of suspended animation. The spell projects an astral copy of you and all you wear or carry onto the Astral Plane. Since the Astral Plane touches upon other planes, you can travel astrally to any of these other planes as you will. To enter one, you leave the Astral Plane, forming a new physical body (and equipment) on the plane of existence you have chosen to enter. 
 
 While you are on the Astral Plane, your astral body is connected at all times to your physical body by a silvery cord. 
 
@@ -142,31 +126,24 @@ Luckily, very few things can destroy a silver cord. When a second body is formed
 
 This is a traumatic affair, however, and you gain two permanent negative levels if your second body or astral form is slain. Although astral projections are able to function on the Astral Plane, their actions affect only creatures existing on the Astral Plane; a physical body must be materialized on other planes. 
 
-You and your companions may travel through the Astral 
+You and your companions may travel through the Astral Plane indefinitely. Your bodies simply wait behind in a state of suspended animation until you choose to return your spirits to them. The spell lasts until you desire to end it, or until it is terminated by some outside means, such as dispel magic cast upon either the physical body or the astral form, the breaking of the silver cord, or the destruction of your body back on the Material Plane (which kills you). 
 
-Plane indefinitely. Your bodies simply wait behind in a state of suspended animation until you choose to return your spirits to them. The spell lasts until you desire to end it, or until it is terminated by some outside means, such as dispel magic cast upon either the physical body or the astral form, the breaking of the silver cord, or the destruction of your body back on the 
-
-Material Plane (which kills you). 
-
-Atonement 
+++ [[# Atonement]]Atonement 
 **School:** abjuration
-**Level:**cleric 5, druid 5 casting 
+**Level:**cleric 5, druid 5
+++++ CASTING
 **Casting Time:** 1 hour 
 **Components:** V, S, M (burning incense), F (a set of prayer beads (or other prayer device) worth at least 500 gp), DF 
-
 ++++ EFFECT 
 **Range:** touch 
 **Target:** living creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance yes 
-
+**Saving Throw:** none
+**Spell Resistance:** yes 
 ++++ DESCRIPTION 
-
 This spell removes the burden of misdeeds from the subject. 
 
-The creature seeking atonement must be truly repentant and desirous of setting right its misdeeds. If the atoning creature committed the evil act unwittingly or under some form of compulsion, atonement operates normally at no cost to you. 
-
-However, in the case of a creature atoning for deliberate misdeeds, you must intercede with your deity (requiring you to expend 2,500 gp in rare incense and offerings). 
+The creature seeking atonement must be truly repentant and desirous of setting right its misdeeds. If the atoning creature committed the evil act unwittingly or under some form of compulsion, atonement operates normally at no cost to you.  However, in the case of a creature atoning for deliberate misdeeds, you must intercede with your deity (requiring you to expend 2,500 gp in rare incense and offerings). 
 
 Atonement may be cast for one of several purposes, depending on the version selected. 
 
@@ -182,29 +159,26 @@ Though the spell description refers to evil acts, atonement can also be used on 
 
 Note: Normally, changing alignment is up to the player. This use of atonement offers a method for a character to change his or her alignment drastically, suddenly, and definitively. 
 
-Binding 
+++ [[# Binding]]Binding 
 **School:** enchantment (compulsion) [mind-affecting]
-**Level:**sorcerer/wizard 8 casting 
+**Level:**sorcerer/wizard 8
+++++ CASTING
 **Casting Time:** 1 minute 
 **Components:** V, S, M (opals worth 500 gp per HD of the target creature, see below) 
-
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one living creature 
 **Duration:** see text (D) 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
-
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes 
 ++++ DESCRIPTION 
-
 A binding spell creates a magical restraint to hold a creature. 
 
 The target gets an initial saving throw only if its Hit Dice equal at least one-half your caster level. 
 
 You may have as many as six assistants help you with the spell. For each assistant who casts suggestion, your caster level for this casting of binding increases by 1. For each assistant who casts dominate animal, dominate person, or dominate monster, your caster level for this casting of binding increases by a number equal to one-third of that assistant’s level, provided that the spell’s target is appropriate for a binding spell. Since the assistants’ spells are cast simply to improve your caster level for the purpose of the binding spell, saving throws and spell resistance against the assistants’ spells are irrelevant. Your caster level determines whether the target gets an initial Will saving throw and how long the binding lasts. All binding spells are dismissible. 
 
-Regardless of the version of binding you cast, you can specify triggering conditions that end the spell and release the creature whenever they occur. These triggers can be as simple or elaborate as you desire, but the condition must be reasonable and have a likelihood of coming to pass. The conditions can be based on a creature’s name, identity, or alignment, but otherwise must be based on observable actions or qualities. Intangibles such as level, class, Hit 
-
-Dice, or hit points don’t qualify. Once the spell is cast, its triggering conditions cannot be changed. Setting a release condition increases the save DC (assuming a saving throw is allowed) by 2. 
+Regardless of the version of binding you cast, you can specify triggering conditions that end the spell and release the creature whenever they occur. These triggers can be as simple or elaborate as you desire, but the condition must be reasonable and have a likelihood of coming to pass. The conditions can be based on a creature’s name, identity, or alignment, but otherwise must be based on observable actions or qualities. Intangibles such as level, class, Hit Dice, or hit points don’t qualify. Once the spell is cast, its triggering conditions cannot be changed. Setting a release condition increases the save DC (assuming a saving throw is allowed) by 2. 
 
 If you are casting any of the first three versions of binding (those with limited durations), you may cast additional binding spells to prolong the effect, since the durations overlap. If you do so, the target gets a saving throw at the end of the first spell’s duration, even if your caster level was high enough to disallow an initial saving throw. If the creature succeeds on this save, all the binding spells it has received are broken. 
 
@@ -216,9 +190,7 @@ The subject of this form of binding is confined to the spot it occupied when it 
 
 Slumber: This version causes the subject to become comatose for as long as 1 year per caster level. The subject does not need to eat or drink while slumbering, nor does it age. This form of binding is more difficult to cast than chaining, making it slightly easier to resist. Reduce the spell’s save DC by 1. Casting this version requires a jar of sand or rose petals. 
 
-Bound Slumber: This combination of chaining and slumber lasts for as long as 1 month per caster level. Reduce the save 
-
-DC by 2. Casting this version requires both a long chain and a jar of sand or rose petals. 
+Bound Slumber: This combination of chaining and slumber lasts for as long as 1 month per caster level. Reduce the save DC by 2. Casting this version requires both a long chain and a jar of sand or rose petals. 
 
 Hedged Prison: The subject is transported to or otherwise brought within a confined area from which it cannot wander by any means. The effect is permanent. Reduce the save DC by 3. Casting this version requires a tiny golden cage worth 100 gp that is consumed when the spell is cast. 
 
@@ -230,36 +202,28 @@ Reduce the save DC by 4.
 
 You can’t dispel a binding spell with dispel magic or a similar effect, though an antimagic field or Mage’s disjunction affects it normally. A bound extraplanar creature cannot be sent back to its home plane due to dismissal, banishment, or a similar effect. 
 
-Bla sphemy 
+++ [[# Blasphemy]]Blasphemy 
 **School:** evocation [evil, sonic]
 **Level:**cleric 7 
-
-Casting 
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V 
 **Effect:** 
 **Range:** 40 ft. 
 **Area:** nonevil creatures in a 40-ft.-radius spread centered on you 
 **Duration:** instantaneous 
-**Saving Throw:** Will partial; Spell Resistance yes 
-
-Description 
-
+**Saving Throw:** Will partial
+**Spell Resistance:** yes 
+++++ DESCRIPTION 
 Any nonevil creature within the area of a blasphemy spell suffers the following ill effects. 
 
-HD Effect 
+||~ HD||~ Effect ||
+||Equal to caster level|| Dazed|| 
+||Up to caster level –1|| Weakened, dazed|| 
+||Up to caster level –5|| Paralyzed, weakened, dazed|| 
+||Up to caster level –10|| Killed, paralyzed, weakened, dazed ||
 
-Equal to caster level Dazed 
-
-Up to caster level –1 Weakened, dazed 
-
-Up to caster level –5 Paralyzed, weakened, dazed 
-
-Up to caster level –10 Killed, paralyzed, weakened, dazed 
-
-The effects are cumulative and concurrent. A successful 
-
-Will save reduces or eliminates these effects. Creatures affected by multiple effects make only one save and apply the result to all the effects. 
+The effects are cumulative and concurrent. A successful Will save reduces or eliminates these effects. Creatures affected by multiple effects make only one save and apply the result to all the effects. 
 
 Dazed: The creature can take no actions for 1 round, though it defends itself normally. Save negates. 
 
@@ -279,63 +243,58 @@ This effect takes place regardless of whether the creatures hear the blasphemy o
 
 Creatures whose Hit Dice exceed your caster level are unaffected by blasphemy. 
 
-Bl ight 
+++[[# Blight]]Blight 
 **School:** necromancy
-**Level:**druid 4, sorcerer/wizard 5 casting 
+**Level:**druid 4, sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
-
 ++++ EFFECT 
 **Range:** touch 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude half; see text; Spell Resistance yes 
-
+**Saving Throw:** Fortitude half; see text
+**Spell Resistance:** yes 
 ++++ DESCRIPTION 
-
 This spell withers a single plant of any size. An affected plant creature takes 1d6 points of damage per level (maximum 15d6) and may attempt a Fortitude saving throw for half damage. A plant that isn’t a creature doesn’t receive a save and immediately withers and dies. 
 
 This spell has no effect on the soil or surrounding plant life. 
 
-Changestaff 
+++[[# Changestaff]]Changestaff 
 **School:** transmutation
-**Level:**druid 7 casting 
+**Level:**druid 7
+++++ CASTING
 **Casting Time:** 1 round 
 **Components:** V, S, F (a quarterstaff that has been carved and polished for 28 days) 
-
 ++++ EFFECT 
 **Range:** touch 
 **Target:** your touched staff 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** none; Spell Resistance no 
-
+**Saving Throw:** none
+**Spell Resistance:** no 
 ++++ DESCRIPTION 
 
 You change a specially prepared quarterstaff into a Huge treantlike creature, about 24 feet tall. When you plant the end of the staff in the ground and speak a special command to conclude the casting of the spell, your staff turns into a creature that looks and fights just like a treant. The stafftreant defends you and obeys any spoken commands. 
 
 However, it is by no means a true treant; it cannot converse with actual treants or control trees. If the staff-treant is reduced to 0 or fewer hit points, it crumbles to powder and the staff is destroyed. Otherwise, the staff returns to its normal form when the spell duration expires (or when the spell is dismissed), and it can be used as the focus for another casting of the spell. The staff-treant is always at full strength when created, despite any wounds it may have incurred the last time it appeared. 
 
-Cl enched Fist 
+++ [[# Clenched-Fist]]Clenched Fist 
 **School:** evocation [Force]
-**Level:**sorcerer/wizard 8 casting 
+**Level:**sorcerer/wizard 8
+++++ CASTING
 **Components:** V, S, F/DF (a leather glove) 
-
 ++++ DESCRIPTION 
-
 This spell functions like interposing hand, except that the hand can interpose itself, push, or strike one opponent that you select. The floating hand can move as far as 60 feet and can attack in the same round. Since this hand is directed by you, its ability to notice or attack invisible or concealed creatures is no better than yours. 
 
-The hand attacks once per round, and its attack bonus equals your caster level + your Intelligence or Charisma modifier (for a wizard or sorcerer, respectively) +11 for the hand’s Strength score (33), –1 for being Large. The hand deals 1d8+11 points of damage on each attack, and any creature struck must make a Fortitude save (against this spell’s save 
+The hand attacks once per round, and its attack bonus equals your caster level + your Intelligence or Charisma modifier (for a wizard or sorcerer, respectively) +11 for the hand’s Strength score (33), –1 for being Large. The hand deals 1d8+11 points of damage on each attack, and any creature struck must make a Fortitude save (against this spell’s save DC) or be stunned for 1 round. Directing the spell to a new target is a move action. 
 
-DC) or be stunned for 1 round. Directing the spell to a new target is a move action. 
-
-The clenched fist can also interpose itself as interposing hand does, or it can bull rush an opponent as forceful hand does. Its combat maneuver bonus for bull rush checks uses your caster level in place of its base attack bonus, with a +11 bonus for its 
-
-Strength score and a +1 bonus for being Large. 
+The clenched fist can also interpose itself as interposing hand does, or it can bull rush an opponent as forceful hand does. Its combat maneuver bonus for bull rush checks uses your caster level in place of its base attack bonus, with a +11 bonus for its Strength score and a +1 bonus for being Large. 
 
 Clerics who cast this spell name it for their deities. 
 
 Clo ne 
 **School:** necromancy
-**Level:**sorcerer/wizard 8 casting 
+**Level:**sorcerer/wizard 8
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, M (laboratory supplies worth 1,000 gp), F (special laboratory equipment costing 500 gp) 
 
@@ -343,7 +302,8 @@ Clo ne
 **Range:** 0 ft. 
 **Effect:** one clone 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -361,16 +321,18 @@ A duplicate can be grown while the original still lives, or when the original so
 
 Co mmand Pla nts 
 **School:** transmutation
-**Level:**druid 4, ranger 3 casting 
+**Level:**druid 4, ranger 3
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V 
 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 
-Targets up to 2 HD/level of plant creatures, no two of which can be more than 30 ft. apart 
+**Targets:** up to 2 HD/level of plant creatures, no two of which can be more than 30 ft. apart 
 **Duration:** 1 day/level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -380,7 +342,8 @@ You can affect a number of plant creatures whose combined level or HD do not exc
 
 Co nsecra te 
 **School:** evocation [good]
-**Level:**cleric 2 casting 
+**Level:**cleric 2
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (a vial of holy water and 25 gp worth of silver dust), DF 
 
@@ -388,7 +351,8 @@ Co nsecra te
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Area:** 20-ft.-radius emanation 
 **Duration:** 2 hours/level 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -402,16 +366,18 @@ Consecrate counters and dispels desecrate.
 
 Co ntrol Pla nts 
 **School:** transmutation
-**Level:**druid 8 casting 
+**Level:**druid 8
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 
-Targets up to 2 HD/level of plant creatures, no two of which can be more than 30 ft. apart 
+**Targets:** up to 2 HD/level of plant creatures, no two of which can be more than 30 ft. apart 
 **Duration:** 1 min./level 
-**Saving Throw:** will negates; Spell Resistance no 
+**Saving Throw:** will negates
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -421,7 +387,8 @@ Suicidal or self-destructive commands are simply ignored.
 
 Co ntrol Water 
 **School:** transmutation [Water]
-**Level:**cleric 4, druid 4, sorcerer/ wizard 6 casting 
+**Level:**cleric 4, druid 4, sorcerer/ wizard 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M/DF (a drop of water for raise water or a pinch of dust for lower water) 
 
@@ -429,7 +396,8 @@ Co ntrol Water
 **Range:** long (400 ft. + 40 ft./level) 
 **Area:** water in a volume of 10 ft./level by 10 ft./level by 2 ft./ level (S) 
 **Duration:** 10 min./level (D) 
-**Saving Throw:** none; see text; Spell Resistance no 
+**Saving Throw:** none; see text
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -449,7 +417,8 @@ With either version, you may reduce one horizontal dimension by half and double 
 
 Co ntrol Winds 
 **School:** transmutation [air]
-**Level:**druid 5 casting 
+**Level:**druid 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -457,7 +426,8 @@ Co ntrol Winds
 **Range:** 40 ft./level 
 **Area:** 40 ft./level radius cylinder 40 ft. high 
 **Duration:** 10 min./level 
-**Saving Throw:** Fortitude negates; Spell Resistance no 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -489,7 +459,8 @@ Caster Level Undead Created 15th or lower Shadow 16th–17th Wraith 18th–19th 
 
 Cr eate Undead 
 **School:** necromancy [evil]
-**Level:**cleric 6, sorcerer/wizard 6 casting 
+**Level:**cleric 6, sorcerer/wizard 6
+++++ CASTING
 **Casting Time:** 1 hour 
 **Components:** V, S, M (a clay pot filled with grave dirt and a onyx gem worth at least 50 gp per HD of the undead to be created) 
 
@@ -497,7 +468,8 @@ Cr eate Undead
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one corpse 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -513,7 +485,7 @@ Cru shing Hand
 **School:** evocation [force]
 **Level:**sorcerer/wizard 9 
 
-Description 
+++++ DESCRIPTION 
 
 This spell functions as interposing hand, except that it can also grapple one opponent as grasping hand. The crushing hand has a +13 bonus on attack rolls and a +15 bonus on combat maneuver checks due to its Strength (35) and size (Large). 
 
@@ -521,7 +493,8 @@ A crushing hand deals 2d6+12 points of damage on each successful grapple check a
 
 Desecra te 
 **School:** evocation [evil]
-**Level:**cleric 2 casting 
+**Level:**cleric 2
+++++ CASTING
 **Casting Time:** 1 standard action 
 
 Component V, S, M (a vial of unholy water and 25 gp worth (5 pounds) of silver dust, all of which must be sprinkled around the area), DF 
@@ -530,7 +503,8 @@ Component V, S, M (a vial of unholy water and 25 gp worth (5 pounds) of silver d
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Area:** 20-ft.-radius emanation 
 **Duration:** 2 hours/level 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -546,7 +520,8 @@ Desecrate counters and dispels consecrate.
 
 Detect Animal s or Pla nts 
 **School:** divination
-**Level:**druid 1, ranger 1 casting 
+**Level:**druid 1, ranger 1
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -554,7 +529,8 @@ Detect Animal s or Pla nts
 **Range:** long (400 ft. + 40 ft./level) 
 **Area:** cone-shaped emanation 
 **Duration:** Concentration, up to 10 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -576,7 +552,8 @@ Each round you can turn to detect a kind of animal or plant in a new area. The s
 
 Dictum 
 **School:** evocation [lawful, sonic]
-**Level:**cleric 7 casting 
+**Level:**cleric 7
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V 
 
@@ -584,7 +561,8 @@ Dictum
 **Range:** 40 ft. 
 **Area:** nonlawful creatures in a 40-ft.-radius spread centered on you 
 **Duration:** instantaneous 
-**Saving Throw:** none or Will negates; see text; Spell Resistance yes 
+**Saving Throw:** none or Will negates; see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -616,7 +594,8 @@ Creatures whose Hit Dice exceed your caster level are unaffected by dictum.
 
 Diminish Pla nts 
 **School:** transmutation
-**Level:**druid 3, ranger 3 casting 
+**Level:**druid 3, ranger 3
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
@@ -624,7 +603,8 @@ Diminish Pla nts
 **Range:** see text 
 **Target:** or Area see text 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -642,7 +622,8 @@ This spell has no effect on plant creatures.
 
 Dream 
 **School:** illusion (phantasm) [mind-affecting]
-**Level:**bard 5, sorcerer/wizard 5 casting 
+**Level:**bard 5, sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 minute 
 **Components:** V, S 
 
@@ -650,7 +631,8 @@ Dream
 **Range:** unlimited 
 **Target:** one living creature touched 
 **Duration:** see text 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -666,7 +648,8 @@ The messenger is unaware of its own surroundings or of the activities around it 
 
 Ear thqua ke 
 **School:** evocation [earth]
-**Level:**cleric 8, druid 8 casting 
+**Level:**cleric 8, druid 8
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
@@ -674,7 +657,8 @@ Ear thqua ke
 **Range:** long (400 ft. + 40 ft./level) 
 **Area:** 80-ft.-radius spread (S) 
 **Duration:** 1 round 
-**Saving Throw:** see text; Spell Resistance no 
+**Saving Throw:** see text
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -696,7 +680,8 @@ Pinned beneath Rubble: Any creature pinned beneath rubble takes 1d6 points of no
 
 Ethereal Jau nt 
 **School:** transmutation
-**Level:**cleric 7, sorcerer/wizard 7 casting 
+**Level:**cleric 7, sorcerer/wizard 7
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -728,7 +713,7 @@ Ethereal ness
 ++++ EFFECT 
 **Range:** touch; see text 
 
-Targets you and one other touched creature per three levels 
+**Targets:** you and one other touched creature per three levels 
 **Duration:** 1 min./level (D) 
 
 Spell Resistance yes 
@@ -745,7 +730,8 @@ Ethereal Plane return to material existence.
 
 Fa bricate 
 **School:** transmutation
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** see text 
 **Components:** V, S, M (the original material, which costs the same amount as the raw materials required to craft the item to be created) 
 
@@ -753,7 +739,8 @@ Fa bricate
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** up to 10 cu. ft./level; see text 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -765,16 +752,18 @@ Casting requires 1 round per 10 cubic feet (or 1 cubic foot) of material to be a
 
 Fire Seeds 
 **School:** conjuration (creation) [fire]
-**Level:**druid 6 casting 
+**Level:**druid 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (the acorns or holly berries) 
 
 ++++ EFFECT 
 **Range:** touch 
 
-Targets up to four touched acorns or up to eight touched holly berries 
+**Targets:** up to four touched acorns or up to eight touched holly berries 
 **Duration:** 10 min./level or until used 
-**Saving Throw:** none or Reflex half; see text; Spell Resistance no 
+**Saving Throw:** none or Reflex half; see text
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -790,7 +779,8 @@ Holly Berry Bombs: You turn as many as eight holly berries into special bombs. T
 
 For bidda nce 
 **School:** abjuration
-**Level:**cleric 6 casting 
+**Level:**cleric 6
+++++ CASTING
 **Casting Time:** 6 rounds 
 **Components:** V, S, M (holy water and incense worth 1,500 gp, plus 1,500 gp per 60-foot cube), DF 
 
@@ -798,7 +788,8 @@ For bidda nce
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** 60-ft. cube/level (S) 
 **Duration:** permanent 
-**Saving Throw:** see text; Spell Resistance yes 
+**Saving Throw:** see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -836,7 +827,8 @@ Directing the spell to a new target is a move action. Forceful hand prevents the
 
 Fr eezing Sphere 
 **School:** evocation [cold]
-**Level:**sorcerer/wizard 6 casting 
+**Level:**sorcerer/wizard 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, F (a small crystal sphere) 
 
@@ -845,7 +837,8 @@ Fr eezing Sphere
 
 Target, Effect, or Area see text 
 **Duration:** instantaneous or 1 round/level; see text 
-**Saving Throw:** Reflex half; see text; Spell Resistance yes 
+**Saving Throw:** Reflex half; see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -859,7 +852,8 @@ You can refrain from firing the globe after completing the spell, if you wish. T
 
 Ga te 
 **School:** conjuration (creation or calling)
-**Level:**cleric 9, sorcerer/wizard 9 casting 
+**Level:**cleric 9, sorcerer/wizard 9
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (see text) 
 
@@ -867,7 +861,8 @@ Ga te
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** see text 
 **Duration:** instantaneous or concentration (up to 1 round/level); see text 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -909,16 +904,18 @@ Note: When you use a calling spell such as gate to call an air, chaotic, earth, 
 
 Giant Vermin 
 **School:** transmutation
-**Level:**cleric 4, druid 4 casting 
+**Level:**cleric 4, druid 4
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
 ++++ EFFECT 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 
-Targets up to three vermin, no two of which can be more than 30 ft. apart 
+**Targets:** up to three vermin, no two of which can be more than 30 ft. apart 
 **Duration:** 1 min./level 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -934,7 +931,8 @@ Caster Level Vermin Size 9th or lower Medium 10th–13th Large 14th–17th Huge 
 
 Gl yph of Ward ing 
 **School:** abjuration
-**Level:**cleric 3 casting 
+**Level:**cleric 3
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, M (powdered diamond worth 200 gp) 
 
@@ -942,7 +940,8 @@ Gl yph of Ward ing
 **Range:** touch 
 **Target:** or Area object touched or up to 5 sq. ft./level 
 **Duration:** permanent until discharged (D) 
-**Saving Throw:** see text; Spell Resistance no (object) and yes; see text 
+**Saving Throw:** see text
+**Spell Resistance:** no (object) and yes; see text 
 
 ++++ DESCRIPTION 
 
@@ -996,7 +995,8 @@ The grasping hand can instead be directed to bull rush a target, using the same 
 
 Guard s and Ward s 
 **School:** abjuration
-**Level:**sorcerer/wizard 6 casting 
+**Level:**sorcerer/wizard 6
+++++ CASTING
 **Casting Time:** 30 minutes 
 **Components:** V, S, M (burning incense, a small measure of brimstone and oil, a knotted string, and a small amount of blood), F (a small silver rod) 
 
@@ -1004,7 +1004,8 @@ Guard s and Ward s
 **Range:** anywhere within the area to be warded 
 **Area:** up to 200 sq. ft./level (S) 
 **Duration:** 2 hours/level (D) 
-**Saving Throw:** see text; Spell Resistance see text 
+**Saving Throw:** see text
+**Spell Resistance:** see text 
 
 ++++ DESCRIPTION 
 
@@ -1041,7 +1042,8 @@ The whole warded area radiates strong magic of the abjuration school. A dispel m
 
 Gu st of Wind 
 **School:** evocation [air]
-**Level:**druid 2, sorcerer/wizard 2 casting 
+**Level:**druid 2, sorcerer/wizard 2
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -1049,7 +1051,8 @@ Gu st of Wind
 **Range:** 60 ft. 
 **Effect:** line-shaped gust of severe wind emanating out from you to the extreme of the range 
 **Duration:** 1 round 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -1083,7 +1086,8 @@ Gust of wind can be made permanent with a permanency spell.
 
 Hallow 
 **School:** evocation [good]
-**Level:**cleric 5, druid 5 casting 
+**Level:**cleric 5, druid 5
+++++ CASTING
 **Casting Time:** 24 hours 
 **Components:** V, S, M (herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of the spell to be included in the hallowed area), DF 
 
@@ -1091,7 +1095,8 @@ Hallow
 **Range:** touch 
 **Area:** 40-ft. radius emanating from the touched point 
 **Duration:** instantaneous 
-**Saving Throw:** see text; Spell Resistance see text 
+**Saving Throw:** see text
+**Spell Resistance:** see text 
 
 ++++ DESCRIPTION 
 
@@ -1111,16 +1116,18 @@ An area can receive only one hallow spell (and its associated spell effect) at a
 
 Hal t Undead 
 **School:** necromancy
-**Level:**sorcerer/wizard 3 casting 
+**Level:**sorcerer/wizard 3
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (a pinch of sulfur and powdered garlic) 
 
 ++++ EFFECT 
 **Range:** medium (100 ft. + 10 ft./level) 
 
-Targets up to three undead creatures, no two of which can be more than 30 ft. apart 
+**Targets:** up to three undead creatures, no two of which can be more than 30 ft. apart 
 **Duration:** 1 round/level 
-**Saving Throw:** Will negates (see text); Spell Resistance yes 
+**Saving Throw:** Will negates (see text)
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -1128,7 +1135,8 @@ This spell renders as many as three undead creatures immobile. A nonintelligent 
 
 Helping Hand 
 **School:** evocation
-**Level:**cleric 3 casting 
+**Level:**cleric 3
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
@@ -1136,7 +1144,8 @@ Helping Hand
 **Range:** 5 miles 
 **Effect:** ghostly hand 
 **Duration:** 1 hour/level 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1158,7 +1167,8 @@ The ghostly hand has no physical form. It is invisible to anyone except you and 
 
 Hol y Word 
 **School:** evocation [good, sonic]
-**Level:**cleric 7 casting 
+**Level:**cleric 7
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V 
 
@@ -1200,7 +1210,8 @@ Creatures whose Hit Dice exceed your caster level are unaffected by holy word.
 
 Illu sor y Script 
 **School:** illusion (phantasm) [mind-affecting]
-**Level:**bard 3, sorcerer/wizard 3 casting 
+**Level:**bard 3, sorcerer/wizard 3
+++++ CASTING
 **Casting Time:** 1 minute or longer; see text 
 **Components:** V, S, M (lead-based ink worth 50 gp) 
 
@@ -1208,7 +1219,8 @@ Illu sor y Script
 **Range:** touch 
 **Target:** one touched object weighing no more than 10 lb. 
 **Duration:** one day/level (D) 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -1222,7 +1234,8 @@ The casting time depends on how long a message you wish to write, but it is alwa
 
 Instant Su mmons 
 **School:** conjuration (summoning)
-**Level:**sorcerer/wizard 7 casting 
+**Level:**sorcerer/wizard 7
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (sapphire worth 1,000 gp) 
 
@@ -1230,7 +1243,8 @@ Instant Su mmons
 **Range:** see text 
 **Target:** one object weighing 10 lb. or less whose longest dimension is 6 ft. or less 
 **Duration:** permanent until discharged 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1250,7 +1264,8 @@ The item can be summoned from another plane, but only if no other creature has c
 
 Interposing Hand 
 **School:** evocation [force]
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, F (a soft glove) 
 
@@ -1258,7 +1273,8 @@ Interposing Hand
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** 10-ft. hand 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -1278,7 +1294,8 @@ Directing the spell to a new target is a move action.
 
 Iro n Bod y 
 **School:** transmutation
-**Level:**sorcerer/wizard 8 casting 
+**Level:**sorcerer/wizard 8
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M/DF (a piece of iron from an iron golem, a hero’s armor, or a war machine) 
 
@@ -1305,7 +1322,8 @@ Your weight increases by a factor of 10, causing you to sink in water like a sto
 
 Liveoa k 
 **School:** transmutation
-**Level:**druid 6 casting 
+**Level:**druid 6
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S 
 
@@ -1313,7 +1331,8 @@ Liveoa k
 **Range:** touch 
 **Target:** tree touched 
 **Duration:** 1 day/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1325,7 +1344,8 @@ If liveoak is dispelled, the tree takes root immediately wherever it happens to 
 
 Ma ge’s Fa ithful Hou nd 
 **School:** conjuration (creation)
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (a tiny silver whistle, a piece of bone, and a thread) 
 
@@ -1333,7 +1353,8 @@ Ma ge’s Fa ithful Hou nd
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** phantom watchdog 
 **Duration:** 1 hour/caster level or until discharged, then 1 round/ caster level; see text 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1347,7 +1368,8 @@ The spell lasts for 1 hour per caster level, but once the hound begins barking, 
 
 Ma ge’s Lucubra tion 
 **School:** transmutation
-**Level:**Wiz 6 casting 
+**Level:**Wiz 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -1364,7 +1386,8 @@ If the recalled spell requires material components, you must provide them. The r
 
 Ma ge’s Ma gnificent Ma nsion 
 **School:** conjuration (creation)
-**Level:**sorcerer/wizard 7 casting 
+**Level:**sorcerer/wizard 7
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, F (a miniature ivory door, a piece of polished marble, and a silver spoon, each worth 5 gp) 
 
@@ -1372,7 +1395,8 @@ Ma ge’s Ma gnificent Ma nsion
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** extradimensional mansion, up to three 10-ft. cubes/ level (S) 
 **Duration:** 2 hours/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1386,7 +1410,8 @@ Since the place can be entered only through its special portal, outside conditio
 
 Ma ge’s Pr iva te Sa nctum 
 **School:** abjuration
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, M (a sheet of lead, a piece of glass, a wad of cotton, and powdered chrysolite) 
 
@@ -1394,7 +1419,8 @@ Ma ge’s Pr iva te Sa nctum
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Area:** 30-ft. cube/level (S) 
 **Duration:** 24 hours (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1410,7 +1436,8 @@ Mage’s private sanctum can be made permanent with a permanency spell.
 
 Ma ge’s Sword 
 **School:** evocation [force]
-**Level:**sorcerer/wizard 7 casting 
+**Level:**sorcerer/wizard 7
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, F (a miniature platinum sword worth 250 gp) 
 
@@ -1418,7 +1445,8 @@ Ma ge’s Sword
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** one sword 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -1438,7 +1466,8 @@ If an attacked creature has spell resistance, the resistance is checked the firs
 
 Ma gic Aura 
 **School:** illusion (glamer)
-**Level:**bard 1, sorcerer/wizard 1 casting 
+**Level:**bard 1, sorcerer/wizard 1
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, F (a small square of silk that must be passed over the object that receives the aura) 
 
@@ -1446,7 +1475,8 @@ Ma gic Aura
 **Range:** touch 
 **Target:** one touched object weighing up to 5 lb./level 
 **Duration:** one day/level (D) 
-**Saving Throw:** none; see text; Spell Resistance no 
+**Saving Throw:** none; see text
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1460,7 +1490,8 @@ Note: A magic weapon, shield, or suit of armor must be a masterwork item, so a s
 
 Ma gic Jar 
 **School:** necromancy
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, F (a gem or crystal worth at least 100 gp) 
 
@@ -1468,7 +1499,8 @@ Ma gic Jar
 **Range:** medium (100 ft. + 10 ft./level) 
 **Target:** one creature 
 **Duration:** 1 hour/level or until you return to your body 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -1496,7 +1528,8 @@ If the spell ends while you are in the magic jar, you return to your body (or di
 
 Ma gic Mou th 
 **School:** illusion (glamer)
-**Level:**bard 1, sorcerer/wizard 2 casting 
+**Level:**bard 1, sorcerer/wizard 2
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (a small bit of honeycomb and jade dust worth 10 gp) 
 
@@ -1504,7 +1537,8 @@ Ma gic Mou th
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one creature or object 
 **Duration:** permanent until discharged 
-**Saving Throw:** Will negates (object); Spell Resistance yes (object) 
+**Saving Throw:** Will negates (object)
+**Spell Resistance:** yes (object) 
 
 ++++ DESCRIPTION 
 
@@ -1518,7 +1552,8 @@ Magic mouth can be made permanent with a permanency spell.
 
 Ma jor Cr eation 
 **School:** conjuration (creation)
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 
 Casting Time: 10 minutes 
 
@@ -1544,7 +1579,8 @@ Rare metal1 1 round/level 1 Includes adamantine, alchemical silver, and mithral.
 
 Mind Fo g 
 **School:** enchantment (compulsion) [mind-affecting]
-**Level:**bard 5, sorcerer/wizard 5 casting 
+**Level:**bard 5, sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -1552,7 +1588,8 @@ Mind Fo g
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** fog spreads in 20-ft. radius, 20 ft. high 
 **Duration:** 30 minutes and 2d6 rounds; see text 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -1566,7 +1603,8 @@ The fog is thin and does not significantly hamper vision.
 
 Minor Cr eation 
 **School:** conjuration (creation)
-**Level:**sorcerer/wizard 4 casting 
+**Level:**sorcerer/wizard 4
+++++ CASTING
 **Casting Time:** 1 minute 
 **Components:** V, S, M (a tiny piece of matter of the same sort of item you plan to create with minor creation) 
 
@@ -1574,7 +1612,8 @@ Minor Cr eation
 **Range:** 0 ft. 
 **Effect:** unattended, nonmagical object of nonliving plant matter, up to 1 cu. ft./level 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1584,7 +1623,8 @@ Attempting to use any created object as a material component causes the spell to
 
 Mnemonic Enhancer 
 **School:** transmutation
-**Level:**Wiz 4 casting 
+**Level:**Wiz 4
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, M (a piece of string, and ink consisting of squid secretion mixed with black dragon’s blood), F (an ivory plaque worth 50 gp) 
 
@@ -1607,7 +1647,8 @@ In either event, the spell or spells prepared or retained fade after 24 hours (i
 
 Nightmare 
 **School:** illusion (phantasm) [Mind-Affecting, Evil]
-**Level:**bard 5, sorcerer/wizard 5 casting 
+**Level:**bard 5, sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S 
 
@@ -1615,7 +1656,8 @@ Nightmare
 **Range:** unlimited 
 **Target:** one living creature 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -1659,7 +1701,8 @@ Creatures who don’t sleep (such as elves, but not half-elves) or dream are imm
 
 Permanency 
 **School:** universal
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 2 rounds 
 **Components:** V, S, M (see tables below) 
 
@@ -1668,7 +1711,8 @@ Permanency
 
 Target, Effect, or Area see text 
 **Duration:** permanent; see text 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1774,7 +1818,8 @@ Spells cast on other creatures, objects, or locations (not on you) are vulnerabl
 
 Phantom Steed 
 **School:** conjuration (creation)
-**Level:**bard 3, sorcerer/wizard 3 casting 
+**Level:**bard 3, sorcerer/wizard 3
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S 
 
@@ -1782,7 +1827,8 @@ Phantom Steed
 **Range:** 0 ft. 
 **Effect:** one quasi-real, horselike creature 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1798,7 +1844,8 @@ Fly skill checks equal to your caster level.
 
 Phantom Tra p 
 **School:** illusion (glamer)
-**Level:**sorcerer/wizard 2 casting 
+**Level:**sorcerer/wizard 2
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (special dust worth 50 gp) 
 
@@ -1806,7 +1853,8 @@ Phantom Tra p
 **Range:** touch 
 **Target:** object touched 
 **Duration:** permanent (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1846,7 +1894,8 @@ This spell functions like lesser planar ally, except that you may call a single 
 
 Pla nar All y, Lesser 
 **School:** conjuration (calling) [see text]
-**Level:**cleric 4 casting 
+**Level:**cleric 4
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, DF, M (offerings worth 500 gp plus payment, see text) 
 
@@ -1854,7 +1903,8 @@ Pla nar All y, Lesser
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** one called elemental or outsider of 6 HD or less 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1883,13 +1933,14 @@ Note: When you use a calling spell that calls an air, chaotic, earth, evil, fire
 Pla nar Binding 
 **School:** conjuration (calling) [see text for lesser planar binding]; 
 
-Level sorcerer/wizard 6 casting 
+Level sorcerer/wizard 6
+++++ CASTING
 
 Components: V, S 
 
 ++++ EFFECT 
 
-Targets up to three elementals or outsiders, totaling no more than 12 HD, no two of which can be more than 30 ft. apart when they appear 
+**Targets:** up to three elementals or outsiders, totaling no more than 12 HD, no two of which can be more than 30 ft. apart when they appear 
 
 ++++ DESCRIPTION 
 
@@ -1898,13 +1949,14 @@ This spell functions like lesser planar binding, except that you may call a sing
 Pla nar Binding, Gr eater 
 **School:** conjuration (calling) [see text for lesser planar binding]; 
 
-Level: sorcerer/wizard 8 casting 
+Level: sorcerer/wizard 8
+++++ CASTING
 
 Components: V, S 
 
 ++++ EFFECT 
 
-Targets up to three elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear. 
+**Targets:** up to three elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear. 
 
 ++++ DESCRIPTION 
 
@@ -1912,7 +1964,8 @@ This spell functions like lesser planar binding, except that you may call a sing
 
 Pla nar Binding, Lesser 
 **School:** conjuration (calling) [see text]
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S 
 
@@ -1920,7 +1973,8 @@ Pla nar Binding, Lesser
 **Range:** close (25 ft. + 5 ft./2 levels); see text 
 **Target:** one elemental or outsider with 6 HD or less 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates; Spell Resistance no and yes; see text 
+**Saving Throw:** Will negates
+**Spell Resistance:** no and yes; see text 
 
 ++++ DESCRIPTION 
 
@@ -1944,7 +1998,8 @@ When you use a calling spell to call an air, chaotic, earth, evil, fire, good, l
 
 Pla nt Grow th 
 **School:** transmutation
-**Level:**druid 3, ranger 3 casting 
+**Level:**druid 3, ranger 3
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
@@ -1952,7 +2007,8 @@ Pla nt Grow th
 **Range:** see text 
 **Target:** or Area see text 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -1972,7 +2028,8 @@ This spell has no effect on plant creatures.
 
 Pol ymor ph Any Object 
 **School:** transmutation (polymorph)
-**Level:**sorcerer/wizard 8 casting 
+**Level:**sorcerer/wizard 8
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M/DF (mercury, gum arabic, and smoke) 
 
@@ -2015,7 +2072,8 @@ This spell can also be used to duplicate the effects of baleful polymorph, polym
 
 Pr ying Eyes 
 **School:** divination
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 minute 
 **Components:** V, S, M (a handful of crystal marbles) 
 
@@ -2023,7 +2081,8 @@ Pr ying Eyes
 **Range:** 1 mile 
 **Effect:** 10 or more levitating eyes 
 **Duration:** 1 hour/level; see text (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2053,7 +2112,8 @@ This spell functions like prying eyes, except that the eyes can see all things a
 
 Qu ench 
 **School:** transmutation
-**Level:**druid 3 casting 
+**Level:**druid 3
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
@@ -2061,7 +2121,8 @@ Qu ench
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** or Target one 20-ft. cube/level (S) or one fire-based magic item 
 **Duration:** instantaneous 
-**Saving Throw:** none or Will negates (object); Spell Resistance no or yes (object) 
+**Saving Throw:** none or Will negates (object)
+**Spell Resistance:** no or yes (object) 
 
 ++++ DESCRIPTION 
 
@@ -2073,7 +2134,8 @@ Alternatively, you can target the spell on a single magic item that creates or c
 
 Rainbow Pa ttern 
 **School:** illusion (pattern) [mind-affecting]
-**Level:**bard 4, sorcerer/wizard 4 casting 
+**Level:**bard 4, sorcerer/wizard 4
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V (bard only), S, M (a piece of phosphor), F (a crystal prism); see text 
 
@@ -2081,7 +2143,8 @@ Rainbow Pa ttern
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** colorful lights with a 20-ft.-radius spread 
 **Duration:** Concentration +1 round/level (D) 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -2093,7 +2156,8 @@ The spell does not affect sightless creatures.
 
 Repel Vermin 
 **School:** abjuration
-**Level:**bard 4, cleric 4, druid 4, ranger 3 casting 
+**Level:**bard 4, cleric 4, druid 4, ranger 3
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
@@ -2101,7 +2165,8 @@ Repel Vermin
 **Range:** 10 ft. 
 **Area:** 10-ft.-radius emanation centered on you 
 **Duration:** 10 min./level (D) 
-**Saving Throw:** none or Will negates; see text; Spell Resistance yes 
+**Saving Throw:** none or Will negates; see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -2111,7 +2176,8 @@ A vermin with Hit Dice of one-third your level or more can penetrate the barrier
 
 Repel Wood 
 **School:** transmutation
-**Level:**druid 6 casting 
+**Level:**druid 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -2119,7 +2185,8 @@ Repel Wood
 **Range:** 60 ft. 
 **Area:** 60-ft. line-shaped emanation from you 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2133,7 +2200,8 @@ The waves of energy continue to sweep down the set path for the spell’s durati
 
 Resilient Sphere 
 **School:** evocation [force]
-**Level:**sorcerer/wizard 4 casting 
+**Level:**sorcerer/wizard 4
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, F (a crystal sphere) 
 
@@ -2141,7 +2209,8 @@ Resilient Sphere
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** 1-ft.-diameter/level sphere, centered around a creature 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** Reflex negates; Spell Resistance yes 
+**Saving Throw:** Reflex negates
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -2153,7 +2222,8 @@ The subject may resist, but the sphere cannot be physically moved either by peop
 
 Secret Chest 
 **School:** conjuration (summoning)
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, F (the chest and its replica) 
 
@@ -2161,7 +2231,8 @@ Secret Chest
 **Range:** see text 
 **Target:** one chest and up to 1 cu. ft. of goods/caster level 
 **Duration:** 60 days or until discharged 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2179,7 +2250,8 @@ Living things in the chest eat, sleep, and age normally, and they die if they ru
 
 Secret Pa ge 
 **School:** transmutation
-**Level:**bard 3, sorcerer/wizard 3 casting 
+**Level:**bard 3, sorcerer/wizard 3
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, M (powdered herring scales and will-o’- wisp essence) 
 
@@ -2187,7 +2259,8 @@ Secret Pa ge
 **Range:** touch 
 **Target:** page touched, up to 3 sq. ft. in size 
 **Duration:** permanent 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2197,7 +2270,8 @@ A comprehend languages spell alone cannot reveal a secret page’s contents. You
 
 Secur e Shelter 
 **School:** conjuration (creation)
-**Level:**bard 4, sorcerer/wizard 4 casting 
+**Level:**bard 4, sorcerer/wizard 4
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, M (a chip of stone, sand, a drop of water, and a wood splinter) 
 
@@ -2205,7 +2279,8 @@ Secur e Shelter
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** 20-ft.-square structure 
 **Duration:** 2 hours/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2221,7 +2296,8 @@ The secure shelter contains rude furnishings—eight bunks, a trestle table, eig
 
 Sepia Snake Sigil 
 **School:** conjuration (creation) [force]
-**Level:**bard 3, sorcerer/ wizard 3 casting 
+**Level:**bard 3, sorcerer/ wizard 3
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, M (powdered amber worth 500 gp and a snake scale) 
 
@@ -2229,7 +2305,8 @@ Sepia Snake Sigil
 **Range:** touch 
 **Target:** one touched book or written work 
 **Duration:** permanent or until discharged; until released or 1d4 days + 1 day/level; see text 
-**Saving Throw:** Reflex negates; Spell Resistance no 
+**Saving Throw:** Reflex negates
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2249,7 +2326,8 @@ Sepia snake sigil can be cast in combination with other spells that hide or garb
 
 Sequester 
 **School:** abjuration
-**Level:**sorcerer/wizard 7 casting 
+**Level:**sorcerer/wizard 7
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (a basilisk eyelash and gum arabic) 
 
@@ -2257,7 +2335,8 @@ Sequester
 **Range:** touch 
 **Target:** one willing creature or object (up to a 2-ft. cube/level) touched 
 **Duration:** 1 day/level (D) 
-**Saving Throw:** none or Will negates (object); Spell Resistance no or yes (object) 
+**Saving Throw:** none or Will negates (object)
+**Spell Resistance:** no or yes (object) 
 
 ++++ DESCRIPTION 
 
@@ -2275,7 +2354,8 @@ This spell functions like shadow conjuration, except that it mimics sorcerer and
 
 Shadow Co njura tion 
 **School:** illusion (shadow)
-**Level:**bard 4, sorcerer/wizard 4 casting 
+**Level:**bard 4, sorcerer/wizard 4
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -2315,7 +2395,8 @@ This spell functions like shadow conjuration, except that it can duplicate any s
 
 Shadow Evo cation 
 **School:** illusion (shadow)
-**Level:**bard 5, sorcerer/wizard 5 casting 
+**Level:**bard 5, sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -2349,7 +2430,8 @@ This spell functions like shadow evocation, except that it enables you to create
 
 Shrink Item 
 **School:** transmutation
-**Level:**sorcerer/wizard 3 casting 
+**Level:**sorcerer/wizard 3
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -2357,7 +2439,8 @@ Shrink Item
 **Range:** touch 
 **Target:** one touched object of up to 2 cu. ft./level 
 **Duration:** 1 day/level; see text 
-**Saving Throw:** Will negates (object); Spell Resistance yes (object) 
+**Saving Throw:** Will negates (object)
+**Spell Resistance:** yes (object) 
 
 ++++ DESCRIPTION 
 
@@ -2367,7 +2450,8 @@ Shrink item can be made permanent with a permanency spell, in which case the aff
 
 Simula crum 
 **School:** illusion (shadow)
-**Level:**sorcerer/wizard 7 casting 
+**Level:**sorcerer/wizard 7
+++++ CASTING
 **Casting Time:** 12 hours 
 **Components:** V, S, M (ice sculpture of the target plus powdered rubies worth 500 gp per HD of the simulacrum) 
 
@@ -2375,7 +2459,8 @@ Simula crum
 **Range:** 0 ft. 
 **Effect:** one duplicate creature 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2387,7 +2472,8 @@ At all times the simulacrum remains under your absolute command. No special tele
 
 So ften Ear th and Stone 
 **School:** transmutation [earth]
-**Level:**druid 2 casting 
+**Level:**druid 2
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
@@ -2395,7 +2481,8 @@ So ften Ear th and Stone
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Area:** 10-ft. square/level; see text 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2413,7 +2500,8 @@ A moderate amount of structural damage can be dealt to a manufactured structure 
 
 Statue 
 **School:** transmutation
-**Level:**sorcerer/wizard 7 casting 
+**Level:**sorcerer/wizard 7
+++++ CASTING
 **Casting Time:** 1 round 
 **Components:** V, S, M (lime, sand, and a drop of water stirred by an iron spike) 
 
@@ -2421,7 +2509,8 @@ Statue
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
 
 ++++ DESCRIPTION 
 
@@ -2433,7 +2522,8 @@ The subject of a statue spell can return to its normal state, act, and then retu
 
 Symbol of Death 
 **School:** necromancy [death]
-**Level:**cleric 8, sorcerer/wizard 8 casting 
+**Level:**cleric 8, sorcerer/wizard 8
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, M (mercury and phosphorus, plus powdered diamond and opal worth 5,000 gp each) 
 
@@ -2441,7 +2531,8 @@ Symbol of Death
 **Range:** 0 ft.; see text 
 **Effect:** one symbol 
 **Duration:** see text 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -2597,7 +2688,8 @@ Note: Magic traps such as symbol of weakness are hard to detect and disable. A r
 
 Sympathetic Vibra tion 
 **School:** evocation [sonic]
-**Level:**bard 6 casting 
+**Level:**bard 6
+++++ CASTING
 **Casting Time:** 10 minutes 
 **Components:** V, S, F (a tuning fork) 
 
@@ -2605,7 +2697,8 @@ Sympathetic Vibra tion
 **Range:** touch 
 **Target:** one freestanding structure 
 **Duration:** up to 1 round/level 
-**Saving Throw:** none; see text; Spell Resistance yes 
+**Saving Throw:** none; see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -2615,7 +2708,8 @@ Sympathetic vibration cannot affect creatures (including constructs). Since a st
 
 Sympathy 
 **School:** enchantment (compulsion) [mind-affecting]
-**Level:**druid 9, sorcerer/wizard 8 casting 
+**Level:**druid 9, sorcerer/wizard 8
+++++ CASTING
 **Casting Time:** 1 hour 
 **Components:** V, S, M (a drop of honey and crushed pearls worth 1,500 gp) 
 
@@ -2623,7 +2717,8 @@ Sympathy
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one location (up to a 10-ft. cube/level) or one object 
 **Duration:** 2 hours/level (D) 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -2637,7 +2732,8 @@ Sympathy counters and dispels antipathy.
 
 Telekinesis 
 **School:** transmutation
-**Level:**sorcerer/wizard 5 casting 
+**Level:**sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -2677,7 +2773,8 @@ Creatures who fall within the weight capacity of the spell can be hurled, but th
 
 Telekinetic Sphere 
 **School:** evocation [force]
-**Level:**sorcerer/wizard 8 casting 
+**Level:**sorcerer/wizard 8
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (a crystal sphere and a pair of small magnets) 
 
@@ -2685,7 +2782,8 @@ Telekinetic Sphere
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** 1-ft.-diameter/level sphere, centered around creatures or objects 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** Reflex negates (object); Spell Resistance yes (object) 
+**Saving Throw:** Reflex negates (object)
+**Spell Resistance:** yes (object) 
 
 ++++ DESCRIPTION 
 
@@ -2701,7 +2799,8 @@ You can move the sphere telekinetically even if you are in it.
 
 Tiny Hu t 
 **School:** evocation [force]
-**Level:**bard 3, sorcerer/wizard 3 casting 
+**Level:**bard 3, sorcerer/wizard 3
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (a small crystal bead) 
 
@@ -2709,7 +2808,8 @@ Tiny Hu t
 **Range:** 20 ft. 
 **Effect:** 20-ft.-radius sphere centered on your location 
 **Duration:** 2 hours/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2723,7 +2823,8 @@ Although the force field is opaque from the outside, it is transparent from with
 
 Tra nsfor mation 
 **School:** transmutation
-**Level:**sorcerer/wizard 6 casting 
+**Level:**sorcerer/wizard 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (a potion of bull’s strength, which you drink and whose effects are subsumed by the spell effects) 
 
@@ -2742,7 +2843,8 @@ You lose your spellcasting ability, including your ability to use spell activati
 
 Tra nsmute Metal to Wood 
 **School:** transmutation
-**Level:**druid 7 casting 
+**Level:**druid 7
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
@@ -2750,7 +2852,8 @@ Tra nsmute Metal to Wood
 **Range:** long (400 ft. + 40 ft./level) 
 **Area:** all metal objects within a 40-ft.-radius burst 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance yes (object; see text) 
+**Saving Throw:** none
+**Spell Resistance:** yes (object; see text) 
 
 ++++ DESCRIPTION 
 
@@ -2760,7 +2863,8 @@ Only limited wish, miracle, wish, or similar magic can restore a transmuted obje
 
 Tra nsmute Mud to Rock 
 **School:** transmutation [earth]
-**Level:**druid 5, sorcerer/wizard 5 casting 
+**Level:**druid 5, sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M/DF (sand, lime, and water) 
 
@@ -2768,7 +2872,8 @@ Tra nsmute Mud to Rock
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** up to two 10-ft. cubes/level (S) 
 **Duration:** permanent 
-**Saving Throw:** see text; Spell Resistance no 
+**Saving Throw:** see text
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2780,7 +2885,8 @@ Transmute mud to rock counters and dispels transmute rock to mud.
 
 Tra nsmute Rock to Mud 
 **School:** transmutation [earth]
-**Level:**druid 5, sorcerer/wizard 5 casting 
+**Level:**druid 5, sorcerer/wizard 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M/DF (clay and water) 
 
@@ -2788,7 +2894,8 @@ Tra nsmute Rock to Mud
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** up to two 10-ft. cubes/level (S) 
 **Duration:** permanent; see text 
-**Saving Throw:** see text; Spell Resistance no 
+**Saving Throw:** see text
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2802,7 +2909,8 @@ The mud remains until a successful dispel magic or transmute mud to rock spell r
 
 Tra nspor t via Pla nts 
 **School:** conjuration (teleportation)
-**Level:**druid 6 casting 
+**Level:**druid 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -2810,7 +2918,8 @@ Tra nspor t via Pla nts
 **Range:** unlimited 
 **Target:** you and touched objects or other touched willing creatures 
 **Duration:** 1 round 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2826,7 +2935,8 @@ The destruction of an occupied plant slays you and any creatures you have brough
 
 Tra p the Soul 
 **School:** conjuration (summoning)
-**Level:**sorcerer/wizard 8 casting 
+**Level:**sorcerer/wizard 8
+++++ CASTING
 **Casting Time:** 1 standard action or see text 
 **Components:** V, S, M (gem worth 1,000 gp per HD of the trapped creature) 
 
@@ -2834,7 +2944,8 @@ Tra p the Soul
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one creature 
 **Duration:** permanent; see text 
-**Saving Throw:** see text; Spell Resistance yes; see text 
+**Saving Throw:** see text
+**Spell Resistance:** yes; see text 
 
 ++++ DESCRIPTION 
 
@@ -2848,7 +2959,8 @@ Trigger Object: The second method is far more insidious, for it tricks the subje
 
 Unhallow 
 **School:** evocation [evil]
-**Level:**cleric 5, druid 5 casting 
+**Level:**cleric 5, druid 5
+++++ CASTING
 **Casting Time:** 24 hours 
 **Components:** V, S, M (herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of the spell to be tied to the unhallowed area) 
 
@@ -2856,7 +2968,8 @@ Unhallow
 **Range:** touch 
 **Area:** 40-ft. radius emanating from the touched point 
 **Duration:** instantaneous 
-**Saving Throw:** see text; Spell Resistance see text 
+**Saving Throw:** see text
+**Spell Resistance:** see text 
 
 ++++ DESCRIPTION 
 
@@ -2878,16 +2991,17 @@ Unhallow counters but does not dispel hallow.
 
 Veil 
 **School:** illusion (glamer)
-**Level:**bard 6, sorcerer/wizard 6 casting 
+**Level:**bard 6, sorcerer/wizard 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
 ++++ EFFECT 
 **Range:** long (400 ft. + 40 ft./level) 
-
-Targets one or more creatures, no two of which can be more than 30 ft. apart 
+**Targets:** one or more creatures, no two of which can be more than 30 ft. apart 
 **Duration:** concentration + 1 hour/level (D) 
-**Saving Throw:** Will negates; see text; Spell Resistance yes; see text 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes; see text 
 
 ++++ DESCRIPTION 
 
@@ -2899,7 +3013,8 @@ Unwilling targets can negate the spell’s effect on them by making Will saves o
 
 Wall of Iro n 
 **School:** conjuration (creation)
-**Level:**sorcerer/wizard 6 casting 
+**Level:**sorcerer/wizard 6
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, M (a small iron sheet plus gold dust worth 50 gp) 
 
@@ -2907,7 +3022,8 @@ Wall of Iro n
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** iron wall whose area is up to one 5-ft. square/level; see text 
 **Duration:** instantaneous 
-**Saving Throw:** see text; Spell Resistance no 
+**Saving Throw:** see text
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2925,7 +3041,8 @@ Like any iron wall, this wall is subject to rust, perforation, and other natural
 
 Wall of Thor ns 
 **School:** conjuration (creation)
-**Level:**druid 5 casting 
+**Level:**druid 5
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S 
 
@@ -2933,7 +3050,8 @@ Wall of Thor ns
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** wall of thorny brush, up to one 10-ft. cube/level (S) 
 **Duration:** 10 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 
 ++++ DESCRIPTION 
 
@@ -2955,7 +3073,8 @@ A wall of thorns can be breached by slow work with edged weapons. Chopping away 
 
 Whirlw ind 
 **School:** evocation [air]
-**Level:**druid 8 casting 
+**Level:**druid 8
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V, S, DF 
 
@@ -2963,7 +3082,8 @@ Whirlw ind
 **Range:** long (400 ft. + 40 ft./level) 
 **Effect:** cyclone 10 ft. wide at base, 30 ft. wide at top, and 30 ft. tall 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** Reflex negates; see text; Spell Resistance yes 
+**Saving Throw:** Reflex negates; see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
@@ -2973,7 +3093,8 @@ Any Large or smaller creature that comes in contact with the spell effect must s
 
 Word of Chao s 
 **School:** evocation [Chaotic, Sonic]
-**Level:**cleric 7 casting 
+**Level:**cleric 7
+++++ CASTING
 **Casting Time:** 1 standard action 
 **Components:** V 
 
@@ -2981,7 +3102,8 @@ Word of Chao s
 **Range:** 40 ft. 
 **Area:** nonchaotic creatures in a 40-ft.-radius spread centered on you 
 **Duration:** instantaneous 
-**Saving Throw:** none or Will negates; see text; Spell Resistance yes 
+**Saving Throw:** none or Will negates; see text
+**Spell Resistance:** yes 
 
 ++++ DESCRIPTION 
 
