@@ -1,5 +1,4 @@
 title:Spells R S
-----
 ++ [[# Rage]]Rage
 
 **School:** enchantment (compulsion) [mind-affecting]; Level bard 2, sorcerer/wizard 3 
