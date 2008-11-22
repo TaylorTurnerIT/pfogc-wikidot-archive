@@ -4,7 +4,9 @@ title:Main
 [[[Skills]]]
 [[[Feats]]]
 ----
+[[[Magic Items]]]
 [[[Equipment]]]
+----
 [[[Combat]]]
 ----
 [[[Magic]]]
@@ -13,7 +15,7 @@ title:Main
 ----
 [[[Additional Rules]]]
 [[[Nonplayer Characters]]]
-[[[Magic Items]]]
+
 [[[Glossary]]]
 [[[Tables]]]
 [[[Playtesting]]]
