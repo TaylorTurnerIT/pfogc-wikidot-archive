@@ -1,6 +1,18 @@
 title:Basicsracesdescription
 ++ Basics
 [[[Ability Scores]]]
+* [[[ability-scores#determine-bonuses|Determine Bonuses]]]
+* [[[ability-scores#abilities-and-spellcasters|Abilities and Spellcasters]]]
+* [[[ability-scores#the-abilities|The Abilities]]]
+ * [[[ability-scores#strength|Strength (STR)]]]
+ * [[[ability-scores#dexterity|Dexerity (DEX)]]]
+ * [[[ability-scores#constitution|Constitution (CON)]]]
+ * [[[ability-scores#intelligence|Intelligence (INT)]]]
+ * [[[ability-scores#wisdom|Wisdom (WIS)]]]
+ * [[[ability-scores#charisma|Charisma (CHA)]]]
+* [[[ability-scores#table-2-1|Table 2-1: Ability Score Costs]]]
+* [[[ability-scores#table-2-2|Table 2–2: Total Points]]]
+* [[[ability-scores#table-2-3|Table 2–3: Ability Modifiers and Bonus Spells]]]
 
 ++ Races
 [[[Races]]]
