@@ -1,5 +1,5 @@
 title:Blindsight And Blindsense
-++ [[# blindsight]]Blindsight and Blindsense
+++ [[# blindsight-and-blindsense]]Blindsight and Blindsense
 ++++ Blindsight
 Some creatures have blindsight, the extraordinary ability to use a nonvisual sense (or a combination of such senses) to operate effectively without vision. Such sense may include sensitivity to vibrations, acute scent, keen hearing, or echolocation. 
 This ability makes invisibility and concealment (even magical darkness) irrelevant to the creature (though it still can’t see ethereal creatures). This ability operates out to a range specified in the creature description.
