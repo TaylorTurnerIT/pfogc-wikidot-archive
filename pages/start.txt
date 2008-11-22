@@ -10,7 +10,6 @@ title:Main
 [[[Combat]]]
 [[[Condition Summary]]]
 [[[Special Abilities]]]
-[[[Glossary]]]
 ----
 [[[Magic]]]
 [[[Spell Lists and Domains]]]
