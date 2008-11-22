@@ -840,7 +840,7 @@ Ghost sound can enhance the effectiveness of a silent image spell.Ghost sound ca
 Imbuing you with negative energy, this spell allows you to paralyze a single living humanoid for the duration of the spell with a successful melee touch attack.
 Additionally, the paralyzed subject exudes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become sickened (Fortitude negates). A neutralize poison spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench.
 ----
-++ [[# Giant-Form I]]Giant Form I
+++ [[# Giant-Form-I]]Giant Form I
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 7 
 Casting 
@@ -895,7 +895,7 @@ Any creature covered by the dust takes a –40 penalty on Stealth checks.
 ++++ DESCRIPTION 
 This spell functions like lesser globe of invulnerability, except that it also excludes 4th-level spells and spell-like effects.
 ----
-++ [[# Globe of Invulnerability, Lesser]]Globe of Invulnerability, Lesser
+++ [[# Globe-of-Invulnerability-Lesser]]Globe of Invulnerability, Lesser
 
 **School:** abjuration; Level sorcerer/wizard 4 
 ++++ CASTING 
