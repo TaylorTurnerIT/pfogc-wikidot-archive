@@ -1,5 +1,6 @@
 title:Fear
-[[# fear]]Spells, magic items, and certain monsters can affect characters with fear. In most cases, the character makes a Will saving throw to resist this effect, and a failed roll means that the character is shaken, frightened, or panicked. 
+++ [[# fear]]Fear
+Spells, magic items, and certain monsters can affect characters with fear. In most cases, the character makes a Will saving throw to resist this effect, and a failed roll means that the character is shaken, frightened, or panicked. 
 [[# shaken]]
 ++++ Shaken
  Characters who are shaken take a –2 penalty on attack rolls, saving throws, skill checks, and ability checks. 
