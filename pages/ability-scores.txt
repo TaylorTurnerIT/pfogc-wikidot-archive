@@ -2,18 +2,18 @@ title:Ability Scores
 [[div style="float:left; width: 45%; padding: 0 2%"]]
 Ability scores represent a character’s most basic attributes. They are his raw talent and prowess. While a character rarely rolls a check using just his ability score, these scores, and the modifiers they create, affect nearly every other aspect of a character’s skills and abilities. Ability scores for characters generally range from 3 to 18, although racial bonuses and penalties can alter this, and the average of any score is 10.
 
-**Determine Bonuses**
+++ [[# determine-bonuses]]Determine Bonuses
 Each ability, after changes made because of race, has a modifier ranging from –5 to +5. Table 2–3 shows the modifier for each score. It also shows bonus spells, which you’ll need to know about if your character is a spellcaster.
 
 The modifier is the number you apply to the die roll when your character tries to do something related to that ability. You also use the modif ier with some numbers that aren’t die rolls. A positive modifier is called a bonus, and a negative modifier is called a penalty. 
 
-**Abilities and Spellcasters**
+++ [[# abilities-and-spellcasters]]Abilities and Spellcasters
 The ability that governs bonus spells depends on what type of spellcaster your character is: Intelligence for wizards, Wisdom for clerics, druids, paladins, and rangers, or Charisma for sorcerers and bards. In addition to having a high ability score, a spellcaster must be of a high enough class level to be able to cast spells of a given spell level. See the class descriptions for details.
 
-**The Abilities**
+++ [[# the-abilities]]The Abilities
 Each ability partially describes your character and affects some of his actions.
 
-**Strength (STR)**
++++ [[# strength]]Strength (STR)
 Strength measures your character’s muscle and physical power. This ability is especially important for those who engage in hand-to-hand (or “melee”) combat, such as fighters, monks, paladins, and some rangers. Strength also determines the maximum amount of equipment your character can carry. 
 
 You apply your character’s Strength modifier to:
@@ -22,7 +22,7 @@ You apply your character’s Strength modifier to:
 • Climb and Swim checks. These are the skills that have Strength as their key ability.
 • Strength checks (for breaking down doors and the like). 
 
-**Dexerity (DEX)**
++++ [[# dexterity]]Dexerity (DEX)
 Dexterity measures hand-eye coordination, agility, reflexes, and balance. This ability is the most important one for rogues, but it’s also high on the list for characters who typically wear light or medium armor (rangers and barbarians) or no armor at all (monks, wizards, and sorcerers). This ability is vital for characters seeking to excel at ranged weapons, such as the bow or sling.
 
 You apply your character’s Dexterity modifier to:
@@ -31,7 +31,7 @@ You apply your character’s Dexterity modifier to:
 • Reflex saving throws, for avoiding fireballs and other attacks that you can escape by moving quickly.
 • Acrobatics, Disable Device, Escape Artist, Fly, Ride, Sleight of Hand, and Stealth checks. These are the skills that have Dexterity as their key ability.
 
-**Constitution (CON)**
+++ [# constitution]]Constitution (CON)
 Constitution represents your character’s health and stamina. A Constitution bonus increases a character’s hit points, so the ability is important for all classes. Some creatures, such as undead and constructs, do not have a Constitution score.
 
 You apply your character’s Constitution modifier to:
@@ -40,7 +40,7 @@ You apply your character’s Constitution modifier to:
 
 If a character’s Constitution score changes enough to alter his or her Constitution modifier, the character’s hit points also increase or decrease accordingly.
 
-**Intelligence (INT)**
++++ [[# intelligence]]Intelligence (INT)
 Intelligence determines how well your character learns and reasons. This ability is important for wizards because it affects how many spells they can cast, how hard their spells are to resist, and how powerful their spells can be. It’s also important for any character who wants to have a wide assortment of skills.
 
 You apply your character’s Intelligence modifier to:
@@ -51,7 +51,7 @@ You apply your character’s Intelligence modifier to:
 A wizard gains bonus spells based on his Intelligence score. The minimum Intelligence score needed to cast a wizard spell is 10 + the spell’s level.
 An animal has an Intelligence score of 1 or 2. A creature of humanlike intelligence has a score of at least 3.
 
-**Wisdom (WIS)**
++++ [[# wisdom]]Wisdom (WIS)
 Wisdom describes a character’s willpower, common sense, awareness, and intuition. While Intelligence represents one’s ability to analyze information, Wisdom represents being in tune with and conscious of one’s surroundings. Wisdom is the most important ability for clerics and druids, and it is also important for paladins and rangers. If you want your character to have acute senses, put a high score in Wisdom. Every creature has a Wisdom score.
 
 You apply your character’s Wisdom modifier to:
@@ -60,7 +60,7 @@ You apply your character’s Wisdom modifier to:
 
 Clerics, druids, paladins, and rangers get bonus spells based on their Wisdom scores. The minimum Wisdom score needed to cast a cleric, druid, paladin, or ranger spell is 10 + the spell’s level.
 
-**Charisma (CHA)**
++++ [[# charisma]]Charisma (CHA)
 Charisma measures a character’s force of personality, persuasiveness, personal magnetism, ability to lead, and physical attractiveness. This ability represents actual strength of personality, not merely how one is perceived by others in a social setting. Charisma is the most important ability for paladins, sorcerers, and bards. It is also important for clerics, since it affects their ability to channel energy. Every creature has a Charisma score.
 
 You apply your character’s Charisma modifier to:
