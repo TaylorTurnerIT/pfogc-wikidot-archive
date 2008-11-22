@@ -1,4 +1,33 @@
 title:Special Abilities
+[[[abilities|Special Abilities]]]
+* [[[abilities#extraordinary-abilities|Extraordinary Abilities (Ex)]]]
+* [[[abilities#spell-like-abilities|Spell-Like Abilities (Sp)]]]
+* [[[abilities#supernatural-abilities|Supernatural Abilities (Su)]]]
+
+[[[Ability Score Bonuses and Damage]]]
+* [[[ability-score-bonuses-and-damage#ability-bonuses|Ability Score Bonuses]]]
+* [[[ability-score-bonuses-and-damage#ability-damage|Ability Damage and Drain]]]
+[[[Afflictions]]]
+* [[[afflictions#curses|Curses]]]
+* [[[afflictions#diseases|Diseases]]]
+* [[[afflictions#poison|Poison]]]
+[[[Blindsight and Blindsense]]]
+[[[Charm and Compulsion]]]
+[[[Damage Reduction]]]
+[[[Darkvision]]]
+[[[Death Attacks]]]
+[[[Energy Drain]]]
+[[[Energy Immunity]]]
+[[[Fear]]]
+[[[Invisibility]]]
+[[[Low-Light Vision]]]
+[[[Paralysis]]]
+[[[Resistance to Energy]]]
+[[[Scent]]]
+[[[Spell Resistance]]]
+[[[Turn Resistance]]]
+
+
 The following special abilities include rules commonly used by a number of creatures, spells, and traps. 
 [[# extraordinary-abilities]]
 ++++ Extraordinary Abilities (Ex)
