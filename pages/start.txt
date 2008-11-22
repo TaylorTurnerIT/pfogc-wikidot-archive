@@ -8,7 +8,9 @@ title:Main
 [[[Equipment]]]
 ----
 [[[Combat]]]
-[[[Glossary|Condition Summary]]]
+[[[Condition Summary]]]
+[[[Special Abilities]]]
+[[[Glossary]]]
 ----
 [[[Magic]]]
 [[[Spell Lists and Domains]]]
