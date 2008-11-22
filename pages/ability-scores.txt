@@ -31,7 +31,7 @@ You apply your character’s Dexterity modifier to:
 • Reflex saving throws, for avoiding fireballs and other attacks that you can escape by moving quickly.
 • Acrobatics, Disable Device, Escape Artist, Fly, Ride, Sleight of Hand, and Stealth checks. These are the skills that have Dexterity as their key ability.
 
-++ [# constitution]]Constitution (CON)
+++ [[# constitution]]Constitution (CON)
 Constitution represents your character’s health and stamina. A Constitution bonus increases a character’s hit points, so the ability is important for all classes. Some creatures, such as undead and constructs, do not have a Constitution score.
 
 You apply your character’s Constitution modifier to:
