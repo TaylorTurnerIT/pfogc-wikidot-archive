@@ -1,17 +1,17 @@
 title:Additional Rules
 This chapter contains rules to help the GM adjudicate the game world, including rules for dungeons and their features, traps, various types of terrain, and environmental hazards. 
 
-DUNGEONS 
++ DUNGEONS 
 
 Of all the places that an adventurer might be found, none is more common than the dungeon. These labyrinths full of deadly traps, hungry monsters, and priceless treasure test every skill a character possesses. 
 
-Types of Dungeons 
+++ Types of Dungeons 
 
 The four basic dungeon types are defined by their current status. Many dungeons are variations on these basic types or combinations of more than one of them. Sometimes old dungeons are used again and again by different inhabitants for different purposes. 
 
-Ruined Structure: Once occupied, this place is now abandoned (completely or in part) by its original creator or creators, and other creatures have wandered in. Many subterranean creatures look for abandoned underground constructions in which to make their lairs. Any traps that might exist have probably been set off, but wandering beasts might very well be common. 
+**Ruined Structure:** Once occupied, this place is now abandoned (completely or in part) by its original creator or creators, and other creatures have wandered in. Many subterranean creatures look for abandoned underground constructions in which to make their lairs. Any traps that might exist have probably been set off, but wandering beasts might very well be common. 
 
-Occupied Structure: This type of dungeon is still in use. 
+**Occupied Structure:** This type of dungeon is still in use. 
 
 Creatures (usually intelligent) live there, although they might not be the dungeon’s creators. An occupied structure might be a home, a fortress, a temple, an active mine, a prison, or a headquarters. This type of dungeon is less likely to have traps or wandering beasts, and more likely to have organized guards—both on watch and on patrol. 
 
@@ -21,7 +21,7 @@ Occupied structures have furnishings to suit the inhabitants, as well as decorat
 
 Some dungeons are partially occupied and partially empty or in ruins. In such cases, the occupants are typically not the original builders but instead a group of intelligent creatures that have set up their base, lair, or fortification within an abandoned dungeon. 
 
-Safe Storage: When people want to protect something, they might bury it underground. Whether the item they want to protect is a fabulous treasure, a forbidden artifact, or the dead body of an important figure, these valuable objects are placed within a dungeon and surrounded by barriers, traps, and guardians. 
+**Safe Storage:** When people want to protect something, they might bury it underground. Whether the item they want to protect is a fabulous treasure, a forbidden artifact, or the dead body of an important figure, these valuable objects are placed within a dungeon and surrounded by barriers, traps, and guardians. 
 
 The safe storage type of dungeon is the most likely to have traps but the least likely to have wandering beasts. 
 
@@ -29,7 +29,7 @@ This type of dungeon normally is built for function rather than appearance, but 
 
 Sometimes, however, a vault or a crypt is constructed in such a way as to house living guardians. The problem with this strategy is that something must be done to keep the creatures alive between intrusion attempts. Magic is usually the best solution to provide food and water for these creatures. Builders of vaults or tombs often use undead creatures or constructs, both of which have no need for sustenance or rest, to guard their dungeons. Magic traps can attack intruders by summoning monsters into the dungeon that disappear when their task is done. 
 
-Natural Cavern Complex: Underground caves provide homes for all sorts of subterranean monsters. Created naturally and connected by a labyrinthine tunnel system, these caverns lack any sort of pattern, order, or decoration. 
+**Natural Cavern Complex:** Underground caves provide homes for all sorts of subterranean monsters. Created naturally and connected by a labyrinthine tunnel system, these caverns lack any sort of pattern, order, or decoration. 
 
 With no intelligent force behind its construction, this type of dungeon is the least likely to have traps or even doors. 
 
@@ -37,43 +37,39 @@ Fungi of all sorts thrive in caves, sometimes growing in huge forests of mushroo
 
 Often, a natural cavern complex connects with another type of dungeon, the caves having been discovered when the manufactured dungeon was delved. A cavern complex can connect two otherwise unrelated dungeons, sometimes creating a strange mixed environment. A natural cavern complex joined with another dungeon often provides a route by which subterranean creatures find their way into a manufactured dungeon and populate it. 
 
-Dungeon Terrain 
+++ Dungeon Terrain 
 
 The following rules cover the basics of terrain that can be found in a dungeon. 
 
-Walls 
++++ Walls 
 
 Sometimes, masonry walls—stones piled on top of each other (usually but not always held in place with mortar)— divide dungeons into corridors and chambers. Dungeon walls can also be hewn from solid rock, leaving them with a rough, chiseled look. Or, dungeon walls can be the smooth, unblemished stone of a naturally occurring cave. 
 
 Dungeon walls are difficult to break down or through, but they’re generally easy to climb. 
 
-Masonry Walls: The most common kind of dungeon wall, masonry walls are usually at least 1 foot thick. 
+**Masonry Walls:** The most common kind of dungeon wall, masonry walls are usually at least 1 foot thick. 
 
 Often, these ancient walls sport cracks and crevices, and sometimes dangerous slimes or small monsters live in these areas and wait for prey. Masonry walls stop all but the loudest noises. It takes a DC 20 Climb check to travel along a masonry wall. 
 
-Superior Masonry Walls: Sometimes masonry walls are better built (smoother, with tighter-fitting stones and less 
+**Superior Masonry Walls:** Sometimes masonry walls are better built (smoother, with tighter-fitting stones and less 
 
 Table 13–1: Walls 
 
-Wall Type Typical Thickness Break DC Hardness Hit Points1 Climb DC 
+||~ Wall Type||~ Typical Thickness||~ Break DC||~ Hardness||~ Hit Points^^1^^||~ Climb DC ||
+||Masonry|| 1 ft.|| 35|| 8|| 90 hp|| 15|| 
+||Superior masonry|| 1 ft.|| 35|| 8|| 90 hp|| 20|| 
+||Reinforced masonry|| 1 ft.|| 45|| 8|| 180 hp|| 15|| 
+||Hewn stone|| 3 ft.|| 50|| 8|| 540 hp|| 22|| 
+||Unworked stone|| 5 ft.|| 65|| 8|| 900 hp|| 20|| 
+||Iron|| 3 in.|| 30|| 10|| 90 hp|| 25|| 
+||Paper|| Paper-thin|| 1|| —|| 1 hp|| 30|| 
+||Wood|| 6 in.|| 20|| 5|| 60 hp|| 21|| 
+||Magically treated^^2^^|| —|| +20|| x2|| ×23|| —||
+||||||||||||^^1^^ Per 10-foot-by-10-foot section.||
+||||||||||||^^2^^ These modifiers can be applied to any of the other wall types.||
+||||||||||||^^3^^ Or an additional 50 hit points, whichever is greater.  
 
-Masonry 1 ft. 35 8 90 hp 15 
-
-Superior masonry 1 ft. 35 8 90 hp 20 
-
-Reinforced masonry 1 ft. 45 8 180 hp 15 
-
-Hewn stone 3 ft. 50 8 540 hp 22 
-
-Unworked stone 5 ft. 65 8 900 hp 20 
-
-Iron 3 in. 30 10 90 hp 25 
-
-Paper Paper-thin 1 — 1 hp 30 
-
-Wood 6 in. 20 5 60 hp 21 
-
-Magically treated2 — +20 x2 ×23 — 1 Per 10-foot-by-10-foot section. 2 These modifiers can be applied to any of the other wall types. 3 Or an additional 50 hit points, whichever is greater.  cracking), and occasionally these superior walls are covered with plaster or stucco. Covered walls often bear paintings, carved reliefs, or other decoration. Superior masonry walls are no more difficult to destroy than regular masonry walls but are more difficult to climb (DC 25). 
+cracking), and occasionally these superior walls are covered with plaster or stucco. Covered walls often bear paintings, carved reliefs, or other decoration. Superior masonry walls are no more difficult to destroy than regular masonry walls but are more difficult to climb (DC 25). 
 
 Hewn Stone Walls: Such walls usually result when a chamber or passage is tunneled out from solid rock. The rough surface of a hewn wall frequently provides minuscule ledges where fungus grows and fissures where vermin, bats, and subterranean snakes live. When such a wall has an “other side” (it separates two chambers in the dungeon), the wall is usually at least 3 feet thick; anything thinner risks collapsing from the weight of all the stone overhead. 
 
