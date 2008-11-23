@@ -2035,3 +2035,1039 @@ often felled to provide raw material for siege engines (described
 in Urban Features). Hedgerows (described in Marsh
 Terrain) are found in plains as well. Streams, generally 5 to
 20 feet wide and 5 to 10 feet deep, are commonplace.
+Stealth and Detection in Plains: In plains terrain, the
+maximum distance at which a Perception check for detecting
+the nearby presence of others can succeed is 6d6 × 40
+feet, although the specifics of your map might restrict line
+of sight. Cover and concealment are not uncommon, so a
+good place of refuge is often nearby, if not right at hand.
+Aquatic Terrain
+Aquatic terrain is the least hospitable to most PCs, because
+they can’t breathe there. Aquatic terrain doesn’t offer the
+variety that land terrain does. The ocean f loor holds many
+marvels, including undersea analogues of any of the terrain
+elements described earlier in this section. But if characters
+find themselves in the water because they were bull rushed
+off the deck of a pirate ship, the tall kelp beds hundreds
+of feet below them don’t matter. Accordingly, these rules
+simply divide aquatic terrain into two categories:
+f lowing
+water (such as streams and rivers) and nonf lowing water
+(such as lakes and oceans).
+Flowing Water: Large, placid rivers move at only a few
+miles per hour, so they function as still water for most
+purposes.
+But some rivers and streams are swifter; anything
+f loating in them moves downstream at a speed of
+10 to 40 feet per round. The fastest rapids send swimmers
+bobbing downstream at 60 to 90 feet per round. Fast
+rivers are always at least rough water (Swim DC 15), and
+whitewater
+rapids are stormy water (Swim DC 20). If a
+character
+is in moving water, move her downstream the
+indicated distance
+at the end of her turn. A character
+trying
+to maintain her position relative to the riverbank
+can spend some or all of her turn swimming upstream.
+Swept Away: Characters swept away by a river moving 60
+feet per round or faster must make DC 20 Swim checks
+every
+round to avoid going under. If a character gets a check
+result of 5 or more over the minimum necessary, he arrests
+his motion by catching a rock, tree limb, or bottom snag—
+he is no longer being carried along by the f low of the water.
+Escaping the rapids by reaching the bank requires three
+DC 20 Swim checks in a row. Characters arrested by a rock,
+limb, or snag can’t escape under their own power unless
+they strike out into the water and attempt to swim their
+way clear. Other characters can rescue them as if they were
+trapped in quicksand (described in Marsh Terrain, above).
+Nonf lowing Water: Lakes and oceans simply require a
+swim speed or successful Swim checks to move through
+(DC 10 in calm water, DC 15 in rough water, DC 20 in
+stormy water). Characters need a way to breathe if they’re
+underwater; failing that, they risk drowning. When underwater,
+characters can move in any direction as if they
+were f lying with perfect maneuverability.
+Stealth and Detection Underwater: How far you can see
+underwater depends on the water’s clarity. As a guideline,
+creatures can see 4d8 × 10 feet if the water is clear, and 1d8 ×
+10 feet if it’s murky. Moving water is always murky, unless
+it’s in a particularly large, slow-moving river.
+It’s hard to find cover or concealment to hide underwater
+(except along the seaf loor).
+Invisibility: An invisible creature displaces water and
+leaves a visible, body-shaped “bubble” where the water was
+displaced. The creature still has concealment (20% miss
+chance), but not total concealment (50% miss chance).
+Underwater Combat
+Land-based creatures can have considerable difficulty
+when fighting in water. Water affects a creature’s Armor
+Class, attack rolls, damage, and movement. In some cases
+a creature’s opponents might get a bonus on attacks. The
+effects
+are summarized on Table 13–7. They apply whenever
+a character is swimming, walking in chestdeep water, or
+walking along the bottom.
+Ranged Attacks Underwater: Thrown weapons are
+ineffective
+underwater, even when launched from land.
+Attacks with other ranged weapons take a –2 penalty on
+attack rolls for every 5 feet of water they pass through, in
+addition to the normal penalties for range.
+Attacks from Land: Characters swimming, f loating, or
+treading water on the surface, or wading in water at least
+chest deep, have improved cover (+8 bonus to AC, +4 bonus
+on Ref lex saves) from opponents on land. Landbound
+opponents
+who have freedom of movement effects ignore
+this cover when making melee attacks against targets in
+the water. A completely submerged creature has total cover
+against opponents on land unless those opponents have
+freedom of movement effects. Magical effects are unaffected
+except for those that require attack rolls (which are treated
+like any other effects) and fire effects.
+Fire: Nonmagical fire (including alchemist’s fire) does
+not burn underwater. Spells or spell-like effects with
+the fire descriptor are ineffective underwater unless the
+caster makes a Spellcraft check (DC 20 + spell level). If the
+check succeeds, the spell creates a bubble of steam instead
+of its usual fiery effect, but otherwise the spell works as
+described. A supernatural fire effect is ineffective underwater
+unless its description states otherwise. The surface
+of a body of water blocks line of effect for any fire spell.
+If the caster has made a Spellcraft check to make the fire
+spell usable underwater, the surface still blocks the spell’s
+line of effect.
+Floods
+In many wilderness areas, river f loods are a common
+occurrence.
+In spring, an enormous snowmelt can engorge the
+streams and rivers it feeds. Other catastrophic events such
+as massive rainstorms or the destruction of a dam can create
+f loods as well.
+During a f lood, rivers become wider, deeper, and swifter.
+Assume that a river rises by 1d10+10 feet during the
+spring f lood, and its width increases by a factor of 1d4 ×
+50%. Fords might disappear for days, bridges might be
+swept away, and even ferries might not be able to manage
+the crossing of a f looded river. A river in f lood makes
+Swim checks one category harder (calm water becomes
+rough, and rough water becomes stormy). Rivers also become
+50% swifter.
+URBAN ADVENTURES
+At first glance, a city is much like a dungeon, made up of
+walls, doors, rooms, and corridors. Adventures that take
+place in cities have two salient differences from their dungeon
+counterparts, however. Characters have greater access
+to resources, and they must contend with law enforcement.
+Access to Resources: Unlike in dungeons and the
+wilderness,
+characters can buy and sell gear quickly in
+a city. A large city or metropolis probably has high-level
+NPCs and experts in obscure fields of knowledge who can
+provide assistance and decipher clues. And when the PCs
+are battered and bruised, they can retreat to the comfort of
+a room at an inn.
+The freedom to retreat and ready access to the
+marketplace
+means that the players have a greater degree
+of control over the pacing of an urban adventure.
+Law Enforcement: The other key distinctions between
+adventuring in a city and delving into a dungeon
+is that a dungeon is, almost by def inition, a lawless place
+where the only law is that of the jungle: Kill or be killed.
+A city, on the other hand, is held together by a code of
+laws, many of which are explicitly designed to prevent
+the sort of behavior that adventurers engage in all the
+time: killing and looting. Even so, most cities’ laws recognize
+monsters as a threat to the stability the city relies
+on, and prohibitions about murder rarely apply to
+monsters such as aberrations or evil outsiders. Most evil
+humanoids, however, are typically protected by the same
+laws that protect all the citizens of the city. Having an
+evil alignment is not a crime (except in some severely
+theocratic cities, perhaps, with the magical power to
+back up the law); only evil deeds are against the law.
+Even when adventurers encounter an evildoer in the act
+of perpetrating some heinous evil upon the populace of
+the city, the law tends to frown on the sort of vigilante
+justice that leaves the evildoer dead or otherwise unable
+to testify at a trial.
+Weapon And Spell Restrictions
+Different cities have different laws about such issues as
+carrying weapons in public and restricting spellcasters.
+The city’s laws might not affect all characters equally. A
+monk isn’t hampered at all by a law about peace-bonding
+weapons, but a cleric is reduced to a fraction of his power
+if all holy symbols are confiscated at the city’s gates.
+Urban Features
+Walls, doors, poor lighting, and uneven footing: In many
+ways a city is much like a dungeon. Some new considerations
+for an urban setting are covered below.
+Walls and Gates
+Many cities are surrounded by walls. A typical small city
+wall is a fortified stone wall 5 feet thick and 20 feet high.
+Such a wall is fairly smooth, requiring a DC 30 Climb
+check to scale. The walls are crenellated on one side to
+provide a low wall for the guards atop it, and there is just
+barely room for guards to walk along the top of the wall. A
+typical small city wall has AC 3, hardness 8, and 450 hp per
+10-foot section.
+A typical large city wall is 10 feet thick and 30 feet high,
+with crenellations on both sides for the guards on top of
+the wall. It is likewise smooth, requiring a DC 30 Climb
+check to scale. Such a wall has AC 3, hardness 8, and 720 hp
+per 10-foot section.
+A typical metropolis wall is 15 feet thick and 40 feet tall. It
+has crenellations on both sides and often has a tunnel and
+small rooms running through its interior. Metropolis walls
+have AC 3, hardness 8, and 1,170 hp per 10-foot section.
+Unlike smaller cities, metropolises often have interior
+walls as well as surrounding walls—either old walls
+that the city has outgrown, or walls dividing individual
+districts
+from each other. Sometimes these walls are as
+large and thick as the outer walls, but more often they have
+the characteristics of a large city’s or small city’s walls.
+Watch Towers: Some city walls are adorned with
+watch towers set at irregular intervals. Few cities have
+enough guards to keep someone constantly stationed
+at every tower,
+unless the city is expecting attack from
+outside. The towers provide a superior view of the surrounding
+countryside
+as well as a point of defense
+against invaders.
+Watch towers are typically 10 feet higher than the wall
+they adjoin, and their diameter is 5 times the thickness
+of the wall. Arrow slits line the outer sides of the upper
+stories of a tower, and the top is crenellated like the surrounding
+walls are. In a small tower (25 feet in diameter
+adjoining a 5-foot-thick wall), a simple ladder typically
+connects the tower’s stories and its roof. In a larger tower,
+stairs serve that purpose.
+Heavy wooden doors, reinforced with iron and bearing
+good locks (Disable Device DC 30), block entry to a
+tower, unless the tower is in regular use. As a rule, the
+captain of the guard keeps the keys to the towers secured
+on her person, and second copies are in the city’s inner
+fortress or barracks.
+
+Table 13–7: Combat Adjustments Underwater
+Attack/Damage
+Condition Slashing or Bludgeoning Tail M ovement O ff Balance?4
+Freedom of movement normal/normal normal/normal normal No
+Has a swim speed –2/half normal normal No
+Successful Swim check –2/half1 –2/half quarter or half2 No
+Firm footing3 –2/half –2/half half No
+None of the above –2/half –2/half normal Yes
+1 A creature without a freedom of movement effects or a swim speed makes grapple checks underwater at a –2 penalty, but deals
+damage normally when grappling.
+2 A successful Swim check lets a creature move one-quarter its speed as a move action or one-half its speed as a full-round action.
+3 Creatures have firm footing when walking along the bottom, braced against a ship’s hull, or the like. A creature can only walk
+along the bottom if it wears or carries enough gear to weigh itself down: at least 16 pounds for Medium creatures, twice that
+for each size category larger than Medium, and half that for each size category smaller than Medium.
+4 Creatures flailing about in the water (usually because they failed their Swim checks) have a hard time fighting effectively. An
+off-balance creature loses its Dexterity bonus to Armor Class, and opponents gain a +2 bonus on attacks against it.
+
+Gates: A typical city gate is a gatehouse with two
+portcullises
+and murder holes above the space between
+them. In towns and some small cities, the primary entry is
+through iron double doors set into the city wall.
+Gates are usually open during the day and locked or
+barred at night. Usually, one gate lets in travelers after
+sunset
+and is staffed by guards who will open it for someone
+who seems honest, presents proper papers, or offers a
+large enough bribe (depending on the city and the guards).
+Guards and Soldiers
+A city typically has full-time military personnel equal
+to 1% of its adult population, in addition to militia or
+conscript
+soldiers equal to 5% of the population. The fulltime
+soldiers are city guards responsible for maintaining
+order within the city, similar to the role of modern police,
+and (to a lesser extent) for defending the city from outside
+assault. Conscript soldiers are called up to serve in case of
+an attack on the city.
+A typical city guard force works on three eight-hour
+shifts, with 30% of the force on a day shift (8 A.M. to 4
+P.M.), 35% on an evening shift (4 P.M. to 12 A.M.), and 35%
+on a night shift (12 A.M. to 8 A.M.). At any given time,
+80% of the guards on duty are on the streets patrolling,
+while the remaining 20% are stationed at various posts
+throughout the city where they can respond to nearby
+alarms. At least one such guard post is present within each
+neighborhood of a city (each neighborhood consisting of
+several districts).
+The majority of a city guard force is made up of warriors,
+mostly 1st level. Officers include higher-level warriors,
+fighters, a fair number of clerics, and wizards or sorcerers,
+as well as multiclass fighter/spellcasters.
+Siege Engines
+Siege engines are large weapons, temporary structures,
+or pieces of equipment traditionally used in besieging a
+castle or fortress.
+Catapult, Heavy: A heavy catapult is a massive engine
+capable of throwing rocks or heavy objects with great
+force. Because the catapult throws its payload in a high
+arc, it can hit squares out of its line of sight. To f ire a heavy
+catapult, the crew chief makes a special check against
+DC 15 using only his base attack bonus, Intelligence
+modif
+ier, range increment penalty, and the appropriate
+modif
+iers from the lower section of Table 13–8. If
+the check succeeds,
+the catapult stone hits the square
+the catapult was aimed at, dealing the indicated damage
+to any object or character in the square. Characters who
+succeed on a DC 15 Ref lex save take half damage. Once
+a catapult stone hits a square, subsequent shots hit the
+same square unless the catapult is reaimed or the wind
+changes direction or speed.
+If a catapult stone misses, roll 1d8 to determine where it
+lands. This determines the misdirection of the throw, with
+1 being back toward the catapult and 2 through 8 counting
+clockwise around the target square. Finally, count 3 squares
+away from the target square for every range increment
+of
+the attack.
+Loading a catapult requires a series of full-round
+actions.
+It takes a DC 15 Strength check to winch the
+throwing arm down; most catapults have wheels to
+allow up to two crew members to use the aid another
+action, assisting the main winch operator. A DC 15
+Profession (siege engineer) check latches the arm into
+place, and then another DC 15 Profession (siege engineer)
+check loads the catapult ammunition. It takes four
+full-round actions to reaim a heavy catapult (multiple
+crew members
+can perform these full-round actions in
+the same round, so it would take a crew of four only 1
+round to reaim the catapult).
+A heavy catapult takes up a space 15 feet across.
+Catapult, Light: This is a smaller, lighter version of the
+heavy catapult. It functions as the heavy catapult, except
+that it takes a DC 10 Strength check to winch the arm
+into place, and only two full-round actions are required
+to reaim the catapult.
+A light catapult takes up a space 10 feet across.
+Ballista: A ballista is essentially a Huge heavy crossbow
+fixed in place. Its size makes it hard for most creatures
+to aim it. Thus, a Medium creature takes a –4 penalty on
+attack
+rolls when using a ballista, and a Small creature
+takes a –6 penalty. It takes a creature smaller than Large
+two full-round actions to reload the ballista after firing.
+A ballista takes up a space 5 feet across.
+Ram: This heavy pole is sometimes suspended from a
+movable scaffold that allows the crew to swing it back and
+forth against objects. As a full-round action, the character
+closest to the front of the ram makes an attack
+roll against
+the AC of the construction, applying the –4 penalty for
+lack of proficiency. It’s not possible to be proficient
+with
+this device. In addition to the damage given on Table 13–8,
+up to nine other characters holding
+the ram can add their
+Strength modifier to the ram’s damage, if they devote an
+attack action to doing so. It takes at least one Huge or
+larger creature, two Large creatures, four Medium-size
+creatures, or eight Small creatures to swing a ram.
+A ram is typically 30 feet long. In a battle, the creatures
+wielding the ram stand in two adjacent columns of
+equal length, with the ram between them.
+Siege Tower: This device is a massive wooden tower on
+wheels or rollers that can be rolled up against a wall to
+allow attackers to scale the tower and thus to get to the
+top of the wall with cover. The wooden walls are usually
+1 foot thick.
+A typical siege tower takes up a space 15 feet across. The
+creatures inside push it at a base land speed of 10 feet (and
+a siege tower can’t run). The eight creatures pushing on the
+ground f loor have total cover, and those on higher f loors
+get improved cover and can fire through arrow slits.
+City Streets
+Typical city streets are narrow and twisting. Most streets
+average 15 to 20 feet wide [(1d4+1) × 5 feet)], while alleys
+range from 10 feet wide to only 5 feet. Cobblestones in good
+condition allow normal movement, but ones in poor repair
+and heavily rutted dirt streets are considered light rubble,
+increasing the DC of Acrobatics checks by 2.
+Some cities have no larger thoroughfares, particularly
+cities that gradually grew from small settlements to
+larger cities. Cities that are planned, or perhaps have suffered
+a major fire that allowed authorities to construct
+new roads through formerly inhabited areas, might have
+a few larger streets through town. These main roads are
+25 feet wide—offering room for wagons to pass each other—
+with 5-foot-wide sidewalks on either side.
+Crowds: Urban streets are often full of people going
+about their daily lives. In most cases, it isn’t necessary to
+put every 1st-level commoner on the map when a fight
+breaks out on the city’s main thoroughfare. Instead, just
+indicate which squares on the map contain crowds. If
+crowds see something obviously dangerous, they’ll move
+away at 30 feet per round at initiative count 0. It takes 2
+squares of movement to enter a square with crowds. The
+crowds provide cover for anyone who does so, enabling a
+Stealth check and providing a bonus to Armor Class and
+on Ref lex saves.
+Directing Crowds: It takes a DC 15 Diplomacy check or DC
+20 Intimidate check to convince a crowd to move in a particular
+direction, and the crowd must be able to hear or
+see the character making the attempt. It takes a full-round
+action to make the Diplomacy check, but only a free action
+to make the Intimidate check.
+If two or more characters are trying to direct a crowd
+in different directions, they make opposed Diplomacy or
+Intimidate checks to determine whom the crowd listens
+to. The crowd ignores everyone if none of the characters’
+check results beat the DCs given above.
+Above and beneath the Streets
+Rooftops: Getting to a roof usually requires climbing a
+wall (see the Walls section), unless the character can reach
+a roof by jumping down from a higher window, balcony,
+or bridge. Flat roofs, common only in warm climates (accumulated
+snow can cause a f lat roof to collapse), are easy
+to run across. Moving along the peak of a roof requires a
+DC 20 Acrobatics check. Moving on an angled roof surface
+without changing altitude (moving parallel to the peak,
+in other words) requires a DC 15 Acrobatics check. Moving
+up and down across the peak of a roof requires a DC 10
+Acrobatics check.
+Eventually a character runs out of roof, requiring a long
+jump across to the next roof or down to the ground. The
+distance to the next closest roof is usually 1d3 × 5 feet horizontally,
+but the roof across the gap is equally likely to
+be 5 feet higher, 5 feet lower, or the same height. Use the
+guidelines in the Acrobatics skill (a horizontal jump’s peak
+height is one-fourth of the horizontal distance) to determine
+whether a character can make a jump.
+Sewers: To get into the sewers, most characters open a
+grate (a full-round action) and jump down 10 feet. Sewers
+are built exactly like dungeons, except that they’re much
+more likely to have f loors that are slippery or covered
+Table 13–8: Siege Engines
+Item Cost Damage Critical Range Increment Typical Crew
+Catapult, heavy 800 gp 6d6 — 200 ft. (100 ft. minimum) 4
+Catapult, light 550 gp 4d6 — 150 ft. (100 ft. minimum) 2
+Ballista 500 gp 3d8 19–20 120 ft. 1
+Ram 1,000 gp 3d6* — — 10
+Siege tower 2,000 gp — — — 20
+* See description for special rules.
+Catapult Attack Modifiers
+Condition M odifier
+No line of sight to target square –6
+Successive shots (crew can see where most recent misses landed) Cumulative +2 per previous miss (maximum +10)
+Successive shots (crew can’t see where most recent misses landed, Cumulative +1 per previous miss (maximum +5)
+but observer is providing feedback)
+
+with water. Sewers are also similar to dungeons in terms
+of creatures liable to be encountered therein. Some cities
+were built atop the ruins of older civilizations, so their
+sewers sometimes lead to treasures and dangers from a
+bygone age.
+City Buildings
+Most city buildings fall into three categories. The majority
+of buildings in the city are two to five stories high, built
+side by side to form long rows separated by secondary or
+main streets. These row houses usually have businesses on
+the ground f loor, with offices or apartments above.
+Inns, successful businesses, and large warehouses—as
+well as millers, tanners, and other businesses that require
+extra space—are generally large, free-standing buildings
+with up to five stories.
+Finally, small residences, shops, warehouses, or storage
+sheds are simple, one-story wooden buildings, especially
+if they’re in poorer neighborhoods.
+Most city buildings are made of a combination of stone
+or clay brick (on the lower one or two stories) and timbers
+(for the upper stories, interior walls, and f loors). Roofs are
+a mixture of boards, thatch, and slates, sealed with pitch. A
+typical lower-story wall is 1 foot thick, with AC 3, hardness
+8, 90 hp, and a Climb DC of 25. Upper-story walls are 6
+inches thick, with AC 3, hardness 5, 60 hp, and a Climb DC
+of 21. Exterior doors on most buildings are good wooden
+doors that are usually kept locked, except on public buildings
+such as shops and taverns.
+City Lights
+If a city has main thoroughfares, they are lined with
+lanterns hanging at a height of 7 feet from building
+awnings. These lanterns are spaced 60 feet apart, so their
+illumination is all but continuous. Secondary streets and
+alleys are not lit; it is common for citizens to hire lanternbearers
+when going out after dark.
+Alleys can be dark places even in daylight, thanks to
+the shadows of the tall buildings that surround them. A
+dark alley in daylight is rarely dark enough to afford true
+concealment, but it can lend a +2 circumstance bonus on
+Stealth checks.
+Weat her
+Weather can play an important role in an adventure.
+Table 13–9 is an appropriate weather table for general
+use, and can be used as a basis for a local weather table.
+Terms on that table are defined as follows.
+Calm: Wind speeds are light (0 to 10 mph).
+Cold: Between 0° and 40° Fahrenheit during the day, 10
+to 20 degrees colder at night.
+Cold Snap: Lowers temperature by –10° F.
+Downpour: Treat as rain (see Precipitation, below), but
+conceals as fog. Can create f loods. A downpour lasts for
+2d4 hours.
+Heat Wave: Raises temperature by +10° F.
+Hot: Between 85° and 110° Fahrenheit during the day, 10
+to 20 degrees colder at night.
+Moderate: Between 40° and 60° Fahrenheit during the
+day, 10 to 20 degrees colder at night.
+Powerful Storm (Windstorm/Blizzard/Hurricane/
+Tornado): Wind speeds are over 50 mph (see Table 13–10).
+In addition, blizzards are accompanied by heavy snow
+(1d3 feet), and hurricanes are accompanied by downpours.
+Windstorms last for 1d6 hours. Blizzards last for 1d3 days.
+Hurricanes can last for up to a week, but their major impact
+on characters will come in a 24-to-48-hour period
+when the center of the storm moves through their area.
+Tornadoes are very short-lived (1d6×10 minutes), typically
+forming as part of a thunderstorm system.
+Precipitation: Roll d% to determine whether the
+precipitation
+is fog (01–30), rain/snow (31–90), or sleet/hail
+(91–00). Snow and sleet occur only when the temperature
+is 30° Fahrenheit or below. Most precipitation lasts for 2d4
+hours. By contrast, hail lasts for only 1d20 minutes but
+usually accompanies 1d4 hours of rain.
+Storm (Duststorm/Snowstorm/Thunderstorm): Wind
+speeds are severe (30 to 50 mph) and visibility is cut by
+three-quarters. Storms last for 2d4–1 hours. See Storms,
+below, for more details.
+Warm: Between 60° and 85° Fahrenheit during the day,
+10 to 20 degrees colder at night.
+Windy: Wind speeds are moderate to strong (10 to 30
+mph); see Table 13–10 on the following page.
+Rain, Snow, Sleet, and Hail
+Bad weather frequently slows or halts travel and makes it
+virtually impossible to navigate from one spot to another.
+Torrential downpours and blizzards obscure vision as
+effectively
+as a dense fog.
+Most precipitation is rain, but in cold conditions it can
+manifest as snow, sleet, or hail. Precipitation of any kind
+followed by a cold snap in which the temperature dips from
+above freezing to 30° F or below might produce ice.
+Rain: Rain reduces visibility ranges by half, resulting in
+a –4 penalty on Perception checks. It has the same effect
+on f lames, ranged weapon attacks, and Perception checks
+as severe wind.
+Snow: Falling snow has the same effects on visibility,
+ranged weapon attacks, and skill checks as rain, and it costs
+2 squares of movement to enter a snow-covered square. A
+day of snowfall leaves 1d6 inches of snow on the ground.
+Heavy Snow: Heavy snow has the same effects as normal
+snowfall, but also restricts visibility as fog does (see Fog).
+A day of heavy snow leaves 1d4 feet of snow on the ground,
+and it costs 4 squares of movement to enter a square covered
+with heavy snow. Heavy snow accompanied by strong
+or severe winds might result in snowdrifts 1d4 × 5 feet deep,
+especially in and around objects big enough to def lect the
+wind—a cabin or a large tent, for instance. There is a 10%
+chance that a heavy snowfall is accompanied by lightning
+(see Thunderstorm). Snow has the same effect on f lames
+as moderate wind.
+Sleet: Essentially frozen rain, sleet has the same effect
+as rain while falling (except that its chance to extinguish
+protected f lames is 75%) and the same effect as snow once
+on the ground.
+Hail: Hail does not reduce visibility, but the sound of
+falling hail makes sound-based Perception checks more
+difficult (–4 penalty). Sometimes (5% chance) hail can become
+large enough to deal 1 point of lethal damage (per
+storm) to anything in the open. Once on the ground, hail
+has the same effect on movement as snow.
+Storms
+The combined effects of precipitation (or dust) and wind
+that accompany all storms reduce visibility ranges by three
+quarters, imposing a –8 penalty on Perception checks.
+Storms make ranged weapon attacks impossible, except
+for those using siege weapons, which have a –4 penalty on
+attack rolls. They automatically extinguish candles, torches,
+and similar unprotected f lames. They cause protected
+f lames, such as those of lanterns, to dance wildly and have
+a 50% chance to extinguish these lights. See Table 13–10 for
+possible consequences to creatures caught outside without
+shelter during such a storm. Storms are divided into the
+following three types.
+Duststorm (CR 3): These desert storms differ from other
+storms in that they have no precipitation. Instead, a
+duststorm blows fine grains of sand that obscure vision,
+smother unprotected f lames, and can even choke protected
+f lames (50% chance). Most duststorms are accompanied
+by severe winds and leave behind a deposit of 1d6 inches
+of sand. There is a 10% chance for a greater duststorm
+to be accompanied by windstorm-magnitude winds (see
+Table 13–10). These greater duststorms deal 1d3 points of
+nonlethal damage each round to anyone caught out in the
+open without shelter and also pose a choking hazard (see
+Drowning—except that a character with a scarf or similar
+protection across her mouth and nose does not begin
+to choke until after a number of rounds equal to 10 + her
+Constitution score). Greater duststorms leave 2d3–1 feet of
+fine sand in their wake.
+Snowstorm: In addition to the wind and precipitation
+common to other storms, snowstorms leave 1d6 inches of
+snow on the ground afterward.
+Thunderstorm: In addition to wind and precipitation
+(usually rain, but sometimes also hail), thunderstorms
+are accompanied by lightning that can pose a hazard to
+characters without proper shelter (especially those in
+metal armor). As a rule of thumb, assume one bolt per
+minute for a 1-hour period at the center of the storm. Each
+bolt causes between 4d8 and 10d8 points of electricity
+damage. One in ten thunderstorms is accompanied by
+a tornado.
+Powerful Storms: Very high winds and torrential
+precipitation reduce visibility to zero, making Perception
+checks and all ranged weapon attacks impossible.
+Unprotected f lames are automatically extinguished, and
+protected f lames have a 75% chance of being doused.
+Creatures caught in the area must make a Fortitude
+save or face the effects based on the size of the creature
+(see Table 13–10). Powerful storms are divided into the
+following four types.
+Windstorm: While accompanied by little or no precipitation,
+windstorms can cause considerable damage simply
+through the force of their wind.
+Table 13–9: Random Weather
+d% Weather Cold Climate Temperate Climate1 Desert
+01–70 Normal weather Cold, calm Normal for season2 Hot, calm
+71–80 Abnormal weather Heat wave (01–30) or Heat wave (01–50) or Hot, windy
+cold snap (31–100) cold snap (51–100)
+81–90 Inclement weather Precipitation (snow) Precipitation (normal for season) Hot, windy
+91–99 Storm Snowstorm Thunderstorm, snowstorm3 Duststorm
+100 Powerful storm Blizzard Windstorm, blizzard4, hurricane, tornado Downpour
+1 Temperate includes forest, hills, marsh, mountains, plains, and warm aquatic.
+2 Winter is cold, summer is warm, spring and autumn are temperate. Marsh regions are slightly warmer in winter.
+
+
+Blizzard: The combination of high winds, heavy snow
+(typically 1d3 feet), and bitter cold make blizzards deadly
+for all who are unprepared for them.
+Hurricane: In addition to very high winds and heavy rain,
+hurricanes are accompanied by f loods. Most adventuring
+activity is impossible under such conditions.
+Tornado: One in ten thunderstorms is accompanied by
+a tornado.
+Fog
+Whether in the form of a low-lying cloud or a mist rising
+from the ground, fog obscures all sight, including darkvision,
+beyond 5 feet. Creatures 5 feet away have concealment
+(attacks by or against them have a 20% miss chance).
+Winds
+The wind can create a stinging spray of sand or dust, fan a
+large fire, keel over a small boat, and blow gases or vapors
+away. If powerful enough, it can even knock characters
+down (see Table 13–10), interfere with ranged attacks, or
+impose penalties on some skill checks.
+Light Wind: A gentle breeze, having little or no game
+effect.
+Moderate Wind: A steady wind with a 50% chance of extinguishing
+small, unprotected f lames, such as candles.
+Strong Wind: Gusts that automatically extinguish unprotected
+f lames (candles, torches, and the like). Such
+gusts impose a –2 penalty on ranged attack rolls and on
+Perception checks.
+Severe Wind: In addition to automatically extinguishing
+any unprotected f lames, winds of this magnitude cause protected
+f lames (such as those of lanterns) to dance wildly and
+have a 50% chance of extinguishing these lights. Ranged
+weapon attacks and Perception checks are at a –4 penalty.
+This is the velocity of wind produced by a gust of wind spell.
+Windstorm: Powerful enough to bring down branches
+if not whole trees, windstorms automatically extinguish
+unprotected f lames and have a 75% chance of blowing out
+protected f lames, such as those of lanterns. Ranged weapon
+attacks are impossible, and even siege weapons have a
+–4 penalty on attack rolls. Sound-based Perception checks
+are at a –8 penalty due to the howling of the wind.
+Hurricane-Force Wind: All f lames are extinguished. Ranged
+attacks are impossible (except with siege weapons, which
+have a –8 penalty on attack rolls). Sound-based Perception
+checks are impossible: All characters can hear is the roaring
+of the wind. Hurricane-force winds often fell trees.
+Tornado (CR 10): All f lames are extinguished. All ranged
+attacks are impossible (even with siege weapons), as are
+sound-based Perception checks. Instead of being blown
+away (see Table 13–10), characters in close proximity to a tornado
+who fail their Fortitude saves are sucked toward the
+tornado. Those who come in contact with the actual funnel
+cloud are picked up and whirled around for 1d10 rounds,
+taking 6d6 points of damage per round, before being violently
+expelled (falling damage might apply). While a tornado’s
+rotational speed can be as great as 300 mph, the funnel
+itself moves forward at an average of 30 mph (roughly 250
+feet per round). A tornado uproots trees, destroys buildings,
+and causes other similar forms of major destruction.
+THE ENVIRONMENT
+Environmental hazards specific to one kind of terrain are
+described in Wilderness, above. Environmental hazards
+common to more than one setting are detailed below.
+Acid Effects
+Corrosive acids deals 1d6 points of damage per round of
+exposure except in the case of total immersion (such as in a
+vat of acid), which deals 10d6 points of damage per round.
+An attack with acid, such as from a hurled vial or a monster’s
+spittle, counts as a round of exposure.
+The fumes from most acids are inhaled poisons. Those
+who come close enough to a large body of acid to dunk a
+creature in it must make a DC 13 Fortitude save or take
+1 point of Constitution damage. All such characters must
+make a second save 1 minute later or take another 1d4
+points of Constitution damage.
+Creatures immune to acid’s caustic properties might still
+drown in it if they are totally immersed (see Drowning).
+Cold Dangers
+Cold and exposure deal nonlethal damage to the victim.
+This nonlethal damage cannot be recovered until the
+character gets out of the cold and warms up again. Once a
+character is rendered unconscious through the accumulation
+of nonlethal damage, the cold and exposure begins to
+deal lethal damage at the same rate.
+An unprotected character in cold weather (below 40° F)
+must make a Fortitude save each hour (DC 15, +1 per previous
+check) or take 1d6 points of nonlethal damage. A
+character who has the Survival skill may receive a bonus
+on this saving throw and might be able to apply this bonus
+to other characters as well (see the skill Description).
+In conditions of severe cold or exposure (below 0° F), an
+unprotected character must make a Fortitude save once every
+10 minutes (DC 15, +1 per previous check), taking 1d6
+points of nonlethal damage on each failed save. A character
+who has the Survival skill may receive a bonus on this
+saving throw and might be able to apply this bonus to other
+characters as well (see the skill description). Characters
+wearing winter clothing only need check once per hour for
+cold and exposure damage.
+A character who takes any nonlethal damage from cold or
+exposure is beset by frostbite or hypothermia (treat her as
+fatigued). These penalties end when the character recovers
+the nonlethal damage she took from the cold and exposure.
+Extreme cold (below –20° F) deals 1d6 points of lethal
+damage per minute (no save). In addition, a character must
+make a Fortitude save (DC 15, +1 per previous check) or take
+1d4 points of nonlethal damage.
+Ice Effects
+Characters walking on ice must spend 2 squares of movement
+to enter a square covered by ice, and the DC for Acrobatics
+checks increases by +5. Characters in prolonged contact with
+ice might run the risk of taking damage from severe cold.
+Darkness
+Darkvision allows many characters and monsters to see
+perfectly well without any light at all, but characters with
+normal vision (or low-light vision, for that matter) can
+be rendered completely blind by putting out the lights.
+Torches or lanterns can be blown out by sudden gusts of
+subterranean wind, magical light sources can be dispelled
+or countered, or magical traps might create fields of impenetrable
+darkness.
+In many cases, some characters or monsters might be
+able to see, while others are blinded. For purposes of the
+following points, a blinded creature is one who simply
+can’t see through the surrounding darkness.
+—Creatures blinded by darkness lose the ability to deal
+extra damage due to precision (for example, a sneak attack).
+—Blind creatures must make a DC 10 Acrobatics skill
+check to move faster than half speed. Creatures that fail
+this check fall prone. Blinded creatures can’t run or
+charge.
+—All opponents have total concealment from a blinded
+creature, so the blinded creature has a 50% miss chance
+in combat. A blinded creature must first pinpoint the location
+of an opponent in order to attack the right square;
+if the blinded creature launches an attack without pinpointing
+its foe, it attacks a random square within its
+reach. For ranged attacks or spells against a foe whose
+location is not pinpointed, roll to determine which adjacent
+square the blinded creature is facing; its attack is
+directed at the closest target that lies in that direction.
+—A blinded creature loses its Dexterity modifier to AC
+(if positive) and takes a –2 penalty to AC.
+—A blinded creature takes a –4 penalty on Perception
+checks and most Strength- and Dexterity-based skill
+checks, including any with an armor check penalty. A
+creature blinded by darkness automatically fails any skill
+check relying on vision.
+—Creatures blinded by darkness cannot use gaze attacks
+and are immune to gaze attacks.
+A creature blinded by darkness can make a Perception
+check as a free action each round in order to locate foes
+(DC equal to opponents’ Stealth checks). A successful
+check lets a blinded character hear an unseen creature
+“over there somewhere.” It’s almost impossible to pinpoint
+the location of an unseen creature. A Perception
+check that beats the DC by 20 reveals the unseen creature’s
+square (but the unseen creature still has total concealment
+from the blinded creature).
+—A blinded creature can grope about to find unseen
+creatures. A character can make a touch attack with his
+hands or a weapon into two adjacent squares using a
+standard action. If an unseen target is in the designated
+square, there is a 50% miss chance on the touch attack.
+If successful, the groping character deals no damage but
+has pinpointed the unseen creature’s current location.
+If the unseen creature moves, its location is once again
+unknown.
+—If a blinded creature is struck by an unseen foe, the
+blinded character pinpoints the location of the creature
+that struck him (until the unseen creature moves,
+of course). The only exception is if the unseen creature
+has a reach greater than 5 feet (in which case the blinded
+character knows the location of the unseen opponent, but
+has not pinpointed him) or uses a ranged attack (in which
+case, the blinded character knows the general direction
+of the foe, but not his location).
+—A creature with the scent ability automatically pinpoints
+unseen creatures within 5 feet of its location.
+
+Table 13–10: Wind Effects
+Ranged Attacks Checked Blown F ly
+Wind Force Wind Speed N ormal/Siege Weapons1 Size Away Size Penalty
+Light 0–10 mph —/— — — —
+Moderate 11–20 mph —/— — — —
+Strong 21–30 mph –2/— Tiny — –2
+Severe 31–50 mph –4/— Small Tiny –4
+Windstorm 51–74 mph Impossible/–4 Medium Small –8
+Hurricane 75–174 mph Impossible/–8 Large Medium –12
+Tornado 175–300 mph Impossible/impossible Huge Large –16
+1 The siege weapon category includes ballista and catapult attacks as well as boulders tossed by giants.
+Checked Size: Creatures of this size or smaller are unable to move forward against the force of the wind unless they succeed on a
+DC 10 Strength check (if on the ground) or a DC 20 Fly skill check if airborne.
+Blown Away Size: Creatures on the ground are knocked prone and rolled 1d4 x 10 feet, taking 1d4 points of nonlethal damage per
+10 feet, unless they make a DC 15 Strength check. Flying creatures are blown back 2d6 x 10 feet and take 2d6 points of nonlethal
+damage due to battering and buffeting, unless they succeed on a DC 25 Fly skill check.
+
+Falling
+Falling Damage: The basic rule is simple: 1d6 points of
+damage per 10 feet fallen, to a maximum of 20d6.
+If a character deliberately jumps instead of merely
+slipping or falling, the damage is the same but the
+f irst 1d6 is nonlethal damage. A DC 15 Acrobatics check
+allows the character to avoid any damage from the f irst
+10 feet fallen and converts any damage from the second
+10 feet to nonlethal damage. Thus, a character who slips
+from a ledge 30 feet up takes 3d6 damage. If the same
+character deliberately jumped, he takes 1d6 points of
+nonlethal damage and 2d6 points of lethal damage. And
+if the character leaps down with a successful Acrobatics
+check, he takes only 1d6 points of nonlethal damage and
+1d6 points of lethal damage from the plunge.
+Falls onto yielding surfaces (soft ground, mud) also
+convert the f irst 1d6 of damage to nonlethal damage.
+This reduction is cumulative with reduced damage due
+to deliberate jumps and the Acrobatics skill.
+Falling into Water: Falls into water are handled somewhat
+differently. If the water is at least 10 feet deep, the
+first 20 feet of falling do no damage. The next 20 feet
+do nonlethal damage (1d3 per 10-foot increment). Beyond
+that, falling damage is lethal damage (1d6 per additional
+10-foot increment).
+Characters who deliberately dive into water take
+no damage on a successful DC 15 Swim check or DC 15
+Acrobatics check, so long as the water is at least 10 feet
+deep for every 30 feet fallen. The DC of the check, however,
+increases by 5 for every 50 feet of the dive.
+Falling Objects
+Just as characters take damage when they fall more than
+10 feet, so too do they take damage when they are hit by
+falling objects.
+Objects that fall upon characters deal damage based on
+their weight and the distance they have fallen.
+For each 200 pounds of an object’s weight, the object
+deals 1d6 points of damage, provided it falls at least 10 feet.
+Distance also comes into play, adding an additional 1d6
+points of damage for every 10-foot increment it falls beyond
+the first (to a maximum of 20d6 points of damage).
+Objects smaller than 200 pounds also deal 1d6 points
+of damage when dropped, provided they weigh at least 5
+pounds, but they must fall farther to deal additional damage.
+Use Table 13–11 to see how far an object of a given
+weight must drop to deal additional points of damage.
+Table 13–11: Damage from Falling Objects
+Object Weight F alling Distance
+200–101 lb. 20 ft.
+100–51 lb. 30 ft.
+50–31 lb. 40 ft.
+30–11 lb. 50 ft.
+10–5 lb. 60 ft.
+For each additional increment an object falls, it deals an
+additional 1d6 points of damage.
+Objects weighing less than 5 pounds do not deal damage
+to those they land upon, no matter how far they have fallen.
+Heat Dangers
+Heat deals nonlethal damage that cannot be recovered
+until the character gets cooled off (reaches shade, survives
+until nightfall, gets doused in water, is targeted by
+endure elements, and so forth). Once rendered unconscious
+through the accumulation of nonlethal damage, the character
+begins to take lethal damage at the same rate.
+A character in very hot conditions (above 90° F) must
+make a Fortitude saving throw each hour (DC 15, +1 for each
+previous check) or take 1d4 points of nonlethal damage.
+Characters wearing heavy clothing or armor of any sort take
+a –4 penalty on their saves. A character with the Survival
+skill may receive a bonus on this saving throw and might be
+able to apply this bonus to other characters as well (see the
+skill description). Characters reduced to unconsciousness
+begin taking lethal damage (1d4 points per hour).
+In severe heat (above 110° F), a character must make a
+Fortitude save once every 10 minutes (DC 15, +1 for each
+previous check) or take 1d4 points of nonlethal damage.
+Characters wearing heavy clothing or armor of any sort
+take a –4 penalty on their saves. A character with the
+Survival skill may receive a bonus on this saving throw
+and might be able to apply this bonus to other characters
+as well (see the Survival skill in Chapter 5). Characters reduced
+to unconsciousness begin taking lethal damage (1d4
+points per each 10-minute period).
+A character who takes any nonlethal damage from heat
+exposure now suffers from heatstroke and is fatigued.
+These penalties end when the character recovers from the
+nonlethal damage she took from the heat.
+Extreme heat (air temperature over 140° F, fire, boiling
+water, lava) deals lethal damage. Breathing air in these
+temperatures deals 1d6 points of damage per minute (no
+save). In addition, a character must make a Fortitude save
+every 5 minutes (DC 15, +1 per previous check) or take 1d4
+points of nonlethal damage. Those wearing heavy clothing
+or any sort of armor take a –4 penalty on their saves.
+Boiling water deals 1d6 points of scalding damage, unless
+the character is fully immersed, in which case it deals
+10d6 points of damage per round of exposure.
+Catching on Fire
+Characters exposed to burning oil, bonfires, and noninstantaneous
+magic fires might find their clothes, hair, or
+equipment on fire. Spells with an instantaneous duration
+don’t normally set a character on fire, since the heat and
+f lame from these come and go in a f lash.
+Characters at risk of catching fire are allowed a DC 15
+Ref lex save to avoid this fate. If a character’s clothes or hair
+catch fire, he takes 1d6 points of damage immediately. In
+each subsequent round, the burning character must make
+another Ref lex saving throw. Failure means he takes another
+1d6 points of damage that round. Success means that
+the fire has gone out. (That is, once he succeeds on his saving
+throw, he’s no longer on fire.)
+A character on fire may automatically extinguish the
+f lames by jumping into enough water to douse himself.
+If no body of water is at hand, rolling on the ground or
+smothering the fire with cloaks or the like permits the
+character another save with a +4 bonus.
+Those unlucky enough to have their clothes or equipment
+catch fire must make DC 15 Ref lex saves for each
+item. Flammable items that fail take the same amount of
+damage as the character.
+Lava Effects
+Lava or magma deals 2d6 points of damage per round of
+exposure, except in the case of total immersion (such as
+when a character falls into the crater of an active volcano),
+which deals 20d6 points of damage per round.
+Damage from magma continues for 1d3 rounds after exposure
+ceases, but this additional damage is only half of that dealt
+during actual contact (that is, 1d6 or 10d6 points per round).
+An immunity or resistance to fire serves as an immunity
+to lava or magma. A creature immune to fire might still
+drown if completely immersed in lava (see Drowning).
+Smoke Effects
+A character who breathes heavy smoke must make a
+Fortitude save each round (DC 15, +1 per previous check)
+or spend that round choking and coughing. A character
+who chokes for 2 consecutive rounds takes 1d6 points of
+nonlethal damage.
+Smoke obscures vision, giving concealment (20% miss
+chance) to characters within it.
+Starvation and Thirst
+Characters might find themselves without food or water and
+with no means to obtain them. In normal climates, Medium
+characters need at least a gallon of f luids and about a pound
+of decent food per day to avoid starvation. (Small characters
+need half as much.) In very hot climates, characters need two
+or three times as much water to avoid dehydration.
+A character can go without water for 1 day plus a number
+of hours equal to his Constitution score. After this time,
+the character must make a Constitution check each hour
+(DC 10, +1 for each previous check) or take 1d6 points of
+nonlethal damage.
+A character can go without food for 3 days, in growing
+discomfort. After this time, the character must make
+a Constitution check each day (DC 10, +1 for each previous
+check) or take 1d6 points of nonlethal damage. Once rendered
+unconscious through the accumulation of nonlethal damage,
+the character begins to take lethal damage at the same rate.
+Characters who have taken nonlethal damage from
+lack of food or water are fatigued. Nonlethal damage from
+thirst or starvation cannot be recovered until the character
+gets food or water, as needed—not even magic that restores
+hit points heals this damage.
+Suffocation
+A character who has no air to breathe can hold her breath
+for 2 rounds per point of Constitution. After this period of
+time, the character must make a DC 10 Constitution check
+in order to continue holding her breath. The check must
+be repeated each round, with the DC increasing by +1 for
+each previous success.
+When the character fails one of these Constitution checks,
+she begins to suffocate. In the first round, she falls unconscious
+(0 hit points). In the following round, she drops to –1
+hit points and is dying. In the third round, she suffocates.
+Slow Suffocation: A Medium character can breathe easily
+for 6 hours in a sealed chamber measuring 10 feet on a side.
+After that time, the character takes 1d6 points of nonlethal
+damage every 15 minutes. Each additional Medium character
+or significant fire source (a torch, for example) proportionally
+reduces the time the air will last. Once rendered unconscious
+through the accumulation of nonlethal damage, the
+character begins to take lethal damage at the same rate.
+Small characters consume half as much air as Medium
+characters. A larger volume of air, of course, lasts for a
+longer
+time.
+Water Dangers
+Any character can wade in relatively calm water that isn’t
+over his head, no check required. Similarly, swimming in
+calm water only requires Swim skill checks with a DC of 10.
+Trained swimmers can just take 10. Remember, however,
+that armor or heavy gear makes any attempt at swimming
+much more difficult (see the Swim skill description).
+By contrast, fast-moving water is much more dangerous.
+On a successful DC 15 Swim check or a DC 15 Strength
+check, it deals 1d3 points of nonlethal damage per round
+(1d6 points of lethal damage if f lowing over rocks and
+cascades).
+On a failed check, the character must make
+another
+check that round to avoid going under.
+Very deep water is not only generally pitch black, posing a
+navigational hazard, but worse, it deals water pressure damage
+of 1d6 points per minute for every 100 feet the character
+is below the surface. A successful Fortitude save (DC 15, +1
+for each previous check) means the diver takes no damage
+in that minute. Very cold water deals 1d6 points of nonlethal
+damage from hypothermia per minute of exposure.
+Drowning
+Any character can hold her breath for a number of rounds
+equal to twice her Constitution score. After this period of
+time, the character must make a DC 10 Constitution check
+every round in order to continue holding her breath. Each
+round, the DC increases by 1.
+When the character finally fails her Constitution check,
+she begins to drown. In the first round, she falls unconscious
+(0 hp). In the following round, she drops to –1 hit
+points and is dying. In the third round, she drowns.
+It is possible to drown in substances other than water,
+such as sand, quicksand, fine dust, and silos full of grain.
