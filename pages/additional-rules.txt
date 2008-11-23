@@ -64,10 +64,10 @@ Table 13–1: Walls
 ||Iron|| 3 in.|| 30|| 10|| 90 hp|| 25|| 
 ||Paper|| Paper-thin|| 1|| —|| 1 hp|| 30|| 
 ||Wood|| 6 in.|| 20|| 5|| 60 hp|| 21|| 
-||Magically treated^^2^^|| —|| +20|| x2|| ×23|| —||
+||Magically treated^^2^^|| —|| +20|| x2|| ×2^^3^^|| —||
 ||||||||||||^^1^^ Per 10-foot-by-10-foot section.||
 ||||||||||||^^2^^ These modifiers can be applied to any of the other wall types.||
-||||||||||||^^3^^ Or an additional 50 hit points, whichever is greater.  
+||||||||||||^^3^^ Or an additional 50 hit points, whichever is greater.  ||
 
 cracking), and occasionally these superior walls are covered with plaster or stucco. Covered walls often bear paintings, carved reliefs, or other decoration. Superior masonry walls are no more difficult to destroy than regular masonry walls but are more difficult to climb (DC 25). 
 
