@@ -1,5 +1,4 @@
 title:Additional Rules
-[[[adventuring]]]
 [[[adventuring#dungeons|DUNGEONS]]]
 * [[[adventuring#types-of-dungeons|Types of Dungeons]]]
 * [[[adventuring#dungeon-terrain|dDungeon Terrain]]]
