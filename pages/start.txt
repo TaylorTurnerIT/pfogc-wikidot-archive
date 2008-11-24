@@ -16,6 +16,7 @@ title:Main
 [[[Spells]]]
 ----
 [[[Additional Rules]]]
+[[[adventuring-index|Adventuring]]]
 [[[Nonplayer Characters]]]
 
 
