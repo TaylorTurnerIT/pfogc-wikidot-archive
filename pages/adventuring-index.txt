@@ -38,7 +38,7 @@ title:Adventuring Index
 * [[[adventuring#getting-lost|Getting Lost]]]
 * [[[adventuring#forest-terrain|Forest Terrain]]] 
  * [[[adventuring#forest-terrain-features|Forest Terrain Features]]]
- * [[#forest-fires-cr-6|Forest Fires (CR 6)]]]
+ * [[[adventuring#forest-fires-cr-6|Forest Fires (CR 6)]]]
 * [[[adventuring#marsh-terrain|Marsh Terrain]]]
  * [[[adventuring#marsh-terrain-features|Marsh Terrain Features]]]
 * [[[adventuring#hills-terrain|Hills Terrain]]]
