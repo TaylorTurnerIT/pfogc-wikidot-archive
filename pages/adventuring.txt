@@ -295,7 +295,7 @@ Some magic device traps have special proximity triggers that activate only when 
 
 **Visual:** This trigger for magic traps works like an actual eye, springing the trap whenever it “sees” something. A trap with a visual trigger requires the casting of arcane eye, clairvoyance, or true seeing during its construction. Sight range and the Perception bonus conferred on the trap depend on the spell chosen, as shown. 
 
-||~ Spell ||~Sight Range ||~Perception Bonus ||
+||~ Spell ||~ Sight Range ||~ Perception Bonus ||
 ||//arcane eye// ||Line of sight (unlimited range) ||+20 ||
 ||//clairvoyance// ||One preselected location ||+15 ||
 ||//true seeing// ||Line of sight (up to 120 ft.) ||+30 ||
