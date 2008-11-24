@@ -3,6 +3,6 @@ title:Todo
 * Non-player characters needs content
 * Classes need links built
 * Spells need web enhancement material added in coherent way
-* Playtesting section needs to have content or to be removed.
+* --Playtesting section needs to have content or to be removed.--
 * Need to add content from supplemental material (need to list out supplemental material)
 * Add links from npc spells to spell descriptions.
