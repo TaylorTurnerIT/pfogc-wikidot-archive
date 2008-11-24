@@ -709,42 +709,41 @@ Designing new traps is a simple process. Start by deciding what type of trap you
 
 ++ [[# table-13-3-cr-modifiers-for-mechanical-traps]]Table 13–3: CR Modifiers for Mechanical Traps 
 
-||~ Feature ||~CR Modifier ||
-
-||||//Perception DC//|| 
+||~ Feature ||~ CR Modifier ||
+||||~ //Perception DC//|| 
 || 15 or lower|| –1||
 || 16–20|| — ||
 || 21–25|| +1||
 || 26–29|| +2||
 || 30 or higher|| +3||
-||||//Disable Device//||
+||||~ //Disable Device//||
 || DC 15 or lower|| –1||
 || 16–20|| —||
 || 21–25|| +1||
 || 26–29|| +2||
 || 30 or higher|| +3 ||
-||||//Reflex Save DC (Pit or Other Save-Dependent Trap)//||
+||||~ //Reflex Save DC (Pit or Other Save-Dependent Trap)//||
 || 15 or lower|| –1||
 || 16–20|| —||
 || 21–25|| +1||
 || 26–29|| +2||
 || 30 or higher|| +3||
-|||| Attack Bonus (Melee or Ranged Attack Trap)||
+||||~ //Attack Bonus (Melee or Ranged Attack Trap)//||
 || +0 or lower|| –2||
 || +1 to +5|| –1||
 || +6 to +10|| —||
 || +11 to +15|| +1||
 || +16 to +20|| +2|| 
 || Touch attack|| +1 ||
-||||//Damage/Effect //||
+||||~ //Damage/Effect//||
 || Average damage|| +1 per 10 points of average damage ||
-||||//Miscellaneous Features //||
+||||~ //Miscellaneous Features//||
 || Alchemical device|| Level of spell mimicked ||
 || Automatic reset|| +1 ||
 || Liquid|| +5 ||
 || Multiple targets (non-damage)|| +1 ||
 || Never-miss|| +2 ||
-|| Poison|| CR of poison ||
+||~ Poison||~ CR of poison ||
 || Black adder venom +1|| Large scorpion venom +3 ||
 || Black lotus extract +8|| Malyss root paste +3 ||
 || Bloodroot +1|| Medium spider venom +2 ||
@@ -896,7 +895,7 @@ Because any square with undergrowth provides concealment, it’s usually easy fo
 
 The background noise in the forest makes sound-based Perception checks more difficult, increasing the DC of the check by 2 per 10 feet, not 1. 
 
-+++ [[#forest-fires-cr-6]]Forest Fires (CR 6) 
++++ [[# forest-fires-cr-6]]Forest Fires (CR 6) 
 
 Most campfire sparks ignite nothing, but if conditions are dry, winds are strong, or the forest floor is dried out and flammable, a forest fire can result. Lightning strikes often set trees afire and start forest fires in this way. Whatever the cause of the fire, travelers can get caught in the conflagration. 
 
@@ -1051,7 +1050,7 @@ High altitude can be extremely fatiguing—or sometimes deadly—to creatures th
 
 //High Peak (more than 15,000 feet):// The highest mountains exceed 15,000 feet in height. At these elevations, creatures are subject to both high altitude fatigue (as described above) and altitude sickness, whether or not they’re acclimated to high altitudes. Altitude sickness represents long-term oxygen deprivation, and it affects mental and physical ability scores. After each 6-hour period a character spends at an altitude of over 15,000 feet, he must succeed on a Fortitude save (DC 15, +1 per previous check) or take 1 point of damage to all ability scores. Creatures acclimated to high altitude receive a +4 competence bonus on their saving throws to resist high altitude effects and altitude sickness, but eventually even seasoned mountaineers must abandon these dangerous elevations. 
 
-++ [[#desert-terrain]]Desert Terrain 
+++ [[# desert-terrain]]Desert Terrain 
 
 Desert terrain exists in warm, temperate, and cold climates, but all deserts share one common trait: little rain. The three categories of desert terrain are tundra (cold desert), rocky deserts (often temperate), and sandy deserts (often warm). 
 
@@ -1181,11 +1180,11 @@ Different cities have different laws about such issues as carrying weapons in pu
 
 The city’s laws might not affect all characters equally. A monk isn’t hampered at all by a law about peace-bonding weapons, but a cleric is reduced to a fraction of his power if all holy symbols are confiscated at the city’s gates. 
 
-++ [[urban-features]]Urban Features 
+++ [[# urban-features]]Urban Features 
 
 Walls, doors, poor lighting, and uneven footing: In many ways a city is much like a dungeon. Some new considerations for an urban setting are covered below. 
 
-+++ [[walls-and-gates]]Walls and Gates 
++++ [[# walls-and-gates]]Walls and Gates 
 
 Many cities are surrounded by walls. A typical small city wall is a fortified stone wall 5 feet thick and 20 feet high. Such a wall is fairly smooth, requiring a DC 30 Climb check to scale. The walls are crenellated on one side to provide a low wall for the guards atop it, and there is just barely room for guards to walk along the top of the wall. A typical small city wall has AC 3, hardness 8, and 450 hp per 10-foot section. 
 
