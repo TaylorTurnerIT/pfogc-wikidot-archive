@@ -1,4 +1,5 @@
 title:Adventuring Index
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 [[[adventuring#dungeons|DUNGEONS]]]
 * [[[adventuring#types-of-dungeons|Types of Dungeons]]]
 * [[[adventuring#dungeon-terrain|dDungeon Terrain]]]
@@ -33,7 +34,8 @@ title:Adventuring Index
 * [[[adventuring#table-13-6-craft-trapmaking-dcs|Table 13–6: Craft (Trapmaking) DCs]]]
 * [[[adventuring#spell-trap-cost|Spell Trap Cost]]]
  * [[[adventuring#craft-dcs-for-mechanical-traps|Craft DCs for Mechanical Traps]]]
-
+[[/div]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 [[[adventuring#wilderness|WILDERNESS]]]
 * [[[adventuring#getting-lost|Getting Lost]]]
 * [[[adventuring#forest-terrain|Forest Terrain]]] 
@@ -91,3 +93,4 @@ title:Adventuring Index
 * [[[adventuring#suffocation|Suffocation]]]
 * [[[adventuring#water-dangers|Water Dangers]]] 
  * [[[adventuring#drowning|Drowning]]]
+[[/div]]
