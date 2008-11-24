@@ -1,5 +1,5 @@
 title:Adventuring
-This chapter contains rules to help the GM adjudicate the game world, including rules for dungeons and their features, traps, various types of terrain, and environmental hazards. 
+This section contains rules to help the GM adjudicate the game world, including rules for dungeons and their features, traps, various types of terrain, and environmental hazards. 
 
 ----
 + [[# dungeons]]DUNGEONS 
