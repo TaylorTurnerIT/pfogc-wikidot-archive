@@ -1,7 +1,6 @@
 title:Basics, Races and Description
 [[div style="float:left; width: 25%; padding: 0 2%"]]
-++ Basics
-[[[Ability Scores]]]
+++ [[[Ability Scores|Basics - Ability Scores]]]
 * [[[ability-scores#determine-bonuses|Determine Bonuses]]]
 * [[[ability-scores#abilities-and-spellcasters|Abilities and Spellcasters]]]
 * [[[ability-scores#the-abilities|The Abilities]]]
@@ -16,8 +15,7 @@ title:Basics, Races and Description
 * [[[ability-scores#table-2-3|Table 2–3: Ability Modifiers and Bonus Spells]]]
 [[/div]]
 [[div style="float:left; width: 25%; padding: 0 2%"]]
-++ Races
-[[[Races]]]
+++ [[[Races|Races]]]
 * [[[races#dwarves|Dwarves]]]
 * [[[races#elves|Elves]]]
 * [[[races#gnomes|Gnomes]]]
@@ -27,8 +25,7 @@ title:Basics, Races and Description
 * [[[races#humans|Humans]]]
 [[/div]]
 [[div style="float:left; width: 25%; padding: 0 2%"]]
-++ Description
-[[[Description]]]
+++ [[[Description|Description]]]
 [[[description#alignment|ALIGNMENT]]]
 * [[[description#good-versus-evil|Good Versus Evil]]]
 * [[[description#law-versus-chaos|Law Versus Chaos]]]
