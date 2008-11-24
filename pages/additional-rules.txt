@@ -1,6 +1,6 @@
 title:Additional Rules
 [[[adventuring]]]
-+ [[[adventuring#dungeons|DUNGEONS]]]
+[[[adventuring#dungeons|DUNGEONS]]]
 [[[adventuring#types-of-dungeons|Types of Dungeons]]]
 [[[adventuring#dungeon-terrain|dDungeon Terrain]]]
 * [[[adventuring#walls|Walls]]]
@@ -12,7 +12,7 @@ title:Additional Rules
 * [[[adventuring#cave-ins-and-collapses|Cave-Ins and Collapses (CR 8)]]]
 * [[[adventuring#slimes-molds-and-fungi|Slimes, Molds, and Fungi]]]
 
-+ [[[adventuring#traps|TRAPS]]]
+[[[adventuring#traps|TRAPS]]]
 [[[adventuring#elements-of-a-trap|Elements of a Trap]]]
 * [[[adventuring#trap-type|Type]]]
 * [[[adventuring#perception-and-disable-device-dcs|Perception and Disable Device DCs]]]
@@ -23,7 +23,7 @@ title:Additional Rules
 * [[[adventuring#effect|Effect]]]
 * [[[adventuring#miscellaneous-trap-features|Miscellaneous Trap Features]]]
 
-+ [[[adventuring#sample-traps|SAMPLE TRAPS]]]
+[[[adventuring#sample-traps|SAMPLE TRAPS]]]
 [[[adventuring#designing-a-trap|Designing a Trap]]]
 [[[adventuring#table-13-3-cr-modifiers-for-mechanical-traps|Table 13–3: CR Modifiers for Mechanical Traps]]]
 * [[[adventuring#challenge-rating-of-a-trap|Challenge Rating of a Trap]]]
@@ -35,7 +35,7 @@ title:Additional Rules
 * [[[adventuring#spell-trap-cost|Spell Trap Cost]]]
 * [[[adventuring#craft-dcs-for-mechanical-traps|Craft DCs for Mechanical Traps]]]
 
-+ [[[adventuring#wilderness|WILDERNESS]]]
+[[[adventuring#wilderness|WILDERNESS]]]
 [[[adventuring#getting-lost|Getting Lost]]]
 [[[adventuring#forest-terrain|Forest Terrain]]] 
  * [[[adventuring#forest-terrain-features|Forest Terrain Features]]]
@@ -58,7 +58,7 @@ title:Additional Rules
 [[[adventuring#table-13-7-combat-adjustments-underwater|Table 13–7: Combat Adjustments Underwater]]]
 * [[[adventuring#floods|Floods]]]
 
-+ [[[adventuring#urban-adventures|URBAN ADVENTURES]]]
+[[[adventuring#urban-adventures|URBAN ADVENTURES]]]
 * [[[adventuring#weapon-and-spell-restrictions|Weapon And Spell Restrictions]]]
 * [[[adventuring#guards-and-soldiers|Guards and Soldiers]]]
 * [[[adventuring#siege-engines|Siege Engines]]]
@@ -74,7 +74,7 @@ title:Additional Rules
 [[[adventuring#winds|Winds]]]
 [[[adventuring#table-13-9-random-weather|Table 13–9: Random Weather]]]
 
-+ [[[adventuring#the-environment|THE ENVIRONMENT]]]
+[[[adventuring#the-environment|THE ENVIRONMENT]]]
 [[[adventuring#acid-effects|Acid Effects]]]
 [[[adventuring#cold-dangers|Cold Dangers]]]
 * [[[adventuring#ice-effects|Ice Effects]]]
