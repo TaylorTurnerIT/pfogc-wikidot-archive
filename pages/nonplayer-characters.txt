@@ -1,43 +1,22 @@
-title:Nonplayer Characters
-NonPlayer Characters 
+title:Non-Player Characters
+Aside from the players, everyone else in the game world is a non-player character (NPC). These characters are designed and controlled by the GM to fill every role from noble king to simple baker. While some of these characters use player classes, most rely upon simple NPC classes, allowing them to be easily generated. The following rules govern all of the NPC classes and include information on generating quick NPCs for an evening’s game. 
 
-Aside from the players, everyone else in the game world is a nonplayer character (NPC). These characters are designed and controlled by the GM to fill every role from noble king to simple baker. While some of these characters use player classes, most rely upon simple NPC classes, allowing them to be easily generated. The following rules govern all of the 
++ Adept 
 
-NPC classes and include information on generating quick 
-
-NPCs for an evening’s game. 
-
-Adept 
-
-Alignment: Any. 
-
-Hit Die: d6. 
-
-Class Skills 
-
-The adept’s class skills (and the key ability for each skill) are Craft (Int), Handle Animal (Cha), Heal (Wis), 
-
-Knowledge (all skills taken individually) (Int), Profession (Wis), Spellcraft (Int), and Survival (Wis). 
-
-Skill Ranks Per Level: 2 + Int modifier. 
-
-Class Features 
-
+**Alignment:** Any. 
+**Hit Die:** d6. 
+**Class Skills :** The adept’s class skills (and the key ability for each skill) are Craft (Int), Handle Animal (Cha), Heal (Wis), Knowledge (all skills taken individually) (Int), Profession (Wis), Spellcraft (Int), and Survival (Wis). 
+**Skill Ranks Per Level: 2 + Int modifier. **
+++++ Class Features 
 All of the following are class features of the adept NPC class. 
 
-Weapon and Armor Proficiency: Adepts are skilled with all simple weapons. Adepts are not proficient with any type of armor or shield. 
+**Weapon and Armor Proficiency:** Adepts are skilled with all simple weapons. Adepts are not proficient with any type of armor or shield. 
 
-Spells: An adept casts divine spells which are drawn from the adept spell list. Like a cleric, an adept must choose and prepare her spells in advance. Unlike a cleric, an adept cannot spontaneously cast cure or inf lict spells. 
+**Spells:** An adept casts divine spells which are drawn from the adept spell list. Like a cleric, an adept must choose and prepare her spells in advance. Unlike a cleric, an adept cannot spontaneously cast cure or inflict spells. 
 
-To prepare or cast a spell, an adept must have a Wisdom score equal to at least 10 + the spell level. The Difficulty 
+To prepare or cast a spell, an adept must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against an adept’s spell is 10 + the spell level + the adept’s Wisdom modifier. 
 
-Class for a saving throw against an adept’s spell is 10 + the spell level + the adept’s Wisdom modifier. 
-
-Adepts, unlike wizards, do not acquire their spells from books or scrolls, nor do they prepare them through study. 
-
-Instead, they meditate or pray for their spells, receiving them as divine inspiration or through their own strength of faith. Each adept must choose a time each day during which she must spend an hour in quiet contemplation or supplication to regain her daily allotment of spells. 
-
-Time spent resting has no effect on whether an adept can prepare spells. 
+Adepts, unlike wizards, do not acquire their spells from books or scrolls, nor do they prepare them through study. Instead, they meditate or pray for their spells, receiving them as divine inspiration or through their own strength of faith. Each adept must choose a time each day during which she must spend an hour in quiet contemplation or supplication to regain her daily allotment of spells. Time spent resting has no effect on whether an adept can prepare spells. 
 
 Like other spellcasters, an adept can cast only a certain number of spells of each spell level per day. Her base daily spell allotment is given on Table: 14–1. In addition, she receives bonus spells per day if she has a high Wisdom score. 
 
@@ -45,23 +24,23 @@ Where Table 14–1 indicates that the adept gets 0 spells per day of a given spe
 
 Each adept has a particular holy symbol (as a divine focus) depending on the adept’s magical tradition. 
 
-Summon Familiar: At 2nd level, an adept can call a familiar, just as a wizard can using the arcane bond ability. 
+**Summon Familiar:** At 2nd level, an adept can call a familiar, just as a wizard can using the arcane bond ability. 
 
-Adept Spell List 
+++ Adept Spell List 
 
 Adepts choose their spells from the following list. 
 
-0 Level: create water, detect magic, ghost sound, guidance, light, mending, purify food and drink, read magic, stabilize, touch of fatigue. 
+**0 Level:** //create water//, //detect magic//, //ghost sound//, //guidance//, //light//, //mending//, //purify food and drink//, //read magic//, //stabilize//, //touch of fatigue//. 
 
-1st Level: bless, burning hands, cause fear, command, comprehend languages, cure light wounds, detect chaos, detect evil, detect good, detect law, endure elements, obscuring mist, protection from chaos, protection from evil, protection from good, protection from law, sleep. 
+**1st Level:** //bless//, //burning hands//, //cause fear//, //command//, //comprehend languages//, //cure light wounds//, //detect chaos//, //detect evil//, //detect good//, //detect law//, //endure elements//, //obscuring mist//, //protection from chaos//, //protection from evil//, //protection from good//, //protection from law//, //sleep//. 
 
-2nd Level: aid, animal trance, bear’s endurance, bull’s strength, cat’s grace, cure moderate wounds, darkness, delay poison, invisibility, mirror image, resist energy, scorching ray, see invisibility, web. 
+**2nd Level:** //aid//, //animal trance//, //bear’s endurance//, //bull’s strength//, //cat’s grace//, //cure moderate wounds//, //darkness//, //delay poison//, //invisibility//, //mirror image//, //resist energy//, //scorching ray//, //see invisibility//, //web//. 
 
-3rd Level: animate dead, bestow curse, contagion, continual f lame, cure serious wounds, daylight, deeper darkness, lightning bolt, neutralize poison, remove curse, remove disease, tongues 
+**3rd Level:** //animate dead//, //bestow curse//, //contagion//, //continual f lame//, //cure serious wounds//, //daylight//, //deeper darkness//, //lightning bolt//, //neutralize poison//, //remove curse//, //remove disease//, //tongues//. 
 
-4th Level: cure critical wounds, minor creation, polymorph, restoration, stoneskin, wall of fire. 
+**4th Level:** //cure critical wounds//, //minor creation//, //polymorph//, //restoration//, //stoneskin//, //wall of fire//. 
 
-5th Level: baleful polymorph, break enchantment, commune, heal, major creation, raise dead, true seeing, wall of stone. 
+**5th Level:** //baleful polymorph//, //break enchantment//, //commune//, //heal//, //major creation//, //raise dead//, //true seeing//, //wall of stone//. 
 
 AR ISTO CRAT 
 
