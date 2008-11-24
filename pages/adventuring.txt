@@ -38,7 +38,7 @@ Fungi of all sorts thrive in caves, sometimes growing in huge forests of mushroo
 
 Often, a natural cavern complex connects with another type of dungeon, the caves having been discovered when the manufactured dungeon was delved. A cavern complex can connect two otherwise unrelated dungeons, sometimes creating a strange mixed environment. A natural cavern complex joined with another dungeon often provides a route by which subterranean creatures find their way into a manufactured dungeon and populate it. 
 
-++ [[# dungeon-terrain]]dDungeon Terrain 
+++ [[# dungeon-terrain]]Dungeon Terrain 
 
 The following rules cover the basics of terrain that can be found in a dungeon. 
 
