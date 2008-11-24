@@ -1,4 +1,5 @@
 title:Classes
+[[[Character Advancement]]]
 [[[Barbarian]]]
 [[[Bard]]]
 [[[Cleric]]]
