@@ -20,7 +20,6 @@ title:Main
 
 
 [[[Tables]]]
-[[[Playtesting]]]
 [[[Designer Notes]]]
 [[[Open Game Content]]]
 ----
