@@ -1,0 +1,4 @@
+title:Changelog
+++ November 24
+* Added Adventuring (Chapter 13) tables to Tables page
+* Added changelog and todo to main page
