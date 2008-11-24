@@ -48,7 +48,7 @@ title:Additional Rules
  * [[[adventuring#mountain-terrain-features|Mountain Terrain Features]]]
  * [[[adventuring#avalanches|Avalanches (CR 7)]]]
  * [[[adventuring#mountain-travel|Mountain Travel]]]
-* [[#desert-terrain|Desert Terrain]]]
+* [[[adventuring#desert-terrain|Desert Terrain]]]
  * [[[adventuring#desert-terrain-features|Desert Terrain Features]]]
  * [[[adventuring#sandstorms|Sandstorms]]]
 * [[[adventuring#plains-terrain|Plains Terrain]]]
