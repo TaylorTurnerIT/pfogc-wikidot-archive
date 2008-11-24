@@ -2,7 +2,7 @@ title:Adventuring Index
 [[div style="float:left; width: 45%; padding: 0 2%"]]
 [[[adventuring#dungeons|DUNGEONS]]]
 * [[[adventuring#types-of-dungeons|Types of Dungeons]]]
-* [[[adventuring#dungeon-terrain|dDungeon Terrain]]]
+* [[[adventuring#dungeon-terrain|Dungeon Terrain]]]
  * [[[adventuring#walls|Walls]]]
 * [[[adventuring#table-13-1-walls|Table 13–1: Walls]]]
  * [[[adventuring#floors|Floors]]]
