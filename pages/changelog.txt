@@ -4,3 +4,4 @@ title:Changelog
 * Added changelog and todo to main page
 * Added initial content for NPCs, and formatted the Adept class
 * Removed playtesting header from main and nav:side
+* Formatting for Magic Armor and Magic Weapons
