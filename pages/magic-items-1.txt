@@ -1,4 +1,7 @@
 title:Magic Items 1
+[[[Armor]]]
+[[[Weapons]]]
+
 + [[# armor]]ARMOR 
 
 In general, magic armor protects the wearer to a greater extent than nonmagical armor. Magic armor bonuses are enhancement bonuses, never rise above +5, and stack with regular armor bonuses (and with shield and magic shield enhancement bonuses). All magic armor is also masterwork armor, reducing armor check penalties by 1. 
