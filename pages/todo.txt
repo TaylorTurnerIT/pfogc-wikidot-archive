@@ -1,10 +1,14 @@
 title:Todo
-* Magic Items need formatting.  
-* --Non-player characters needs content--
-* Classes need links built
-* Spells need web enhancement material added in coherent way
+* Magic Items need formatting.  (1)
+* Need links from item tables to items. (2)
+* --Non-player characters needs content-- 
+* Classes need links built (2)
+* Spells need web enhancement material added in coherent way (1)
 * --Playtesting section needs to have content or to be removed.--
-* Need to add content from supplemental material (need to list out supplemental material)
-* Add links from npc spells to spell descriptions.
-* NPC's need formatting
-* Main page should be different than side window navigation.  (What?)
+* Need to add content from supplemental material (need to list out supplemental material) (2)
+* Add links from npc spells to spell descriptions. (2)
+* NPC's need formatting (1)
+* Main page should be different than side window navigation.  (What?) (3)
+
+Priority
+1 - Highest to 3 - Lowest
