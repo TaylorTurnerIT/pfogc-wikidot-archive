@@ -1,6 +1,6 @@
 title:Magic Items 1
-[[[Armor]]]
-[[[Weapons]]]
+[[[Magic Armor]]]
+[[[Magic Weapons]]]
 
 + [[# armor]]ARMOR 
 
