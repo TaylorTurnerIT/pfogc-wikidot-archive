@@ -119,7 +119,7 @@ title:Magic Items
 * [[[magic-weapons#table-15-7-melee-weapon-special-abilities|Table 15–7: Melee Weapon Special Abilities]]] 
 * [[[magic-weapons#table-15-8-ranged-weapon-special-abilities|Table 15–8: Ranged Weapon Special Abilities ]]]
 * [[[magic-weapons#table-15-9-specific-weapons|Table 15–9: Specific Weapons ]]]
-* [[[potions#table-15-10-potion-costs]]Table 15–10: Potion Costs 
+* [[[potions#table-15-10-potion-costs|Table 15–10: Potion Costs ]]]
 * [[[rings#table-15-11-rings|Table 15–11: Rings ]]]
 
 [[[Magic Items 1]]]
