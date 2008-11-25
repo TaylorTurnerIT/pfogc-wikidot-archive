@@ -2,6 +2,7 @@ title:Magic Items 1
 [[[Magic Armor]]]
 [[[Magic Weapons]]]
 [[[Potions]]]
+[[[Rings]]]
 
 + [[# armor]]ARMOR 
 
