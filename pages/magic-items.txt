@@ -1,4 +1,9 @@
 title:Magic Items
+[[[Magic Armor]]]
+[[[Magic Weapons]]]
+[[[Potions]]]
+
+
 [[[Magic Items 1]]]
 [[[Magic Items 2]]]
 [[[Web Enhancement Items]]]
