@@ -108,7 +108,7 @@ title:Magic Items
 * [[[rings#ring-of-water-walking|Ring of Water Walking ]]]
 * [[[rings#ring-of-wizardry|Ring of Wizardry ]]]
 * [[[rings#ring-of-xray-vision|Ring of X-Ray Vision ]]]
-
+[[[Rods]]]
 
 * [[[magic-armor#table-15-1-armor-and-shields|Table 15–1: Armor and Shields ]]]
 * [[[magic-armor#table-15-2-armor-special-abilities|Table 15–2: Armor Special Abilities ]]]
