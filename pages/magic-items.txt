@@ -155,7 +155,7 @@ title:Magic Items
 * [[[rings#table-15-11-rings|Table 15–11: Rings ]]]
 * [[[rods#table-15-12-rods|Table 15–12: Rods ]]]
 * [[[scrolls#table-15-13-scroll-costs|Table 15–13: Scroll Costs ]]]
-* [[[# table-15-14-staves|Table 15–14: Staves ]]]
+* [[[staves#table-15-14-staves|Table 15–14: Staves ]]]
 
 
 [[[Magic Items 1]]]
