@@ -7,3 +7,4 @@ title:Todo
 * Need to add content from supplemental material (need to list out supplemental material)
 * Add links from npc spells to spell descriptions.
 * NPC's need formatting
+* Main page should be different than side window navigation.  (What?)
