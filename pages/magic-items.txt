@@ -142,7 +142,7 @@ title:Magic Items
 * [[[potions#table-15-10-potion-costs|Table 15–10: Potion Costs ]]]
 * [[[rings#table-15-11-rings|Table 15–11: Rings ]]]
 * [[[rods#table-15-12-rods|Table 15–12: Rods ]]]
-* [[[rscrolls#table-15-13-scroll-costs|Table 15–13: Scroll Costs ]]]
+* [[[scrolls#table-15-13-scroll-costs|Table 15–13: Scroll Costs ]]]
 
 
 [[[Magic Items 1]]]
