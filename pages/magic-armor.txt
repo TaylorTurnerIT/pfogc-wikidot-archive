@@ -46,7 +46,7 @@ As with armor, special abilities built into the shield add to the market value i
 
 **Armor for Unusual Creatures:** The cost of armor for nonhumanoid creatures, as well as for creatures who are neither Small nor Medium, varies. The cost of the masterwork quality and any magical enhancement remains the same. 
 
-++ [[# magic-armor-and-shield-special-ability-s]]Magic Armor and Shield Special Ability s 
+++ [[# magic-armor-and-shield-special-ability-descriptions]]Magic Armor and Shield Special Ability Descriptions
 
 Most magic armor and shields only have enhancement bonuses. Such items can also have one or more of the special abilities detailed below. Armor or a shield with a special ability must have at least a +1 enhancement bonus. 
 
@@ -80,12 +80,9 @@ Most magic armor and shields only have enhancement bonuses. Such items can also 
 ||||||||||^^2^^ If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better. ||
 
 
-Table 15–3: Shield Special Abilities 
-
-Base Price 
+++ [[# table-15-3-shield-special-abilities]]Table 15–3: Shield Special Abilities 
 
 ||~ Minor||~ Medium||~ Major||~ Special Ability||~ Base Price Modifier||
-Minor Medium Major Special Ability Modifier 
 ||01–20|| 01–10|| 01–05|| Arrow catching|| +1 bonus^^1^^ ||
 ||21–40|| 11–20|| 06–08|| Bashing|| +1 bonus^^1^^ ||
 ||41–50|| 21–25|| 09–10|| Blinding|| +1 bonus^^1^^ ||
@@ -152,7 +149,7 @@ Moderate abjuration; **CL** 7th; Craft Magic Arms and Armor, resist energy; **Pr
 As energy resistance, except it absorbs the f irst 30 points of energy damage per attack. 
 
 Moderate abjuration; **CL** 11th; Craft Magic Arms and Armor, resist energy; **Price** +66,000 gp. 
-||
+
 ++++ [[# etherealness]]Etherealness
 On command, this ability allows the wearer of the armor to become ethereal (as the ethereal jaunt spell) once per day. The character can remain ethereal for as long as desired, but once he returns to normal, he cannot become ethereal again that day. 
 
