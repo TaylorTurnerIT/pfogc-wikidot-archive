@@ -228,7 +228,7 @@ Wondrous items with charges can never be intelligent.
 ||07 ||Robe of blending|| 30,000 gp||
 ||08 ||Amulet of natural armor +4|| 32,000 gp||
 ||09 ||Amulet of proof against detection and location|| 35,000 gp||
-||10 ||Carpet of flying, 5 ft. by|| 10 ft.|| 35,000 gp||
+||10 ||Carpet of flying, 5 ft. by 10 ft.|| 35,000 gp||
 ||11 ||Golem manual, iron|| 35,000 gp||
 ||12 ||Belt of giant strength +4|| 36,000 gp||
 ||13 ||Belt of incredible dexterity +4|| 36,000 gp||
@@ -267,7 +267,7 @@ Wondrous items with charges can never be intelligent.
 ||46 ||Tome of understanding +2|| 55,000 gp||
 ||47 ||Eyes of charming|| 56,000 gp||
 ||48 ||Robe of stars|| 58,000 gp||
-||49 ||Carpet of flying,|| 10 ft. by|| 10 ft.|| 60,000 gp||
+||49 ||Carpet of flying, 10 ft. by 10 ft.|| 60,000 gp||
 ||50 ||Darkskull|| 60,000 gp||
 ||51 ||Cube of force|| 62,000 gp||
 ||52 ||Belt of physical perfection +4|| 64,000 gp||
