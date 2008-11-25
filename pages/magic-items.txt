@@ -127,6 +127,7 @@ title:Magic Items
 * [[[rods#rod-of-the-viper|Rod of the Viper ]]]
 * [[[rods#rod-of-withering|Rod of Withering ]]]
 * [[[rods#rod-of-wonder|Rod of Wonder ]]]
+[[[Scrolls]]]
 
 
 * [[[magic-armor#table-15-1-armor-and-shields|Table 15–1: Armor and Shields ]]]
