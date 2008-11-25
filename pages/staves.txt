@@ -16,3 +16,153 @@ This means that staves are far more potent in the hands of a powerful spellcaste
 Staves hold a maximum of 10 charges. Each spell cast from a staff consumes one or more charges. Each morning, when a spellcaster prepares spells, he can also imbue one staff with a portion of his power so long as one or more of the spells cast by the staff are on his spell list and he is capable of casting at least one of the spells. Imbuing a staff with this power restores one charge to the staff, but the caster must forgo one prepared spell or spell slot of a level equal to the highest-level spell cast by the staff. For example, a 9th level wizard with a staff of fire could imbue the staff with one charge per day by using up one of his 4th-level spells. A staff cannot gain more than one charge per day and a caster cannot imbue more than one staff per day. 
 
 Furthermore, a staff can hold a spell of any level, unlike a wand, which is limited to spells of 4th level or lower. The minimum caster level of a staff is 8th. A number of staves, those that have been changed from the 3.5 rules set, are described below.
+
+++ [[# table-15-14-staves]]Table 15–14: Staves 
+
+||~ Medium||~ Major||~ Staff||~ Market Price||
+||01–15||01–03||Charming||17,600 gp||
+||16–30||04–09||Fire||18,950 gp||
+||31–40||10–11||Swarming insects||22,800 gp||
+||41–55||12–13||Size alteration||26,150 gp||
+||56–75||14–19||Healing||29,600 gp||
+||76–90||20–24||Frost||41,400 gp||
+||91–95||25–31||Illumination||51,500 gp||
+||96–100||32–38||Defense||62,000 gp||
+||—||39–45||Abjuration||82,000 gp||
+||—||46–50||Conjuration||82,000 gp||
+||—||51–55||Divination||82,000 gp||
+||—||56–60||Enchantment||82,000 gp||
+||—||61–65||Evocation||82,000 gp||
+||—||66–70||Illusion||82,000 gp||
+||—||71–75||Necromancy||82,000 gp||
+||—||76–80||Transmutation||82,000 gp||
+||—||81–85||Earth and stone||85,800 gp||
+||—||86–90||Woodlands||100,400 gp||
+||—||91–95||Life||109,400 gp||
+||—||96–98||Passage||206,900 gp||
+||—||99–100||Power||235,000 gp||
+
+++++ [[# staff-of-charming]]Staff of Charming 
+**Aura** moderate enchantment; **CL** 8th 
+**Slot** none; **Price** 17,600 gp; **Weight** 5 lb. 
+Made of twisting wood ornately shaped and carved, this staff allows use of the following spells: 
+* Charm person (1 charge) 
+* Charm monster (2 charges) 
+**Requirements** Craft Staff, charm person, charm monster; **Cost** 8,800 gp 
+
+++++ [[# staff-of-defense]]Staff of Defense 
+**Aura** strong abjuration; **CL** 15th 
+**Slot** none; **Price** 62,000 gp; **Weight** 5 lb. 
+The staff of defense is a simple-looking staff that throbs with power when held defensively. It allows use of the following spells: 
+* Shield (1 charge) 
+* Shield of faith (1 charge) 
+* Shield other (1 charge) 
+* Shield of law (3 charges) 
+**Requirements** Craft Staff, shield, shield of faith, shield of law, shield other, creator must be lawful; **Cost** 31,000 gp 
+
+++++ [[# staff-of-earth-and-stone]]Staff of Earth and Stone 
+**Aura** moderate transmutation; **CL** 11th 
+**Slot** none; **Price** 85,800 gp; **Weight** 5 lb. 
+This staff is topped with a fist-sized emerald that gleams with smoldering power. It allows the use of the following spells: 
+* Passwall (1 charge) 
+* Move earth (1 charge) 
+**Requirements** Craft Staff, move earth, passwall; **Cost** 42,900 gp 
+
+++++ [[# staff-of-fire]]Staff of Fire 
+**Aura** moderate evocation; **CL** 8th 
+**Slot** none; **Price** 18,950 gp; **Weight** 5 lb. 
+Crafted from bronzewood with brass bindings, this staff allows use of the following spells: 
+* Burning hands (1 charge) 
+* Fireball (2 charges) 
+* Wall of fire (3 charges) 
+**Requirements** Craft Staff, burning hands, fireball, wall of fire; **Cost** 9,475 gp 
+
+++++ [[# staff-of-frost]]Staff of Frost 
+**Aura** moderate evocation; **CL** 10th 
+**Slot** none; **Price** 41,400 gp; **Weight** 5 lb. 
+Tipped on either end with a glistening diamond, this runecovered staff allows use of the following spells: 
+* Ice storm (1 charge) 
+* Wall of ice (2 charges) 
+* Cone of cold (3 charges) 
+**Requirements** Craft Staff, cone of cold, ice storm, wall of ice; **Cost** 20,700 gp 
+
+++++ [[# staff-of-healing]]Staff of Healing 
+**Aura** moderate conjuration; **CL** 8th 
+**Slot** none; **Price** 29,600 gp; **Weight** 5 lb. 
+This white ash staff, with inlaid silver runes, allows use of the following spells: 
+* Lesser restoration (1 charge) 
+* Cure serious wounds (1 charge) 
+* Remove blindness/deafness (2 charges) 
+* Remove disease (3 charges) 
+**Requirements** Craft Staff, cure serious wounds, lesser restoration, remove blindness/deafness, remove disease; **Cost** 14,800 gp 
+
+++++ [[# staff-of-illumination]]Staff of Illumination 
+**Aura** strong evocation; **CL** 15th 
+**Slot** none; **Price** 51,500 gp; **Weight** 5 lb. 
+This staff is usually sheathed in silver and decorated with sunbursts. It allows use of the following spells: 
+* Dancing lights (1 charge) 
+* Flare (1 charge) 
+* Daylight (2 charges) 
+* Sunburst (3 charges) 
+**Requirements** Craft Staff, dancing lights, daylight, flare, sunburst; **Cost** 20,750 gp 
+
+++++ [[# staff-of-life]]Staff of Life 
+**Aura** moderate conjuration; **CL** 11th 
+**Slot** none; **Price** 109,400 gp; **Weight** 5 lb. 
+Made of thick oak shod ingold, this staff allows use of the following spells: 
+* Heal (1 charge) 
+* Raise dead (5 charges) 
+**Requirements** Craft Staff, heal, raise dead; **Cost** 79,700 gp 
+
+++++ [[# staff-of-passage]]Staff of Passage 
+**Aura** strong varied; **CL** 17th 
+**Slot** none; **Price** 206,900 gp; **Weight** 5 lb. 
+This potent item allows use of the following spells: 
+* Dimension door (1 charge) 
+* Passwall (1 charge) 
+* Phase door (2 charges) 
+* Greater teleport (2 charges) 
+* Astral projection (2 charges) 
+**Requirements** Craft Staff, astral projection, dimension door, greater teleport, passwall, phase door; **Cost** 115,950 gp 
+
+++++ [[# staff-of-power]]Staff of Power 
+**Aura** Strong varied; **CL** 15th 
+**Slot** none; **Price** 235,000 gp; **Weight** 5 lb. 
+The staff of power is a very potent magic item, with offensive and defensive abilities. It is usually topped with a glistening gem, its shaft straight and smooth. It has the following powers: 
+* Magic missile (1 charge) 
+* Ray of enfeeblement (heightened to 5th level) (1 charge) 
+* Continual flame (1 charge) 
+* Levitate (1 charge) 
+* Lightning bolt (heightened to 5th level) (1 charge) 
+* Fireball (heightened to 5th level) (1 charge) 
+* Cone of cold (2 charges) 
+* Hold monster (2 charges) 
+* Wall of force (in a 10-ft.-diameter hemisphere around the caster only) (2 charges) 
+* Globe of invulnerability (2 charges) 
+
+The wielder of a staff of power gains a +2 luck bonus to AC and on saving throws. The staff is also a +2 quarterstaff, and its wielder may use it to smite opponents. If 1 charge is expended (as a free action), the staff causes double damage (x3 on a critical hit) for 1 round. 
+
+A staff of power can be used for a retributive strike, requiring it to be broken by its wielder. (If this breaking of the staff is purposeful and declared by the wielder, it can be performed as a standard action that does not require the wielder to make a Strength check.) All charges currently in the staff are instantly released in a 30-foot radius. All within 2 squares of the broken staff take points of damage equal to 20 x the number of charges in the staff, those 3 or 4 squares away take 15 x the number of charges in damage, and those 5 or 6 squares distant take 10 x the number of charges in damage. All those affected can make DC 17 Reflex saves to reduce the damage by half. 
+
+The character breaking the staff has a 50% chance of traveling to another plane of existence, but if he does not, the explosive release of spell energy destroys him. Only certain items, including the staff of the magi and the staff of power, are capable of being used for a retributive strike. 
+
+**Requirements** Craft Staff, Craft Magic Arms and Armor, magic missile, heightened ray of enfeeblement, continual flame, levitate, heightened fireball, heightened lightning bolt, cone of cold, hold monster, wall of force, globe of invulnerability; **Cost** 117,500 gp 
+
+++++ [[# staff-of-size-alteration]]Staff of Size Alteration 
+**Aura** Moderate transmutation; **CL** 8th 
+**Slot** none; **Price** 26,150 gp; **Weight** 5 lb. 
+Stout and sturdy, this staff of dark wood allows use of the following spells: 
+* Enlarge person (1 charge) 
+* Reduce person (1 charge) 
+* Shrink item (2 charges) 
+* Enlarge person, mass (3 charges) 
+* Reduce person, mass (3 charges) 
+**Requirements** Craft Staff, enlarge person, mass enlarge person, reduce person, mass reduce person, shrink item; **Cost** 13,075 gp 
+
+++++ [[# staff-of-swarming-insects]]Staff of Swarming Insects 
+**Aura** moderate conjuration; **CL** 9th 
+**Slot** none; **Price** 22,800 gp; **Weight** 5 lb. 
+Made of twisted dark wood with dark spots resembling crawling insects (which occasionally seem to move), this staff allows use of the following spells: 
+* Summon swarm (1 charge) 
+* Insect plague (3 charges) 
+**Requirements** Craft Staff, insect plague, summon swarm; **Cost** 11,400 gp
