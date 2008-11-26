@@ -51,6 +51,70 @@ This ring might seem to be a ring of spell storing upon first examination. Howev
 One of the many rings of fable, this “genie” ring is most useful indeed. It serves as a special gate by means of which a specific djinni can be called from the Elemental Plane of Air. When the ring is rubbed (a standard action), the call goes out, and the djinni appears on the next round. The djinni faithfully obeys and serves the wearer of the ring, but never for more than 1 hour per day. If the djinni of the ring is ever killed, the ring becomes nonmagical and worthless. 
 **Requirements** Forge Ring, gate; Cost 62,500 gp 
 
+++++ [[# ring-of-elemental-command]]Ring of Elemental Command 
+**Aura** strong conjuration; **CL** 15th 
+**Slot** ring; **Price** 200,000 gp; **Weight** — 
+
+All four kinds of elemental command rings are very powerful. Each appears to be nothing more than a lesser magic ring until fully activated (by meeting a special condition, such as single-handedly slaying an elemental of the appropriate type or exposure to a sacred material of the appropriate element), but each has certain other powers as well as the following common properties. 
+
+Elementals of the plane to which the ring is attuned can’t attack the wearer, or even approach within 5 feet of him. If the wearer desires, he may forego this protection and instead attempt to charm the elemental (as charm monster, Will DC 17 negates). If the charm attempt fails, however, absolute protection is lost and no further attempt at charming can be made. 
+
+Creatures from the plane to which the ring is attuned who attack the wearer take a –1 penalty on their attack rolls. The ring wearer makes applicable saving throws from the extraplanar creature’s attacks with a +2 resistance bonus. He gains a +4 morale bonus on all attack rolls against such creatures. Any weapon he uses bypasses the damage reduction of such creatures, regardless of any qualities the weapon may or may not have. 
+
+The wearer of the ring is able to converse with creatures from the plane to which his ring is attuned. These creatures recognize that he wears the ring. They show a healthy respect for the wearer if alignments are similar. If alignments are opposed, creatures fear the wearer if he is strong. If he is weak, they hate and desire to slay him. 
+
+The possessor of a ring of elemental command takes a saving throw penalty as follows: 
+
+||~ Element||~ Saving Throw Penalty ||
+||Air|| –2 against earth-based effects ||
+||Earth|| –2 against air- or electricity-based effects ||
+||Fire|| –2 against water- or cold-based effects ||
+||Water|| –2 against fire-based effects ||
+
+In addition to the powers described above, each specific ring gives its wearer the following abilities according to its kind. 
+
+//Ring of Elemental Command (Air) //
+* Feather fall (unlimited use, wearer only) 
+* Resist energy (electricity) (unlimited use, wearer only)
+* Gust of wind (twice per day) 
+* Wind wall (unlimited use) 
+* Air walk (once per day, wearer only) 
+* Chain lightning (once per week) 
+
+The ring appears to be a ring of feather falling until a certain condition is met to activate its full potential. It must be reactivated each time a new wearer acquires it. 
+
+//Ring of Elemental Command (Earth) //
+* Meld into stone (unlimited use, wearer only) 
+* Soften earth or stone (unlimited use) 
+* Stone shape (twice per day) 
+* Stoneskin (once per week, wearer only) 
+* Passwall (twice per week) 
+* Wall of stone (once per day) 
+
+The ring appears to be a ring of meld into stone until the established condition is met. 
+
+//Ring of Elemental Command (Fire) //
+* Resist energy (fire) (as a major ring of energy resistance [fire]) 
+* Burning hands (unlimited use) 
+* Flaming sphere (twice per day) 
+* Pyrotechnics (twice per day) 
+* Wall of fire (once per day) 
+* Flame strike (twice per week) 
+
+The ring appears to be a major ring of energy resistance (fire) until the established condition is met. 
+
+//Ring of Elemental Command (Water) //
+* Water walk (unlimited use) 
+* Create water (unlimited use) 
+* Water breathing (unlimited use) 
+* Wall of ice (once per day) 
+* Ice storm (twice per week) 
+* Control water (twice per week) 
+
+The ring appears to be a ring of water walking until the established condition is met. 
+
+**Requirements** Forge Ring, summon monster VI, all appropriate spells; **Cost** 100,000 gp 
+
 ++++ [[# ring-of-energy-resistance]]Ring of Energy Resistance 
 **Aura** faint (minor or major) or moderate (greater) abjuration; **CL** 3rd (minor), 7th (major), or 11th (greater) 
 **Slot** ring; **Price** 12,000 gp (minor), 28,000 gp (major), 44,000 gp (greater); **Weight** — 
@@ -126,6 +190,70 @@ This ring offers continual magical protection in the form of a deflection bonus 
 **Slot** ring; **Price** 90,000 gp; **Weight** — 
 This white gold ring continually allows a living wearer to heal 1 point of damage per level every hour rather than every day. (This ability cannot be aided by the Heal skill.) Nonlethal damage heals at a rate of 1 point of damage per level every 5 minutes. If the wearer loses a limb, an organ, or any other body part while wearing this ring, the ring regenerates it as the spell. In either case, only damage taken while wearing the ring is regenerated. 
 **Requirements** Forge Ring, regenerate; Cost 45,000 gp 
+
+++++ [[# ring-of-shooting-stars]]Ring of Shooting Stars 
+**Aura** strong evocation; **CL** 12th 
+**Slot** ring; **Price** 50,000 gp; **Weight** — 
+
+This ring has two modes of operation, one for being in shadowy darkness or outdoors at night and a second one when the wearer is underground or indoors at night. 
+
+During the night, under the open sky or in areas of shadow or darkness, the ring of shooting stars can perform the following functions on command. 
+* Dancing lights (once per hour) 
+* Light (twice per night) 
+* Ball lightning (special, once per night) 
+* Shooting stars (special, three per week) 
+
+The first special function, ball lightning, releases one to four balls of lightning (ring wearer’s choice). These glowing globes resemble dancing lights, and the ring wearer controls them in the same fashion (see the dancing lights spell description). The spheres have a 120-foot range and a duration of 4 rounds. They can be moved at 120 feet per round. Each sphere is about 3 feet in diameter, and any creature who comes within 5 feet of one causes its charge to dissipate, taking electricity damage in the process according to the number of balls created. 
+
+||~ Number of Balls||~ Damage per Ball ||
+||4 lightning balls|| 1d6 points of electricity damage each || 
+||3 lightning balls|| 2d6 points of electricity damage each ||
+||2 lightning balls|| 3d6 points of electricity damage each ||
+||1 lightning ball|| 4d6 points of electricity damage ||
+
+Once the ball lightning function is activated, the balls can be released at any time before the sun rises. Multiple balls can be released in the same round. 
+
+The second special function produces three shooting stars that can be released from the ring each week, simultaneously or one at a time. They impact for 12 points of damage and spread (as a fireball) in a 5-foot-radius sphere for 24 points of fire damage. 
+
+Any creature struck by a shooting star takes full damage from impact plus full fire damage from the spread unless it makes a DC 13 Reflex save. Creatures not struck but within the spread ignore the impact damage and take only half damage from the fire spread on a successful DC 13 Reflex save. Range is 70 feet, at the end of which the shooting star explodes unless it strikes a creature or object before that. A shooting star always follows a straight line, and any creature in its path must make a save or be hit by the projectile. 
+
+Indoors at night, or underground, the ring of shooting stars has the following properties. 
+* Faerie fire (twice per day) 
+* Spark shower (special, once per day) 
+
+The spark shower is a flying cloud of sizzling purple sparks that fan out from the ring for a distance of 20 feet in an arc 10 feet wide. Creatures within this area take 2d8 points of damage each if not wearing metal armor or carrying a metal weapon. Those wearing metal armor and/or carrying a metal weapon take 4d8 points of damage. 
+
+**Requirements** Forge Ring, faerie fire, fireball, light, lightning bolt; **Cost** 25,000 gp 
+
+++++ [[# ring-of-spell-storing-minor]]Ring of Spell Storing, Minor 
+**Aura** faint evocation; **CL** 5th 
+**Slot** ring; **Price** 18,000 gp; **Weight** — 
+
+A minor ring of spell storing contains up to three levels of spells that the wearer can cast. Each spell has a caster level equal to the minimum level needed to cast that spell. The user need not provide any material components or focus to cast the spell, and there is no arcane spell failure chance for wearing armor (because the ring wearer need not gesture). The activation time for the ring is same as the casting time for the relevant spell, with a minimum of 1 standard action. 
+
+For a randomly generated ring, treat it as a scroll to determine what spells are stored in it. If you roll a spell that would put the ring over the three-level limit, ignore that roll; the ring has no more spells in it. 
+
+A spellcaster can cast any spells into the ring, so long as the total spell levels do not add up to more than three. Metamagic versions of spells take up storage space equal to their spell level modified by the metamagic feat. A spellcaster can use a scroll to put a spell into the minor ring of spell storing. 
+
+The ring magically imparts to the wearer the names of all spells currently stored within it. 
+
+**Requirements** Forge Ring, imbue with spell ability; **Cost** 9,000 gp 
+
+++++ [[# ring-of-spell-storing]]Ring of Spell Storing 
+**Aura** moderate evocation; **CL** 9th 
+**Slot** ring; **Price** 50,000 gp; **Weight** — 
+
+As the minor ring of spell storing, except it holds up to five levels of spells. 
+
+**Requirements** Forge Ring, imbue with spell ability; **Cost** 25,000 gp 
+
+++++ [[# ring-of-spell-storing]]Ring of Spell Storing, Major 
+**Aura** strong evocation; **CL** 17th 
+**Slot** ring; **Price** 200,000 gp; **Weight** — 
+
+As the minor ring of spell storing, except it holds up to ten levels of spells. 
+
+**Requirements** Forge Ring, imbue with spell ability; **Cost** 100,000 gp 
 
 ++++ [[# ring-of-spell-turning]]Ring of Spell Turning 
 **Aura** strong abjuration; **CL** 13th 
