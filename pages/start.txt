@@ -3,7 +3,7 @@ title:Main
 [[[Classes]]]
 [[[Skills]]]
 [[[Feats]]]
-[[[Traits]]]
+[[[traits-index|Traits]]]
 ----
 [[[Magic Items]]]
 [[[Equipment]]]
