@@ -620,50 +620,44 @@ This silver headband grants a +3 competence bonus on the wearer’s Charisma-bas
 This black garment, embroidered with a weblike pattern in silk, gives the wearer the ability to climb as if a spider climb spell had been placed upon her. In addition, the cloak grants her immunity to entrapment by web spells or webs of any sort; she can actually move in webs at half her normal speed. Once per day, the wearer of this cloak can cast web. She also gains a +2 luck bonus on all Fortitude saves against poison from spiders. 
 **Requirements** Craft Wondrous Item, spider climb, web; **Cost** 7,000 gp 
 
-Cloak of the Bat 
+++++ [[# cloak-of-the-bat]]Cloak of the Bat 
 **Aura** moderate transmutation; **CL** 7th 
 **Slot** shoulders; **Price** 26,000 gp; **Weight** 1 lb. 
 
 Fashioned of dark brown or black cloth, this cloak bestows a +5 competence bonus on Stealth checks. The wearer is also able to hang upside down from the ceiling, like a bat. 
 
 By holding the edges of the garment, the wearer is able to fly as per the spell (including a +3 bonus on Fly skill checks). If he desires, the wearer can actually polymorph himself into an ordinary bat and fly accordingly (as beast shape III). All possessions worn or carried are part of the transformation. Flying, either with the cloak or in bat form, can be accomplished only in darkness (either under the night sky or in a lightless or near-lightless environment underground). Either of the flying powers is usable for up to 7 minutes at a time, but after a flight of any duration the cloak cannot bestow any flying power for a like period of time. 
-**Requirements** Craft Wondrous Item, beast shape III, fly; 
+**Requirements** Craft Wondrous Item, beast shape III, fly; **Cost** 13,000 gp 
 
-Cost 13,000 gp 
-
-Cloak of Disp lac ement , Maj or 
+++++ [[# cloak-of-displacement-major]]Cloak of Displacement, Major 
 **Aura** moderate illusion; **CL** 7th 
 **Slot** shoulders; **Price** 50,000 gp; **Weight** 1 lb. 
 
 This item appears to be a normal cloak, but on command its magical properties distort and warp light waves. This displacement works just like the displacement spell and lasts for a total of 15 rounds per day, which the wearer can divide up as she sees fit. 
-**Requirements** Craft Wondrous Item, Extend 
+**Requirements** Craft Wondrous Item, Extend Spell, displacement; **Cost** 25,000 gp 
 
-Spell, displacement; **Cost** 25,000 gp 
-
-Cloak of Disp lac ement , Min or 
+++++ [[# cloak-of-displacement-minor]]Cloak of Displacement, Min or 
 **Aura** faint illusion; **CL** 3rd 
 **Slot** shoulders; **Price** 24,000 gp; **Weight** 1 lb. 
 
 This item appears to be a normal cloak, but when worn by a character, its magical properties distort and warp light waves. This displacement works similar to the displacement spell except that it only grants a 20% miss chance on attacks against the wearer. It functions continually. 
 **Requirements** Craft Wondrous Item, displacement; **Cost** 12,000 gp 
 
-Cloak of Elvenkind 
+++++ [[# cloak-of-elvenkind]]Cloak of Elvenkind 
 **Aura** faint illusion; **CL** 3rd 
 **Slot** shoulders; **Price** 2,500 gp; **Weight** 1 lb. 
 
-This cloak of neutral gray cloth is indistinguishable from an ordinary cloak of the same color. However, when worn with the hood drawn up around the head, it gives the wearer a +5 competence bonus on 
-
-Stealth checks. 
+This cloak of neutral gray cloth is indistinguishable from an ordinary cloak of the same color. However, when worn with the hood drawn up around the head, it gives the wearer a +5 competence bonus on Stealth checks. 
 **Requirements** Craft Wondrous Item, invisibility, creator must be an elf; **Cost** 1,250 gp 
 
-Cloak of Et herealness 
+++++ [[# cloak-of-etherealness]]Cloak of Etherealness 
 **Aura** strong transmutation; **CL** 15th 
 **Slot** shoulders; **Price** 55,000 gp; **Weight** 1 lb. 
 
 This silvery-gray cloak seems to absorb light rather than be illuminated by it. On command, the cloak makes its wearer ethereal (as the ethereal jaunt spell). The effect is dismissible. The cloak works for a total of up to 10 minutes per day. This duration need not be continuous. 
 **Requirements** Craft Wondrous Item, ethereal jaunt; **Cost** 27,500 gp 
 
-Cloak of the Manta Ra y 
+++++ [[# cloak-of-the-manta-ray]]Cloak of the Manta Ray 
 **Aura** moderate transmutation; **CL** 9th 
 **Slot** shoulders; **Price** 7,200 gp; **Weight** 1 lb. 
 
@@ -674,28 +668,28 @@ At that time, the cloak of the manta ray adheres to the individual, and he appea
 Although the cloak does not enable the wearer to bite opponents as a manta ray does, it does have a tail spine that can be used to strike at opponents behind the wearer, dealing 1d6 points of damage. This attack can be used in addition to any other attack the character has, using his highest melee attack bonus. The wearer can release his arms from the cloak without sacrificing underwater movement if so desired. 
 **Requirements** Craft Wondrous Item, beast shape II, water breathing; **Cost** 3,600 gp 
 
-Cloak of Resistanc e 
+++++ [[# cloak-of-resistance]]Cloak of Resistance 
 **Aura** faint abjuration; **CL** 5th 
 **Slot** shoulders; **Price** 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5); **Weight** 1 lb. 
 
 These garments offer magic protection in the form of a +1 to +5 resistance bonus on all saving throws (Fortitude, Reflex, and Will). 
 **Requirements** Craft Wondrous Item, resistance, creator’s caster level must be at least three times the cloak’s bonus; **Cost** 500 gp (+1), 2,000 gp (+2), 4,500 gp (+3), 8,000 gp (+4), 12,500 gp (+5) 
 
-Crown of Blasting, Min or 
+++++ [[# crown-of-blasting-minor]]Crown of Blasting, Minor 
 **Aura** Faint evocation; **CL** 6th 
 **Slot** crown; **Weight** 1 lb.; **Price** 6,480 gp 
 
 On command, this simple golden crown projects a blast of searing light (3d8 points of damage) once per day. 
 **Requirements** Craft Wondrous Item, searing light; **Cost** 3,240 gp 
 
-Crown of Blasting, Maj or 
+++++ [[# crown-of-blasting-major]]Crown of Blasting, Major 
 **Aura** Strong evocation; **CL** 17th 
 **Slot** crown; **Weight** 1 lb.; **Price** 23,760 gp 
 
 On command, this eleborate golden crown projects a blast of searing light (5d8 maximized for 40 points of damage) once per day. 
 **Requirements** Craft Wondrous Item, Maximize Spell, searing light; **Cost** 11,880 gp 
 
-Crysta l Ball 
+++++ [[# crystal-ball]]Crystal Ball 
 **Aura** moderate divination; **CL** 10th 
 **Slot** —; **Price** varies; **Weight** 7 lb. 
 
@@ -703,33 +697,26 @@ This is the most common form of scrying device, a crystal sphere about 6 inches 
 
 Certain crystal balls have additional powers that can be used through the crystal ball on the target viewed. 
 
-Crystal Ball Type Market Price 
+||~ Crystal Ball Type||~ Market Price||
+||Crystal ball|| 42,000 gp||
+||Crystal ball with see invisibility|| 50,000 gp||
+||Crystal ball with detect thoughts (Will DC 13 negates)|| 51,000 gp||
+||Crystal ball with telepathy^^*^^|| 70,000 gp||
+||Crystal ball with true seeing|| 80,000 gp||
+||||* The viewer is able to send and receive silent mental messages with the person appearing in the crystal ball. Once per day, the character may attempt to implant a suggestion (as the spell, Will DC 14 negates) as well.||
 
-Crystal ball 42,000 gp 
-
-Crystal ball with see invisibility 50,000 gp 
-
-Crystal ball with detect thoughts (Will DC 13 negates) 51,000 gp 
-
-Crystal ball with telepathy* 70,000 gp 
-
-Crystal ball with true seeing 80,000 gp * The viewer is able to send and receive silent mental messages with the person appearing in the crystal ball. Once per day, the character may attempt to implant a suggestion (as the spell, 
-
-Will DC 14 negates) as well. 
 **Requirements** Craft Wondrous Item, scrying (plus any additional spells put into item); **Cost** 21,000 gp (standard), 25,000 (with see invisibility), 25,500 gp (with detect thoughts), 35,000 gp (with telepathy), 40,000 gp (with true seeing) 
 
-Cube of Frost Resistanc e 
+++++ [[# cube-of-frost-resistance]]Cube of Frost Resistance 
 **Aura** faint abjuration; **CL** 5th 
 **Slot** —; **Price** 27,000 gp; **Weight** 2 lb. 
 
 This cube is activated or deactivated by pressing one side. When activated, it creates a cube-shaped area 10 feet on a side centered on the possessor (or on the cube itself, if the item is later placed on a surface). 
 
 The temperature within this area is always at least 65°F. The field absorbs all cold-based attacks. However, if the field is subjected to more than 50 points of cold damage in 1 round (from one or multiple attacks), it collapses into its portable form and cannot be reactivated for 1 hour. If the field absorbs more than 100 points of cold damage in a 10-round period, the cube is destroyed. 
-**Requirements** Craft Wondrous Item, protection from energy; 
+**Requirements** Craft Wondrous Item, protection from energy; **Cost** 13,500 gp 
 
-Cost 13,500 gp 
-
-Cubic Gat e 
+++++ [[# cubic-gate]]Cubic Gate 
 **Aura** strong conjuration; **CL** 13th 
 **Slot** —; **Price** 164,000 gp; **Weight** 2 lb. 
 
@@ -740,7 +727,7 @@ If a side of the cubic gate is pressed once, it opens a gate to a random point o
 If a side is pressed twice in quick succession, the character so doing is transported to a random point on the other plane, along with all creatures in adjacent squares. The other creatures may avoid this fate by succeeding on DC 23 Will saves. 
 **Requirements** Craft Wondrous Item, plane shift; **Cost** 82,000 gp 
 
-Decant er of End less Wat er 
+++++ [[# decanter-of-endless-water]]Decanter of Endless Water 
 **Aura** moderate transmutation; **CL** 9th 
 **Slot** —; **Price** 9,000 gp; **Weight** 2 lb. 
 
@@ -749,7 +736,7 @@ If the stopper is removed from this ordinary-looking flask and a command word sp
 The geyser effect causes considerable back pressure, requiring the holder to make a DC 12 Strength check to avoid being knocked down. The force of the geyser deals 1d4 points of damage but can only affect one target per round. The command word must be spoken to stop it. 
 **Requirements** Craft Wondrous Item, control water; **Cost** 4,500 gp 
 
-Dim ensiona l Shac kles 
+++++ [[# dimensional-shackles]]Dim ensional Shackles 
 **Aura** moderate abjuration; **CL** 11th 
 **Slot** hands; **Price** 28,000 gp; **Weight** 5 lb. 
 
@@ -758,7 +745,7 @@ These shackles have golden runes traced across their cold iron surface.
 Any creature bound within them is affected as if a dimensional anchor spell were cast upon her (no save). They fit any Small to Large creature. The DC to break or slip out of the shackles is 30. 
 **Requirements** Craft Wondrous Item, dimensional anchor; **Cost** 14,000 gp 
 
-Drums of Panic 
+++++ [[# drums-of-panic]]Drums of Panic 
 **Aura** moderate necromancy; **CL** 7th 
 **Slot** —; **Price** 30,000 gp; **Weight** 10 lb. for the pair. 
 
@@ -767,16 +754,16 @@ These drums are kettle drums (hemispheres about 1-1/2 feet in diameter on stands
 If both of the pair are sounded, all creatures within 120 feet (with the exception of those within a 20-foot-radius safe zone around the drums) are affected as by a fear spell (Will DC 16 partial). Drums of panic can be used once per day. 
 **Requirements** Craft Wondrous Item, fear; **Cost** 15,000 gp 
 
-Dust of App earanc e 
+++++ [[# dust-of-appearance]]Dust of Appearance 
 **Aura** faint conjuration; **CL** 5th 
 **Slot** —; **Price** 1,800 gp; **Weight** — 
 
-This fine powder appears to be a very fine, very light metallic dust. A single handful of this substance flung into the air coats objects within a 10-foot radius, making them visible even if they are invisible. It likewise negates the effects of blur and displacement. In this, it works just like the faerie fire spell. The dust also reveals figments, mirror images, and projected images for what they are. A creature coated with the dust takes a –30 penalty on its Stealth checks. The dust’s effect lasts for 5 minutes. 
+This fine powder appears to be a very fine, very liht metallic dust. A single handful of this substance flung into the air coats objects within a 10-foot radius, making them visible even if they are invisible. It likewise negates the effects of blur and displacement. In this, it works just like the faerie fire spell. The dust also reveals figments, mirror images, and projected images for what they are. A creature coated with the dust takes a –30 penalty on its Stealth checks. The dust’s effect lasts for 5 minutes. 
 
 Dust of appearance is typically stored in small silk packets or hollow bone tubes. 
 **Requirements** Craft Wondrous Item, glitterdust; **Cost** 900 gp 
 
-Dust of Disapp earanc e 
+++++ [[# dust-of-disappearance]]Dust of Disappearance 
 **Aura** moderate illusion; **CL** 7th 
 **Slot** —; **Price** 3,500 gp; **Weight** — 
 
@@ -785,7 +772,7 @@ This dust looks just like dust of appearance and is typically stored in the same
 The greater invisibility bestowed by the dust lasts for 2d6 rounds. The invisible creature doesn’t know when the duration will end. 
 **Requirements** Craft Wondrous Item, greater invisibility; **Cost** 1,750 gp 
 
-Dust of Dryness 
+++++ [[# dust-of-dryness]]Dust of Dryness 
 **Aura** moderate transmutation; **CL** 11th 
 **Slot** —; **Price** 850 gp; **Weight** — 
 
@@ -796,18 +783,16 @@ The dust affects only water (fresh, salt, alkaline), not other liquids.
 If the dust is employed against an elemental with the water subtype, the creature must make a DC 18 Fortitude save or be destroyed. The dust deals 5d6 points of damage to the creature even if its saving throw succeeds. 
 **Requirements** Craft Wondrous Item, control water; **Cost** 425 gp 
 
-Dust of Illusion 
+++++ [[# dust-of-illusion]]Dust of Illusion 
 **Aura** faint illusion; **CL** 6th 
 **Slot** —; **Price** 1,200 gp; **Weight** — 
 
 This unremarkable powder resembles chalk dust or powdered graphite. 
 
 Stare at it, however, and the dust changes color and form. Put dust of illusion on a creature, and that creature is affected as if by a disguise self glamer, with the individual who sprinkles the dust envisioning the illusion desired. An unwilling target is allowed a DC 11 Reflex save to avoid the dust. The glamer lasts for 2 hours. 
-**Requirements** Craft Wondrous Item, disguise self; 
+**Requirements** Craft Wondrous Item, disguise self; **Cost** 600 gp 
 
-Cost 600 gp 
-
-Dust of Trac elessn ess 
+++++ [[# dust-of-tracelessness]]Dust of Tracelessness 
 **Aura** faint transmutation; **CL** 3rd 
 **Slot** —; **Price** 250 gp; **Weight** — 
 
@@ -818,23 +803,21 @@ Tossing a handful of this dust into the air causes a chamber of up to 100 square
 A handful of dust sprinkled along a trail causes evidence of the passage of as many as a dozen men and horses to be obliterated for 250 feet back into the distance. The results of the dust are instantaneous, and no magical aura lingers afterward from this use of the dust. Survival checks made to track a quarry across an area affected by this dust have a DC 20 higher than normal. 
 **Requirements** Craft Wondrous Item, pass without trace; **Cost** 125 gp 
 
-Effici ent Quiver 
+++++ [[# efficient-quiver]]Efficient Quiver 
 **Aura** moderate conjuration; **CL** 9th 
 **Slot** —; **Price** 1,800 gp; **Weight** 2 lb. 
 
 This appears to be a typical arrow container capable of holding about 20 arrows. It has three distinct portions, each with a nondimensional space allowing it to store far more than would normally be possible. The first and smallest one can contain up to 60 objects of the same general size and shape as an arrow. The second slightly longer compartment holds up to 18 objects of the same general size and shape as a javelin. The third and longest portion of the case contains as many as 6 objects of the same general size and shape as a bow (spears, staffs, or the like). Once the owner has filled it, the quiver can quickly produce any item she wishes that is within the quiver, as if from a regular quiver or scabbard. The efficient quiver weighs the same no matter what’s placed inside it. 
 **Requirements** Craft Wondrous Item, secret chest; **Cost** 900 gp 
 
-Ef reeti Bott le 
+++++ [[# efreeti-bottle]]Efreeti Bottle 
 **Aura** strong conjuration; **CL** 14th 
 **Slot** —; **Price** 145,000 gp; **Weight** 1 lb. 
 
 This item is typically fashioned of brass or bronze, with a lead stopper bearing special seals. A thin stream of smoke is often seen issuing from it. The bottle can be opened once per day. When opened, the efreeti imprisoned within issues from the bottle instantly. There is a 10% chance (01–10 on d%) that the efreeti is insane and attacks immediately upon being released. There is also a 10% chance (91–100) that the efreeti of the bottle grants three wishes. In either case, the efreeti afterward disappears forever. The other 80% of the time (11–90), the inhabitant of the bottle loyally serves the character for up to 10 minutes per day (or until the efreeti’s death), doing as she commands. Roll each day the bottle is opened for that day’s effect. 
-**Requirements** Craft Wondrous Item, summon monster 
+**Requirements** Craft Wondrous Item, summon monster VII; **Cost** 72,500 gp 
 
-VII; **Cost** 72,500 gp 
-
-Elementa l Gem 
+++++ [[# elemental-gem]]Elemental Gem 
 **Aura** moderate conjuration; **CL** 11th 
 **Slot** —; **Price** 2,250 gp; **Weight** — 
 
@@ -847,35 +830,35 @@ When the gem is crushed, smashed, or broken (a standard action), a Large element
 The coloration of the gem varies with the type of elemental it summons. Air elemental gems are transparent, earth elemental gems are light brown, fire elemental gems are reddish orange, and water elemental gems are blue-green. 
 **Requirements** Craft Wondrous Item, summon nature’s ally V; **Cost** 1,125 gp 
 
-Elixi r of Fire Breat h 
+++++ [[# elixir-of-fire-breath]]Elixir of Fire Breath 
 **Aura** moderate evocation; **CL** 11th 
 **Slot** —; **Price** 1,100 gp; **Weight** — 
 
 This strange elixir bestows upon the drinker the ability to spit gouts of flame. He can breathe fire up to three times, each time dealing 4d6 points of fire damage to a single target up to 25 feet away. The victim can attempt a DC 13 Reflex save for half damage. Unused blasts dissipate 1 hour after the liquid is consumed. 
 **Requirements** Craft Wondrous Item, scorching ray; **Cost** 550 gp 
 
-Elixi r of Hiding 
+++++ [[# elixir-of-hiding]]Elixir of Hiding 
 **Aura** faint illusion; **CL** 5th 
 **Slot** —; **Price** 250 gp; **Weight** — 
 
 A character drinking this liquid gains an intuitive ability to Stealth (+10 competence bonus on Stealth checks for 1 hour). 
 **Requirements** Craft Wondrous Item, invisibility; **Cost** 125 gp 
 
-Elixi r of Love 
+++++ [[# elixir-of-love]]Elixir of Love 
 **Aura** faint transmutation; **CL** 4th 
 **Slot** —; **Price** 150 gp; **Weight** — 
 
 This sweet-tasting liquid causes the character drinking it to become charmed with the first creature she sees after consuming the draft (as charm person—the drinker must be a humanoid of Medium or smaller size, Will DC 14 negates). The charm effect wears off in 1d3 hours. 
 **Requirements** Craft Wondrous Item, charm person; **Cost** 75 gp 
 
-Elixi r of Swimming 
+++++ [[# elixir-of-swimming]]Elixir of Swimming 
 **Aura** faint illusion; **CL** 2nd 
 **Slot** —; **Price** 250 gp; **Weight** — 
 
 This elixir bestows swimming ability. An almost imperceptible magic sheath surrounds the drinker, allowing him to glide through the water easily (+10 competence bonus on Swim checks for 1 hour). 
 **Requirements** Craft Wondrous Item, creator must have 5 ranks in the Swim skill; **Cost** 125 gp 
 
-Elixi r of Truth 
+++++ [[# elixir-of-truth]]Elixir of Truth 
 **Aura** faint enchantment; **CL** 5th 
 **Slot** —; **Price** 500 gp; **Weight** — 
 
@@ -884,21 +867,21 @@ This elixir forces the individual drinking it to say nothing but the truth for 1
 She is compelled to answer any questions put to her in that time, but with each question she is free to make a separate DC 13 Will save. If one of these secondary saves is successful, she doesn’t break free of the truthcompelling enchantment but also doesn’t have to answer that particular question (if she does answer, she must tell the truth). No more than one question can be asked each round. This is a mind-affecting compulsion enchantment. 
 **Requirements** Craft Wondrous Item, zone of truth; **Cost** 250 gp 
 
-Elixi r of Tumb ling 
+++++ [[# elixir-of-tumbling]]Elixir of Tumbling 
 **Aura** faint illusion; **CL** 5th 
 **Slot** —; **Price** 250 gp; **Weight** — 
 
 This draught of liquid grants the drinker the ability to tumble about, avoiding attacks and moving carefully across nearly any surface, granting a +10 competence bonus on Acrobatics checks for 1 hour. 
 **Requirements** Craft Wondrous Item, cat’s grace; **Cost** 125 gp 
 
-Elixi r of Vision 
+++++ [[# elixir-of-vision]]Elixir of Vision 
 **Aura** faint divination; **CL** 2nd 
 **Slot** —; **Price** 250 gp; **Weight** — 
 
 Drinking this elixir grants the imbiber the ability to notice acute details with great accuracy (+10 competence bonus on Perception checks for 1 hour). 
 **Requirements** Craft Wondrous Item, true seeing; **Cost** 125 gp 
 
-Eversm oking Bott le 
+++++ [[# eversmoking-bottle]]Eversmoking Bottle 
 **Aura** faint transmutation; **CL** 3rd 
 **Slot** —; **Price** 5,400 gp; **Weight** 1 lb. 
 
@@ -907,7 +890,7 @@ This metal urn is identical in appearance to an efreeti bottle, except that it d
 The bottle must be resealed by a command word, after which the smoke dissipates normally. A moderate wind (11+ mph) disperses the smoke in 4 rounds; a strong wind (21+ mph) disperses the smoke in 1 round. 
 **Requirements** Craft Wondrous Item, pyrotechnics; **Cost** 2,700 gp 
 
-Eyes of Charming 
+++++ [[# eyes-of-charming]]Eyes of Charming 
 **Aura** moderate enchantment; **CL** 7th 
 **Slot** eyes; **Price** 56,000 gp for a pair; **Weight** — 
 
@@ -916,39 +899,35 @@ These two crystal lenses fit over the user’s eyes. The wearer is able to use c
 Those failing a DC 16 Will save are charmed as per the spell. If the wearer has only one lens, the DC of the saving throw is reduced to 10. 
 **Requirements** Craft Wondrous Item, Heighten Spell, charm person; **Cost** 28,000 gp 
 
-Eyes of Doom 
+++++ [[# eyes-of-doom]]Eyes of Doom 
 **Aura** moderate necromancy; **CL** 11th 
 **Slot** eyes; **Price** 25,000 gp; **Weight** — 
 
 These crystal lenses fit over the user’s eyes, enabling him to cast doom upon those around him (one target per round) as a gaze attack, except that the wearer must take a standard action, and those merely looking at the wearer are not affected. Those failing a DC 11 Will save are affected as by the doom spell. If the wearer has only one lens, the DC of the saving throw is reduced to 10. However, if the wearer has both lenses, he gains the additional power of a continual deathwatch effect and can use fear (Will DC 16 partial) as a normal gaze attack once per week. 
-**Requirements** Craft Wondrous Item, doom, deathwatch, fear; 
+**Requirements** Craft Wondrous Item, doom, deathwatch, fear; **Cost** 12,500 gp 
 
-Cost 12,500 gp 
-
-Eyes of the Ea gle 
+++++ [[# eyes-of-the-eagle]]Eyes of the Eagle 
 **Aura** faint divination; **CL** 3rd 
 **Slot** eyes; **Price** 2,500 gp; **Weight** — 
 
 These items are made of special crystal and fit over the eyes of the wearer. These lenses grant a +5 competence bonus on Perception checks. Wearing only one of the pair causes a character to become dizzy and, in effect, stunned for 1 round. Thereafter, the wearer can use the single lens without being stunned so long as she covers her other eye. Of course, she can remove the single lens and see normally at any time, or wear both lenses to end or avoid the dizziness. 
-**Requirements** Craft Wondrous Item, clairaudience/clairvoyance; 
+**Requirements** Craft Wondrous Item, clairaudience/clairvoyance; **Cost** 1,250 gp 
 
-Cost 1,250 gp 
-
-Ga unt let of Rust 
+++++ [[# gauntlet-of-rust]]Ga untlet of Rust 
 **Aura** moderate transmutation; **CL** 7th 
 **Slot** hands; **Price** 11,500 gp; **Weight** 2 lb. 
 
 This single metal gauntlet looks rusted and pitted but is actually quite powerful. Once per day, it can affect an object as with the rusting grasp spell. It also completely protects the wearer and her gear from rust (magical or otherwise), including the attack of a rust monster. 
 **Requirements** Craft Wondrous Item, rusting grasp; **Cost** 5,750 gp 
 
-Gem of Seeing 
+++++ [[# gem-of-seeing]]Gem of Seeing 
 **Aura** moderate divination; **CL** 10th 
 **Slot** —; **Price** 75,000 gp; **Weight** — 
 
 This finely cut and polished stone is indistinguishable from an ordinary jewel in appearance. When it is gazed through, a gem of seeing enables the user to see as though she were affected by the true seeing spell. A gem of seeing can be used for as much as 30 minutes a day, divided up into periods of minutes or rounds as the user sees fit. 
 **Requirements** Craft Wondrous Item, true seeing; **Cost** 37,500 gp 
 
-Gloves of Arrow Sna ring 
+++++ [[# gloves-of-arrow-snaring]]Gloves of Arrow Snaring 
 **Aura** faint abjuration; **CL** 3rd 
 **Slot** hands; **Price** 4,000 gp; **Weight** — 
 
@@ -957,53 +936,49 @@ Once snugly worn, these gloves seem to meld with the hands, becoming almost invi
 Arrows feat, even if he does not meet the prerequisites for it. Both gloves must be worn for the magic to be effective. At least one hand must be free to take advantage of the magic. 
 **Requirements** Craft Wondrous Item, shield; **Cost** 2,000 gp 
 
-Glove of Storing 
+++++ [[# glove-of-storing]]Glove of Storing 
 **Aura** faint transmutation; **CL** 6th 
 **Slot** hands; **Price** 10,000 gp (one glove); **Weight** — 
 
 This device is a simple leather glove. On command, one item held in the hand wearing the glove disappears. The item can weigh no more than 20 pounds and must be able to be held in one hand. While stored, the item has negligible weight. With a snap of the fingers wearing the glove, the item reappears. A glove can only store one item at a time. Storing or retrieving the item is a free action. The item is shrunk down so small within the palm of the glove that it cannot be seen. Spell durations are not suppressed, but continue to expire. If an effect is suppressed or dispelled, the stored item appears instantly. 
 **Requirements** Craft Wondrous Item, shrink item; **Cost** 5,000 gp 
 
-Gloves of Swimming and Climbing 
+++++ [[# gloves-of-swimming-and-climbing]]Gloves of Swimming and Climbing 
 **Aura** faint transmutation; **CL** 5th 
 **Slot** hands; **Price** 6,250 gp; **Weight** — 
 
 These apparently normal lightweight gloves grant a +5 competence bonus on Swim checks and Climb checks. Both gloves must be worn for the magic to be effective. 
-**Requirements** Craft Wondrous Item, bull’s strength, cat’s grace; 
+**Requirements** Craft Wondrous Item, bull’s strength, cat’s grace; **Cost** 3,125 gp 
 
-Cost 3,125 gp 
-
-Goggles of Min ute Seeing 
+++++ [[# goggles-of-minute-seeing]]Goggles of Minute Seeing 
 **Aura** faint divination; **CL** 3rd 
 **Slot** eyes; **Price** 1,250 gp; **Weight** — 
 
-The lenses of this item are made of special crystal. When placed over the eyes of the wearer, the lenses enable her to see much better than normal at distances of 1 foot or less, granting her a +5 competence bonus on 
-
-Disable Device checks. Both lenses must be worn for the magic to be effective. 
+The lenses of this item are made of special crystal. When placed over the eyes of the wearer, the lenses enable her to see much better than normal at distances of 1 foot or less, granting her a +5 competence bonus on Disable Device checks. Both lenses must be worn for the magic to be effective. 
 **Requirements** Craft Wondrous Item, true seeing; **Cost** 625 gp 
 
-Goggles of Night 
+++++ [[# goggles-of-night]]Goggles of Night 
 **Aura** faint transmutation; **CL** 3rd 
 **Slot** eyes; **Price** 12,000 gp; **Weight** — 
 
 The lenses of this item are made of dark crystal. Even though the lenses are opaque, when placed over the eyes of the wearer, they enable him to see normally and also grant him 60-foot darkvision. Both lenses must be worn for the magic to be effective. 
 **Requirements** Craft Wondrous Item, darkvision; **Cost** 6,000 gp 
 
-Hand of Glory 
+++++ [[# hand-of-glory]]Hand of Glory 
 **Aura** faint varied; **CL** 5th 
 **Slot** neck; **Price** 8,000 gp; **Weight** 2 lb. 
 
 This mummified human hand hangs by a leather cord around a character’s neck (taking up space as a magic necklace would). If a magic ring is placed on one of the fingers of the hand, the wearer benefits from the ring as if wearing it herself, and it does not count against her two-ring limit. The hand can wear only one ring at a time. Even without a ring, the hand itself allows its wearer to use daylight and see invisibility each once per day. 
 **Requirements** Craft Wondrous Item, animate dead, daylight, detect invisibility; **Cost** 4,000 gp 
 
-Hand of the Mage 
+++++ [[# hand-of-the-mage]]Hand of the Mage 
 **Aura** faint transmutation; **CL** 2nd 
 **Slot** neck; **Price** 900 gp; **Weight** 2 lb. 
 
 This mummified elf hand hangs by a golden chain around a character’s neck (taking up space as a magic necklace would). It allows the wearer to utilize the spell mage hand at will. 
 **Requirements** Craft Wondrous Item, mage hand; **Cost** 450 gp 
 
-Hand y Haversac k 
+++++ [[# handy-haversack]]Handy Haversack 
 **Aura** moderate conjuration; **CL** 9th 
 **Slot** —; **Price** 2,000 gp; **Weight** 5 lb. 
 
@@ -1014,21 +989,21 @@ In fact, each is like a bag of holding and can actually hold material of as much
 While such storage is useful enough, the pack has an even greater power in addition. When the wearer reaches into it for a specific item, that item is always on top. Thus, no digging around and fumbling is ever necessary to find what a haversack contains. Retrieving any specific item from a haversack is a move action, but it does not provoke the attacks of opportunity that retrieving a stored item usually does. 
 **Requirements** Craft Wondrous Item, secret chest; **Cost** 1,000 gp 
 
-Harp of Charming 
+++++ [[# harp-of-charming]]Harp of Charming 
 **Aura** faint enchantment; **CL** 5th 
 **Slot** —; **Price** 7,500 gp; **Weight** 5 lb. 
 
 This instrument is a golden, intricately carved harp. When played, it enables the performer to work one suggestion (as the spell, Will DC 14 negates) into the music for each 10 minutes of playing if he can succeed on a DC 14 Perform (string instruments) check. If the check fails, the audience cannot be affected by any further performances from the harpist for 24 hours. 
 **Requirements** Craft Wondrous Item, suggestion; **Cost** 3,750 gp 
 
-Hat of Dis guis e 
+++++ [[# hat-of-disguise]]Hat of Disguise 
 **Aura** faint illusion; **CL** 1st 
 **Slot** head; **Price** 1,800 gp; **Weight** — 
 
 This apparently normal hat allows its wearer to alter her appearance as with a disguise self spell. As part of the disguise, the hat can be changed to appear as a comb, ribbon, headband, cap, coif, hood, helmet, and so on. 
 **Requirements** Craft Wondrous Item, disguise self; **Cost** 900 gp 
 
-Headband of Alluring Charisma 
+++++ [[# headband-of-alluring-charisma]]Headband of Alluring Charisma 
 **Aura** moderate transmutation; **CL** 8th 
 **Slot** headband; **Price** 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6); **Weight** 1 lb. 
 
@@ -1037,26 +1012,28 @@ This attractive silver headband has a small red gem set so that it rests upon th
 The headband grants the wearer an enhancement bonus to Charisma of +2, +4, or +6. This bonus is a temporary ability bonus until the headband has been worn for 24 hours. 
 **Requirements** Craft Wondrous Item, eagle’s splendor; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
 
-Headband of Inspi red Wisd om 
+++++ [[# headband-of-inspired-wisdom]]Headband of Inspired Wisdom 
 **Aura** moderate transmutation; **CL** 8th 
 **Slot** headband; **Price** 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6); **Weight** 1 lb. 
 
 This simple bronze headband has a small green gem set so that it rests upon the forehead of the wearer. The headband grants the wearer an enhancement bonus to Wisdom of +2, +4, or +6. This bonus is a temporary ability bonus until the headband has been worn for 24 hours. 
 **Requirements** Craft Wondrous Item, owl’s wisdom; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
 
-Headband of Menta l Prowess 
+++++ [[# headband-of-mental-prowess]]Headband of Mental Prowess 
 **Aura** moderate transmutation; **CL** 12th 
 **Slot** headband; **Price** 10,000 gp (+2), 40,000 gp (+4), 90,000 gp (+6); **Weight** 1 lb. 
 
 This simple copper headband has a small yellow gem set so that it rests upon the forehead of the wearer. The headband grants the wearer an enhancement bonus to two mental ability scores (Intelligence, Wisdom, or Charisma) of +2, +4, or +6. This bonus is a temporary ability bonus until the headband has been worn for 24 hours. These bonuses are chosen when the headband is created and cannot be changed. If the headband grants a bonus to Intelligence, it also grants skill ranks as a headband of vast intelligence. 
-**Requirements** Craft Wondrous Item, eagle’s splendor, fox’s cunning, and/or owl’s wisdom; **Cost** 5,000 gp (+2), 20,000 gp (+4), 45,000 gp (+6) headband of Menta l Superiorit y 
+**Requirements** Craft Wondrous Item, eagle’s splendor, fox’s cunning, and/or owl’s wisdom; **Cost** 5,000 gp (+2), 20,000 gp (+4), 45,000 gp (+6) 
+
+++++ [[# headband-of-mental-superiority]]Headband of Mental Superiority 
 **Aura** moderate transmutation; **CL** 16th 
 **Slot** headband; **Price** 16,000 gp (+2), 64,000 gp (+4), 144,000 gp (+6); **Weight** 1 lb. 
 
 This ornate platinum headband has a small white gem set so that it rests upon the forehead of the wearer. The headband grants the wearer an enhancement bonus to all mental ability scores (Intelligence, Wisdom, and Charisma) of +2, +4, or +6. This bonus is a temporary ability bonus until the headband has been worn for 24 hours. The headband also grants skill ranks as a headband of vast intelligence. 
 **Requirements** Craft Wondrous Item, eagle’s splendor, fox’s cunning, owl’s wisdom; **Cost** 8,000 gp (+2), 32,000 gp (+4), 77,000 gp (+6) 
 
-Headband of Vast Int elligenc e 
+++++ [[# headband-of-vast-intelligence]]Headband of Vast Intelligence 
 **Aura** moderate transmutation; **CL** 8th 
 **Slot** headband; **Price** 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6); **Weight** 1 lb. 
 
@@ -1065,37 +1042,35 @@ This intricate gold headband has a small blue gem set so that it rests upon the 
 A headband of vast intelligence has one skill associated with it per +2 bonus it grants. After being worn for 24 hours, the headband grants a number of skill ranks in those skills equal to the wearer’s total Hit Dice. These ranks do not stack with the ranks a creature already possesses. These skills are chosen when the headband is created. If no skill is listed, the headband is assumed to grant skill ranks in randomly determined Knowledge skills. 
 **Requirements** Craft Wondrous Item, fox’s cunning; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
 
-Helm of Comp rehend Lan guages and Read Magic 
+++++ [[# helm-of-comprehend-languages-and-read-magic]]Helm of Comprehend Languages and Read Magic 
 **Aura** faint divination; **CL** 4th 
 **Slot** head; **Price** 5,200 gp; **Weight** 3 lb. 
 
 Appearing as a normal helmet, a helm of comprehend languages and read magic grants its wearer the ability to understand the spoken words of any creature and to read text in any language and any magical writing. The wearer gains a +5 competence bonus on Linguistics checks to understand messages written in incomplete, archaic, or exotic forms. Note that understanding a magical text does not necessarily imply spell use. 
 **Requirements** Craft Wondrous Item, comprehend languages, read magic; **Cost** 2,600 gp 
 
-Helm of Telepat hy 
+++++ [[# helm-of-telepathy]]Helm of Telepathy 
 **Aura** faint divination and enchantment; **CL** 5th 
 **Slot** head; **Price** 27,000 gp; **Weight** 3 lb. 
 
 The wearer can use detect thoughts at will. Furthermore, he can send a telepathic message to anyone whose surface thoughts he is reading (allowing two-way communication). Once per day, the wearer of the helm can implant a suggestion (as the spell, Will DC 14 negates) along with his telepathic message. 
-**Requirements** Craft Wondrous Item, detect thoughts, suggestion; 
+**Requirements** Craft Wondrous Item, detect thoughts, suggestion; **Cost** 13,500 gp 
 
-Cost 13,500 gp 
-
-Helm of Teleportation 
+++++ [[# helm-of-teleportation]]Helm of Teleportation 
 **Aura** moderate conjuration; **CL** 9th 
 **Slot** —; **Price** 73,500 gp; **Weight** 3 lb. 
 
 A character wearing this device may teleport three times per day, exactly as if he had cast the spell of the same name. 
 **Requirements** Craft Wondrous Item, teleport; **Cost** 36,750 gp 
 
-Helm of Und erwat er Action 
+++++ [[# helm-of-underwater-action]]Helm of Underwater Action 
 **Aura** faint transmutation; **CL** 5th 
 **Slot** helmet; **Price** 35,000 gp; **Weight** 3 lb. 
 
 The wearer of this helmet can see underwater. Drawing the small lenses in compartments on either side into position before the wearer’s eyes activates the visual properties of the helm, allowing her to see five times farther than water and light conditions would allow for normal human vision. (Weeds, obstructions, and the like block vision in the usual manner.) If the command word is spoken, the helm of underwater action gives the wearer a 30 foot swim speed and creates a globe of air around the wearer’s head and maintains it until the command word is spoken again, enabling her to breathe freely. 
 **Requirements** Craft Wondrous Item, water breathing; **Cost** 17,500 gp 
 
-Horn of Blasting 
+++++ [[# horn-of-blasting]]Horn of Blasting 
 **Aura** moderate evocation; **CL** 7th 
 **Slot** —; **Price** 20,000 gp; **Weight** 1 lb. 
 
@@ -1104,78 +1079,44 @@ This horn appears to be a normal trumpet. It can be sounded as a normal horn, bu
 If a horn of blasting is used magically more than once in a given day, there is a 20% cumulative chance with each extra use that it explodes and deals 10d6 points of damage to the person sounding it. 
 **Requirements** Craft Wondrous Item, shout; **Cost** 10,000 gp 
 
-Horn of Blasting, Great er 
+++++ [[# horn-of-blasting-greater]]Horn of Blasting, Greater 
 **Aura** strong evocation; **CL** 16th 
 **Slot** —; **Price** 70,000 gp; **Weight** 1 lb. 
 
 This horn functions as a horn of blasting, except that it deals 10d6 points of sonic damage, stuns creatures for 1 round, and deafens them for 4d6 rounds (a DC 19 Fortitude reduces the damage by half and negates the stunning and deafening). Crystalline objects take 16d6 points of sonic damage as described for the horn of blasting. A greater horn of blasting also has a 20% cumulative chance of exploding. 
 **Requirements** Craft Wondrous Item, greater shout; **Cost** 35,000 gp 
 
-Horn of Fog 
+++++ [[# horn-of-fog]]Horn of Fog 
 **Aura** faint conjuration; **CL** 3rd 
 **Slot** —; **Price** 2,000 gp; **Weight** 1 lb. 
 
 This small bugle allows its possessor to blow forth a thick cloud of heavy fog similar to that of an obscuring mist spell. The fog covers a 10-foot square next to the horn blower each round that the user continues to blow the horn; fog clouds travel 10 feet each round in a straight line from the emanation point unless blocked by something substantial such as a wall. The device makes a deep, foghorn-like noise, with the note dropping abruptly to a lower register at the end of each blast. The fog dissipates after 3 minutes. A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind (21+ mph) disperses the fog in 1 round. 
 **Requirements** Craft Wondrous Item, obscuring mist; **Cost** 1,000 gp 
 
-Horn of Goodn ess /Evil 
+++++ [[# horn-of-goodness-evil]]Horn of Goodness/Evil 
 **Aura** faint abjuration; **CL** 6th 
 **Slot** —; **Price** 6,500 gp; **Weight** 1 lb. 
 
 This trumpet adapts itself to its owner, so it produces either a good or an evil effect depending on the owner’s alignment. If the owner is neither good nor evil, the horn has no power whatsoever. If he is good, then blowing the horn has the effect of a magic circle against evil. If he is evil, then blowing the horn has the effect of a magic circle against good. In either case, this ward lasts for 1 hour. The horn can be blown once per day. 
 **Requirements** Craft Wondrous Item, magic circle against good, magic circle against evil; **Cost** 3,250 gp 
 
-Horseshoes of Speed 
+++++ [[# horseshoes-of-speed]]Horseshoes of Speed 
 **Aura** faint transmutation; **CL** 3rd 
 **Slot** feet; **Price** 3,000 gp; **Weight** 12 lb. (for four). 
 
 These iron shoes come in sets of four like ordinary horseshoes. When affixed to an animal’s hooves, they increase the animal’s base land speed by 30 feet; this counts as an enhancement bonus. As with other effects that increase speed, jumping distances increase proportionally. All four shoes must be worn by the same animal for the magic to be effective. 
 **Requirements** Craft Wondrous Item, haste; **Cost** 1,500 gp 
 
-Horseshoes of a Zephyr 
+++++ [[# horseshoes-of-a-zephyr]]Horseshoes of a Zephyr 
 **Aura** faint transmutation; **CL** 3rd 
 **Slot** feet; **Price** 6,000 gp; **Weight** 4 lb. (for four). 
 
 These four iron shoes are affixed like normal horseshoes. They allow a horse to travel without actually touching the ground. The horse must still run above (always around 4 inches above) a roughly horizontal surface. 
 
-This means that nonsolid or unstable surfaces can be crossed, and that movement is possible without leaving tracks on any sort of ground. The 
-
-Color Shape Effect Market Price 
-
-Clear Spindle Sustains creature without food or water 4,000 gp 
-
-Dusty rose Prism +1 insight bonus to AC 5,000 gp 
-
-Deep red Sphere +2 enhancement bonus to Dexterity 8,000 gp 
-
-Incandescent blue Sphere +2 enhancement bonus to Wisdom 8,000 gp 
-
-Pale blue Rhomboid +2 enhancement bonus to Strength 8,000 gp 
-
-Pink Rhomboid +2 enhancement bonus to Constitution 8,000 gp 
-
-Pink and green Sphere +2 enhancement bonus to Charisma 8,000 gp 
-
-Scarlet and blue Sphere +2 enhancement bonus to Intelligence 8,000 gp 
-
-Dark blue Rhomboid Alertness (as the feat) 10,000 gp 
-
-Iridescent Spindle Sustains creature without air 18,000 gp 
-
-Pale lavender Ellipsoid Absorbs spells of 4th level or lower1 20,000 gp 
-
-Pearly white Spindle Regenerate 1 point of damage per hour 20,000 gp 
-
-Pale green Prism +1 competence bonus on attack rolls, saves, skill checks, and ability checks 30,000 gp 
-
-Orange Prism +1 caster level 30,000 gp 
-
-Vibrant purple Prism Stores three levels of spells, as a ring of spell storing 36,000 gp 
-
-Lavender and green Ellipsoid Absorbs spells of 8th level or lower2 40,000 gp 1 After absorbing 20 spell levels, the stone burns out and turns to dull gray, forever useless. 2 After absorbing 50 spell levels, the stone burns out and turns dull gray, forever useless. horse moves at its normal base land speed. All four shoes must be worn by the same animal for the magic to be effective. 
+This means that nonsolid or unstable surfaces can be crossed, and that movement is possible without leaving tracks on any sort of ground. The horse moves at its normal base land speed. All four shoes must be worn by the same animal for the magic to be effective. 
 **Requirements** Craft Wondrous Item, levitate; **Cost** 3,000 gp 
 
-Inc ense of Meditation 
+++++ [[# incense-of-meditation]]Incense of Meditation 
 **Aura** moderate enchantment; **CL** 7th 
 **Slot** —; **Price** 4,900 gp; **Weight** 1 lb. 
 
@@ -1188,16 +1129,37 @@ Spell feat. However, all the spells prepared in this way are at their normal lev
 Each block of incense burns for 8 hours, and the effects persist for 24 hours. 
 **Requirements** Craft Wondrous Item, Maximize Spell, bless; **Cost** 2,450 gp 
 
-Ioun Stones 
+++++ [[# ioun-stones]]Ioun Stones 
 **Aura** moderate varied; **CL** 12th 
 **Slot** —; **Price** varies; **Weight** — 
 
 These crystalline stones always float in the air and must be within 3 feet of their owner to be of any use. When a character first acquires a stone, she must hold it and then release it, whereupon it takes up a circling orbit 1d3 feet from her head. Thereafter, a stone must be grasped or netted to separate it from its owner. The owner may voluntarily seize and stow a stone (to keep it safe while she is sleeping, for example), but she loses the benefits of the stone during that time. Ioun stones have AC 24, 10 hit points, and hardness 5. 
 
 Regeneration from the pearly white ioun stone works like a ring of regeneration. It only cures damage taken while the character is using the stone. The pale lavender and lavender and green stones work like a rod of absorption, but absorbing a spell requires a readied action, and these stones cannot be used to empower spells. Stored spells in the vibrant purple stone must be placed by a spellcaster but can be used by anyone (see ring of minor spell storing). 
+
+||~ Color||~ Shape||~ Effect||~ Market Price||
+||Clear|| Spindle|| Sustains creature without food or water|| 4,000 gp||
+||Dusty rose|| Prism|| +1 insight bonus to AC|| 5,000 gp||
+||Deep red|| Sphere|| +2 enhancement bonus to Dexterity|| 8,000 gp||
+||Incandescent blue|| Sphere|| +2 enhancement bonus to Wisdom|| 8,000 gp||
+||Pale blue|| Rhomboid|| +2 enhancement bonus to Strength|| 8,000 gp||
+||Pink|| Rhomboid|| +2 enhancement bonus to Constitution|| 8,000 gp||
+||Pink and green|| Sphere|| +2 enhancement bonus to Charisma|| 8,000 gp||
+||Scarlet and blue|| Sphere|| +2 enhancement bonus to Intelligence|| 8,000 gp||
+||Dark blue|| Rhomboid|| Alertness (as the feat)|| 10,000 gp||
+||Iridescent|| Spindle|| Sustains creature without air|| 18,000 gp||
+||Pale lavender|| Ellipsoid|| Absorbs spells of 4th level or lower^^1^^|| 20,000 gp||
+||Pearly white|| Spindle|| Regenerate 1 point of damage per hour|| 20,000 gp||
+||Pale green|| Prism|| +1 competence bonus on attack rolls, saves, skill checks, and ability checks|| 30,000 gp||
+||Orange|| Prism|| +1 caster level|| 30,000 gp||
+||Vibrant purple|| Prism|| Stores three levels of spells, as a ring of spell storing|| 36,000 gp||
+||Lavender and green|| Ellipsoid|| Absorbs spells of 8th level or lower^^2^^|| 40,000 gp||
+||||||||1 After absorbing 20 spell levels, the stone burns out and turns to dull gray, forever useless.||
+||||||||2 After absorbing 50 spell levels, the stone burns out and turns dull gray, forever useless.||
+
 **Requirements** Craft Wondrous Item, creator must be 12th level; **Cost** half the market price 
 
-Iron Bands of Binding 
+++++ [[# iron-bands-of-binding]]Iron Bands of Binding 
 **Aura** strong evocation; **CL** 13th 
 **Slot** —; **Price** 26,000 gp; **Weight** 1 lb. 
 
@@ -1206,20 +1168,16 @@ When initially discovered, this very potent item appears to be a 3-inch-diameter
 When the proper command word is spoken and the spherical iron device is hurled at an opponent, the bands expand and then contract to bind the target creature on a successful ranged touch attack. A single Large or smaller creature can be captured thus and held immobile until the command word is spoken to bring the bands into spherical form again. The creature can break (and ruin) the bands with a DC 30 
 
 Strength check or escape them with a DC 30 Escape Artist check. Iron bands of binding are usable once per day. 
-**Requirements** Craft Wondrous 
+**Requirements** Craft Wondrous Item, grasping hand; **Cost** 13,000 gp 
 
-Item, grasping hand; **Cost** 13,000 gp 
-
-Lant ern of Revealing 
+++++ [[# lantern-of-revealing]]Lantern of Revealing 
 **Aura** faint evocation; **CL** 5th 
 **Slot** —; **Price** 30,000 gp; **Weight** 2 lb. 
 
 This lantern operates as a normal hooded lantern. While it is lit, it also reveals all invisible creatures and objects within 25 feet of it, just like the spell invisibility purge. 
-**Requirements** Craft Wondrous Item, invisibility purge; 
+**Requirements** Craft Wondrous Item, invisibility purge; **Cost** 15,000 gp 
 
-Cost 15,000 gp 
-
-Lens of Detection 
+++++ [[# lens-of-detection]]Lens of Detection 
 **Aura** moderate divination; **CL** 9th 
 **Slot** —; **Price** 3,500 gp; **Weight** 1 lb. 
 
@@ -1230,37 +1188,21 @@ It also aids in following tracks, adding a +5 competence bonus on
 Survival checks when tracking. The lens is about 6 inches in diameter and set in a frame with a handle. 
 **Requirements** Craft Wondrous Item, true seeing; **Cost** 1,750 gp 
 
-Mant le of Fait h 
+++++ [[# mantle-of-faith]]Mantle of Faith 
 **Aura** strong abjuration [good]; **CL** 20th 
 **Slot** chest; **Price** 76,000 gp; **Weight** — 
 
 This holy garment, worn over normal clothing, grants damage reduction 5/evil to the character wearing it. 
 **Requirements** Craft Wondrous Item, stoneskin; **Cost** 38,000 gp 
 
-Mant le of Spell Resistanc e 
+++++ [[# mantle-of-spell-resistance]]Mantle of Spell Resistance 
 **Aura** moderate abjuration; **CL** 9th 
 **Slot** chest; **Price** 90,000 gp; **Weight** — 
-
-Necklace 10d6 9d6 8d6 7d6 6d6 5d6 4d6 3d6 2d6 Market Price 
-
-Type I — — — — — 1 — 2 — 1,650 gp 
-
-Type II — — — — 1 — 2 — 2 2,700 gp 
-
-Type III — — — 1 — 2 — 4 — 4,350 gp 
-
-Type IV — — 1 — 2 — 2 — 4 5,400 gp 
-
-Type V — 1 — 2 — 2 — 2 — 5,850 gp 
-
-Type VI 1 — 2 — 2 — 4 — — 8,100 gp 
-
-Type VII 1 2 — 2 — 2 — 2 — 8,700 gp 
 
 This garment, worn over normal clothing or armor, grants the wearer spell resistance 21. 
 **Requirements** Craft Wondrous Item, spell resistance; **Cost** 45,000 gp 
 
-Mas k of the Skull 
+++++ [[# mask-of-the-skull]]Mask of the Skull 
 **Aura** strong necromancy and transmutation; **CL** 13th 
 **Slot** head; **Price** 22,000 gp; **Weight** 3 lb. 
 
@@ -1271,25 +1213,21 @@ Once per day, after it has been worn for at least 1 hour, the mask can be loosed
 If the attack succeeds, the target must make a DC 20 Fortitude save or take 130 points of damage, as if affected by a finger of death spell. If the target succeeds on his saving throw, he nevertheless takes 3d6+13 points of damage. After attacking (whether successful or not), the mask flies back to its user. The mask has AC 16, 10 hit points, and hardness 6. 
 **Requirements** Craft Wondrous Item, animate objects, finger of death, fly; **Cost** 11,000 gp 
 
-Matt ock of the Titans 
+++++ [[# mattock-of-the-titans]]Mattock of the Titans 
 **Aura** strong transmutation; **CL** 16th 
 **Slot** —; **Price** 23,348 gp; **Weight** 120 lb. 
 
 This digging tool is 10 feet long. Any creature of at least Huge size can use it to loosen or tumble earth or earthen ramparts (a 10-foot cube every 10 minutes). It also smashes rock (a 10-foot cube per hour). If used as a weapon, it is the equivalent of a Gargantuan +3 adamantine warhammer, dealing 4d6 points of base damage. 
-**Requirements** Craft Wondrous Item, Craft Magic Arms and 
+**Requirements** Craft Wondrous Item, Craft Magic Arms and Armor, move earth; **Cost** 13,348 gp 
 
-Armor, move earth; **Cost** 13,348 gp 
-
-Maul of the Titans 
+++++ [[# maul-of-the-titans]]Maul of the Titans 
 **Aura** strong evocation; **CL** 15th 
 **Slot** —; **Price** 25,305 gp; **Weight** 160 lb. 
 
 This mallet is 8 feet long. If used as a weapon, it is the equivalent of a +3 greatclub and deals triple damage against inanimate objects. The wielder must have a Strength of at least 18 to wield it properly. Otherwise, she takes a –4 penalty on attack rolls. 
-**Requirements** Craft Wondrous Item, Craft Magic Arms and 
+**Requirements** Craft Wondrous Item, Craft Magic Arms and Armor, clenched fist; **Cost** 12,305 gp 
 
-Armor, clenched fist; **Cost** 12,305 gp 
-
-Meda llion of Thoughts 
+++++ [[# medallion-of-thoughts]]Medallion of Thoughts 
 **Aura** faint divination; **CL** 5th 
 **Slot** neck; **Price** 12,000 gp; **Weight** — 
 
@@ -1298,56 +1236,58 @@ This appears to be a normal pendant disk hung from a neck chain.
 Usually fashioned from bronze, copper, or nickel-silver, the medallion allows the wearer to read the thoughts of others, as with the spell detect thoughts. 
 **Requirements** Craft Wondrous Item, detect thoughts; **Cost** 6,000 gp 
 
-Mirror of Opp osition 
+++++ [[# mirror-of-opposition]]Mirror of Opposition 
 **Aura** strong necromancy; **CL** 15th 
 **Slot** —; **Price** 92,000 gp; **Weight** 45 lb. 
 
 This item resembles a normal mirror about 4 feet long and 3 feet wide. It can be hung or placed on a surface and then activated by speaking a command word. The same command word deactivates the mirror. If a creature sees its reflection in the mirror’s surface, an exact duplicate of that creature comes into being. This opposite immediately attacks the original. The duplicate has all the possessions and powers of its original (including magic). Upon the defeat or destruction of either the duplicate or the original, the duplicate and her items disappear completely. The mirror functions up to four times per day. 
 **Requirements** Craft Wondrous Item, clone; **Cost** 46,000 gp 
 
-Necklac e of Adaptation 
+++++ [[# necklace-of-adaptation]]Necklace of Adaptation 
 **Aura** moderate transmutation; **CL** 7th 
 **Slot** necklace; **Price** 40,000 gp; **Weight** 1 lb. 
 
 This necklace is a heavy chain with a platinum medallion. The magic of the necklace wraps the wearer in a shell of fresh air, making him immune to all harmful vapors and gases (such as cloudkill and stinking cloud effects, as well as inhaled poisons) and allowing him to breathe, even underwater or in a vacuum. 
 **Requirements** Craft Wondrous Item, spell; **Cost** 20,000 gp 
 
-Necklac e of Fireba lls 
+++++ [[# necklace-of-fireballs]] Necklace of Fireballs 
 **Aura** moderate evocation; **CL** 10th 
-**Slot** neck; **Price** 1,650 gp (type I), 2,700 gp (type II), 4,350 gp (type III), 5,400 gp (type IV), 5,850 gp (type V), 8,100 gp (type 
-
-VI), 8,700 gp (type VII); **Weight** 1 lb. 
+**Slot** neck; **Price** 1,650 gp (type I), 2,700 gp (type II), 4,350 gp (type III), 5,400 gp (type IV), 5,850 gp (type V), 8,100 gp (type VI), 8,700 gp (type VII); **Weight** 1 lb. 
 
 This device appears to be nothing but beads on a string, sometimes with the ends tied together to form a necklace. (It does not count as an item worn around the neck for the purpose of determining which of a character’s worn magic items is effective.) If a character holds it, however, all can see the strand as it really is—a golden chain from which hang a number of golden spheres. The spheres are detachable by the wearer (and only by the wearer), who can easily hurl one of them up to 70 feet. When a sphere arrives at the end of its trajectory, it detonates as a fireball spell (Reflex DC 14 half ). 
 
 Spheres come in different strengths, ranging from those that deal 2d6 points of fire damage to those that deal 10d6. The market price of a sphere is 150 gp for each die of damage it deals. 
 
-Each necklace of fireballs contains a combination of spheres of various strengths. Some traditional combinations, designated types I through 
+Each necklace of fireballs contains a combination of spheres of various strengths. Some traditional combinations, designated types I through VII, are detailed below. 
 
-VII, are detailed below. 
+If the necklace is being worn or carried by a character who fails her saving throw against a magical fire attack, the item must make a saving throw as well (with a save bonus of +7). If the necklace fails to save, all its remaining spheres detonate simultaneously, often with regrettable consequences for the wearer.
 
-If the necklace is being worn or carried by a character who fails her saving throw against a magical fire attack, the item must make a saving throw as well (with a save bonus of +7). If the necklace fails to save, all its remaining spheres detonate simultaneously, often with regrettable consequences for the wearer. 
-**Requirements** Craft Wondrous Item, fireball; **Cost** 825 gp (type 
+||~ Necklace||~ 10d6||~ 9d6||~ 8d6||~ 7d6||~ 6d6||~ 5d6||~ 4d6||~ 3d6||~ 2d6||~ Market Price||
+||Type I||—||—||—||—||—||1||—||2||—||1,650 gp||
+||Type II||—||—||—||—||1||—||2||—||2||2,700 gp||
+||Type III||—||—||—||1||—||2||—||4||—||4,350 gp||
+||Type IV||—||—||1||—||2||—||2||—||4||5,400 gp||
+||Type V||—||1||—||2||—||2||—||2||—||5,850 gp||
+||Type VI||1||—||2||—||2||—||4||—||—||8,100 gp||
+||Type VII||1||2||—||2||—||2||—||2||—||8,700 gp||
+ 
+**Requirements** Craft Wondrous Item, fireball; **Cost** 825 gp (type I), 1,350 gp (type II), 2,175 gp (type III), 2,700 gp (type IV), 2,925 gp (type V), 4,050 gp (type VI), 4,350 gp (type VII) 
 
-I), 1,350 gp (type II), 2,175 gp (type III), 2,700 gp (type IV), 2,925 gp (type V), 4,050 gp (type VI), 4,350 gp (type VII) 
-
-Orb of Storms 
+++++ [[# orb-of-storms]]Orb of Storms 
 **Aura** strong varied; **CL** 18th 
 **Slot** —; **Price** 48,000 gp; **Weight** 6 lb. 
 
 This glass sphere is 8 inches in diameter. The possessor can call forth all manner of weather, even supernaturally destructive storms. Once per day, she can call upon the orb to use a control weather spell. Once per month, she can conjure a storm of vengeance. The possessor of the orb is continually protected by an endure elements effect. 
 **Requirements** Craft Wondrous Item, control weather, endure elements, storm of vengeance; **Cost** 24,000 gp 
 
-Pearl of Power 
+++++ [[# pearl-of-power]]Pearl of Power 
 **Aura** strong transmutation; **CL** 17th 
-**Slot** —; **Price** 1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th), 49,000 gp (7th), 64,000 gp (8th), 81,000 gp (9th), 70,000 gp (two spells); 
-
-Weight — 
+**Slot** —; **Price** 1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th), 49,000 gp (7th), 64,000 gp (8th), 81,000 gp (9th), 70,000 gp (two spells); **Weight** — 
 
 This seemingly normal pearl of average size and luster is a potent aid to all spellcasters who prepare spells (clerics, druids, rangers, paladins, and wizards). Once per day on command, a pearl of power enables the possessor to recall any one spell that she had prepared and then cast. The spell is then prepared again, just as if it had not been cast. The spell must be of a particular level, depending on the pearl. Different pearls exist for recalling one spell per day of each level from 1st through 9th and for the recall of two spells per day (each of a different level, 6th or lower). 
 **Requirements** Craft Wondrous Item, creator must be able to cast spells of the spell level to be recalled; **Cost** 500 gp (1st), 2,000 gp (2nd), 4,500 gp (3rd), 8,000 gp (4th), 12,500 gp (5th), 18,000 gp (6th), 24,500 gp (7th), 32,000 gp (8th), 40,500 gp (9th), 35,000 gp (two spells) 
 
-Pearl of the Sirin es 
+++++ [[# pearl-of-the-sirines]]Pearl of the Sirines 
 **Aura** moderate abjuration and transmutation; **CL** 8th 
 **Slot** —; **Price** 15,300 gp; **Weight** — 
 
@@ -1356,56 +1296,56 @@ This normal-seeming pearl is beautiful and worth at least 1,000 gp on that basis
 The pearl enables its possessor to breathe in water as if she were in clean, fresh air. Her swim speed is 60 feet, and she can cast spells and act underwater without hindrance. 
 **Requirements** Craft Wondrous Item, freedom of movement, water breathing; **Cost** 8,150 gp 
 
-Periapt of Health 
+++++ [[# periapt-of-health]]Periapt of Health 
 **Aura** faint conjuration; **CL** 5th 
 **Slot** neck; **Price** 7,500 gp; **Weight** — 
 
 The wearer of this blue gem on a silver chain is immune to disease, including supernatural diseases. 
 **Requirements** Craft Wondrous Item, remove disease; **Cost** 3,750 gp 
 
-Periapt of Proof against Pois on 
+++++ [[# periapt-of-proof-against-poison]]Periapt of Proof against Poison 
 **Aura** faint conjuration; **CL** 5th 
 **Slot** neck; **Price** 27,000 gp; **Weight** — 
 
 This item is a brilliant-cut black gem on a delicate silver chain. The wearer is immune to poison, although poisons still active when the periapt is first donned still run their course. 
 **Requirements** Craft Wondrous Item, neutralize poison; **Cost** 13,500 gp 
 
-Periapt of Wound Closure 
+++++ [[# periapt-of-wound-closure]]Periapt of Wound Closure 
 **Aura** moderate conjuration; **CL** 10th 
 **Slot** neck; **Price** 15,000 gp; **Weight** — 
 
 This stone is bright red and dangles on a gold chain. The wearer of this periapt automatically becomes stable if his hit points drop below 0 (but not if the damage is enough to kill the wearer). The periapt doubles the wearer’s normal rate of healing or allows normal healing of wounds that would not do so normally. Hit point damage that involves bleeding is negated for the wearer of the periapt, but he is still susceptible to damage from bleeding that causes Constitution loss, such as that dealt by a wounding weapon. 
 **Requirements** Craft Wondrous Item, heal; **Cost** 7,500 gp 
 
-Phylact ery of Fait hfulness 
+++++ [[# phylactery-of-faithfulness]]Phylactery of Faithfulness 
 **Aura** faint divination; **CL** 1st 
 **Slot** —; **Price** 1,000 gp; **Weight** — 
 
 This item is a small box containing religious scripture affixed to a leather cord and tied around the forehead. There is no mundane way to determine what function this religious item performs until it is worn. The wearer of a phylactery of faithfulness is aware of any action or item that could adversely affect his alignment and his standing with his deity, including magical effects. He acquires this information prior to performing such an action or becoming associated with such an item if he takes a moment to contemplate the act. 
 **Requirements** Craft Wondrous Item, detect chaos, detect evil, detect good, detect law; **Cost** 500 gp 
 
-Phylact ery of Negati ve Chann eling 
+++++ [[phylactery-of-negative-channeling]]Phylactery of Negative Channeling 
 **Aura** moderate necromancy [evil]; **CL** 10th 
 **Slot** phylactery; **Price** 11,000 gp; **Weight** 1/2 lb. 
 
 This item is a boon to any character able to channel negative energy, increasing the amount of damage dealt to living creatures by 2d6. This also increases the amount of damage healed by undead creatures. 
 **Requirements** Craft Wondrous Item, 10th-level cleric; **Cost** 5,500 gp 
 
-Phylact ery of Positi ve Chann eling 
+++++ [[# phylactery-of-positive-channeling]]Phylactery of Positive Channeling 
 **Aura** moderate necromancy [good]; **CL** 10th 
 **Slot** phylactery; **Price** 11,000 gp; **Weight** 1/2 lb. 
 
 This item is a boon to any character able to channel positive energy, increasing the amount of damage dealt to undead creatures by 2d6. This also increases the amount of damage healed by living creatures. 
 **Requirements** Craft Wondrous Item, 10th-level cleric; **Cost** 5,500 gp 
 
-Pip es of Haunting 
+++++ [[# pipes-of-haunting]]Pipes of Haunting 
 **Aura** faint necromancy; **CL** 4th 
 **Slot** —; **Price** 6,000 gp; **Weight** 3 lb. 
 
 This magic item appears to be a small set of pan pipes. When played by a person who succeeds on a DC 15 Perform (wind instruments) check, the pipes create an eerie, spellbinding tune. Those within 30 feet who hear the tune must succeed on a DC 13 Will save or become frightened for 4 rounds. Creatures with 6 or more Hit Dice are unaffected. Pipes of haunting can be sounded twice a day. 
 **Requirements** Craft Wondrous Item, scare; **Cost** 3,000 gp 
 
-Pip es of the Sewers 
+++++ [[# pipes-of-the-sewers]]Pipes of the Sewers 
 **Aura** faint conjuration; **CL** 2nd 
 **Slot** —; **Price** 1,150 gp; **Weight** 3 lb. 
 
@@ -1420,37 +1360,41 @@ Success means that they obey the piper’s telepathic commands so long as he con
 If the rats are under the control of another creature, add the HD of the controller to the Perform check DC. Once control is assumed, another check is required each round to maintain it if the other creature is actively seeking to reassert its control. 
 **Requirements** Craft Wondrous Item, charm animal, summon nature’s ally I, wild empathy ability; **Cost** 575 gp 
 
-Pip es of Sounding 
+++++ [[# pipes-of-sounding]]Pipes of Sounding 
 **Aura** faint illusion; **CL** 2nd 
 **Slot** —; **Price** 1,800 gp; **Weight** 3 lb. 
 
 When played by a character who has the Perform (wind instruments) skill, these pipes create a variety of sounds. The figment sounds are the equivalent of ghost sound (caster level 2nd). 
 **Requirements** Craft Wondrous Item, ghost sound; **Cost** 900 gp 
 
-Rest orati ve Ointm ent 
+++++ [[# restorative-ointment]]Restorative Ointment 
 **Aura** faint conjuration; **CL** 5th 
 **Slot** —; **Price** 4,000 gp; **Weight** 1/2 lb. 
 
 A jar of this unguent is 3 inches in diameter, 1 inch deep, and contains five applications. Placed upon a poisoned wound or swallowed, the ointment detoxifies any poison (as neutralize poison). Applied to a diseased area, it removes disease (as remove disease). Rubbed on a wound, the ointment cures 1d8+5 points of damage (as cure light wounds). 
 **Requirements** Craft Wondrous Item, cure light wounds, neutralize poison, remove disease; **Cost** 2,000 gp 
 
-Robe of the Archma gi 
+++++ [[# robe-of-the-archmagi]]Robe of the Archmagi 
 **Aura** strong varied; **CL** 14th 
 **Slot** body; **Price** 75,000 gp; **Weight** 1 lb. 
 
-This normal-appearing garment can be white (01–45 on d%, good alignment), gray (46–75, neither good nor evil alignment), or black (76–100, evil alignment). Its wearer, if an arcane spellcaster, gains the following powers. * +5 armor bonus to AC. * Spell resistance 18. * +4 resistance bonus on all saving throws. * +2 enhancement bonus on caster level checks made to overcome spell resistance. 
+This normal-appearing garment can be white (01–45 on d%, good alignment), gray (46–75, neither good nor evil alignment), or black (76–100, evil alignment). Its wearer, if an arcane spellcaster, gains the following powers. 
+* +5 armor bonus to AC. 
+* Spell resistance 18. 
+* +4 resistance bonus on all saving throws. 
+* +2 enhancement bonus on caster level checks made to overcome spell resistance. 
 
 If a white robe is donned by an evil character, she immediately gains three permanent negative levels. The reverse is true with respect to a black robe donned by a good character. An evil or good character who puts on a gray robe, or a neutral character who dons either a white or black robe, gains two permanent negative levels. While these negative levels remain as long as the garment is worn and cannot be overcome in any way (including restoration spells), they are immediately removed if the robe is removed. 
 **Requirements** Craft Wondrous Item, antimagic field, mage armor or shield of faith, creator must be of same alignment as robe; **Cost** 37,500 gp 
 
-Robe of Blending 
+++++ [[# robe-of-blending]]Robe of Blending 
 **Aura** moderate illusion; **CL** 10th 
 **Slot** body; **Price** 30,000 gp; **Weight** 1 lb. 
 
 When this robe is put on, the wearer intuitively knows that the garment has very special properties. A robe of blending enables its wearer to appear to be part of his surroundings. This allows him a +10 competence bonus on Stealth checks. The wearer can also adopt the appearance of another creature, as with the disguise self spell, at will. All creatures acquainted with and friendly to the wearer see him normally. 
 **Requirements** Craft Wondrous Item, disguise self; **Cost** 15,000 gp 
 
-Robe of Eyes 
+++++ [[# robe-of-eyes]]Robe of Eyes 
 **Aura** moderate divination; **CL** 11th 
 **Slot** body; **Price** 120,000 gp; **Weight** 1 lb. 
 
@@ -1465,16 +1409,14 @@ Perception checks. She retains her Dexterity bonus to AC even when flatfooted, a
 A light or continual flame spell cast directly on a robe of eyes causes it to be blinded for 1d3 minutes. A daylight spell blinds it for 2d4 minutes. 
 **Requirements** Craft Wondrous Item, true seeing; **Cost** 60,000 gp 
 
-Robe, Monk’s 
+++++ [[# robe-monks]]Robe, Monk’s 
 **Aura** moderate transmutation; **CL** 10th 
 **Slot** body; **Price** 13,000 gp; **Weight** 1 lb. 
 
-This simple brown robe, when worn, confers great ability in unarmed combat. If the wearer has levels in monk, her AC and unarmed damage is treated as a monk of five levels higher. If donned by a character with the Stunning Fist feat, the robe lets her make one additional stunning attack per day. If the character is not a monk, she gains the AC and unarmed damage of a 5th-level monk (although she does not add her 
-
-Wisdom bonus to her AC). This AC bonus functions just like the monk’s AC bonus. 
+This simple brown robe, when worn, confers great ability in unarmed combat. If the wearer has levels in monk, her AC and unarmed damage is treated as a monk of five levels higher. If donned by a character with the Stunning Fist feat, the robe lets her make one additional stunning attack per day. If the character is not a monk, she gains the AC and unarmed damage of a 5th-level monk (although she does not add her Wisdom bonus to her AC). This AC bonus functions just like the monk’s AC bonus. 
 **Requirements** Craft Wondrous Item, righteous might or transformation; **Cost** 6,500 gp 
 
-Robe of Scinti llating Colors 
+++++ [[# robe-of-scintillating-colors]]Robe of Scintillating Colors 
 **Aura** moderate illusion; **CL** 11th 
 **Slot** body; **Price** 27,000 gp; **Weight** 1 lb. 
 
@@ -1485,18 +1427,16 @@ Every round of continuous scintillation of the robe gives the wearer better conc
 The robe illuminates a 30-foot radius continuously. 
 
 The effect can be used no more than a total of 10 rounds per day. 
-**Requirements** Craft Wondrous Item, blur, rainbow pattern; 
+**Requirements** Craft Wondrous Item, blur, rainbow pattern; **Cost** 13,500 gp 
 
-Cost 13,500 gp 
-
-Robe of Sta rs 
+++++ [[# robe-of-stars]]Robe of Stars 
 **Aura** strong varied; **CL** 15th 
 **Slot** body; **Price** 58,000 gp; **Weight** 1 lb. 
 
 This garment is typically black or dark blue and embroidered with small white or silver stars. The robe has three magical powers. * It enables its wearer to travel physically to the Astral Plane, along with all that she is wearing or carrying. * It gives its wearer a +1 luck bonus on all saving throws. * Its wearer can use up to six of the embroidered stars on the chest portion of the robe as +5 shuriken. The robe grants its wearer proficiency with such weapons. Each shuriken disappears after it is used. The stars are replenished once per month. 
 **Requirements** Craft Wondrous Item, magic missile, astral projection or plane shift; **Cost** 29,000 gp 
 
-Rope of Climbing 
+++++ [[# rope-of-climbing]]Rope of Climbing 
 **Aura** faint transmutation; **CL** 3rd 
 **Slot** —; **Price** 3,000 gp; **Weight** 3 lb. 
 
@@ -1509,7 +1449,7 @@ This causes large knots to appear at 1-foot intervals along the rope.
 Knotting shortens the rope to a 50-foot length until the knots are untied, but lowers the DC of Climb checks while using it by 10. A creature must hold one end of the rope when its magic is invoked. 
 **Requirements** Craft Wondrous Item, animate rope; **Cost** 1,500 gp 
 
-Rope of Entan glement 
+++++ [[# rope-of-entanglement]]Rope of Entanglement 
 **Aura** moderate transmutation; **CL** 12th 
 **Slot** —; **Price** 21,000 gp; **Weight** 5 lb. 
 
@@ -1518,7 +1458,7 @@ A rope of entanglement looks just like any other hempen rope about 30 feet long.
 The rope has AC 22, 12 hit points, and hardness 10, and it has damage reduction 5/slashing as well. The rope repairs damage to itself at a rate of 1 point per 5 minutes, but if a rope of entanglement is severed (all 12 hit points lost to damage), it is destroyed. 
 **Requirements** Craft Wondrous Item, animate objects, animate rope, entangle; **Cost** 10,500 gp 
 
-Salve of Slipp erin ess 
+++++ [[# salve-of-slipperiness]]Salve of Slipperiness 
 **Aura** faint conjuration; **CL** 6th 
 **Slot** —; **Price** 1,000 gp; **Weight** — 
 
@@ -1527,85 +1467,79 @@ This substance provides a +20 competence bonus on all Escape Artist checks and a
 Salve of slipperiness is needed to coat the inside of a container that is meant to hold sovereign glue. 
 **Requirements** Craft Wondrous Item, grease; **Cost** 500 gp 
 
-Scabba rd of Keen Ed ges 
+++++ [[# scabbard-of-keen-edges]]Scabbard of Keen Edges 
 **Aura** faint transmutation; **CL** 5th 
 **Slot** —; **Price** 16,000 gp; **Weight** 1 lb. 
 
 This scabbard is fashioned from cured leather and fine silver. It can shrink or enlarge to accommodate any knife, dagger, sword, or similar weapon up to and including a greatsword. Up to three times per day on command, the scabbard casts keen edge on any blade placed within it. 
 **Requirements** Craft Wondrous Item, keen edge; **Cost** 8,000 gp 
 
-Sca rab of Protection 
+++++ [[# scarab-of-protection]]Scarab of Protection 
 **Aura** strong abjuration and necromancy; **CL** 18th 
 **Slot** neck; **Price** 38,000 gp; **Weight** — 
 
 This device appears to be a silver medallion in the shape of a beetle. If it is held for 1 round, an inscription appears on its surface letting the holder know that it is a protective device. 
 
 The scarab’s possessor gains spell resistance 20. The scarab can also absorb energy-draining attacks, death effects, and negative energy effects. Upon absorbing 12 such attacks, the scarab turns to powder and is destroyed. 
-**Requirements** Craft Wondrous Item, death ward, spell resistance; 
+**Requirements** Craft Wondrous Item, death ward, spell resistance; **Cost** 19,000 gp 
 
-Cost 19,000 gp 
-
-Sca rab , Golemban e 
+++++ [[# scarab-golembane]]Scarab, Golembane 
 **Aura** moderate divination; **CL** 8th 
 **Slot** neck; **Price** 2,500 gp; **Weight** — 
 
 This beetle-shaped pin enables its wearer to detect any golem within 60 feet, although he must concentrate (a standard action) in order for the detection to take place. A scarab enables its possessor to combat golems with weapons, unarmed attacks, or natural weapons as if those golems had no damage reduction. 
 **Requirements** Craft Wondrous Item, detect magic, creator must be at least 10th level; **Cost** 1,250 gp 
 
-Silversheen 
+++++ [[# silversheen]]Silversheen 
 **Aura** faint transmutation; **CL** 5th 
 **Slot** —; **Price** 250 gp; **Weight** — 
 
 This substance can be applied to a weapon as a standard action. It will give the weapon the properties of alchemical silver for 1 hour, replacing the properties of any other special material it might have. One vial will coat a single melee weapon or 20 units of ammunition. 
 **Requirements** Craft Wondrous Item; **Cost** 125 gp 
 
-Slipp ers of Spid er Climbing 
+++++ [[# slippers-of-spider-climbing]]Slippers of Spider Climbing 
 **Aura** faint transmutation; **CL** 4th 
 **Slot** feet; **Price** 4,800 gp; **Weight** 1/2 lb. 
 
 When worn, a pair of these slippers enables movement on vertical surfaces or even upside down along ceilings, leaving the wearer’s hands free. Her speed is 20 feet. Severely slippery surfaces—icy, oiled, or greased surfaces—make these slippers useless. The slippers can be used for 10 minutes per day, split up as the wearer chooses. 
 **Requirements** Craft Wondrous Item, spider climb; **Cost** 2,400 gp 
 
-Sovereign Glue 
+++++ [[# sovereign-glue]]Sovereign Glue 
 **Aura** strong transmutation; **CL** 20th 
-**Slot** —; **Price** 2,400 gp (per ounce); 
-
-Weight — 
+**Slot** —; **Price** 2,400 gp (per ounce); Weight — 
 
 This pale amber substance is thick and viscous. Because of its particular powers, it can be contained only in a flask whose inside has been coated with 1 ounce of salve of slipperiness, and each time any of the bonding agent is poured from the flask, a new application of the salve of slipperiness must be put in the flask within 1 round to prevent the remaining glue from adhering to the side of the container. A flask of sovereign glue, when found, holds anywhere from 1 to 7 ounces of the stuff (1d8–1, minimum 1), with the other ounce of the flask’s capacity taken up by the salve of slipperiness. One ounce of this adhesive covers 1 square foot of surface, bonding virtually any two substances together in a permanent union. The glue takes 1 round to set. If the objects are pulled apart (a move action) before that time has elapsed, that application of the glue loses its stickiness and is worthless. If the glue is allowed to set, then attempting to separate the two bonded objects has no effect, except when universal solvent is applied to the bond. Sovereign glue is dissolved by universal solvent. 
 **Requirements** Craft Wondrous Item, make whole; **Cost** 1,200 gp 
 
-Stone of Alarm 
+++++ [[# stone-of-alarm]]Stone of Alarm 
 **Aura** faint abjuration; **CL** 3rd 
 **Slot** —; **Price** 2,700 gp; **Weight** 2 lb. 
 
 This stone cube, when given the command word, affixes itself to any object. If that object is touched thereafter by anyone who does not first speak that same command word, the stone emits a piercing screech for 1 hour that can be heard up to a quarter-mile away (assuming no intervening barriers). 
 **Requirements** Craft Wondrous Item, alarm; **Cost** 1,350 gp 
 
-Stone of Good Luck (Luckst one) 
+++++ [[# stone-of-good-luck]]Stone of Good Luck (Luckstone) 
 **Aura** faint evocation; **CL** 5th 
 **Slot** —; **Price** 20,000 gp; **Weight** — 
 
 This stone is typically a bit of rough polished agate or some similar mineral. Its possessor gains a +1 luck bonus on saving throws, ability checks, and skill checks. 
 **Requirements** Craft Wondrous Item, divine favor; **Cost** 10,000 gp 
 
-Stone Salve 
+++++ [[# stone-salve]]Stone Salve 
 **Aura** strong abjuration and transmutation; **CL** 13th 
 **Slot** —; **Price** 4,000 gp per ounce; **Weight** — 
 
 This ointment has two uses. If an ounce of it is applied to the flesh of a petrified creature, it returns the creature to flesh as the stone to flesh spell. If an ounce of it is applied to the flesh of a nonpetrified creature, it protects the creature as a stoneskin spell. 
 **Requirements** Craft Wondrous Item, stone to flesh, stoneskin; **Cost** 2,000 gp 
 
-Sustaining Spoon 
+++++ [[# sustaining-spoon]]Sustaining Spoon 
 **Aura** faint conjuration; **CL** 5th 
 **Slot** —; **Price** 5,400 gp; **Weight** — 
 
 This unremarkable eating utensil is typically fashioned from horn. If the spoon is placed in an empty container, the vessel fills with a thick, pasty gruel. Although this substance has a flavor similar to that of warm, wet cardboard, it is highly nourishing and contains everything necessary to sustain any herbivorous, omnivorous, or carnivorous creature. The spoon can produce sufficient gruel each day to feed up to four humans. 
-**Requirements** Craft Wondrous Item, create food and water; 
+**Requirements** Craft Wondrous Item, create food and water; **Cost** 2,700 gp 
 
-Cost 2,700 gp 
-
-Un guent of Tim elessn ess 
+++++ [[# unguent-of-timelessness]]Unguent of Timelessness
 **Aura** faint transmutation; **CL** 3rd 
 **Slot** —; **Price** 150 gp; **Weight** — 
 
@@ -1614,14 +1548,14 @@ When applied to any matter that was once alive, this ointment allows that substa
 Huge object counts as two Large objects. 
 **Requirements** Craft Wondrous Item; **Cost** 75 gp 
 
-Uni versa l Solvent 
+++++ [[# universal-solvent]]Universal Solvent 
 **Aura** strong transmutation; **CL** 3rd 
 **Slot** —; **Price** 50 gp; **Weight** — 
 
 This substance has the unique property of being able to dissolve sovereign glue, tanglefoot bags, and all other adhesives. Applying the solvent is a standard action. 
 **Requirements** Craft Wondrous Item, acid arrow; **Cost** 25 gp 
 
-Vest of Escap e 
+++++ [[# vest-of-escape]]Vest of Escape 
 **Aura** faint conjuration and transmutation; **CL** 4th 
 **Slot** chest; **Price** 5,200 gp; **Weight** — 
 
@@ -1630,14 +1564,14 @@ Hidden within secret pockets of this simple silk vest are lockpicks that provide
 Disable Device checks. The vest also grants its wearer a +6 competence bonus on Escape Artist checks. 
 **Requirements** Craft Wondrous Item, knock, grease; **Cost** 2,600 gp 
 
-Vestm ent , Druid ’s 
+++++ [[# vestment-druids]]Vestment, Druid’s 
 **Aura** moderate transmutation; **CL** 10th 
 **Slot** body; **Price** 10,000 gp; **Weight** — 
 
 This light garment is worn over normal clothing or armor. Most such vestments are green, embroidered with plant or animal motifs. When this item is worn by a character with the wild shape ability, the character can use that ability one additional time each day. 
 **Requirements** Craft Wondrous Item, polymorph or wild shape ability; **Cost** 5,000 gp 
 
-Well of Many Worlds 
+++++ [[# well-of-many-worlds]]Well of Many Worlds 
 **Aura** strong conjuration; **CL** 17th 
 **Slot** —; **Price** 82,000 gp; **Weight** — 
 
@@ -1646,14 +1580,14 @@ This strange, interdimensional device looks just like a portable hole.
 Anything placed within it is immediately cast to another world—a parallel world, another planet, or a different plane (chosen randomly). If the well is moved, the random factor again comes into play. It can be picked up, folded, or rolled, just as a portable hole can be. Objects from the world the well touches can come through the opening just as easily as from the initiating place. (It is a two-way portal.) 
 **Requirements** Craft Wondrous Item, gate; **Cost** 41,000 gp 
 
-Wind Fan 
+++++ [[# wind-fan]]Wind Fan 
 **Aura** faint evocation; **CL** 5th 
 **Slot** —; **Price** 5,500 gp; **Weight** — 
 
 A wind fan appears to be nothing more than a wood and papyrus or cloth instrument with which to create a cooling breeze. By uttering the command word, its possessor causes the fan to generate air movement duplicating a gust of wind spell. The fan can be used once per day with no risk. If it is used more frequently, there is a 20% cumulative chance per usage during that day that the device tears into useless, nonmagical tatters. 
 **Requirements** Craft Wondrous Item, gust of wind; **Cost** 2,750 gp 
 
-Wings of Flying 
+++++ [[# wings-of-flying]]Wings of Flying 
 **Aura** moderate transmutation; **CL** 10th 
 **Slot** shoulders; **Price** 54,000 gp; **Weight** 2 lb. 
 
