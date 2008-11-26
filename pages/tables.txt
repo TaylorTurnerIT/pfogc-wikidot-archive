@@ -48,6 +48,15 @@ title:Tables
 [[[adventuring#table-13-10-wind-effects|Table 13–10: Wind Effects]]]
 [[[adventuring#table-13-11-damage-from-falling-objects|Table 13–11: Damage from Falling Objects]]]
 
+[[[npcs#table-14-1-adept|Table 14–1: Adept]]] 
+[[[npcs#table-14-2-aristocrat|Table 14–2: Aristocrat]]] 
+[[[npcs#table-14-3-commoner|Table 14–3: Commoner]]]
+[[[npcs#table-14-4-expert|Table 14-4: Expert]]]
+[[[npcs#table-14-5-expert|Table 14-5: Warrior]]]
+[[[npcs#table-14-6-npc-ability-scores|Table 14–6: NPC Ability Scores]]]
+[[[npcs#table-14-7-racial-ability-adjustments|Table 14–7: Racial Ability Adjustments]]]
+[[[npcs#table-14-8-npc-skill-selections|Table 14–8: NPC Skill Selections]]]
+
 [[[magic-armor#table-15-1-armor-and-shields|Table 15–1: Armor and Shields ]]]
 [[[magic-armor#table-15-2-armor-special-abilities|Table 15–2: Armor Special Abilities ]]]
 [[[magic-armor#table-15-3-shield-special-abilities|Table 15–3: Shield Special Abilities ]]]
