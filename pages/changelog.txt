@@ -2,6 +2,8 @@ title:Changelog
 ++ November 25
 * magic items added
 * Updated tables page with magic items
+* Formatted NPC Classes, updated tables, updated classes list to add links to npc classes
+
 ++ November 24
 * Added Adventuring (Chapter 13) tables to Tables page
 * Added changelog and todo to main page
