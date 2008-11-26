@@ -3,6 +3,7 @@ title:Feats
 
 ||||||||~ Feat||~ Prerequisites||~ Benefits||
 ||||||||[[[feat-descriptions#acrobatic|Acrobatic]]]|| — ||+2 bonus on Acrobatics and Fly checks||
+||||||||[[[feat-descriptions#additional-traits|Additional Traits]]]|| —|| Gain two character traits of your choice||
 ||||||||[[[feat-descriptions#agile-maneuvers|Agile Maneuvers]]]|| —|| Use your Dex bonus when calculating your CMB||
 ||||||||[[[feat-descriptions#alertness|Alertness]]]|| —|| +2 bonus on Perception and Sense Motive checks||
 ||||||||[[[feat-descriptions#animal-affinity|Animal Affinity]]]|| —|| +2 bonus on Handle Animal and Ride checks||
@@ -218,6 +219,7 @@ title:Feats
 
 
 [[[feat-descriptions#acrobatic| Acrobatic ]]]
+[[[feat-descriptions#additional-traits|Additional Traits]]]
 [[[new-feats#acrobatic-steps|Acrobatic Steps]]]
 [[[new-feats#advance|Advance]]]
 [[[feat-descriptions#agile-maneuvers| Agile Maneuvers ]]]
