@@ -247,7 +247,7 @@ As the minor ring of spell storing, except it holds up to five levels of spells.
 
 **Requirements** Forge Ring, imbue with spell ability; **Cost** 25,000 gp 
 
-++++ [[# ring-of-spell-storing]]Ring of Spell Storing, Major 
+++++ [[# ring-of-spell-storing-major]]Ring of Spell Storing, Major 
 **Aura** strong evocation; **CL** 17th 
 **Slot** ring; **Price** 200,000 gp; **Weight** — 
 
@@ -273,7 +273,7 @@ This ring continually provides its wearer with life-sustaining nourishment. The 
 This silver ring has a wave pattern etched into the band. It continually grants the wearer a +5 competence bonus on Swim checks. 
 **Requirements** Forge Ring, creator must have 5 ranks in the Swim skill; Cost 1,250 gp 
 
-++++ [[# ring-of-swimming-improved]]Ringof Swimming, Improved 
+++++ [[# ring-of-swimming-improved]]Ring of Swimming, Improved 
 **Aura** moderate transmutation; **CL** 7th 
 **Slot** ring; **Price** 10,000 gp; **Weight** — 
 As swimming, except it grants a +10 competence bonus on its wearer’s Swim checks. 
