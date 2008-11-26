@@ -1,6 +1,6 @@
 title:Changelog
 ++ November 26
-Added traits
+* Added traits
 
 ++ November 25
 * magic items added
