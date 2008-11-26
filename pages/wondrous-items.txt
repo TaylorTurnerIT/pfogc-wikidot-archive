@@ -115,7 +115,7 @@ Wondrous items with charges can never be intelligent.
 
 ++ [[# table-15-17-medium-wondrous-items]]Table 15–17: Medium Wondrous Items
 
-||d% ||Item ||Market Price||
+||~ d% ||~ Item ||~ Market Price||
 ||01 ||Boots of levitation|| 7,500 gp||
 ||02 ||Harp of charming|| 7,500 gp||
 ||03 ||Amulet of natural armor +2|| 8,000 gp||
@@ -218,7 +218,7 @@ Wondrous items with charges can never be intelligent.
 ||100 ||Tome of understanding +1|| 27,500 gp||
 
 ++ [[# table-15-18-major-wondrous-items]]Table 15–18: Major Wondrous Items
-||d% ||Item|| Market Price||
+||~ d% ||~ Item||~ Market Price||
 ||01 ||Dimensional shackles|| 28,000 gp||
 ||02 ||Figurine of wondrous power, obsidian steed|| 28,500 gp||
 ||03 ||Drums of panic|| 30,000 gp||
@@ -379,7 +379,7 @@ Animals produced are always random, and only one may exist at a time. Up to ten 
 ||31–60|| Rat|| 31–60|| Wolf|| 31–60|| Lion||
 ||61–75|| Cat|| 61–85|| Boar|| 61–80|| Heavy warhorse||
 ||76–90|| Weasel|| 86–100|| Black bear|| 81–90|| Tiger||
-||91–100|| || || Badger|| 91–100|| Rhinoceros||
+||91–100|| Badger|| || || 91–100|| Rhinoceros||
 
 ++++ [[# bead-of-force]]Bead of Force 
 **Aura** moderate evocation; **CL** 10th 
@@ -577,10 +577,10 @@ On command, this bright red and gold cape allows the wearer to use the magic of 
 
 This rug is able to fly through the air as if affected by an overland flight spell of unlimited duration. The size, carrying capacity, and speed of the different carpets of flying are shown on the table below. Beautifully and intricately made, each carpet has its own command word to activate it—if the device is within voice range, the command word activates it, whether the speaker is on the rug or not. The carpet is then controlled by spoken directions. 
 
-||~ ||~ ||~ ||~ ||~Market||
+||~ ||~ ||~ ||~ ||~ Market||
 ||~ Size||~ Capacity||~ Speed||~ Weight||~ Price||
 ||5 ft. by 5 ft.|| 200 lb.|| 40 ft.|| 8 lb.|| 20,000 gp||
-||5 ft. by 10 ft.|| 400 lb.|| 40 ft.|||| 10 lb.|| 35,000 gp||
+||5 ft. by 10 ft.|| 400 lb.|| 40 ft.|| 10 lb.|| 35,000 gp||
 ||10 ft. by 10 ft.|| 800 lb.|| 40 ft.|| 15 lb.|| 60,000 gp||
 
 A carpet of flying can carry up to double its capacity, but doing so reduces its speed to 30 feet. A carpet of flying can hover without making a 
@@ -1324,7 +1324,7 @@ This stone is bright red and dangles on a gold chain. The wearer of this periapt
 This item is a small box containing religious scripture affixed to a leather cord and tied around the forehead. There is no mundane way to determine what function this religious item performs until it is worn. The wearer of a phylactery of faithfulness is aware of any action or item that could adversely affect his alignment and his standing with his deity, including magical effects. He acquires this information prior to performing such an action or becoming associated with such an item if he takes a moment to contemplate the act. 
 **Requirements** Craft Wondrous Item, detect chaos, detect evil, detect good, detect law; **Cost** 500 gp 
 
-++++ [[phylactery-of-negative-channeling]]Phylactery of Negative Channeling 
+++++ [[# phylactery-of-negative-channeling]]Phylactery of Negative Channeling 
 **Aura** moderate necromancy [evil]; **CL** 10th 
 **Slot** phylactery; **Price** 11,000 gp; **Weight** 1/2 lb. 
 
