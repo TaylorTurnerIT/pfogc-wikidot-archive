@@ -315,10 +315,23 @@ Moderate evocation; **CL** 10th; Craft Magic Arms and Armor, mage’s sword; **P
 ||—|| —|| 98–99|| Holy avenger|| 120,630 gp|| 
 ||—|| —|| 100|| Luck blade (3 wishes)|| 142,960 gp|| 
 
+++++ [[# adamantine-battleaxe]]Adamantine Battleaxe 
+**Aura** no aura (nonmagical); **CL** — 
+**Slot** none; **Price** 3,010 gp; **Weight** 6 lb. 
+This nonmagical axe is made out of adamantine. As a masterwork weapon, it has a +1 enhancement bonus on attack rolls. 
+
 ++++ [[# adamantine-dagger]]Adamantine Dagger 
 **Aura** no aura (nonmagical); **CL** — 
 **Slot** none; **Price** 3,002 gp; **Weight** 1 lb. 
 This nonmagical dagger is made out of adamantine. As a masterwork weapon, it has a +1 enhancement bonus on attack rolls. 
+
+++++ [[# assassins-dagger]]Assassin’s Dagger 
+**Aura** moderate necromancy; **CL** 9th 
+**Slot** none; **Price** 18,302 gp; **Weight** 1 lb. 
+
+This wicked-looking, curved +2 dagger provides a +1 bonus to the DC of a Fortitude save forced by the death attack of an assassin. 
+
+**Requirements** Craft Magic Arms and Armor, slay living; **Cost** 9,302 gp 
 
 ++++ [[# dagger-of-venom]]Dagger of Venom 
 **Aura** faint necromancy; **CL** 5th 
@@ -366,6 +379,16 @@ This javelin becomes a 5d6 lightning bolt when thrown (Reflex DC 14 half ).
 It is consumed in the attack. 
 **Requirements** Craft Magic Arms and Armor, lightning bolt; **Cost** 750 gp. 
 
+++++ [[# life-drinker]]Life-Drinker 
+**Aura** strong necromancy; **CL** 13th 
+**Slot** none; **Price** 40,320 gp; **Weight** 12 lb. 
+
+This +1 greataxe is favored by undead and constructs, who do not suffer its drawback. A life-drinker bestows two negative levels on its target whenever it deals damage, just as if its target had been struck by an undead creature. One day after being struck, subjects must make a DC 16 Fortitude save for each negative level or the negative levels become permanent. 
+
+Each time a life-drinker deals damage to a foe, it also bestows one negative level on the wielder. Any negative levels gained by the wielder in this fashion lasts for 1 hour. 
+
+**Requirements** Craft Magic Arms and Armor, enervation; **Cost** 20,320 gp 
+
 ++++ [[# longsword-cold-iron-masterwork]]Longsword, Cold Iron Masterwork 
 **Aura** no aura (nonmagical); **CL** — 
 **Slot** none; **Price** 330 gp; **Weight** 4 lb. 
@@ -377,6 +400,22 @@ This nonmagical longsword is crafted out of cold iron. As a masterwork weapon, i
 This +2 short sword gives its possessor a +1 luck bonus on all saving throws. Its possessor also gains the power of good fortune, usable once per day. This extraordinary ability allows its possessor to reroll one roll that she just made. She must take the result of the reroll, even if it’s worse than the original roll. In addition, a luck blade may contain up to three wishes (when randomly rolled, a luck blade holds 1d4–1 wishes, minimum 0). When the last wish is used, the sword remains a +2 short sword, still grants the +1 luck bonus, and still grants its reroll power. 
 **Requirements** Craft Magic Arms and Armor, wish or miracle; **Cost** 11,185 gp (0 wishes), 43,835 gp (1 wish), 76,485 gp (2 wishes), 109,135 gp (3 wishes). 
 
+++++ [[# mace-of-smiting]]Mace of Smiting 
+**Aura** moderate transmutation; **CL** 11th 
+**Slot** none; **Price** 75,312 gp; **Weight** 8 lb. 
+
+This +3 adamantine heavy mace has a +5 enhancement bonus against constructs, and any critical hit dealt to a construct completely destroys it (no saving throw). A critical hit dealt to an outsider deals x4 damage rather than x2. 
+
+**Requirements** Craft Magic Arms and Armor, disintegrate; **Cost** 39,312 gp 
+
+++++ [[# mace-of-terror]]Mace of Terror 
+**Aura** strong necromancy; **CL** 13th 
+**Slot** none; **Price** 38,552 gp; **Weight** 8 lb. 
+
+On command, this +2 heavy mace causes the wielder’s clothes and appearance to transform into an illusion of darkest horror such that living creatures in a 30-foot cone become panicked as if by a fear spell (Will DC 16 partial). They take a –2 morale penalty on saving throws, and they flee from the wielder. The wielder may use this ability up to three times per day. 
+
+**Requirements** Craft Magic Arms and Armor, fear; **Cost** 19,432 gp 
+
 ++++ [[# nine-lives-stealer]]Nine Lives Stealer 
 **Aura** strong necromancy [evil]; **CL** 13th 
 **Slot** none; **Price** 23,057 gp; **Weight** 4 lb. 
@@ -385,7 +424,166 @@ This longsword always performs as a +2 longsword, but it also has the power to d
 Fortitude save to avoid death. If the save is successful, the sword’s deathdealing ability does not function, no use of the ability is expended, and normal critical damage is determined. This sword is evil, and any good character attempting to wield it gains two negative levels. These negative levels remain as long as the sword is in hand and disappear when the sword is no longer wielded. These negative levels never result in actual level loss, but they cannot be overcome in any way (including restoration spells) while the sword is wielded. 
 **Requirements** Craft Magic Arms and Armor, finger of death; **Cost** 11,528 gp 5 sp. 
 
+++++ [[# oathbow]]Oathbow 
+**Aura** strong evocation; **CL** 15th 
+**Slot** none; **Price** 25,600 gp; **Weight** 3 lb. 
+
+Of elven make, this white +2 composite longbow (+2 Str bonus) whispers, “Swift defeat to my enemies” in Elven when nocked and pulled. Once per day, if the firer swears aloud to slay her target (a free action), the bow’s whisper becomes the low shout “Swift death to those who have wronged me.” Against such a sworn enemy, the bow has a +5 enhancement bonus, and arrows launched from it deal an additional 2d6 points of damage (and x4 on a critical hit instead of the normal x3). However, the bow is treated as only a masterwork weapon against all foes other than the sworn enemy, and the wielder takes a –1 penalty on attack rolls with any weapon other than the oathbow. These bonuses and penalties last for 7 days or until the sworn enemy is slain or destroyed by the wielder of the oathbow, whichever comes first. 
+
+The oathbow may only have one sworn enemy at a time. 
+
+Once the wielder swears to slay a target, he cannot make a new oath until he has slain that target or 7 days have passed. Even if the wielder slays the sworn enemy on the same day that he makes the oath, he cannot activate the oathbow’s special power again until 24 hours have passed from the time he made the oath. 
+
+**Requirements** Craft Magic Arms and Armor, creator must be an elf; **Cost** 13,100 gp 
+
+++++ [[# rapier-of-puncturing]]Rapier of Puncturing 
+**Aura** strong necromancy; **CL** 13th 
+**Slot** none; **Price** 50,320 gp; **Weight** 2 lb. 
+
+Three times per day, this +2 wounding rapier allows the wielder to make a touch attack with the weapon that deals 1d6 points of Constitution damage by draining blood. Creatures immune to critical hits are immune to the Constitution damage dealt by this weapon. 
+
+**Requirements** Craft Magic Arms and Armor, harm; **Cost** 25,320 gp 
+
+++++ [[# screaming-bolt]]Screaming Bolt 
+**Aura** faint enchantment; **CL** 5th 
+**Slot** none; **Price** 267gp; **Weight** 1/10 lb. 
+
+One of these +2 bolts screams when fired, forcing all enemies of the wielder within 20 feet of the path of the bolt to succeed on a DC 14 Will save or become shaken. This is a mindaffecting fear effect. 
+
+**Requirements** Craft Magic Arms and Armor, doom; **Cost** 137 gp 
+
+++++ [[# shatterspike]]Shatterspike 
+**Aura** strong evocation; **CL** 13th 
+**Slot** none; **Price** 4,315 gp; **Weight** 4 lb. 
+
+Wielders without the Improved Sunder feat use Shatterspike as a +1 longsword only; wielders with the Improved Sunder feat add a +4 bonus (including the sword’s +1 enhancement bonus) on their combat maneuver check to strike a foe’s weapon. If successful, Shatterspike deals 1d8+4 points of damage plus the wielder’s Strength modifier to the target weapon (the target weapon’s hardness must still be overcome with each hit). Shatterspike can damage weapons with an enhancement bonus of +4 or lower. 
+
+**Requirements** Str 13, Craft Arms and Armor, Improved Sunder, Power Attack, shatter; **Cost** 2,315 gp 
+
+++++ [[# shifters-sorrow]]Shifter’s Sorrow 
+**Aura** strong transmutation; **CL** 15th 
+**Slot** none; **Price** 12,880 gp; **Weight** 10 lb. 
+
+This +1/+1 two-bladed sword has blades of alchemical silver. 
+
+The weapon deals an extra 2d6 points of damage against any creature with the shapechanger subtype. When a shapechanger or a creature in an alternate form (such as a druid using wild shape) is struck by the weapon, it must make a DC 15 Will save or return to its natural form. 
+
+**Requirements** Craft Arms and Armor, baleful polymorph; **Cost** 6,880 gp 
+
 ++++ [[# silver-dagger-masterwork]]Silver Dagger, Masterwork 
 **Aura** no aura (nonmagical); **CL** — 
 **Slot** none; **Price** 322 gp; **Weight** 1 lb. 
 This masterwork alchemical silver dagger is nonmagical. As a masterwork weapon, it has a +1 enhancement bonus on attack rolls.
+
+++++ [[# slaying-arrow]]Slaying Arrow 
+**Aura** strong necromancy; **CL** 13th 
+**Slot** none; **Price** 2,282 gp (slaying arrow) or 4,057 gp (greater slaying arrow); **Weight** 1/10 lb. 
+
+This +1 arrow is keyed to a particular type or subtype of creature. If it strikes such a creature, the target must make a DC 20 Fortitude save or take 50 points of damage. Note that even creatures normally exempt from Fortitude saves (undead and constructs) are subject to this attack. When keyed to a living creature, this is a death effect (and thus death ward protects a target). To determine the type or subtype of creature the arrow is keyed to, roll on the table below. 
+
+A greater slaying arrow functions just like a normal slaying arrow, but the DC to avoid the death effect is 23 and the arrow deals 100 points of damage if the saving throw is failed. 
+
+**Requirements** Craft Magic Arms and Armor, finger of death (slaying arrow) or heightened finger of death (greater slaying arrow); **Cost** 1,144 gp 5 sp (slaying arrow) or 2,032 gp (greater slaying arrow) 
+
+||~ d%||~ Designated Type or Subtype||
+||01–05|| Aberrations ||
+||06–09|| Animals ||
+||10–16|| Constructs ||
+||17–22|| Dragons ||
+||23–27|| Elementals ||
+||28–32|| Fey ||
+||33–39|| Giants ||
+||40|| Humanoids, aquatic ||
+||41–42|| Humanoids, dwarf ||
+||43–44|| Humanoids, elf ||
+||45|| Humanoids, gnoll ||
+||46|| Humanoids, gnome ||
+||47–49|| Humanoids, goblinoid ||
+||50|| Humanoids, halfling ||
+||51–54|| Humanoids, human ||
+||55–57|| Humanoids, reptilian ||
+||58–60|| Humanoids, orc ||
+||61–65|| Magical beasts ||
+||66–70|| Monstrous humanoids ||
+||71–72|| Oozes ||
+||73|| Outsiders, air ||
+||74–76|| Outsiders, chaotic ||
+||77|| Outsiders, earth ||
+||78–80|| Outsiders, evil ||
+||81|| Outsiders, fire ||
+||82–84|| Outsiders, good ||
+||85–87|| Outsiders, lawful ||
+||88|| Outsiders, water ||
+||89–90|| Plants ||
+||91–98|| Undead ||
+||99–100|| Vermin ||
+
+++++ [[# sleep-arrow]]Sleep Arrow 
+**Aura** faint enchantment; **CL** 5th 
+**Slot** none; **Price** 132 gp; **Weight** 1/10 lb. 
+
+This +1 arrow is painted white and has white fletching. If it strikes a foe so that it would normally deal damage, it instead bursts into magical energy that deals nonlethal damage (in the same amount as would be lethal damage) and forces the target to make a DC 11 Will save or fall asleep. 
+
+**Requirements** Craft Magic Arms and Armor, sleep; **Cost** 69 gp 5 sp 
+
+++++ [[# sun-blade]]Sun Blade 
+**Aura** moderate evocation; **CL** 10th 
+**Slot** none; **Price** 50,335 gp; **Weight** 2 lb. 
+
+This sword is the size of a bastard sword. However, a sun blade is wielded as if it were a short sword with respect to weight and ease of use. In other words, the weapon appears to all viewers to be a bastard sword, and deals bastard sword damage, but the wielder feels and reacts as if the weapon were a short sword. Any individual able to use either a bastard sword or a short sword with proficiency is proficient in the use of a sun blade. Likewise, Weapon Focus and Weapon Specialization in short sword and bastard sword apply equally, but the benefits of those feats do not stack. 
+
+In normal combat, the glowing golden blade of the weapon is equal to a +2 bastard sword. Against evil creatures, its enhancement bonus is +4. Against Negative Energy Plane creatures or undead creatures, the sword deals double damage (and x3 on a critical hit instead of the usual x2). 
+
+The blade also has a special sunlight power. Once per day, the wielder can swing the blade vigorously above his head while speaking a command word. The sun blade then sheds a bright yellow radiance that is like full daylight. 
+
+The radiance begins shining in a 10-foot radius around the sword wielder and extends outward at 5 feet per round for 10 rounds thereafter, to create a globe of light with a 60-foot radius. When the wielder stops swinging, the radiance fades to a dim glow that persists for another minute before disappearing entirely. All sun blades are of good alignment, and any evil creature attempting to wield one gains one negative level. The negative level remains as long as the sword is in hand and disappears when the sword is no longer wielded. This negative level cannot be overcome in any way (including restoration spells) while the sword is wielded. 
+
+**Requirements** Craft Magic Arms and Armor, daylight, creator must be good; **Cost** 25,335 gp 
+
+++++ [[# sword-of-life-stealing]]Sword of Life Stealing 
+**Aura** strong necromancy; **CL** 17th 
+**Slot** none; **Price** 25,715 gp; **Weight** 4 lb. 
+
+This black iron, +2 longsword bestows a negative level when it deals a critical hit. The sword wielder gains 1d6 temporary hit points each time a negative level is bestowed on another. These temporary hit points last for 24 hours. One day after being struck, subjects must make a DC 16 Fortitude save for each negative level gained or they become permanent. 
+
+**Requirements** Craft Magic Arms and Armor, enervation; Cost 13,015 gp
+
+++++ [[# sword-of-the-planes]]Sword of the Planes 
+**Aura** strong evocation; **CL** 15th 
+**Slot** none; **Price** 22,315 gp; **Weight** 4 lb. 
+ 
+This longsword has an enhancement bonus of +1 on the Material Plane, but on any Elemental Plane its enhancement bonus increases to +2. The +2 enhancement bonus also applies on the Material Plane when the weapon is used against elementals. It operates as a +3 longsword on the Astral Plane, the Ethereal Plane, or when used against opponents native to either of those planes. On any other plane, or against any outsider, it functions as a +4 longsword. 
+
+**Requirements** Craft Magic Arms and Armor, plane shift; **Cost** 11,315 gp 
+
+++++ [[# sword-of-subtlety]]Sword of Subtlety 
+**Aura** moderate illusion; **CL** 7th 
+**Slot** none; **Price** 22,310 gp; **Weight** 2 lb. 
+
+A +1 short sword with a thin, dull gray blade, this weapon provides a +4 bonus on its wielder’s attack and damage rolls when he is making a sneak attack with it. 
+
+**Requirements** Craft Magic Arms and Armor, blur; **Cost** 11,310 gp 
+
+++++ [[# sylvan-scimitar]]Sylvan Scimitar 
+**Aura** moderate evocation; **CL** 11th 
+**Slot** none; **Price** 47,315 gp; **Weight** 4 lb. 
+
+This +3 scimitar, when used outdoors in a temperate climate, grants its wielder the use of the Cleave feat and deals an extra 1d6 points of damage. 
+
+**Requirements** Craft Magic Arms and Armor, divine power or creator must be a 7th-level druid; **Cost** 23,815 gp 
+
+++++ [[# trident-of-fish-command]]Trident of Fish Command 
+**Aura** moderate enchantment; **CL** 7th 
+**Slot** none; **Price** 18,650 gp; **Weight** 4 lb. 
+
+The magical properties of this +1 trident with a 6-foot-long haft enable its wielder to charm up to 14 HD of aquatic animals (Will DC 16 negates, animals get a +5 bonus if currently under attack by the wielder or his allies), no two of which can be more than 30 feet apart. The wielder can use this effect up to three times per day. The wielder can communicate with the animals as if using a speak with animals spell. Animals making their saving throw are free of control, but they will not approach within 10 feet of the trident. 
+
+**Requirements** Craft Magic Arms and Armor, speak with animals; Cost 9,482 gp and 5 sp 
+
+++++ [[# trident-of-warning]]Trident of Warning 
+**Aura** moderate divination; **CL** 7th 
+**Slot** none; **Price** 10,115 gp; **Weight** 4 lb. 
+
+A weapon of this type enables its wielder to determine the location, depth, kind, and number of aquatic predators within 680 feet. A trident of warning must be grasped and pointed in order for the character using it to gain such information, and it requires 1 round to scan a hemisphere with a radius of 680 feet. The weapon is otherwise a +2 trident. 
+
+**Requirements** Craft Magic Arms and Armor, locate creature; Cost 5,215 gp
