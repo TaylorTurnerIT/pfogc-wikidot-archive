@@ -311,6 +311,23 @@ If the NPC has three or more classes, you must use the standard method for deter
 
 Once all of the NPC’s ranks have been determined, assign class skill bonuses and apply the bonus or penalty from the NPC’s relevant ability score. 
 
+++  [[# table-14-8-npc-skill-selections]]Table 14–8: NPC Skill Selections
+
+||~ PC||~ Skill||~ NPC||~ Skill||
+||~ Class||~ Selections^^1^^||~ Class||~ Selections^^1^^||
+||Barbarian||4 + Int Mod||Adept||2 + Int Mod||
+||Bard||6 + Int Mod||Aristocrat||4 + Int Mod||
+||Cleric||2 + Int Mod||Commoner||2 + Int Mod||
+||Druid||4 + Int Mod||Expert||6 + Int Mod||
+||Fighter||2 + Int Mod||Warrior||2 + Int Mod||
+||Monk||4 + Int Mod|| || ||
+||Paladin||2 + Int Mod|| || ||
+||Ranger||6 + Int Mod|| || ||
+||Rogue||8 + Int Mod|| || ||
+||Sorcerer||2 + Int Mod|| || ||
+||Wizard||2 + Int Mod|| || ||
+||||||||^^1^^ Humans receive one additional skill selection.||
+
 ++ [[# step-4-feats]]Step 4: Feats 
 
 After skills have been determined, the next step is to assign the NPC’s feats. Start by assigning all of the feats granted through class abilities. Next, assign the feats garnered from the NPC’s total character level. Remember that humans receive an additional feat at 1st level. For simplified feat choices, refer to the lists provided for the following character types. 
