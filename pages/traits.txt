@@ -31,7 +31,7 @@ He may simply rule that you lose that trait, or he might allow you to pick a new
 
 ++ [[# basic-traits]]Basic Traits 
 
-
+----
 ++ [[# combat-traits]]Combat Traits 
 
 These traits are associated with combat, battle, and physical prowess; they give characters minor bonuses in battle and represent conflicts and physical struggles in the character’s backstory. 
@@ -67,7 +67,7 @@ You were bullied often as a child, but never quite developed an offensive respon
 
 ++++ [[# resilient]]Resilient
 Growing up in a violent neighborhood or in the unforgiving wilds often forced you to subsist on food and water from doubtful sources. You’ve built up your mettle as a result, and gain a +1 trait bonus on Fortitude saves. 
-
+----
 ++ [[# faith-traits]]Faith Traits 
 
 These traits rely upon conviction of spirit, perception, and religion, but are not directly tied to the worship of a specific deity. You do not need a patron deity to gain a Faith Trait, as these traits can represent conviction in one’s self or philosophy just as easily as they can represent dedication to a deity. 
@@ -101,7 +101,7 @@ You were exposed to a potent source of positive energy as a child, perhaps by be
 
 ++++ [[# scholar-of-the-great-beyond]]Scholar of the Great Beyond
 Your great interests as a child did not lie with current events or the mundane— you have always felt out of place, as if you were born in the wrong era. You take to philosophical discussions of the Great Beyond and of historical events with ease. You gain a +1 trait bonus on Knowledge (history) and Knowledge (the planes) checks, and one of these skills (your choice) is always a class skill for you. 
-
+----
 ++ [[# magic-traits]]Magic Traits 
 
 These traits are associated with magic, and focus on spellcasting and manipulating magic. You need not be a spellcaster to take a Magic Trait (although several of these traits aren’t as useful to non-spellcasters). Magic Traits can represent a character’s early exposure to magical effects or childhood studies of magic. 
@@ -135,7 +135,7 @@ Mathematics has always come easily for you, and you have always been able to “
 
 ++++ [[# skeptic]]Skeptic
 Growing up, you were always around magical effects to the extent that you realized that much of it was smoke and mirrors. You gain a +2 trait bonus on all saving throws against illusions. 
-
+----
 ++ [[# social-traits]]Social Traits 
 
 Social Traits are a sort of catch-all category—these traits reflect the social upbringing of your character, your background with high society or lack thereof, and your history with parents, siblings, friends, competitors, and enemies. 
