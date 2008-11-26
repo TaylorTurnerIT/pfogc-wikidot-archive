@@ -1,28 +1,2 @@
 title:Main
-[[[basicsRacesDescription|Basics, Races and Description]]]
-[[[Classes]]]
-[[[Skills]]]
-[[[Feats]]]
-[[[traits-index|Traits]]]
-----
-[[[Magic Items]]]
-[[[Equipment]]]
-----
-[[[Combat]]]
-[[[Condition Summary]]]
-[[[Special Abilities]]]
-----
-[[[Magic]]]
-[[[Spell Lists and Domains]]]
-[[[Spells]]]
-----
-[[[adventuring-index|Adventuring]]]
-[[[Nonplayer Characters]]]
-
-
-[[[Tables]]]
-[[[Designer Notes]]]
-[[[Open Game Content]]]
-----
-[[[ToDo]]]
-[[[Changelog]]]
+[[include main]]
