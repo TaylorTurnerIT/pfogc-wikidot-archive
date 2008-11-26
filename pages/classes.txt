@@ -1,7 +1,7 @@
 title:Classes
 [[[Character Advancement]]]
 
-Character Classes
+++++ Character Classes
 [[[Barbarian]]]
 [[[Bard]]]
 [[[Cleric]]]
@@ -14,7 +14,7 @@ Character Classes
 [[[Sorcerer]]]
 [[[Wizard]]]
 
-NPC Classes
+++++ NPC Classes
 [[[nonplayer-characters#adept|ADEPT]]]
 [[[nonplayer-characters#aristocrat|ARISTOCRAT]]] 
 [[[nonplayer-characters#commoner|COMMONER]]]
