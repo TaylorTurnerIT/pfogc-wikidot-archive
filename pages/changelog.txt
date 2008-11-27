@@ -2,6 +2,7 @@ title:Changelog
 ++ November 26
 * Added traits
 * Added web enhancement magic items into magic item files and index
+* Some formatting of web enhancement spells
 
 ++ November 25
 * magic items added
