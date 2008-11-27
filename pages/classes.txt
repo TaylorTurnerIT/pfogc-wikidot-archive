@@ -20,3 +20,5 @@ title:Classes
 [[[nonplayer-characters#commoner|COMMONER]]]
 [[[nonplayer-characters#expert|EXPERT]]]
 [[[nonplayer-characters#warrior|WARRIOR]]]
+
+++++ Prestige Classes
