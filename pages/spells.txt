@@ -1,4 +1,15 @@
 title:Spells
+[[include spells-a-b]]
+[[include spells-c-d]]
+[[include spells-e-g]]
+[[include spells-h-l]]
+[[include spells-m-p]]
+[[include spells-r-s]]
+[[include spells-t-z]]
+
+
+
+
 [[div style="float:left; width: 21%; padding: 0 2%"]]
 ++ Spells (A)
 [[[spell-descriptions#acid-arrow|Acid Arrow]]]
