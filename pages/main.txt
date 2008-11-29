@@ -14,7 +14,7 @@ title:Main
 ----
 [[[Magic]]]
 [[[Spell Lists and Domains]]]
-[[[Spells]]]
+[[[spells-index|Spells]]]
 ----
 [[[adventuring-index|Adventuring]]]
 [[[Nonplayer Characters]]]
