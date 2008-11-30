@@ -1,4 +1,5 @@
 title:Sources
-Pathfinder Companion Second Darkness - James Jacobs, Paizo Publishing 2008
-Pathfinder Roleplaying Game Beta Playtest Editions - Jason Bulmahn, Paizo Publishing 2008
-Pathfinder Roleplaying Game Beta Playtest Web Enhancement - Jason Bulmahn, Paizo Publishing 2008
+Pathfinder Companion Second Darkness
+Pathfinder Roleplaying Game Beta Playtest Editions
+Pathfinder Roleplaying Game Beta Playtest Web Enhancement 
+Pathfinder Roleplaying Game Beta Playtest Prestige Classes
