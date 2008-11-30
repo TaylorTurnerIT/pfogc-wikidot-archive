@@ -19,7 +19,7 @@ title:Magic Index
  * [[[magic#illusion|Illusion]]]
  * [[[magic#necromancy|Necromancy]]]
  * [[[magic#transmutation|Transmutation]]]
-* [[[magic#descriptor|[Descriptor]]]]
+* [[[magic#descriptor| [Descriptor] ]]]
 * [[[magic#level|Level]]]
 * [[[magic#components|Components]]]
 * [[[magic#casting-time|Casting Time]]]
