@@ -651,4 +651,3 @@ title:Spells Index
 [[[spells#Zone-of-Truth|Zone of Truth]]]
 [[/div]]
 ~~~~
-[[[Web Enhancement]]]
