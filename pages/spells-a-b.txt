@@ -913,7 +913,7 @@ This transmutation makes a weapon strike true against evil foes. The weapon is t
 In addition, all critical hit rolls against evil foes are automatically successful, so every threat is a critical hit. This last effect does not apply to any weapon that already has a magical effect related to critical hits, such as a keen weapon or a vorpal sword.
 
 ----
-++[[# Blight]]Blight 
+++ [[# Blight]]Blight 
 **School:** necromancy
 **Level:**druid 4, sorcerer/wizard 5
 **Casting Time:** 1 standard action 
