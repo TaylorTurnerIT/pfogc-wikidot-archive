@@ -245,7 +245,7 @@ Zombies A zombie can be created only from a mostly intact corpse.
 
 The corpse must be that of a creature with a true anatomy.
 ----
-++ [[# Animate-Objects]]Animate Objects 
+++ [[# animate-objects]]Animate Objects 
 **School:** transmutation
 **Level:**bard 6, cleric 6
 **Casting Time:** 1 standard action 
@@ -286,7 +286,7 @@ Entangle Alternatively, you may imbue all plants within range with a degree of m
 
 This effect lasts 1 hour per caster level.
 ----
-++ [[# Animate-Rope]]Animate Rope 
+++ [[# animate-rope]]Animate Rope 
 **School:** transmutation
 **Level:**bard 1, sorcerer/wizard 1
 **Casting Time:** 1 standard action 
@@ -331,7 +331,7 @@ The effect hedges out animals, aberrations, dragons, fey, giants, humanoids, mag
 This spell may be used only defensively, not aggressively. Forcing an abjuration barrier against creatures that the spell keeps at bay collapses the barrier.
 
 ----
-++ [[# Antimagic-Field]]Antimagic Field 
+++ [[# antimagic-field]]Antimagic Field 
 **School:** abjuration
 **Level:**cleric 8, sorcerer/wizard 6
 **Casting Time:** 1 standard action 
@@ -356,7 +356,7 @@ Two or more antimagic fields sharing any of the same space have no effect on eac
 Should a creature be larger than the area enclosed by the barrier, any part of it that lies outside the barrier is unaffected by the field. 
 
 ----
-++ [[# Antipathy]]Antipathy 
+++ [[# antipathy]]Antipathy 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:**druid 9, sorcerer/wizard 8
 **Casting Time:** 1 hour 
@@ -471,7 +471,7 @@ This spell functions like arcane sight, except that you automatically know which
 Unlike arcane sight, this spell cannot be made permanent with a permanency spell.
 
 ----
-++ [[# Astral-Projection]]Astral Projection 
+++ [[# astral-projection]]Astral Projection 
 **School:** necromancy
 **Level:**cleric 9, sorcerer/wizard 9 
 **Casting Time:** 30 minutes 
@@ -498,7 +498,7 @@ This is a traumatic affair, however, and you gain two permanent negative levels 
 You and your companions may travel through the Astral Plane indefinitely. Your bodies simply wait behind in a state of suspended animation until you choose to return your spirits to them. The spell lasts until you desire to end it, or until it is terminated by some outside means, such as dispel magic cast upon either the physical body or the astral form, the breaking of the silver cord, or the destruction of your body back on the Material Plane (which kills you). 
 
 ----
-++ [[# Atonement]]Atonement 
+++ [[# atonement]]Atonement 
 **School:** abjuration
 **Level:**cleric 5, druid 5
 **Casting Time:** 1 hour 
@@ -737,7 +737,7 @@ The curse bestowed by this spell cannot be dispelled, but it can be removed with
 Bestow curse counters remove curse.
 
 ----
-++ [[# Binding]]Binding 
+++ [[# binding]]Binding 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:**sorcerer/wizard 8
 **Casting Time:** 1 minute 
@@ -816,7 +816,7 @@ If you evoke the barrier so that it appears where creatures are, each creature t
 A blade barrier provides cover (+4 bonus to AC, +2 bonus on Reflex saves) against attacks made through it.
 
 ----
-++ [[# Blasphemy]]Blasphemy 
+++ [[# blasphemy]]Blasphemy 
 **School:** evocation [evil, sonic]
 **Level:**cleric 7 
 **Casting Time:** 1 standard action 
@@ -913,7 +913,7 @@ This transmutation makes a weapon strike true against evil foes. The weapon is t
 In addition, all critical hit rolls against evil foes are automatically successful, so every threat is a critical hit. This last effect does not apply to any weapon that already has a magical effect related to critical hits, such as a keen weapon or a vorpal sword.
 
 ----
-++ [[# Blight]]Blight 
+++ [[# blight]]Blight 
 **School:** necromancy
 **Level:**druid 4, sorcerer/wizard 5
 **Casting Time:** 1 standard action 
