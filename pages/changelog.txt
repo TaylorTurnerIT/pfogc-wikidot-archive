@@ -2,6 +2,7 @@ title:Changelog
 ++ November 30
 * Prestige classes now formatted and linked.  Tables to prestige classes linked to pfogc.com/tables
 * feats are now organized as main->feats-index->feats for easier linking.  Now incorporates new feats from supplemental material.
+* formatted [[[magic]]] and [[[magic-index]]] pages
 
 ++ November 29
 * Web enhancement spells now incorporated with spells index and spell files.
