@@ -64,7 +64,7 @@ At 9th level, every nonmagical arrow fired by an arcane archer gains the anarchi
 
 ++ [[# table-12-2-arcane-trickster]]Table 12–2: Arcane Trickster 
 
-||~ Level|| Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Spells per Day ||
+||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Spells per Day ||
 ||1st|| +0|| +0|| +1|| +1|| Ranged legerdemain 1/day|| +1 level of existing class ||
 ||2nd|| +1|| +1|| +1|| +1|| Sneak attack +1d6|| +1 level of existing class ||
 ||3rd|| +1|| +1|| +2|| +2|| Impromptu sneak attack 1/day|| +1 level of existing class ||
@@ -74,7 +74,7 @@ At 9th level, every nonmagical arrow fired by an arcane archer gains the anarchi
 ||7th|| +3|| +2|| +4|| +4|| Impromptu sneak attack 2/day|| +1 level of existing class ||
 ||8th|| +4|| +3|| +4|| +4|| Sneak attack +4d6|| +1 level of existing class ||
 ||9th|| +4|| +3|| +5|| +5|| Ranged legerdemain 3/day|| +1 level of existing class ||
-||10th|| +5|| +3|| +5|| +5|| Sneak attack +5d6, Surprise Spells +1|| level of existing class ||
+||10th|| +5|| +3|| +5|| +5|| Sneak attack +5d6, Surprise Spells|| +1 level of existing class ||
 
 **Hit Die:** d6. 
 +++ Requirements
@@ -110,7 +110,7 @@ At 7th level, an arcane trickster can use this ability twice per day.
 
 ++ [[# table-12-3-assassin]]Table 12–3: Assassin 
 
-||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Save Special ||
+||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special ||
 ||1st|| +0|| +0|| +1|| +0|| Sneak attack +1d6, death attack, poison use, spells ||
 ||2nd|| +1|| +1|| +1|| +1|| +1 save against poison, uncanny dodge ||
 ||3rd|| +2|| +1|| +2|| +1|| Sneak attack +2d6 ||
@@ -118,9 +118,9 @@ At 7th level, an arcane trickster can use this ability twice per day.
 ||5th|| +3|| +2|| +3|| +2|| Improved uncanny dodge, sneak attack +3d6 ||
 ||6th|| +4|| +2|| +3|| +2|| +3 save against poison, quiet death ||
 ||7th|| +5|| +2|| +4|| +2|| Sneak attack +4d6 ||
-||8th|| +6|| +3|| +4|| +3|| +4|| save against poison, hide in plain sight ||
+||8th|| +6|| +3|| +4|| +3|| +4 save against poison, hide in plain sight ||
 ||9th|| +6|| +3|| +5|| +3|| Sneak attack +5d6 ||
-||10th|| +7|| +3|| +5|| +3|| +5|| save against poison, swift death ||
+||10th|| +7|| +3|| +5|| +3|| +5 save against poison, swift death ||
 
 **Hit Die:** d8. 
 +++ Requirements
