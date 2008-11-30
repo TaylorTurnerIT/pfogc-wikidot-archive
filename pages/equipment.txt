@@ -122,9 +122,7 @@ title:Equipment
  * [[[armor#don|Don]]]
  * [[[armor#don-hastily|Don Hastily]]]
  * [[[armor#remove|Remove]]]
-* [[[armor#table-7-6-armor-and-shields|Table 7–6: Armor and Shields]]]
-* [[[armor#table-7-7-armor-for-unusual-creatures|Table 7–7: Armor for Unusual Creatures]]]
-* [[[armor#table-7-8-donning-armor|Table 7–8 Donning Armor]]]
+
 [[/div]]
 [[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[Goods and Services]]]
@@ -212,6 +210,6 @@ title:Equipment
 * [[[goods-and-services#Road-or-Gate-Toll|Road or Gate Toll]]]
 * [[[goods-and-services#Ships-Passage|Ships Passage]]]
 * [[[goods-and-services#Spell|Spell]]] 
-* [[[goods-and-services#table-7-9-goods-and-services|Table 7–9: Goods and Services]]]
+
 [[/div]]
 ~~~~
