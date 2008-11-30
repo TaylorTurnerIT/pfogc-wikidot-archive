@@ -54,27 +54,27 @@ Most magic armor and shields only have enhancement bonuses. Such items can also 
 
 ||~ Minor||~ Medium||~ Major||~ Special Ability||~ Base Price Modifier||
 ||01–25|| 01–05|| 01–03|| [#glamered Glamered]|| +2,700 gp ||
-||26–32|| 06–08|| 04|| [#fortification-light Fortification, light]|| +1 bonus^^1^^ ||
-||33–52|| 09–11|| —|| Slick|| +3,750 gp ||
-||53–92|| 12–17|| —|| Shadow|| +3,750 gp ||
-||93–96|| 18–19|| —|| Spell resistance (13)|| +2 bonus^^1^^ ||
-||97|| 20–29|| 05–07|| Slick, improved|| +15,000 gp ||
-||98–99|| 30–49|| 08–13|| Shadow, improved|| +15,000 gp ||
-||—|| 50–74|| 14–28|| Energy resistance|| +18,000 gp ||
-||—|| 75–79|| 29–33|| Ghost touch|| +3 bonus^^1^^ ||
-||—|| 80–84|| 34–35|| Invulnerability|| +3 bonus^^1^^ ||
-||—|| 85–89|| 36–40|| Fortification, moderate|| +3 bonus^^1^^ ||
-||—|| 90–94|| 41–42|| Spell resistance (15)|| +3 bonus^^1^^ ||
-||—|| 95–99 ||43|| Wild|| +3 bonus^^1^^ ||
-||—|| —|| 44–48|| Slick, greater|| +33,750 gp ||
-||—|| —|| 49–58|| Shadow, greater|| +33,750 gp ||
-||—|| —|| 59–83|| Energy resistance, improved|| +42,000 gp ||
-||—|| —|| 84–88|| Spell resistance (17)|| +4 bonus^^1^^ ||
-||—|| —|| 89|| Etherealness|| +49,000 gp ||
-||—|| —|| 90|| Undead controlling|| +49,000 gp ||
-||—|| —|| 91–92|| Fortification, heavy|| +5 bonus^^1^^ ||
-||—|| —|| 93–94|| Spell resistance (19)|| +5 bonus^^1^^ ||
-||—|| —|| 95–99|| Energy resistance, greater|| +66,000 gp ||
+||26–32|| 06–08|| 04|| [#fortification Fortification, light]|| +1 bonus^^1^^ ||
+||33–52|| 09–11|| —|| [#slick Slick]|| +3,750 gp ||
+||53–92|| 12–17|| —|| [#shadow Shadow]|| +3,750 gp ||
+||93–96|| 18–19|| —|| [#spell-resistance Spell resistance (13)]|| +2 bonus^^1^^ ||
+||97|| 20–29|| 05–07|| [#slick-improved Slick, improved]|| +15,000 gp ||
+||98–99|| 30–49|| 08–13|| [#shadow-removed Shadow, improved]|| +15,000 gp ||
+||—|| 50–74|| 14–28|| [#energy-resistance Energy resistance]|| +18,000 gp ||
+||—|| 75–79|| 29–33|| [#ghost-touch Ghost touch]|| +3 bonus^^1^^ ||
+||—|| 80–84|| 34–35|| [#invulnerability Invulnerability]|| +3 bonus^^1^^ ||
+||—|| 85–89|| 36–40|| [#fortification Fortification, moderate]|| +3 bonus^^1^^ ||
+||—|| 90–94|| 41–42|| [#spell-resistance Spell resistance (15)]|| +3 bonus^^1^^ ||
+||—|| 95–99 ||43|| [#wild Wild]|| +3 bonus^^1^^ ||
+||—|| —|| 44–48|| [#slick-greater Slick, greater]|| +33,750 gp ||
+||—|| —|| 49–58|| [#shadow-greater Shadow, greater]|| +33,750 gp ||
+||—|| —|| 59–83|| [#energy-resistance-improved Energy resistance, improved]|| +42,000 gp ||
+||—|| —|| 84–88|| [#spell-resistance Spell resistance (17)]|| +4 bonus^^1^^ ||
+||—|| —|| 89|| [#etherealness Etherealness]|| +49,000 gp ||
+||—|| —|| 90|| [#undead-controlling Undead controlling]|| +49,000 gp ||
+||—|| —|| 91–92|| [#fortification Fortification, heavy]|| +5 bonus^^1^^ ||
+||—|| —|| 93–94|| [#spell-resistance Spell resistance (19)]|| +5 bonus^^1^^ ||
+||—|| —|| 95–99|| [#energy-resistance-greater Energy resistance, greater]|| +66,000 gp ||
 ||100|| 100|| 100|| Roll twice again^^2^^|| — ||
 ||||||||||^^1^^ Add to enhancement bonus on Table 15–1 to determine total market price. ||
 ||||||||||^^2^^ If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better. ||
