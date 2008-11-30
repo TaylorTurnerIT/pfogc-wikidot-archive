@@ -165,51 +165,64 @@ This ability cannot be used during combat.
 
 **Swift Death:** At 10th level, once per day, an assassin can make a death attack against a foe without studying the foe beforehand. He must still sneak attack his foe using a melee weapon that deals damage. 
 
-DRAGON DISCIPLE 
++ [[# dragon-disciple]]DRAGON DISCIPLE 
+
+++ [[# table-12-4-dragon-disciple]]Table 12–4: Dragon Disciple 
+ 
+||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Spells Per Day ||
+||1st|| +0|| +1|| +0|| +1|| Blood of Dragons, natural armor increase (+1)|| +1 level of existing arcane spellcasting class ||
+||2nd|| +1|| +1|| +1|| +1|| Ability boost (Str +2), bloodline feat|| — ||
+||3rd|| +2|| +2|| +1|| +2|| Breath weapon|| +1 level of existing arcane spellcasting class ||
+||4th|| +3|| +2|| +1|| +2|| Ability boost (Str +2), natural armor increase (+2)|| +1 level of existing arcane spellcasting class ||
+||5th|| +3|| +3|| +2|| +3|| Blindsense 30 ft., bloodline feat|| — ||
+||6th|| +4|| +3|| +2|| +3|| Ability boost (Con +2)|| +1 level of existing arcane spellcasting class ||
+||7th|| +5|| +4|| +2|| +4|| Form of the dragon (1/day), natural armor increase (+3)|| +1 level of existing arcane spellcasting class ||
+||8th|| +6|| +4|| +3|| +4|| Ability boost (Int +2), bloodline feat|| — ||
+||9th|| +6|| +5|| +3|| +5|| Wings|| +1 level of existing arcane spellcasting class ||
+||10th|| +7|| +5|| +3|| +5|| Blindsense 60 ft., form of the dragon (2/day)|| +1 level of existing arcane spellcasting class ||
+
 **Hit Die:** d12. 
-**Requirements**
++++ Requirements
 To qualify to become a dragon disciple, a character must fulfill all the following criteria. 
+
 **Race:** Any nondragon (cannot already be a halfdragon). 
 **Skills:** Knowledge (arcana) 5 ranks. 
-Languages: Draconic. 
-Spellcasting: Ability to cast 1st level arcane spells without preparation. If the character has levels of sorcerer, he must have the draconic bloodline. If the character gains levels of sorcerer after taking this class, he must take the draconic bloodline. 
-Special: The player chooses a dragon variety when taking the first level in this prestige class. 
+**Languages:** Draconic. 
+**Spellcasting:** Ability to cast 1st level arcane spells without preparation. If the character has levels of sorcerer, he must have the draconic bloodline. If the character gains levels of sorcerer after taking this class, he must take the draconic bloodline. 
+**Special:** The player chooses a dragon variety when taking the first level in this prestige class. 
 +++ Class Skills 
 The dragon disciple’s class skills (and the key ability for each skill) are Diplomacy (Cha), Escape Artist (Dex), Knowledge (all skills taken individually) (Int), Perception (Int), and Spellcraft (Int). 
-**Skill Points at Each Level:** 2 + 
-Int modifier. 
+**Skill Points at Each Level:** 2 + Int modifier. 
 +++ Class Features 
 All of the following are Class Features of the dragon disciple prestige class. 
-Weapon and Armor Proficiency: Dragon disciples gain no proficiency with any weapon or armor. 
-Spells per Day: At the indicated levels, a dragon disciple gains new spells per day as if he had also gained a level in an arcane spellcasting class he belonged to before adding the prestige class. He does not, however, gain any other benefit a character of that class would have gained, except for an increased effective level of spellcasting. If a character had more than one arcane spellcasting class before becoming a dragon disciple, he must decide to which class he adds the new level for purposes of determining spells per day. 
-Blood of Dragons: A dragon disciple adds his level to his sorcerer levels when determining the powers gained from his bloodline. If the dragon disciple does not have levels of sorcerer, he instead gains bloodline powers of the draconic bloodline, using his dragon disciple level to determine the bonuses gained. He must choose a dragon type upon gaining his first level in this class and that type must be the same as his sorcerer type. 
-Table 12–4: Dragon Disciple 
-Base 
-Attack Fort Ref Will 
-Level Bonus Save Save Save Special Spells Per Day 
-1st +0 +1 +0 +1 Blood of Dragons, natural armor increase (+1) +1 level of existing arcane spellcasting class 
-2nd +1 +1 +1 +1 Ability boost (Str +2), bloodline feat — 
-3rd +2 +2 +1 +2 Breath weapon +1 level of existing arcane spellcasting class 
-4th +3 +2 +1 +2 Ability boost (Str +2), natural armor increase (+2) +1 level of existing arcane spellcasting class 
-5th +3 +3 +2 +3 Blindsense 30 ft., bloodline feat — 
-6th +4 +3 +2 +3 Ability boost (Con +2) +1 level of existing arcane spellcasting class 
-7th +5 +4 +2 +4 Form of the dragon (1/day), natural armor increase (+3) +1 level of existing arcane spellcasting class 
-8th +6 +4 +3 +4 Ability boost (Int +2), bloodline feat — 
-9th +6 +5 +3 +5 Wings +1 level of existing arcane spellcasting class 
-10th +7 +5 +3 +5 Blindsense 60 ft., form of the dragon (2/day) +1 level of existing arcane spellcasting class 
+
+**Weapon and Armor Proficiency:** Dragon disciples gain no proficiency with any weapon or armor. 
+
+**Spells per Day:** At the indicated levels, a dragon disciple gains new spells per day as if he had also gained a level in an arcane spellcasting class he belonged to before adding the prestige class. He does not, however, gain any other benefit a character of that class would have gained, except for an increased effective level of spellcasting. If a character had more than one arcane spellcasting class before becoming a dragon disciple, he must decide to which class he adds the new level for purposes of determining spells per day. 
+
+**Blood of Dragons:** A dragon disciple adds his level to his sorcerer levels when determining the powers gained from his bloodline. If the dragon disciple does not have levels of sorcerer, he instead gains bloodline powers of the draconic bloodline, using his dragon disciple level to determine the bonuses gained. He must choose a dragon type upon gaining his first level in this class and that type must be the same as his sorcerer type. 
+
 This ability does not grant bonus spells to a sorcerer unless he possesses spell slots of an appropriate level. Lost bonus spells are automatically granted if the sorcerer gains spell slots of the spell’s level. 
-Natural Armor Increase (Ex): At 1st, 4th, and 7th level, a dragon disciple gains an increase to the character’s existing natural armor (if any), as indicated on Table 12–4: Dragon 
-Disciple (the numbers represent the total increase gained to that point). As his skin thickens, a dragon disciple takes on more and more of his progenitor’s physical aspect. 
-Ability Boost (Ex): As a dragon disciple gains levels in this prestige class, his ability scores increase as noted on 
-Table: The Dragon Disciple. 
+
+**Natural Armor Increase (Ex):** At 1st, 4th, and 7th level, a dragon disciple gains an increase to the character’s existing natural armor (if any), as indicated on Table 12–4: Dragon Disciple (the numbers represent the total increase gained to that point). As his skin thickens, a dragon disciple takes on more and more of his progenitor’s physical aspect. 
+
+**Ability Boost (Ex):** As a dragon disciple gains levels in this prestige class, his ability scores increase as noted on Table: The Dragon Disciple. 
+
 These increases stack and are gained as if through level advancement. 
-Bloodline Feat: Upon reaching 2nd level, and every three levels thereafter, a dragon disciple receives one bonus feat, chosen from the draconic bloodline’s bonus feat list. 
-Breath Weapon (Su): At 3rd level, a dragon disciple gains the breath weapon bloodline power, even if his level does not yet grant that power. Once his level is high enough to grant this ability through the bloodline, the dragon disciple gains an additional use of his breath weapon each day. The type and shape of the breath weapon depends on the type of dragon selected by the dragon disciple, as noted on page 45. 
-Blindsense (Ex): At 5th level, the dragon disciple gains blindsense with a range of 30 feet. Using nonvisual senses the dragon disciple notices things it cannot see. He usually does not need to make Perception checks to notice and pinpoint the location of creatures within range of his blindsense ability, provided that he has line of effect to that creature. 
+
+**Bloodline Feat:** Upon reaching 2nd level, and every three levels thereafter, a dragon disciple receives one bonus feat, chosen from the draconic bloodline’s bonus feat list. 
+
+**Breath Weapon (Su):** At 3rd level, a dragon disciple gains the breath weapon bloodline power, even if his level does not yet grant that power. Once his level is high enough to grant this ability through the bloodline, the dragon disciple gains an additional use of his breath weapon each day. The type and shape of the breath weapon depends on the type of dragon selected by the dragon disciple, as noted on page 45. 
+
+**Blindsense (Ex):** At 5th level, the dragon disciple gains blindsense with a range of 30 feet. Using nonvisual senses the dragon disciple notices things it cannot see. He usually does not need to make Perception checks to notice and pinpoint the location of creatures within range of his blindsense ability, provided that he has line of effect to that creature. 
+
 Any opponent the dragon disciple cannot see still has total concealment against him, and the dragon disciple still has the normal miss chance when attacking foes that have concealment. Visibility still affects the movement of a creature with blindsense. A creature with blindsense is still denied its Dexterity bonus to Armor Class against attacks from creatures it cannot see. At 10th level, the range of this ability increases to 60 feet. 
-Form of the Dragon (Sp): At 7th level, a dragon disciple can assume the form of a might dragon for a limited period of time. This ability works like form of the dragon I. Activating this ability is a standard action. At 10th level, this ability functions as form of the dragon II and the dragon disciple can use this ability twice per day. 
-Wings (Ex): At 9th level, a dragon disciple gains the wings bloodline power, even if his level does not yet grant that power. Once his level is high enough to grant this ability through the bloodline, the dragon disciple’s speed increases to 90 feet. 
-DUELIST 
+
+**Form of the Dragon (Sp):** At 7th level, a dragon disciple can assume the form of a might dragon for a limited period of time. This ability works like form of the dragon I. Activating this ability is a standard action. At 10th level, this ability functions as form of the dragon II and the dragon disciple can use this ability twice per day. 
+
+**Wings (Ex):** At 9th level, a dragon disciple gains the wings bloodline power, even if his level does not yet grant that power. Once his level is high enough to grant this ability through the bloodline, the dragon disciple’s speed increases to 90 feet. 
+
++ [[# duelist]]DUELIST 
 **Hit Die:** d10. 
 **Requirements**
 To qualify to become a duelist, a character must fulfill all the following criteria. 
