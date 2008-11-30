@@ -5,7 +5,7 @@ title:Todo
 * reformat magic items for easier updating, and to include web enhancement material organically. (1)
 --* NPC's need formatting (1)--
 --* Magic Items need formatting.  (1)--
-* Magic overview (1)
+--* Magic overview (1)--
 * Need links from item tables to items. (2)
 
 * Classes need links built (2)
