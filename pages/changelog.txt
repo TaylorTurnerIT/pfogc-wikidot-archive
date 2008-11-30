@@ -1,4 +1,7 @@
 title:Changelog
+++ November 30
+* Prestige classes now formatted and linked.  Tables to prestige classes linked to pfogc.com/tables
+
 ++ November 29
 * Web enhancement spells now incorporated with spells index and spell files.
 * renamed spells to spells-index and spell-descriptions to spells to make it easier to link from other places
