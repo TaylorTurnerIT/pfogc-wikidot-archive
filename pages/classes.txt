@@ -21,5 +21,15 @@ title:Classes
 [[[nonplayer-characters#expert|EXPERT]]]
 [[[nonplayer-characters#warrior|WARRIOR]]]
 
-++++ Prestige Classes
-[[[Prestige Classes]]]
+++++ [[[prestige-classes|Prestige Classes]]]
+[[[prestige-classes#arcane-archer|ARCANE ARCHER]]]
+[[[prestige-classes#arcane-trickster|ARCANE TRICKSTER]]]
+[[[prestige-classes#assassin|ASSASSIN]]]
+[[[prestige-classes#dragon-disciple|DRAGON DISCIPLE]]]
+[[[prestige-classes#duelist|DUELIST]]]
+[[[prestige-classes#eldrich-kinght|ELDRITCH KNIGHT]]]
+[[[prestige-classes#loremaster|LOREMASTER]]]
+[[[prestige-classes#loremaster-secrets|Loremaster Secrets]]]
+[[[prestige-classes#mystic-theurge|MYSTIC THEURGE]]]
+[[[prestige-classes#pathfinder-chronicler|PATHFINDER CHRONICLER]]]
+[[[prestige-classes#shadowdancer|SHADOWDANCER]]]
