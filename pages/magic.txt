@@ -63,7 +63,7 @@ To complete the action, you must then cast the correct spell. As a general rule,
 
 **Specific Exceptions:** Some spells specifically counter each other, especially when they have diametrically opposed effects. 
 
-**//[[[spells#dispel-magic|Dispel Magic]]]// as a Counterspell: You can usually use [[[spells#dispel-magic|dispel magic]]] to counterspell another spellcaster, and you don’t need to identify the spell he is casting. Dispel magic doesn’t always work as a counterspell (see the spell description). 
+**//[[[spells#dispel-magic|Dispel Magic]]]// as a Counterspell:** You can usually use [[[spells#dispel-magic|dispel magic]]] to counterspell another spellcaster, and you don’t need to identify the spell he is casting. Dispel magic doesn’t always work as a counterspell (see the spell description). 
 
 ++ [[# caster-level]]Caster Level 
 
