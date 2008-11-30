@@ -1,5 +1,4 @@
 title:Rod Of Wonder
-++++ [[# rod-of-wonder]]Rod of Wonder 
 **Aura** moderate enchantment; **CL** 10th 
 **Slot** none; **Price** 12,000 gp; **Weight** 5 lb. 
 A rod of wonder is a strange and unpredictable device that randomly generates any number of weird effects each time it is used. (Activating the rod is a standard action.) Typical powers of the rod include the following. 
