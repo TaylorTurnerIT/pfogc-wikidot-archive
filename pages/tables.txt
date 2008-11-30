@@ -36,6 +36,8 @@ title:Tables
 [[[description#table-8-14-object-hardness-and-hit-points|Table 8–14: Object Hardness and Hit Points]]]
 [[[description#table-8-15-dcs-to-break-or-burst-items|Table 8–15: DCs to Break or Burst Items]]]
 
+[[[magic#table-10-1-items-affected-by-magical-attacks|Table 10–1: Items Affected byMagical Attacks]]]
+
 [[[prestige-classes#table-12-1-arcane-archer|Table 12–1: Arcane Archer]]]
 [[[prestige-classes#table-12-2-arcane-trickster|Table 12–2: Arcane Trickster]]]
 [[[prestige-classes#table-12-3-assassin|Table 12–3: Assassin]]]
