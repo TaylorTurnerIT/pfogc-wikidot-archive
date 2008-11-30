@@ -3,9 +3,9 @@ title:Spells R S
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 2, sorcerer/wizard 3 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Targets:** one willing living creature per three levels, no two of which may be more than 30 ft. apart 
 **Duration:** Concentration + 1 round/level (D) 
 **Saving Throw:** none; Spell Resistance yes 
@@ -40,7 +40,7 @@ The spell does not affect sightless creatures.
 Casting 
 **Casting Time:**  1 minute 
 **Components:**  V, S, M, DF (diamond worth 5,000 gp) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** dead creature touched 
 **Duration:** instantaneous 
 **Saving Throw:** none, see text; Spell Resistance yes (harmless) 
@@ -57,9 +57,9 @@ A creature who has been turned into an undead creature or killed by a death effe
 
 **School:** necromancy
 **Level:** sorcerer/wizard 1 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** ray 
 **Duration:** 1 round/level 
 **Saving Throw:** none; Spell Resistance yes 
@@ -71,9 +71,9 @@ Strength equal to 1d6+1 per two caster levels (maximum 1d6+5). The subject’s S
 
 **School:** necromancy
 **Level:** sorcerer/wizard 3 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (a drop of sweat) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** ray 
 **Duration:** 1 min./level 
 **Saving Throw:** Fortitude partial; see text; Spell Resistance yes 
@@ -87,9 +87,9 @@ This spell has no effect on a creature that is already exhausted. Unlike normal 
 
 **School:** evocation [cold]
 **Level:** sorcerer/wizard 0 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** ray 
 **Duration:** instantaneous 
 **Saving Throw:** none; Spell Resistance yes 
@@ -100,9 +100,9 @@ A ray of freezing air and ice projects from your pointing finger. You must succe
 
 **School:** divination
 **Level:** bard 0, cleric 0, druid 0, paladin 1, ranger 1, sorcerer/wizard 0 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, F (a clear crystal or mineral prism) 
-+**Range:** personal 
+**Range:** personal 
 **Target:** you 
 **Duration:** 10 min./level 
 You can decipher magical inscriptions on objects—books, scrolls, weapons, and the like—that would otherwise be unintelligible. This deciphering does not normally invoke the magic contained in the writing, although it may do so in the case of a cursed or trapped scroll.
@@ -114,9 +114,9 @@ Read magic can be made permanent with a permanency spell.
 
 **School:** transmutation
 **Level:** druid 2, ranger 3 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** touch 
+**Range:** touch 
 **Target:** one willing animal of Small, Medium, Large, or Huge size 
 **Duration:** 1 hour/level (D) 
 **Saving Throw:** none; Spell Resistance no 
@@ -127,7 +127,7 @@ This spell functions like reduce person, except that it affects a single willing
 
 **School:** transmutation
 **Level:** sorcerer/wizard 4 
-+**Target:** one humanoid creature/level, no two of which can be more than 30 ft. apart 
+**Target:** one humanoid creature/level, no two of which can be more than 30 ft. apart 
 This spell functions like reduce person, except that it affects multiple creatures.
 ----
 
@@ -135,9 +135,9 @@ This spell functions like reduce person, except that it affects multiple creatur
 
 **School:** transmutation
 **Level:** sorcerer/wizard 1 
-+**Casting Time:**  1 round 
+**Casting Time:**  1 round 
 **Components:**  V, S, M (a pinch of powdered iron) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one humanoid creature 
 **Duration:** 1 min./level (D) 
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
@@ -153,9 +153,9 @@ Multiple magical effects that reduce size do not stack. Reduce person counters a
 
 **School:** conjuration (teleportation)
 **Level:** cleric 7, sorcerer/wizard 9 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (a prepared object worth 1,500 gp) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** object touched 
 **Duration:** permanent until discharged 
 **Saving Throw:** none; Spell Resistance no 
@@ -168,9 +168,9 @@ You can alter the spell when casting it so that it transports you to within 10 f
 
 **School:** conjuration (healing)
 **Level:** cleric 7, druid 9 
-+**Casting Time:**  3 full rounds 
+**Casting Time:**  3 full rounds 
 **Components:**  V, S, DF 
-+**Range:** touch 
+**Range:** touch 
 **Target:** living creature touched 
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
@@ -185,7 +185,7 @@ Regenerate also cures 4d8 points of damage +1 point per caster level (maximum +3
 Casting 
 **Casting Time:**  10 minutes 
 **Components:**  V, S, M, DF (oils worth 1,000 gp) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** dead creature touched 
 **Duration:** instantaneous 
 **Saving Throw:** none, see text; Spell Resistance yes (harmless) 
@@ -206,9 +206,9 @@ A wish or a miracle spell can restore a reincarnated character to his or her ori
 
 **School:** conjuration (healing)
 **Level:** cleric 3, paladin 3 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
@@ -223,7 +223,7 @@ Remove blindnes./deafness counters and dispels blindnes./deafness.
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature or object touched 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -238,7 +238,7 @@ Remove curse counters and dispels bestow curse.
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
@@ -251,9 +251,9 @@ Since the spell’s duration is instantaneous, it does not prevent reinfection a
 
 **School:** abjuration
 **Level:** bard 1, cleric 1 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Targets:** one creature plus one additional creature per four levels, no two of which can be more than 30 ft. apart 
 **Duration:** 10 minutes; see text 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -265,9 +265,9 @@ Remove fear counters and dispels cause fear.
 
 **School:** conjuration (healing)
 **Level:** cleric 2, paladin 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Targets:** up to four creatures, no two of which can be more than 30 ft. apart 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -280,9 +280,9 @@ The spell does not restore ability scores reduced by penalties, damage, or drain
 
 **School:** abjuration [earth]
 **Level:** druid 8 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** 60 ft.
+**Range:** 60 ft.
 **Area:** 60-ft. line from you 
 **Duration:** 1 round/level (D) 
 **Saving Throw:** none; Spell Resistance no 
@@ -333,9 +333,9 @@ The waves of energy continue to sweep down the set path for the spell’s durati
 
 **School:** abjuration
 **Level:** cleric 7, sorcerer/wizard 6 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a pair of canine statuettes worth 50 gp) 
-+**Range:** up to 10 ft./level 
+**Range:** up to 10 ft./level 
 **Area:** up to 10-ft.-radius/level emanation centered on you 
 **Duration:** 1 round/level (D) 
 **Saving Throw:** Will negates; Spell Resistance yes 
@@ -366,9 +366,9 @@ The subject may resist, but the sphere cannot be physically moved either by peop
 
 **School:** abjuration
 **Level:** bard 0, cleric 0, druid 0, paladin 1, sorcerer/ wizard 0 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a miniature cloak) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 minute 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -379,9 +379,9 @@ You imbue the subject with magical energy that protects it from harm, granting i
 
 **School:** abjuration
 **Level:** cleric 2, druid 2, paladin 2, ranger 1, sorcerer/ wizard 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** 10 min./level 
 **Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
@@ -396,7 +396,7 @@ If a character is warded by protection from energy and resist energy, the protec
 
 **School:** conjuration (healing)
 **Level:** cleric 7 
-+**Components:**  V, S, M (diamond dust 5,000 gp) 
+**Components:**  V, S, M (diamond dust 5,000 gp) 
 This spell functions like lesser restoration, except that it dispels all permanent and temporary negative levels afflicting the healed creature.
 Greater restoration also dispels all magical effects penalizing the creature’s abilities, cures all temporary ability damage, and restores all points permanently drained from all ability scores. It also eliminates fatigue and exhaustion, and removes all forms of insanity, confusion, and similar mental effects.
 ----
@@ -405,9 +405,9 @@ Greater restoration also dispels all magical effects penalizing the creature’s
 
 **School:** conjuration (healing)
 **Level:** cleric 2, druid 2, paladin 1 
-+**Casting Time:**  3 rounds 
+**Casting Time:**  3 rounds 
 **Components:**  V, S 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -418,9 +418,9 @@ Lesser restoration dispels any magical effects reducing one of the subject’s a
 
 **School:** conjuration (healing)
 **Level:** cleric 4, paladin 4 
-+**Casting Time:**  1 minute 
+**Casting Time:**  1 minute 
 **Components:**  V, S, M (diamond dust worth 100 gp or 1,000 gp, see text) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -444,9 +444,9 @@ You can resurrect someone killed by a death effect or someone who has been turne
 
 **School:** transmutation
 **Level:** druid 8, sorcerer/wizard 7 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (lodestone and iron filings) 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Area:** up to one 10-ft. cube per level (S) 
 **Duration:** 1 round/level (D) 
 **Saving Throw:** none; see text; Spell Resistance no 
@@ -458,9 +458,9 @@ Provided it has something to hold onto, a creature caught in the area can attemp
 
 **School:** transmutation
 **Level:** cleric 5 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** personal 
+**Range:** personal 
 **Target:** you 
 **Duration:** 1 round/level (D) 
 Your height immediately doubles, and your weight increases by a factor of eight. This increase changes your size category to the next larger one. You gain a +4 size bonus to Strength and Constitution and take a –2 penalty to your Dexterity. You gain a +2 enhancement bonus to your natural armor. You gain damage reduction ./evil (if you normally channel positive energy) or damage reduction ./good (if you normally channel negative energy). At 15th level this damage reduction becomes 1./evil or 1./good (the maximum). Your size modifier for AC and attacks changes as appropriate to your new size category. This spell doesn’t change your speed. Determine space and reach as appropriate to your new size.
@@ -474,9 +474,9 @@ Multiple magical effects that increase size do not stack.
 
 **School:** transmutation
 **Level:** sorcerer/wizard 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (powdered corn and a twisted loop of parchment) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** one touched piece of rope from 5 ft. to 30 ft. long 
 **Duration:** 1 hour/level (D) 
 **Saving Throw:** none; Spell Resistance no 
@@ -489,9 +489,9 @@ It is hazardous to create an extradimensional space within an existing extradime
 
 **School:** transmutation
 **Level:** druid 4 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** touch 
+**Range:** touch 
 **Target:** one nonmagical ferrous object (or the volume of the object within 3 ft. of the touched point) or one ferrous creature 
 **Duration:** see text 
 **Saving Throw:** none; Spell Resistance no 
@@ -507,9 +507,9 @@ The spell lasts for 1 round per level, and you can make one melee touch attack p
 
 **School:** abjuration
 **Level:** cleric 1 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 round/level 
 **Saving Throw:** Will negates; Spell Resistance no 
@@ -520,9 +520,9 @@ Any opponent attempting to strike or otherwise directly attack the warded creatu
 
 **School:** necromancy [fear, mind-affecting]
 **Level:** bard 2, sorcerer/wizard 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (a bone from an undead creature) 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Targets:** one living creature per three levels, no two of which can be more than 30 ft. apart 
 **Duration:** 1 round/level or 1 round; see text for cause fear 
 **Saving Throw:** Will partial; Spell Resistance yes 
@@ -533,9 +533,9 @@ This spell functions like cause fear, except that it causes all targeted creatur
 
 **School:** illusion (pattern) [mind-affecting]
 **Level:** sorcerer/wizard 8 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (a crystal prism) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** colorful lights in a 20-ft.-radius spread 
 **Duration:** Concentration + 2 rounds 
 **Saving Throw:** none; Spell Resistance yes 
@@ -548,9 +548,9 @@ Sightless creatures are not affected by scintillating pattern.
 
 **School:** evocation [fire]
 **Level:** sorcerer/wizard 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** one or more rays 
 **Duration:** instantaneous 
 **Saving Throw:** none; Spell Resistance yes 
@@ -562,9 +562,9 @@ The rays may be fired at the same or different targets, but all rays must be aim
 
 **School:** illusion (glamer)
 **Level:** sorcerer/wizard 8 
-+**Casting Time:**  10 minutes 
+**Casting Time:**  10 minutes 
 **Components:**  V, S 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Area:** 30-ft. cube/level (S) 
 **Duration:** 24 hours 
 **Saving Throw:** none or Will disbelief (if interacted with); see text; Spell 
@@ -578,9 +578,9 @@ Direct observation may allow a save (as per a normal illusion), if there is caus
 
 **School:** divination (scrying)
 **Level:** bard 6, cleric 7, druid 7, sorcerer/ wizard 7 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Duration:** 1 hour/level 
+**Duration:** 1 hour/level 
 This spell functions like scrying, except as noted above. Additionally, all of the following spells function reliably through the sensor: detect chaos, detect evil, detect good, detect law, detect magic, message, read magic, and tongues.
 ----
 
@@ -588,9 +588,9 @@ This spell functions like scrying, except as noted above. Additionally, all of t
 
 **School:** divination (scrying)
 **Level:** bard 3, cleric 5, druid 4, sorcerer/ wizard 4 
-+**Casting Time:**  1 hour 
+**Casting Time:**  1 hour 
 **Components:**  V, S, ./DF (a pool of water), F (a silver mirror worth 1,000 gp) 
-+**Range:** see text 
+**Range:** see text 
 **Effect:** magical sensor 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates; Spell Resistance yes 
@@ -615,9 +615,9 @@ If the save succeeds, you can’t attempt to scry on that subject again for at l
 
 **School:** transmutation
 **Level:** bard 3 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Targets:** one creature or object/level, no two of which can be more than 30 ft. apart 
 **Duration:** 1 hour/level (D) 
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
@@ -630,9 +630,9 @@ A spellcaster whose voice is changed dramatically is unable to cast spells with 
 
 **School:** evocation
 **Level:** cleric 3 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** ray 
 **Duration:** instantaneous 
 **Saving Throw:** none; Spell Resistance yes 
@@ -706,9 +706,9 @@ The secure shelter contains rude furnishings—eight bunks, a trestle table, eig
 
 **School:** divination
 **Level:** bard 3, sorcerer/wizard 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (talc and powdered silver) 
-+**Range:** personal 
+**Range:** personal 
 **Target:** you 
 **Duration:** 10 min./level (D) 
 You can see any objects or beings that are invisible within your range of vision, as well as any that are ethereal, as if they were normally visible. Such creatures are visible to you as translucent shapes, allowing you easily to discern the difference between visible, invisible, and ethereal creatures.
@@ -720,9 +720,9 @@ See invisibility can be made permanent with a permanency spell.
 
 **School:** illusion (glamer)
 **Level:** bard 5, sorcerer/wizard 5 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Targets:** one creature per two levels, no two of which can be more than 30 ft. apart 
 **Duration:** 12 hours (D) 
 **Saving Throw:** Will negates or Will disbelief (if interacted with); Spell 
@@ -735,9 +735,9 @@ Unwilling targets can negate the spell’s effect on them by making Will saves o
 
 **School:** evocation
 **Level:** cleric 4, sorcerer/wizard 5 
-+**Casting Time:**  10 minutes 
+**Casting Time:**  10 minutes 
 **Components:**  V, S, ./DF (fine copper wire) 
-+**Range:** see text 
+**Range:** see text 
 **Target:** one creature 
 **Duration:** 1 round; see text 
 **Saving Throw:** none; Spell Resistance no 
@@ -867,9 +867,9 @@ Objects automatically succeed on their Will saves against this spell.
 
 **School:** illusion (shadow)
 **Level:** bard 5, sorcerer/wizard 6 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** touch 
+**Range:** touch 
 **Targets:** up to one touched creatur./ level 
 **Duration:** 1 hour/level (D) 
 **Saving Throw:** Will negates; Spell Resistance yes 
@@ -886,9 +886,9 @@ They may opt to follow you, wander off through the plane, or stumble back into t
 
 **School:** conjuration (creation)
 **Level:** druid 9 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** three or more shambling mounds, no two of which can be more than 30 ft. apart; see text 
 **Duration:** seven days or seven months (D); see text 
 **Saving Throw:** none; Spell Resistance no 
@@ -904,7 +904,7 @@ The shamblers have resistance to fire as normal shambling mounds do only if the 
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, F (jade circlet worth 1,500 gp) 
-+**Range:** personal 
+**Range:** personal 
 **Target:** you 
 **Duration:** 10 min/level (D) 
 This spell allows you to take the form of a wide variety of creatures. This spell can function as alter self, beast form IV, elemental body IV, form of the dragon III, giant form II, and plant shape III depending on what form you take. You can change form once each round as a free action. The change takes place either immediately before your regular action or immediately after it, but not during the action.
@@ -914,9 +914,9 @@ This spell allows you to take the form of a wide variety of creatures. This spel
 
 **School:** evocation [sonic]
 **Level:** bard 2, cleric 2, sorcerer/wizard 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a chip of mica) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Area:** or Target 5-ft.-radius spread; or one solid object or one crystalline creature 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (object); Will negates (object) or Fortitude half; see text; Spell Resistance yes des cript ion (obje ct) 
@@ -930,9 +930,9 @@ Targeted against a crystalline creature (of any weight), shatter deals 1d6 point
 
 **School:** abjuration
 **Level:** cleric 1 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (parchment with a holy text written on it) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -943,9 +943,9 @@ This spell creates a shimmering, magical field around the touched creature that 
 
 **School:** abjuration [lawful]
 **Level:** cleric 8 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, F (a reliquary worth 500 gp.) 
-+**Range:** 20 ft.
+**Range:** 20 ft.
 **Targets:** one creature/level in a 20-ft.-radius burst centered on you 
 **Duration:** 1 round/level (D) 
 **Saving Throw:** see text; Spell Resistance yes (harmless) 
@@ -960,9 +960,9 @@ Finally, if a chaotic creature succeeds on a melee attack against a warded creat
 
 **School:** abjuration
 **Level:** cleric 2, paladin 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, F (a pair of platinum rings worth 50 gp worn by both you and the target) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one creature 
 **Duration:** 1 hour/level (D) 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -974,9 +974,9 @@ If you and the subject of the spell move out of range of each other, the spell e
 
 **School:** abjuration [force]
 **Level:** sorcerer/wizard 1 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** personal 
+**Range:** personal 
 **Target:** you 
 **Duration:** 1 min./level (D) 
 Shield creates an invisible, tower shield-sized mobile disk of force that hovers in front of you. It negates magic missile attacks directed at you.
@@ -987,9 +987,9 @@ The disk also provides a +4 shield bonus to AC. This bonus applies against incor
 
 **School:** transmutation
 **Level:** druid 1 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** touch 
+**Range:** touch 
 **Target:** one touched nonmagical oak club or quarterstaff 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
@@ -1000,9 +1000,9 @@ Your own nonmagical club or quarterstaff becomes a weapon with a +1 enhancement 
 
 **School:** evocation [electricity]
 **Level:** sorcerer/wizard 1 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature or object touched 
 **Duration:** instantaneous 
 **Saving Throw:** none; Spell Resistance yes 
@@ -1013,8 +1013,8 @@ Your successful melee touch attack deals 1d6 points of electricity damage per ca
 
 **School:** evocation [sonic]
 **Level:** bard 6, sorcerer/wizard 8 
-+**Components:** : V, S, F (a metal or ivory horn) 
-+**Range:** 60 ft.
+**Components:** : V, S, F (a metal or ivory horn) 
+**Range:** 60 ft.
 **Saving Throw:** Fortitude partial or Reflex negates (object); see text 
 This spell functions like shout, except that the cone deals 10d6 points of sonic damage (or 1d6 points of sonic damage per caster level, maximum 20d6, against exposed brittle or crystalline objects or crystalline creatures). It also causes creatures to be stunned for 1 round and deafened for 4d6 rounds. A creature in the area of the cone can negate the stunning and halve both the damage and the duration of the deafness with a successful Fortitude save. A creature holding vulnerable objects can attempt a Reflex save to negate the damage to those objects.
 ----
@@ -1023,9 +1023,9 @@ This spell functions like shout, except that the cone deals 10d6 points of sonic
 
 **School:** evocation [sonic]
 **Level:** bard 4, sorcerer/wizard 4 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V 
-+**Range:** 30 ft.
+**Range:** 30 ft.
 **Area:** cone-shaped burst 
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude partial or Reflex negates (object); see text; Spell 
@@ -1058,7 +1058,7 @@ Shrink item can be made permanent with a permanency spell, in which case the aff
 Casting 
 **Casting Time:**  1 round 
 **Components:**  V, S 
-+**Range:** long (400 ft. + 40 ft./level) 
+**Range:** long (400 ft. + 40 ft./level) 
 **Area:** 20-ft.-radius emanation centered on a creature, object, or point in space 
 **Duration:** 1 min/level (D) 
 **Saving Throw:** Will negates; see text or none (object); Spell Resistance: yes; see text or no (object) 
@@ -1069,9 +1069,9 @@ Upon the casting of this spell, complete silence prevails in the affected area. 
 
 **School:** illusion (figment)
 **Level:** bard 1, sorcerer/wizard 1 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, F (a bit of fleece) 
-+**Range:** long (400 ft. + 40 ft./level) 
+**Range:** long (400 ft. + 40 ft./level) 
 **Effect:** visual figment that cannot extend beyond four 10-ft. cubes + one 10-ft. cube/level (S) 
 **Duration:** Concentration 
 **Saving Throw:** Will disbelief (if interacted with); Spell Resistance no 
@@ -1101,9 +1101,9 @@ At all times the simulacrum remains under your absolute command. No special tele
 
 **School:** necromancy [death]
 **Level:** cleric 5 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** touch 
+**Range:** touch 
 **Target:** living creature touched 
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude partial; Spell Resistance yes 
@@ -1114,9 +1114,9 @@ You can attempt to slay any one living creature. You must succeed on a melee tou
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 1, sorcerer/wizard 1 
-+**Casting Time:**  1 round 
+**Casting Time:**  1 round 
 **Components:**  V, S, M (fine sand, rose petals, or a live cricket) 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Area:** one or more living creatures within a 10-ft.-radius burst 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates; Spell Resistance yes 
@@ -1129,9 +1129,9 @@ Sleep does not target unconscious creatures, constructs, or undead creatures.
 
 **School:** conjuration (creation) [cold]
 **Level:** druid 3, sorcerer/wizard 3 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (dust and water) 
-+**Range:** long (400 ft. + 40 ft./level) 
+**Range:** long (400 ft. + 40 ft./level) 
 **Area:** cylinder (40-ft. radius, 20 ft. high) 
 **Duration:** 1 round/level 
 **Saving Throw:** none; Spell Resistance no 
@@ -1143,9 +1143,9 @@ The sleet extinguishes torches and small fires.
 
 **School:** transmutation
 **Level:** bard 3, sorcerer/wizard 3 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (a drop of molasses) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Targets:** one creature/level, no two of which can be more than 30 ft. apart 
 **Duration:** 1 round/level 
 **Saving Throw:** Will negates; Spell Resistance yes 
@@ -1157,9 +1157,9 @@ Multiple slow effects don’t stack. Slow counters and dispels haste.
 
 **School:** transmutation
 **Level:** ranger 2, druid 3 
-+**Casting Time:**  3 rounds 
+**Casting Time:**  3 rounds 
 **Components:**  V, S, DF 
-+**Range:** touch 
+**Range:** touch 
 **Target:** touched nonmagical circle of vine, rope, or thong with a 2 ft. diameter + 2 ft./level 
 **Duration:** Until triggered or broken 
 **Saving Throw:** none; Spell Resistance no 
@@ -1201,8 +1201,8 @@ A moderate amount of structural damage can be dealt to a manufactured structure 
 
 **School:** conjuration (creation)
 **Level:** sorcerer/wizard 4 
-+**Components:** : V, S, M (powdered peas and an animal hoof ) 
-+**Duration:** 1 min./level 
+**Components:** : V, S, M (powdered peas and an animal hoof ) 
+**Duration:** 1 min./level 
 Spell Resistance no 
 This spell functions like fog cloud, but in addition to obscuring sight, the solid fog is so thick that any creature attempting to move through it progresses at a speed of 5 feet, regardless of its normal speed, and it takes a –2 penalty on all melee attack and melee damage rolls. The vapors prevent effective ranged weapon attacks (except for magic rays and the like). A creature or object that falls into solid fog is slowed, so that each 10 feet of vapor that it passes through reduces falling damage by 1d6. A creature can’t take a 5-foot step while in solid fog.
 Unlike normal fog, only a severe wind (31+ mph) disperses these vapors, and it does so in 1 round.
@@ -1213,9 +1213,9 @@ Solid fog can be made permanent with a permanency spell. A permanent solid fog d
 
 **School:** enchantment (compulsion) [mind-Affecting, sonic]
 **Level:** bard 5 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Area:** creatures within a 20-ft.-radius spread 
 **Duration:** 1 round/level 
 **Saving Throw:** Will negates; Spell Resistance yes 
@@ -1227,9 +1227,9 @@ Creatures forced by a song of discord to attack their fellows employ all methods
 
 **School:** necromancy
 **Level:** cleric 9, sorcerer/wizard 9 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, F (see text) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** corpse 
 **Duration:** permanent 
 **Saving Throw:** Will negates; Spell Resistance no 
@@ -1242,9 +1242,9 @@ While creatures have no concept of level or Hit Dice as such, the value of the g
 
 **School:** evocation [sonic]
 **Level:** bard 2, cleric 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a musical instrument) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Area:** 10-ft.-radius spread 
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude partial; Spell Resistance yes 
@@ -1255,9 +1255,9 @@ You blast an area with a tremendous cacophony. Every creature in the area takes 
 
 **School:** divination
 **Level:** bard 3, druid 1, ranger 1 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** personal 
+**Range:** personal 
 **Target:** you 
 **Duration:** 1 min./level 
 You can comprehend and communicate with animals. You are able to ask questions of and receive answers from animals, although the spell doesn’t make them any more friendly or cooperative than normal.
@@ -1268,9 +1268,9 @@ Furthermore, wary and cunning animals are likely to be terse and evasive, while 
 
 **School:** necromancy [language-dependent]
 **Level:** cleric 3 
-+**Casting Time:**  10 minutes 
+**Casting Time:**  10 minutes 
 **Components:**  V, S, DF 
-+**Range:** 10 ft.
+**Range:** 10 ft.
 **Target:** one dead creature 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates; see text; Spell Resistance no 
@@ -1287,9 +1287,9 @@ This spell does not affect a corpse that has been turned into an undead creature
 
 **School:** divination
 **Level:** bard 4, druid 3, ranger 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** personal 
+**Range:** personal 
 **Target:** you 
 **Duration:** 1 min./level 
 You can comprehend and communicate with plants, including both normal plants and plant creatures. You are able to ask questions of and receive answers from plants. A regular plant’s sense of its surroundings is limited, so it won’t be able to give (or recognize) detailed descriptions of creatures or answer questions about events outside its immediate vicinity.
@@ -1300,9 +1300,9 @@ The spell doesn’t make plant creatures any more friendly or cooperative than n
 
 **School:** necromancy
 **Level:** sorcerer/wizard 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** one spectral hand 
 **Duration:** 1 min./level (D) 
 **Saving Throw:** none; Spell Resistance no 
@@ -1322,9 +1322,9 @@ A creature can have only one spell immunity or greater spell immunity spell in e
 
 **School:** abjuration
 **Level:** cleric 4 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** 10 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -1337,9 +1337,9 @@ A creature can have only one spell immunity or greater spell immunity spell in e
 
 **School:** abjuration
 **Level:** cleric 5 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -1350,9 +1350,9 @@ The creature gains spell resistance equal to 12 + your caster level.
 
 **School:** transmutation
 **Level:** druid 6 
-+**Casting Time:**  10 minutes 
+**Casting Time:**  10 minutes 
 **Components:**  V, S, F (the staff that stores the spell) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** wooden quarterstaff touched 
 **Duration:** permanent until discharged (D) 
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
@@ -1364,9 +1364,9 @@ Only one such spell can be stored in a staff at a given time, and you cannot hav
 
 **School:** abjuration
 **Level:** sorcerer/wizard 7 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (a small silver mirror) 
-+**Range:** personal 
+**Range:** personal 
 **Target:** you 
 **Duration:** until expended or 10 min./level 
 Spells and spell-like effects targeted on you are turned back upon the original caster. The abjuration turns only spells that have you as a target. Effect and area spells are not affected. Spell turning also fails to stop touch range spells.
@@ -1380,9 +1380,9 @@ Roll randomly to determine the result. d% Effect 01–70 Spell drains away witho
 
 **School:** transmutation
 **Level:** druid 2, sorcerer/wizard 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (a live spider) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** 10 min./level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -1393,9 +1393,9 @@ The subject can climb and travel on vertical surfaces or even traverse ceilings 
 
 **School:** transmutation
 **Level:** druid 3, ranger 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Area:** one 20-ft. square/level 
 **Duration:** 1 hour/level (D) 
 **Saving Throw:** Reflex partial; Spell Resistance yes 
@@ -1411,9 +1411,9 @@ DC 28 for spike growth (or DC 27 for spike growth cast by a ranger). Spike growt
 
 **School:** transmutation [earth]
 **Level:** druid 4 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Area:** one 20-ft. square/level 
 **Duration:** 1 hour/level (D) 
 **Saving Throw:** Reflex partial; Spell Resistance yes 
@@ -1430,9 +1430,9 @@ DC 29 for spike stones. Spike stones is a magic trap that can’t be disabled wi
 
 **School:** evocation [force]
 **Level:** cleric 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** magic weapon of force 
 **Duration:** 1 round/level (D) 
 **Saving Throw:** none; Spell Resistance yes 
@@ -1451,7 +1451,7 @@ The weapon that you get is often a force replica of your deity’s own personal 
 Casting 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one living creature 
 **Duration:** instantaneous 
 **Saving Throw:** Will negates (harmless); Spell Resistance: yes (harmless) 
@@ -1481,9 +1481,9 @@ The subject of a statue spell can return to its normal state, act, and then retu
 
 **School:** divination
 **Level:** cleric 2 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S 
-+**Range:** touch 
+**Range:** touch 
 **Targets:** one living creature touched per three levels 
 **Duration:** 1 hour/level 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -1494,9 +1494,9 @@ When you need to keep track of comrades who may get separated, status allows you
 
 **School:** conjuration (creation)
 **Level:** sorcerer/wizard 3 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (a rotten egg or cabbage leaves) 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** cloud spreads in 20-ft. radius, 20 ft. high 
 **Duration:** 1 round/level 
 **Saving Throw:** Fortitude negates; see text; Spell Resistance no 
@@ -1508,9 +1508,9 @@ Stinking cloud can be made permanent with a permanency spell. A permanent stinki
 
 **School:** transmutation [earth]
 **Level:** cleric 3, druid 3, sorcerer/wizard 4 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (soft clay) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** stone or stone object touched, up to 10 cu. ft. + 1 cu. ft./level 
 **Duration:** instantaneous 
 **Saving Throw:** none; Spell Resistance no 
@@ -1521,9 +1521,9 @@ You can form an existing piece of stone into any shape that suits your purpose. 
 
 **School:** abjuration
 **Level:** druid 5, sorcerer/wizard 4 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (granite and diamond dust worth 250 gp) 
-+**Range:** touch 
+**Range:** touch 
 **Target:** creature touched 
 **Duration:** 10 min./level or until discharged 
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
@@ -1535,9 +1535,9 @@ The subject gains damage reduction 1./adamantine. It ignores the first 10 points
 
 **School:** divination
 **Level:** druid 6 
-+**Casting Time:**  10 minutes 
+**Casting Time:**  10 minutes 
 **Components:**  V, S, DF 
-+**Range:** personal 
+**Range:** personal 
 **Target:** you 
 **Duration:** 1 min./level 
 You gain the ability to speak with stones, which relate to you who or what has touched them as well as revealing what is covered or concealed behind or under them. The stones relate complete descriptions if asked. A stone’s perspective, perception, and knowledge may prevent the stone from providing the details you are looking for.
@@ -1548,9 +1548,9 @@ You can speak with natural or worked stone.
 
 **School:** transmutation
 **Level:** sorcerer/wizard 6 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, M (a drop of blood mixed with earth) 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Target:** one petrified creature or a cylinder of stone from 1 ft. to 3 ft. in diameter and up to 10 ft. long 
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude negates (object); see text; Spell Resistance yes 
@@ -1562,9 +1562,9 @@ The spell also can convert a mass of stone into a fleshy substance. Such flesh i
 
 **School:** conjuration (summoning)
 **Level:** druid 9, cleric 9 
-+**Casting Time:**  1 round 
+**Casting Time:**  1 round 
 **Components:**  V, S 
-+**Range:** long (400 ft. + 40 ft./level) 
+**Range:** long (400 ft. + 40 ft./level) 
 **Effect:** 360-ft.-radius storm cloud 
 **Duration:** Concentration (maximum 10 rounds) (D) 
 **Saving Throw:** see text; Spell Resistance yes 
@@ -1578,7 +1578,7 @@ Ranged attacks within the area of the storm are impossible. Spells cast within t
 
 **School:** enchantment (compulsion) [language-dependent, mindaffecting]; 
 Level bard 5, sorcerer/wizard 6 
-+**Range:** medium (100 ft. + 10 ft./level) 
+**Range:** medium (100 ft. + 10 ft./level) 
 **Targets:** one creature/level, no two of which can be more than 30 ft. apart 
 This spell functions like suggestion, except that it can affect more creatures. The same suggestion applies to all these creatures.
 ----
@@ -1587,9 +1587,9 @@ This spell functions like suggestion, except that it can affect more creatures. 
 
 **School:** enchantment (compulsion) [language-dependent, mindaffecting]; 
 Level bard 2, sorcerer/wizard 3 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, M (a snake’s tongue and a honeycomb) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one living creature 
 **Duration:** 1 hour/level or until completed 
 **Saving Throw:** Will negates; Spell Resistance yes 
@@ -1604,9 +1604,9 @@ A very reasonable suggestion causes the save to be made with a penalty (such as 
 
 **School:** conjuration (summoning)
 **Level:** bard 0 
-+**Casting Time:**  1 round 
+**Casting Time:**  1 round 
 **Components:**  V, S 
-+**Range:** 0 ft.
+**Range:** 0 ft.
 **Effect:** One summoned handheld musical instrument 
 **Duration:** 1 min./level (D) 
 **Saving Throw:** none; Spell Resistance no 
@@ -1633,9 +1633,9 @@ This spell functions like summon monster I, except that you can summon one creat
 
 **School:** conjuration (summoning) [see text]
 **Level:** bard 1, cleric 1, sorcerer/wizard 1 
-+**Casting Time:**  1 round 
+**Casting Time:**  1 round 
 **Components:**  V, S, ./DF (a tiny bag and a small candle) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** one summoned creature 
 **Duration:** 1 round/level (D) 
 **Saving Throw:** none; Spell Resistance no 
@@ -1699,7 +1699,7 @@ When you use a summoning spell to summon an air, chaotic, earth, evil, fire, goo
 
 **School:** conjuration (summoning)
 **Level:** druid 2, ranger 2 
-+**Effect:** one or more creatures, no two of which can be more than 30 ft. apart 
+**Effect:** one or more creatures, no two of which can be more than 30 ft. apart 
 This spell functions like summon nature’s ally I, except that you can summon one 2nd-level creature or 1d3 1st-level creatures of the same kind.
 ----
 
@@ -1707,9 +1707,9 @@ This spell functions like summon nature’s ally I, except that you can summon o
 
 **School:** conjuration (summoning)
 **Level:** druid 1, ranger 1 
-+**Casting Time:**  1 round 
+**Casting Time:**  1 round 
 **Components:**  V, S, DF 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** one summoned creature 
 **Duration:** 1 round/level (D) 
 **Saving Throw:** none; Spell Resistance no 
@@ -1770,9 +1770,9 @@ When you use a summoning spell to summon an air, chaotic, earth, evil, fire, goo
 
 **School:** conjuration (summoning)
 **Level:** bard 2, druid 2, sorcerer/ wizard 2 
-+**Casting Time:**  1 round 
+**Casting Time:**  1 round 
 **Components:**  V, S, ./DF (a square of red cloth) 
-+**Range:** close (25 ft. + 5 ft./2 levels) 
+**Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** one swarm of bats, rats, or spiders 
 **Duration:** Concentration + 2 rounds 
 **Saving Throw:** none; Spell Resistance no 
@@ -1783,9 +1783,9 @@ You summon a swarm of bats, rats, or spiders (your choice), which attacks all ot
 
 **School:** evocation [light]
 **Level:** druid 7 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
-+**Range:** 60 ft.
+**Range:** 60 ft.
 **Area:** line from your hand 
 **Duration:** 1 round/level or until all beams are exhausted 
 **Saving Throw:** Reflex negates and Reflex half; see text; Spell Resistance yes 
@@ -1800,9 +1800,9 @@ The ultraviolet light generated by the spell deals damage to fungi, mold, oozes,
 
 **School:** evocation [light]
 **Level:** druid 8, sorcerer/wizard 8 
-+**Casting Time:**  1 standard action 
+**Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (sunstone and fire source) 
-+**Range:** long (400 ft. + 40 ft./level) 
+**Range:** long (400 ft. + 40 ft./level) 
 **Area:** 80-ft.-radius burst 
 **Duration:** instantaneous 
 **Saving Throw:** Reflex partial; see text; Spell Resistance yes 
