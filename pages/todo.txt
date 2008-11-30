@@ -1,5 +1,5 @@
 title:Todo
-* Spells need web enhancement material added in coherent way (1)
+--* Spells need web enhancement material added in coherent way (1)--
 * Prestige classes (1)
 --* Magic items from web enhancement need to be added (1)--
 --* NPC's need formatting (1)--
