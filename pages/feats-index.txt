@@ -20,24 +20,24 @@ title:Feats Index
 ||||||||[[[feats#combat-casting|Combat Casting]]]|| —|| +4 bonus on Spellcraft checks for defensive casting||
 ||||||||[[[feats#combat-expertise|Combat Expertise]]]^^[#combat-feat-footnote 1]^^|| Int 13|| Trade attack bonus for AC bonus||
 || ||||||[[[feats#improved-disarm|Improved Disarm]]]^^[#combat-feat-footnote 1]^^|| Combat Expertise|| +2 bonus on disarm attempts, no attack of opportunity||
-|| || ||||[[[new-feats#greater-disarm|Greater Disarm]]]^^[#combat-feat-footnote 1]^^|| Improved Disarm, base attack bonus +6||You can knock weapons far from an enemy’s grasp||
+|| || ||||[[[feats#greater-disarm|Greater Disarm]]]^^[#combat-feat-footnote 1]^^|| Improved Disarm, base attack bonus +6||You can knock weapons far from an enemy’s grasp||
 || ||||||[[[feats#improved-feint|Improved Feint]]]^^[#combat-feat-footnote 1]^^|| Combat Expertise|| Feint as a move action||
-|| || ||||[[[new-feats#greater-feint|Greater Feint]]]^^[#combat-feat-footnote 1]^^|| Improved Feint, base attack bonus +6||You are skilled at making enemies overreact to your maneuvers||
+|| || ||||[[[feats#greater-feint|Greater Feint]]]^^[#combat-feat-footnote 1]^^|| Improved Feint, base attack bonus +6||You are skilled at making enemies overreact to your maneuvers||
 || ||||||[[[feats#improved-trip|Improved Trip]]]^^[#combat-feat-footnote 1]^^|| Combat Expertise|| +2 bonus on trip attempts, no attack of opportunity||
-|| || ||||[[[new-feats#greater-trip|Greater Trip]]]^^[#combat-feat-footnote 1]^^|| Improved Trip, base attack bonus +6||Your trips provoke attacks of opportunity||
+|| || ||||[[[feats#greater-trip|Greater Trip]]]^^[#combat-feat-footnote 1]^^|| Improved Trip, base attack bonus +6||Your trips provoke attacks of opportunity||
 || ||||||[[[feats#whirlwind-attack|Whirlwind Attack]]]^^[#combat-feat-footnote 1]^^|| Dex 13, Combat Expertise, Spring Attack, base attack bonus +4|| Make one melee attack against all foes within reach||
 ||||||||[[[feats#combat-reflexes|Combat Reflexes]]]^^[#combat-feat-footnote 1]^^|| —|| Make additional attacks of opportunity||
-|| ||||||[[[new-feats#shall-not-pass|Shall Not Pass]]]^^[#combat-feat-footnote 1]^^||Combat Reflexes|| Your opportunity attack stops opponents||
-||||||||[[[new-feats#critical-focus|Critical Focus]]]^^[#combat-feat-footnote 1]^^|| Base attack bonus +9|| +4 bonus to confirm critical hits||
-|| ||||||[[[new-feats#bleeding-focus|Bleeding Focus]]]^^[#combat-feat-footnote 1]^^|| Critical focus, base attack bonus +11|| Your critical hits cause opponents to bleed profusely||
-|| ||||||[[[new-feats#blinding-focus|Blinding Focus]]]^^[#combat-feat-footnote 1]^^|| Critical Focus, base attack bonus +15|| Your critical hits blind your opponents||
-|| ||||||[[[new-feats#critical-mastery|Critical Mastery]]]^^[#combat-feat-footnote 1]^^||Critical Focus, any two critical feats, 14th-level fighter|| Your critical hits cause two additional effects||
-|| ||||||[[[new-feats#deafening-critical|Deafening Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13|| Critical Focus, base attack bonus +13||
-|| || ||||[[[new-feats#exhausting-critical|Exhausting Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, Tiring Critical, base attack bonus +15||Your critical hits cause opponents to become exhausted||
-|| ||||||[[[new-feats#sickening-critical|Sickening Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +11||Your critical hits cause opponents to become sickened||
-|| ||||||[[[new-feats#staggering-critical|Staggering Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13||Opponents you critically hit are staggered||
-|| ||||||[[[new-feats#stunning-critical|Stunning Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +17||Opponents you critically hit are stunned||
-|| ||||||[[[new-feats#tiring-critical|Tiring Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13||Opponents you critically hit are fatigued||
+|| ||||||[[[feats#shall-not-pass|Shall Not Pass]]]^^[#combat-feat-footnote 1]^^||Combat Reflexes|| Your opportunity attack stops opponents||
+||||||||[[[feats#critical-focus|Critical Focus]]]^^[#combat-feat-footnote 1]^^|| Base attack bonus +9|| +4 bonus to confirm critical hits||
+|| ||||||[[[feats#bleeding-focus|Bleeding Focus]]]^^[#combat-feat-footnote 1]^^|| Critical focus, base attack bonus +11|| Your critical hits cause opponents to bleed profusely||
+|| ||||||[[[feats#blinding-focus|Blinding Focus]]]^^[#combat-feat-footnote 1]^^|| Critical Focus, base attack bonus +15|| Your critical hits blind your opponents||
+|| ||||||[[[feats#critical-mastery|Critical Mastery]]]^^[#combat-feat-footnote 1]^^||Critical Focus, any two critical feats, 14th-level fighter|| Your critical hits cause two additional effects||
+|| ||||||[[[feats#deafening-critical|Deafening Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13|| Critical Focus, base attack bonus +13||
+|| || ||||[[[feats#exhausting-critical|Exhausting Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, Tiring Critical, base attack bonus +15||Your critical hits cause opponents to become exhausted||
+|| ||||||[[[feats#sickening-critical|Sickening Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +11||Your critical hits cause opponents to become sickened||
+|| ||||||[[[feats#staggering-critical|Staggering Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13||Opponents you critically hit are staggered||
+|| ||||||[[[feats#stunning-critical|Stunning Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +17||Opponents you critically hit are stunned||
+|| ||||||[[[feats#tiring-critical|Tiring Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, base attack bonus +13||Opponents you critically hit are fatigued||
 ||||||||[[[feats#dazzling-display|Dazzling Display]]]^^[#combat-feat-footnote 1]^^|| Weapon Focus|| Intimidate all foes within 30 feet||
 || ||||||[[[feats#stunning-defense|Stunning Defense]]]^^[#combat-feat-footnote 1]^^|| Dazzling Display, base attack bonus +6|| Intimidated foes are flat-footed||
 || || ||||[[[feats#deadly-stroke|Deadly Stroke]]]^^[#combat-feat-footnote 1]^^|| Greater Weapon Focus, Stunned Defense, base attack bonus +11|| Deal double damage plus 1 Con bleed||
@@ -45,11 +45,11 @@ title:Feats Index
 ||||||||[[[feats#deceitful|Deceitful]]]|| —|| +2 bonus on Bluff and Disguise checks||
 ||||||||[[[feats#defensive-combat-training|Defensive Combat Training]]]^^[#combat-feat-footnote 1]^^|| —|| +4 to DC of combat maneuvers||
 ||||||||[[[feats#deft-hands|Deft Hands]]]|| —|| +2 bonus on Disable Device and Sleight of Hand checks||
-||||||||[[[new-feats#disruptive|Disruptive]]]||6th-level fighter||Your training makes it difficult for enemy spellcasters to safely cast spells near you||
-|| ||||||[[[new-feats#spellbreaker|Spellbreaker]]]||Disruptive, 10th-level fighter||You can strike enemies that fail to cast defensively||
+||||||||[[[feats#disruptive|Disruptive]]]||6th-level fighter||Your training makes it difficult for enemy spellcasters to safely cast spells near you||
+|| ||||||[[[feats#spellbreaker|Spellbreaker]]]||Disruptive, 10th-level fighter||You can strike enemies that fail to cast defensively||
 ||||||||[[[feats#dodge|Dodge]]]^^[#combat-feat-footnote 1]^^|| Dex 13|| +1 dodge bonus to AC||
 || ||||||[[[feats#mobility|Mobility]]]^^[#combat-feat-footnote 1]^^|| Dodge|| +4 AC against attacks of opportunity from movement||
-|| ||||||[[[new-feats#advance|Advance]]]^^[#combat-feat-footnote 1]^^|| Dex 13, Dodge, Mobility|| Reach a foe without provoking attacks of opportunity||
+|| ||||||[[[feats#advance|Advance]]]^^[#combat-feat-footnote 1]^^|| Dex 13, Dodge, Mobility|| Reach a foe without provoking attacks of opportunity||
 || || ||||[[[feats#spring-attack|Spring Attack]]]^^[#combat-feat-footnote 1]^^|| Mobility, base attack bonus +4|| Move before and after melee attack||
 || ||||||[[[feats#wind-stance|Wind Stance]]]^^[#combat-feat-footnote 1]^^|| Dodge, base attack bonus +6|| Gain 20% concealment if you move||
 || || ||||[[[feats#lightning-stance|Lightning Stance]]]^^[#combat-feat-footnote 1]^^|| Dex 17, Wind Stance, base attack bonus +11|| Gain 50% concealment if you double move||
@@ -61,9 +61,9 @@ title:Feats Index
 ||||||||[[[feats#extra-lay-on-hands|Extra Lay on Hands]]]|| Lay on hands class feature|| Use lay on hands two additional times per day||
 ||||||||[[[feats#extra-rage|Extra Rage]]]|| Rage class feature|| Gain 6 rage points||
 ||||||||[[[feats#extra-turning|Extra Turning]]]|| Channel energy class feature|| Channel energy two additional times per day||
-||||||||[[[new-feats#fleet|Fleet]]]|| — ||Your base speed increases by 5 feet||
+||||||||[[[feats#fleet|Fleet]]]|| — ||Your base speed increases by 5 feet||
 ||||||||[[[feats#great-fortitude|Great Fortitude]]]|| —|| +2 on Fortitude saves||
-|| ||||||[[[new-feats#improved-greater-fortitude|Improved Greater Fortitude]]]|| Great Fortitude|| You may re-roll a fortitude save||
+|| ||||||[[[feats#improved-greater-fortitude|Improved Greater Fortitude]]]|| Great Fortitude|| You may re-roll a fortitude save||
 ||||||||[[[feats#improved-counterspell|Improved Counterspell]]]|| —|| Counterspell with any spell of the same school||
 ||||||||[[[feats#improved-critical|Improved Critical]]]^^[#combat-feat-footnote 1]^^|| Proficiency with weapon, base attack bonus +8|| Double the threat range of one weapon||
 ||||||||[[[feats#improved-familiar|Improved Familiar]]]|| Ability to acquire a familiar, see feat|| Gain a more powerful familiar||
@@ -73,29 +73,29 @@ title:Feats Index
 || ||||||[[[feats#deflect-arrows|Deflect Arrows]]]^^[#combat-feat-footnote 1]^^|| Dex 13, Improved Unarmed Strike|| Avoid one ranged attack per round||
 || || ||||[[[feats#snatch-arrows|Snatch Arrows]]]^^[#combat-feat-footnote 1]^^|| Dex 15, Deflect Arrows|| Catch one ranged attack per round||
 || ||||||[[[feats#improved-grapple|Improved Grapple]]]^^[#combat-feat-footnote 1]^^|| Dex 13, Improved Unarmed Strike|| +2 bonus on grapple attempts, no attack of opportunity||
-|| || ||||[[[new-feats#greater-grapple|Greater Grapple]]]^^[#combat-feat-footnote 1]^^|| Improved Grapple, base attack bonus +6||Maintain grapple with a move action||
+|| || ||||[[[feats#greater-grapple|Greater Grapple]]]^^[#combat-feat-footnote 1]^^|| Improved Grapple, base attack bonus +6||Maintain grapple with a move action||
 || ||||||[[[feats#scorpion-style|Scorpion Style]]]^^[#combat-feat-footnote 1]^^|| Improved Unarmed Strike|| Reduce target’s speed to 5 ft.||
 || || ||||[[[feats#gorgons-fist|Gorgon’s Fist]]]^^[#combat-feat-footnote 1]^^|| Scorpion Style, base attack bonus +6|| Stagger a foe whose speed is reduced||
 || || || ||[[[feats#medusas-wrath|Medusa’s Wrath]]]^^[#combat-feat-footnote 1]^^|| Gorgon’s Wrath, base attack bonus +11|| Make 2 extra attacks against a hindered foe||
 || ||||||[[[feats#stunning-fist|Stunning Fist]]]^^[#combat-feat-footnote 1]^^|| Dex 13, Wis 13, Improved Unarmed Strike, base attack bonus +8|| Stun opponent with an unarmed strike||
 ||||||||[[[feats#intimidating-prowess|Intimidating Prowess]]]^^[#combat-feat-footnote 1]^^|| —|| Add Str to Intimidate in addition to Cha||
 ||||||||[[[feats#iron-will|Iron Will]]]|| —|| +2 bonus on Will saves||
-|| ||||||[[[new-feats#improved-iron-will|Improved Iron Will]]]|| Iron Will|| Once per day you may re-roll a will save||
+|| ||||||[[[feats#improved-iron-will|Improved Iron Will]]]|| Iron Will|| Once per day you may re-roll a will save||
 ||||||||[[[feats#leadership|Leadership]]]|| Character level 6th|| Gain a cohort and followers||
 ||||||||[[[feats#lightning-reflexes|Lightning Reflexes]]]|| —|| +2 bonus on Reflex saves||
-|| ||||||[[[new-feats#improved-lightning-reflexes|Improved Lightning Reflexes]]]|| Lightning Reflexes|| Once per day you may re-roll a reflex save||
-||||||||[[[new-feats#lunge|Lunge]]]||Base attack bonus +6||Increase your reach by 5 ft.||
+|| ||||||[[[feats#improved-lightning-reflexes|Improved Lightning Reflexes]]]|| Lightning Reflexes|| Once per day you may re-roll a reflex save||
+||||||||[[[feats#lunge|Lunge]]]||Base attack bonus +6||Increase your reach by 5 ft.||
 ||||||||[[[feats#magical-aptitude|Magical Aptitude]]]|| —|| +2 bonus on Spellcraft and Use Magic Device checks||
 ||||||||[[[feats#martial-weapon-proficiency|Martial Weapon Proficiency]]]|| —|| No penalty on attacks made with one martial weapon||
-||||||||[[[new-feats#master-craftsman|Master Craftsman]]]||5 ranks in any Craft or Profession skill||You can craft magic items||
+||||||||[[[feats#master-craftsman|Master Craftsman]]]||5 ranks in any Craft or Profession skill||You can craft magic items||
 ||||||||[[[feats#mounted-combat|Mounted Combat]]]^^[#combat-feat-footnote 1]^^|| Ride 1 rank|| Avoid attacks on mount with Ride check||
 || ||||||[[[feats#mounted-archery|Mounted Archery]]]^^[#combat-feat-footnote 1]^^|| Mounted Combat|| Half penalty for ranged attacks while mounted||
 || ||||||[[[feats#ride-by-attack|Ride-By Attack]]]^^[#combat-feat-footnote 1]^^|| Mounted Combat|| Move before and after a charge attack while mounted||
 || || ||||[[[feats#spirited-charge|Spirited Charge]]]^^[#combat-feat-footnote 1]^^|| Ride-By Attack|| Double damage on a mounted charge||
 || ||||||[[[feats#trample|Trample]]]^^[#combat-feat-footnote 1]^^|| Mounted Combat|| Overrun targets while mounted||
 ||||||||[[[feats#natural-spell|Natural Spell]]]|| Wis 13, wild shape class feature|| Case spells while using wild shape||
-||||||||[[[new-feats#nimble-moves|Nimble Moves]]]|| Dex 13|| Ignore 5 ft. of difficult terrain per round||
-|| ||||||[[[new-feats#acrobatic-steps|Acrobatic Steps]]]|| Dex 15, Nimble Moves|| Ignore 15 ft. of difficult terrain per round||
+||||||||[[[feats#nimble-moves|Nimble Moves]]]|| Dex 13|| Ignore 5 ft. of difficult terrain per round||
+|| ||||||[[[feats#acrobatic-steps|Acrobatic Steps]]]|| Dex 15, Nimble Moves|| Ignore 15 ft. of difficult terrain per round||
 ||||||||[[[feats#overhand-chop|Overhand Chop]]]^^[#combat-feat-footnote 1]^^|| —|| Add double Str bonus with a 2-handed weapon||
 || ||||||[[[feats#backswing|Backswing]]]^^[#combat-feat-footnote 1]^^|| Overhand Chop, base attack bonus +6|| Deal extra damage with a 2-handed weapon||
 || || ||||[[[feats#devastating-blow|Devastating Blow]]]^^[#combat-feat-footnote 1]^^|| Backswing, base attack bonus +11|| Make one attack an automatic critical hit||
@@ -112,12 +112,12 @@ title:Feats Index
 || ||||||[[[feats#cleave|Cleave]]]^^[#combat-feat-footnote 1]^^|| Power Attack|| Make an additional attack if the first one hits||
 || || ||||[[[feats#great-cleave|Great Cleave]]]^^[#combat-feat-footnote 1]^^|| Cleave, base attack bonus +4|| Make an additional attack after each attack hits||
 || ||||||[[[feats#improved-bull-rush|Improved Bull Rush]]]^^[#combat-feat-footnote 1]^^|| Power Attack|| +2 bonus on bull rush attempts, no attack of opportunity||
-|| || ||||[[[new-feats#greater-bull-rush|Greater Bull Rush]]]^^[#combat-feat-footnote 1]^^|| Improved Bull Rush, base attack bonus +6|| Your bull rush attacks throw enemies off balance||
+|| || ||||[[[feats#greater-bull-rush|Greater Bull Rush]]]^^[#combat-feat-footnote 1]^^|| Improved Bull Rush, base attack bonus +6|| Your bull rush attacks throw enemies off balance||
 || || ||||[[[feats#improved-overrun|Improved Overrun]]]^^[#combat-feat-footnote 1]^^|| Power Attack|| +2 bonus on overrun attempts, no attack of opportunity||
-|| || || ||[[[new-feats#greater-overrun|Greater Overrun]]]^^[#combat-feat-footnote 1]^^||Improved Overrun, base attack bonus +6||Enemies must dive to avoid your dangerous move||
+|| || || ||[[[feats#greater-overrun|Greater Overrun]]]^^[#combat-feat-footnote 1]^^||Improved Overrun, base attack bonus +6||Enemies must dive to avoid your dangerous move||
 || || ||||[[[feats#improved-sunder|Improved Sunder]]]^^[#combat-feat-footnote 1]^^|| Power Attack|| +2 bonus on sunder attempts, no attack of opportunity||
-|| || || ||[[[new-feats#greater-sunder|Greater Sunder]]]^^[#combat-feat-footnote 1]^^||Improved Sunder, base attack bonus +6||Excess damage on sunder is applied to opponent||
-||||||||[[[new-feats#powerful-critical|Powerful Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, Improved Critical, base attack bonus +13||Increase the damage multiplier of your critical hits||
+|| || || ||[[[feats#greater-sunder|Greater Sunder]]]^^[#combat-feat-footnote 1]^^||Improved Sunder, base attack bonus +6||Excess damage on sunder is applied to opponent||
+||||||||[[[feats#powerful-critical|Powerful Critical]]]^^[#combat-feat-footnote 1]^^||Critical Focus, Improved Critical, base attack bonus +13||Increase the damage multiplier of your critical hits||
 ||||||||[[[feats#quick-draw|Quick Draw]]]^^[#combat-feat-footnote 1]^^|| Base attack bonus +1|| Draw weapon as a free action||
 ||||||||[[[feats#rapid-reload|Rapid Reload]]]^^[#combat-feat-footnote 1]^^|| —|| Reload crossbow quickly||
 ||||||||[[[feats#razor-sharp-chair-leg|Razor Sharp Chair Leg]]]^^[#combat-feat-footnote 1]^^|| Caught Off Guard or Throw Anything, base attack bonus +8|| Make an improvised weapon deadly||
@@ -125,10 +125,10 @@ title:Feats Index
 ||||||||[[[feats#selective-channeling|Selective Channeling]]]|| Cha 13, channel energy class feature|| Choose who to affect with channel energy||
 ||||||||[[[feats#self-sufficient|Self-Sufficient]]]|| —|| +2 bonus on Heal and Survival checks||
 ||||||||[[[feats#shield-proficiency|Shield Proficiency]]]|| —|| No penalties on attack rolls when using a shield||
-|| ||||||[[[new-feats#shield-focus|Shield Focus]]]^^[#combat-feat-footnote 1]^^|| Shield Proficiency, base attack bonus +1||+1 to Shield AC||
-|| || ||||[[[new-feats#greater-shield-focus|Greater Shield Focus]]]^^[#combat-feat-footnote 1]^^|| Shield Focus, Shield Proficiency, 8th-level fighter||+1 to Shield AC||
-|| || ||||[[[new-feats#shield-mastery|Shield Mastery]]]^^[#combat-feat-footnote 1]^^||Shield Focus, Shield Proficiency, 4th-level fighter||Gain DR 2/- with a shield||
-|| || || || [[[new-feats#greater-shield-mastery]]]^^[#combat-feat-footnote 1]^^||Shield Focus, Shield Mastery, Shield Proficiency, 12th-level fighter||Gain DR 2/- with a shield||
+|| ||||||[[[feats#shield-focus|Shield Focus]]]^^[#combat-feat-footnote 1]^^|| Shield Proficiency, base attack bonus +1||+1 to Shield AC||
+|| || ||||[[[feats#greater-shield-focus|Greater Shield Focus]]]^^[#combat-feat-footnote 1]^^|| Shield Focus, Shield Proficiency, 8th-level fighter||+1 to Shield AC||
+|| || ||||[[[feats#shield-mastery|Shield Mastery]]]^^[#combat-feat-footnote 1]^^||Shield Focus, Shield Proficiency, 4th-level fighter||Gain DR 2/- with a shield||
+|| || || || [[[feats#greater-shield-mastery]]]^^[#combat-feat-footnote 1]^^||Shield Focus, Shield Mastery, Shield Proficiency, 12th-level fighter||Gain DR 2/- with a shield||
 || ||||||[[[feats#improved-shield-bash|Improved Shield Bash]]]^^[#combat-feat-footnote 1]^^|| Shield Proficiency|| Keep your shield bonus when shield bashing||
 || || ||||[[[feats#shield-slam|Shield Slam]]]^^[#combat-feat-footnote 1]^^|| Improved Shield Bash, base attack bonus +6|| Free bull rush with a bash attack||
 || || || ||[[[feats#shield-master|Shield Master]]]^^[#combat-feat-footnote 1]^^|| Shield Slam, base attack bonus +11|| No two-weapon penalties when using a shield||
@@ -141,8 +141,8 @@ title:Feats Index
 ||||||||[[[feats#spell-penetration|Spell Penetration]]]|| —|| +2 bonus on level checks to beat spell resistance||
 || ||||||[[[feats#greater-spell-penetration|Greater Spell Penetration]]]|| Spell Penetration|| +4 bonus on level checks to beat spell resistance||
 ||||||||[[[feats#stealthy|Stealthy]]]|| —|| +2 bonus on Escape Artist and Stealth checks||
-||||||||[[[new-feats#step-up|Step Up]]]^^[#combat-feat-footnote 1]^^||  —||Follow foe on 5 ft. step||
-||||||||[[[new-feats#strike-back|Strike Back]]]^^[#combat-feat-footnote 1]^^||  Base attack bonus +11||Strike at foes who have reach||
+||||||||[[[feats#step-up|Step Up]]]^^[#combat-feat-footnote 1]^^||  —||Follow foe on 5 ft. step||
+||||||||[[[feats#strike-back|Strike Back]]]^^[#combat-feat-footnote 1]^^||  Base attack bonus +11||Strike at foes who have reach||
 ||||||||[[[feats#throw-anything|Throw Anything]]]^^[#combat-feat-footnote 1]^^|| —|| No penalties for improvised ranged weapons||
 ||||||||[[[feats#toughness|Toughness]]]|| —|| +3 hit points, +1 per Hit Die||
 ||||||||[[[feats#turning-smite|Turning Smite]]]|| Channel energy class feature|| Add a turning attempt to your attack||
@@ -158,8 +158,8 @@ title:Feats Index
 ||||||||[[[feats#weapon-finesse|Weapon Finesse]]]^^[#combat-feat-footnote 1]^^|| —|| Use Dex instead of Str on attack rolls with light weapons||
 ||||||||[[[feats#weapon-focus|Weapon Focus]]]^^[#combat-feat-footnote 1]^^|| Proficiency with weapon, base attack bonus +1|| +1 bonus on attack rolls with one weapon||
 || ||||||[[[feats#greater-weapon-focus|Greater Weapon Focus]]]^^[#combat-feat-footnote 1]^^|| Weapon Focus, 8th level fighter|| +1 bonus on attack rolls with one weapon||
-|| ||||||[[[new-feats#penetrating-strike|Penetrating Strike]]]^^[#combat-feat-footnote 1]^^|| Weapon Focus, 12th-level fighter||Your attacks ignore 5 points of damage reduction||
-|| || ||||[[[new-feats#greater-penetrating-strike|Greater Penetrating Strike]]]^^[#combat-feat-footnote 1]^^|| Penetrating Strike, Weapon Focus, 16th-level fighter|| Your attacks ignore up to 10 points of damage reduction||
+|| ||||||[[[feats#penetrating-strike|Penetrating Strike]]]^^[#combat-feat-footnote 1]^^|| Weapon Focus, 12th-level fighter||Your attacks ignore 5 points of damage reduction||
+|| || ||||[[[feats#greater-penetrating-strike|Greater Penetrating Strike]]]^^[#combat-feat-footnote 1]^^|| Penetrating Strike, Weapon Focus, 16th-level fighter|| Your attacks ignore up to 10 points of damage reduction||
 || ||||||[[[feats#weapon-specialization|Weapon Specialization]]]^^[#combat-feat-footnote 1]^^|| Weapon Focus, 4th level fighter|| +2 bonus on damage rolls with one weapon||
 || || ||||[[[feats#greater-weapon-specialization|Greater Weapon Specialization]]]^^[#combat-feat-footnote 1]^^|| Weapon Specialization, 12th level fighter|| +4 bonus on damage rolls with one weapon||
 |||||||| || || ||
@@ -220,8 +220,8 @@ title:Feats Index
 
 [[[feats#acrobatic| Acrobatic ]]]
 [[[feats#additional-traits|Additional Traits]]]
-[[[new-feats#acrobatic-steps|Acrobatic Steps]]]
-[[[new-feats#advance|Advance]]]
+[[[feats#acrobatic-steps|Acrobatic Steps]]]
+[[[feats#advance|Advance]]]
 [[[feats#agile-maneuvers| Agile Maneuvers ]]]
 [[[feats#alertness| Alertness ]]]
 [[[feats#animal-affinity| Animal Affinity ]]]
@@ -234,9 +234,9 @@ title:Feats Index
 [[[feats#athletic| Athletic ]]]
 [[[feats#augment-summoning| Augment Summoning ]]]
 [[[feats#backswing| Backswing ]]]
-[[[new-feats#bleeding-critical|Bleeding Critical]]]
+[[[feats#bleeding-critical|Bleeding Critical]]]
 [[[feats#blind-fight| Blind Fight ]]]
-[[[new-feats#blinding-critical|Blinding Critical]]]
+[[[feats#blinding-critical|Blinding Critical]]]
 [[[feats#brew-potion| Brew Potion ]]]
 [[[feats#caught-off-guard| Caught Off Guard ]]]
 [[[feats#cleave| Cleave ]]]
@@ -248,26 +248,26 @@ title:Feats Index
 [[[feats#craft-staff| Craft Staff ]]]
 [[[feats#craft-wand| Craft Wand ]]]
 [[[feats#craft-wondrous-items| Craft Wondrous Items ]]]
-[[[new-feats#critical-focus|Critical Focus]]]
-[[[new-feats#critical-mastery|Critical Mastery]]]
+[[[feats#critical-focus|Critical Focus]]]
+[[[feats#critical-mastery|Critical Mastery]]]
 [[[feats#dazzling-display| Dazzling Display ]]]
 [[[feats#deadly-aim| Deadly Aim ]]]
 [[[feats#deadly-stroke| Deadly Stroke ]]]
-[[[new-feats#deafening-critical|Deafening Critical]]]
+[[[feats#deafening-critical|Deafening Critical]]]
 [[[feats#deceitful| Deceitful ]]]
 [[[feats#defensive-combat-training| Defensive Combat Training ]]]
 [[[feats#deflect-arrows| Deflect Arrows ]]]
 [[[feats#deft-hands| Deft Hands ]]]
 [[[feats#devastating-blow| Devastating Blow ]]]
 [[[feats#diehard| Diehard ]]]
-[[[new-feats#disruptive|Disruptive]]]
+[[[feats#disruptive|Disruptive]]]
 [[[feats#dodge| Dodge ]]]
 [[[feats#double-slice| Double Slice ]]]
 [[[feats#empower-spell| Empower Spell ]]]
 [[[feats#endurance| Endurance ]]]
 [[[feats#enlarge-spell| Enlarge Spell ]]]
 [[[feats#eschew-materials| Eschew Materials ]]]
-[[[new-feats#exhausting-critical|Exhausting Critical]]]
+[[[feats#exhausting-critical|Exhausting Critical]]]
 [[[feats#exotic-weapon-proficiency| Exotic Weapon Proficiency ]]]
 [[[feats#extend-spell| Extend Spell ]]]
 [[[feats#extra-ki| Extra Ki ]]]
@@ -275,23 +275,23 @@ title:Feats Index
 [[[feats#extra-rage| Extra Rage ]]]
 [[[feats#extra-turning| Extra Turning ]]]
 [[[feats#far-shot| Far Shot ]]]
-[[[new-feats#fleet|Fleet]]]
+[[[feats#fleet|Fleet]]]
 [[[feats#forge-ring| Forge Ring ]]]
 [[[feats#gorgons-fist| Gorgons Fist ]]]
 [[[feats#great-cleave| Great Cleave ]]]
 [[[feats#great-fortitude| Great Fortitude ]]]
-[[[new-feats#greater-bull-rush|Greater Bull Rush]]]
-[[[new-feats#greater-disarm|Greater Disarm]]]
-[[[new-feats#greater-feint|Greater Feint]]]
-[[[new-feats#greater-grapple|Greater Grapple]]]
-[[[new-feats#greater-overrun|Greater Overrun]]]
-[[[new-feats#greater-penetrating-strike|Greater Penetrating Strike]]]
-[[[new-feats#greater-shield-focus|Greater Shield Focus]]]
-[[[new-feats#greater-shield-mastery|Greater Shield Mastery]]]
+[[[feats#greater-bull-rush|Greater Bull Rush]]]
+[[[feats#greater-disarm|Greater Disarm]]]
+[[[feats#greater-feint|Greater Feint]]]
+[[[feats#greater-grapple|Greater Grapple]]]
+[[[feats#greater-overrun|Greater Overrun]]]
+[[[feats#greater-penetrating-strike|Greater Penetrating Strike]]]
+[[[feats#greater-shield-focus|Greater Shield Focus]]]
+[[[feats#greater-shield-mastery|Greater Shield Mastery]]]
 [[[feats#greater-spell-focus| Greater Spell Focus ]]]
 [[[feats#greater-spell-penetration| Greater Spell Penetration ]]]
-[[[new-feats#greater-sunder|Greater Sunder]]]
-[[[new-feats#greater-trip|Greater Trip]]]
+[[[feats#greater-sunder|Greater Sunder]]]
+[[[feats#greater-trip|Greater Trip]]]
 [[[feats#greater-two-weapon-fighting| Greater Two Weapon Fighting ]]]
 [[[feats#greater-weapon-focus| Greater Weapon Focus ]]]
 [[[feats#greater-weapon-specialization| Greater Weapon Specialization ]]]
@@ -303,10 +303,10 @@ title:Feats Index
 [[[feats#improved-familiar| Improved Familiar ]]]
 [[[feats#improved-feint| Improved Feint ]]]
 [[[feats#improved-grapple| Improved Grapple ]]]
-[[[new-feats#improved-greater-fortitude|Improved Greater Fortitude]]]
+[[[feats#improved-greater-fortitude|Improved Greater Fortitude]]]
 [[[feats#improved-initiative| Improved Initiative ]]]
-[[[new-feats#improved-iron-will|Improved Iron Will]]]
-[[[new-feats#improved-lightning-reflexes|Improved Lightning Reflexes]]]
+[[[feats#improved-iron-will|Improved Iron Will]]]
+[[[feats#improved-lightning-reflexes|Improved Lightning Reflexes]]]
 [[[feats#improved-overrun| Improved Overrun ]]]
 [[[feats#improved-precise-shot| Improved Precise Shot ]]]
 [[[feats#improved-shield-bash| Improved Shield Bash ]]]
@@ -321,10 +321,10 @@ title:Feats Index
 [[[feats#leadership| Leadership ]]]
 [[[feats#lightning-reflexes| Lightning Reflexes ]]]
 [[[feats#lightning-stance| Lightning Stance ]]]
-[[[new-feats#Lunge|Lunge]]]
+[[[feats#Lunge|Lunge]]]
 [[[feats#magical-aptitude| Magical Aptitude ]]]
 [[[feats#manyshot| Manyshot ]]]
-[[[new-feats#master-craftsman|Master Craftsman]]]
+[[[feats#master-craftsman|Master Craftsman]]]
 [[[feats#martial-weapon-proficiency| Martial Weapon Proficiency ]]]
 [[[feats#maximize-spell| Maximize Spell ]]]
 [[[feats#medusas-wrath| Medusas Wrath ]]]
@@ -332,9 +332,9 @@ title:Feats Index
 [[[feats#mounted-archery| Mounted Archery ]]]
 [[[feats#mounted-combat| Mounted Combat ]]]
 [[[feats#natural-spell| Natural Spell ]]]
-[[[new-feats#nimble-moves|Nimble Moves]]]
-[[[new-feats#penetrating-strike|Penetrating Strike]]]
-[[[new-feats#powerful-critical|Powerful Critical]]]
+[[[feats#nimble-moves|Nimble Moves]]]
+[[[feats#penetrating-strike|Penetrating Strike]]]
+[[[feats#powerful-critical|Powerful Critical]]]
 [[[feats#overhand-chop| Overhand Chop ]]]
 [[[feats#persuasive| Persuasive ]]]
 [[[feats#pinpoint-targeting| Pinpoint Targeting ]]]
@@ -352,34 +352,34 @@ title:Feats Index
 [[[feats#scorpion-style| Scorpion Style ]]]
 [[[feats#selective-channeling| Selective Channeling ]]]
 [[[feats#self-sufficient| Self Sufficient ]]]
-[[[new-feats#shall-not-pass|Shall Not Pass]]]
-[[[new-feats#shield-focus|Shield Focus]]]
+[[[feats#shall-not-pass|Shall Not Pass]]]
+[[[feats#shield-focus|Shield Focus]]]
 [[[feats#shield-master| Shield Master ]]]
-[[[new-feats#shield-mastery|Shield Mastery]]]
+[[[feats#shield-mastery|Shield Mastery]]]
 [[[feats#shield-proficiency| Shield Proficiency ]]]
 [[[feats#shield-slam| Shield Slam ]]]
 [[[feats#shot-on-the-run| Shot On The Run ]]]
-[[[new-feats#sickening-critical|Sickening Critical]]]
+[[[feats#sickening-critical|Sickening Critical]]]
 [[[feats#silent-spell| Silent Spell ]]]
 [[[feats#simple-weapon-proficiency| Simple Weapon Proficiency ]]]
 [[[feats#skill-focus| Skill Focus ]]]
 [[[feats#snatch-arrows| Snatch Arrows ]]]
-[[[new-feats#spellbreaker|Spellbreaker]]]
+[[[feats#spellbreaker|Spellbreaker]]]
 [[[feats#spell-focus| Spell Focus ]]]
 [[[feats#spell-mastery| Spell Mastery ]]]
 [[[feats#spell-penetration| Spell Penetration ]]]
 [[[feats#spirited-charge| Spirited Charge ]]]
 [[[feats#spring-attack| Spring Attack ]]]
-[[[new-feats#staggering-critical|Staggering Critical]]]
+[[[feats#staggering-critical|Staggering Critical]]]
 [[[feats#stealthy| Stealthy ]]]
-[[[new-feats#step-up|Step Up]]]
+[[[feats#step-up|Step Up]]]
 [[[feats#still-spell| Still Spell ]]]
-[[[new-feats#strike-back|Strike Back]]]
-[[[new-feats#Stunning-Critical|Stunning Critical]]]
+[[[feats#strike-back|Strike Back]]]
+[[[feats#Stunning-Critical|Stunning Critical]]]
 [[[feats#stunning-defense| Stunning Defense ]]]
 [[[feats#stunning-fist| Stunning Fist ]]]
 [[[feats#throw-anything| Throw Anything ]]]
-[[[new-feats#tiring-critical|Tiring Critical]]]
+[[[feats#tiring-critical|Tiring Critical]]]
 [[[feats#toughness| Toughness ]]]
 [[[feats#tower-shield-proficiency| Tower Shield Proficiency ]]]
 [[[feats#trample| Trample ]]]
