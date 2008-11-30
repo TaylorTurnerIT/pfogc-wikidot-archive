@@ -22,3 +22,4 @@ title:Classes
 [[[nonplayer-characters#warrior|WARRIOR]]]
 
 ++++ Prestige Classes
+[[[Prestige Classes]]]
