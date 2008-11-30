@@ -445,6 +445,7 @@ title:Spells Index
 [[[spells#prying-eyes|Prying Eyes]]]
 [[[spells#Purify-Food-and-Drink|Purify Food and Drink]]]
 [[[spells#Pyrotechnics|Pyrotechnics]]]
+++ Spells (Q)
 [[[spells#quench|Quench]]]
 ++ Spells (R)
 [[[spells#Rage|Rage]]]
