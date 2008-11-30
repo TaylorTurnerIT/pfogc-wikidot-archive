@@ -1,4 +1,8 @@
 title:Changelog
+++ November 29
+* Web enhancement spells now incorporated with spells index and spell files.
+* renamed spells to spells-index and spell-descriptions to spells to make it easier to link from other places
+
 ++ November 26
 * Added traits
 * Added web enhancement magic items into magic item files and index
