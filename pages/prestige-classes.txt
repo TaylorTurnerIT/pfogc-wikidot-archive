@@ -464,9 +464,7 @@ To qualify to become a Pathfinder chronicler, a character must fulfill all the f
 **Skills:** Linguistics 3 ranks, Perform (oratory) 5 ranks, Profession (scribe) 5 ranks. 
 **Special:** Must have written and published something (other than a magical scroll or other device) for which another person (not a PC) paid at least 50 gp. 
 +++ Class Skills 
-The Pathfinder chronicler’s class skills (and the key ability for each skill) are Appraise (Int), Bluff (Cha), Diplomacy (Cha), Disguise (Cha), Escape Artist (Dex), 
-Intimidate (Cha), Knowledge (all skills, taken individually) (Int), Linguistics (Int), Perception (Wis), Perform (Cha), Ride (Dex), Sense Motive (Wis), Sleight of Hand (Dex), 
-Survival (Wis), and Use Magic Device (Cha). 
+The Pathfinder chronicler’s class skills (and the key ability for each skill) are Appraise (Int), Bluff (Cha), Diplomacy (Cha), Disguise (Cha), Escape Artist (Dex), Intimidate (Cha), Knowledge (all skills, taken individually) (Int), Linguistics (Int), Perception (Wis), Perform (Cha), Ride (Dex), Sense Motive (Wis), Sleight of Hand (Dex), Survival (Wis), and Use Magic Device (Cha). 
 **Skill Points at Each Level:** 8 + Int modifier. 
 +++ Class Features 
 The following are class features of the Pathfinder chronicler prestige class. 
