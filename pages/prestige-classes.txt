@@ -403,7 +403,7 @@ All of the following are Class Features of the loremaster prestige class.
 ||8|| Applicable knowledge|| Any one feat ||
 ||9|| Newfound arcana|| 1 bonus 1st-level spell^^*^^ ||
 ||10|| More newfound arcana|| 1 bonus 2nd-level spell^^*^^||
-||^^*^^ As if gained through having a high ability score.||
+||||||^^*^^ As if gained through having a high ability score.||
 
 ----
 + [[# mystic-theurge]]MYSTIC THEURGE 
