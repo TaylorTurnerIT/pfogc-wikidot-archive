@@ -14,15 +14,15 @@ For a character with levels in only one class, class level and character level a
 ++ [[# table-12-1-arcane-archer]]Table 12–1: Arcane Archer 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special ||
 ||1st|| +1|| +1|| +1|| +0|| Enhance arrows (magic) ||
-||2nd|| +2|| +1|| +1|| +1|| Imbue arrow|| 
+||2nd|| +2|| +1|| +1|| +1|| //Imbue arrow//|| 
 ||3rd|| +3|| +2|| +2|| +1|| Enhance arrows (elemental) ||
-||4th|| +4|| +2|| +2|| +1|| Seeker arrow ||
+||4th|| +4|| +2|| +2|| +1|| //Seeker arrow// ||
 ||5th|| +5|| +3|| +3|| +2|| Enhance arrows (distance) ||
-||6th|| +6|| +3|| +3|| +2|| Phase arrow ||
+||6th|| +6|| +3|| +3|| +2|| //Phase arrow// ||
 ||7th|| +7|| +4|| +4|| +2|| Enhance arrows (elemental burst) ||
-||8th|| +8|| +4|| +4|| +3|| Hail of arrows ||
+||8th|| +8|| +4|| +4|| +3|| //Hail of arrows// ||
 ||9th|| +9|| +5|| +5|| +3|| Enhance arrows (aligned) ||
-||10th|| +10|| +5|| +5|| +3|| Arrow of death ||
+||10th|| +10|| +5|| +5|| +3|| //Arrow of death// ||
 
 **Hit Die:** d10. 
 +++ Requirements
@@ -60,6 +60,22 @@ At 9th level, every nonmagical arrow fired by an arcane archer gains the anarchi
 **//Arrow of Death// (Sp):** At 10th level, an arcane archer can create an arrow of death that forces the target, if damaged by the arrow’s attack, to make a DC 20 Fortitude save or be slain immediately. It takes one day to make an arrow of death, and the arrow only functions for the arcane archer who created it. The arrow of death lasts no longer than one year, and the archer can only have one such arrow in existence at a time. 
 
 + [[# arcane-trickster]]ARCANE TRICKSTER 
+
+
+++ [[# table-12-2-arcane-trickster]]Table 12–2: Arcane Trickster 
+
+||~ Level|| Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Spells per Day ||
+||1st|| +0|| +0|| +1|| +1|| Ranged legerdemain 1/day|| +1 level of existing class ||
+||2nd|| +1|| +1|| +1|| +1|| Sneak attack +1d6|| +1 level of existing class ||
+||3rd|| +1|| +1|| +2|| +2|| Impromptu sneak attack 1/day|| +1 level of existing class ||
+||4th|| +2|| +1|| +2|| +2|| Sneak attack +2d6|| +1 level of existing class ||
+||5th|| +2|| +2|| +3|| +3|| Ranged legerdemain 2/day|| +1 level of existing class ||
+||6th|| +3|| +2|| +3|| +3|| Sneak attack +3d6|| +1 level of existing class ||
+||7th|| +3|| +2|| +4|| +4|| Impromptu sneak attack 2/day|| +1 level of existing class ||
+||8th|| +4|| +3|| +4|| +4|| Sneak attack +4d6|| +1 level of existing class ||
+||9th|| +4|| +3|| +5|| +5|| Ranged legerdemain 3/day|| +1 level of existing class ||
+||10th|| +5|| +3|| +5|| +5|| Sneak attack +5d6, Surprise Spells +1|| level of existing class ||
+
 **Hit Die:** d6. 
 +++ Requirements
 To qualify to become an arcane trickster, a character must fulfill all of the following criteria. 
@@ -76,82 +92,79 @@ All of the following are Class Features of the arcane trickster prestige class.
 
 **Weapon and Armor Proficiency:** Arcane tricksters gain no proficiency with any weapon or armor. 
 
-**Spells per Day:** When a new arcane trickster level is gained, the character gains new spells per day as if she had also gained a level in a spellcasting class she belonged to before adding the prestige class. She does not, however, gain any other benefit a character of that class would have gained, except for an increased effective level of spellcasting. If a character had more than one spellcasting class before becoming an arcane trickster, she must decide 
+**Spells per Day:** When a new arcane trickster level is gained, the character gains new spells per day as if she had also gained a level in a spellcasting class she belonged to before adding the prestige class. She does not, however, gain any other benefit a character of that class would have gained, except for an increased effective level of spellcasting. If a character had more than one spellcasting class before becoming an arcane trickster, she must decide to which class she adds the new level for purposes of determining spells per day. 
 
+**Ranged Legerdemain:** An arcane trickster can perform one of the following class skills at a range of 30 feet: Disable Device, Open Lock, or Sleight of Hand. Working at a distance increases the normal skill check DC by 5, and an arcane trickster cannot take 10 on this check. Any object to be manipulated must weigh 5 pounds or less. 
 
-++ Table 12–2: Arcane Trickster 
-Base 
-Attack Fort Ref Will 
-Level Bonus Save Save Save Special Spells per Day 
-1st +0 +0 +1 +1 Ranged legerdemain 1/day +1 level of existing class 
-2nd +1 +1 +1 +1 Sneak attack +1d6 +1 level of existing class 
-3rd +1 +1 +2 +2 Impromptu sneak attack 1/day +1 level of existing class 
-4th +2 +1 +2 +2 Sneak attack +2d6 +1 level of existing class 
-5th +2 +2 +3 +3 Ranged legerdemain 2/day +1 level of existing class 
-6th +3 +2 +3 +3 Sneak attack +3d6 +1 level of existing class 
-7th +3 +2 +4 +4 Impromptu sneak attack 2/day +1 level of existing class 
-8th +4 +3 +4 +4 Sneak attack +4d6 +1 level of existing class 
-9th +4 +3 +5 +5 Ranged legerdemain 3/day +1 level of existing class 
-10th +5 +3 +5 +5 Sneak attack +5d6, Surprise Spells +1 level of existing class 
-
-
-to which class she adds the new level for purposes of determining spells per day. 
-Ranged Legerdemain: An arcane trickster can perform one of the following class skills at a range of 30 feet: Disable Device, Open Lock, or Sleight of 
-Hand. Working at a distance increases the normal skill check DC by 5, and an arcane trickster cannot take 
-10 on this check. Any object to be manipulated must weigh 5 pounds or less. 
 An arcane trickster can use ranged legerdemain once per day initially, twice per day upon attaining 5th level, and three times per day at 9th level or higher. She can only use this ability if she has at least 1 rank in the skill being used. 
-Sneak Attack: This is exactly like the rogue ability of the same name. The extra damage dealt increases by +1d6 every other level (2nd, 4th, 6th, 8th, and 10th). If an arcane trickster gets a sneak attack bonus from another source, the bonuses on damage stack. 
-Impromptu Sneak Attack: Beginning at 3rd level, once per day an arcane trickster can declare one melee or ranged attack he makes to be a sneak attack (the target can be no more than 30 feet distant if the impromptu sneak attack is a ranged attack). The target of an impromptu sneak attack loses any Dexterity bonus to AC, but only against that attack. The power can be used against any target, but creatures that are not subject to critical hits take no extra damage (though they still lose any Dexterity bonus to AC against the attack). 
+
+**Sneak Attack:** This is exactly like the rogue ability of the same name. The extra damage dealt increases by +1d6 every other level (2nd, 4th, 6th, 8th, and 10th). If an arcane trickster gets a sneak attack bonus from another source, the bonuses on damage stack. 
+
+**Impromptu Sneak Attack:** Beginning at 3rd level, once per day an arcane trickster can declare one melee or ranged attack he makes to be a sneak attack (the target can be no more than 30 feet distant if the impromptu sneak attack is a ranged attack). The target of an impromptu sneak attack loses any Dexterity bonus to AC, but only against that attack. The power can be used against any target, but creatures that are not subject to critical hits take no extra damage (though they still lose any Dexterity bonus to AC against the attack). 
+
 At 7th level, an arcane trickster can use this ability twice per day. 
-Surprise Spells: At 10th level, an arcane trickster can add her sneak attack damage to any spell that deals damage, if the targets are flat-footed. This additional damage only applies to spells that deal hit point damage and the additional damage is of the same type as the spell. If the spell allows a saving throw to negate or halve the damage, it also negates or halves the sneak attack damage. 
-ASSASSIN 
+
+**Surprise Spells:** At 10th level, an arcane trickster can add her sneak attack damage to any spell that deals damage, if the targets are flat-footed. This additional damage only applies to spells that deal hit point damage and the additional damage is of the same type as the spell. If the spell allows a saving throw to negate or halve the damage, it also negates or halves the sneak attack damage. 
+
++ [[# assassin]]ASSASSIN 
+
+++ [[# table-12-3-assassin]]Table 12–3: Assassin 
+
+||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Save Special ||
+||1st|| +0|| +0|| +1|| +0|| Sneak attack +1d6, death attack, poison use, spells ||
+||2nd|| +1|| +1|| +1|| +1|| +1 save against poison, uncanny dodge ||
+||3rd|| +2|| +1|| +2|| +1|| Sneak attack +2d6 ||
+||4th|| +3|| +1|| +2|| +1|| +2 save against poison, hidden weapons ||
+||5th|| +3|| +2|| +3|| +2|| Improved uncanny dodge, sneak attack +3d6 ||
+||6th|| +4|| +2|| +3|| +2|| +3 save against poison, quiet death ||
+||7th|| +5|| +2|| +4|| +2|| Sneak attack +4d6 ||
+||8th|| +6|| +3|| +4|| +3|| +4|| save against poison, hide in plain sight ||
+||9th|| +6|| +3|| +5|| +3|| Sneak attack +5d6 ||
+||10th|| +7|| +3|| +5|| +3|| +5|| save against poison, swift death ||
+
 **Hit Die:** d8. 
-**Requirements**
++++ Requirements
 To qualify to become an assassin, a character must fulfill all the following criteria. 
-Alignment: Any evil. 
+**Alignment:** Any evil. 
 **Skills:** Disguise 2 ranks, Stealth 5 ranks. 
-Special: The character must kill someone for no other reason than to join the assassins. 
+**Special:** The character must kill someone for no other reason than to join the assassins. 
 +++ Class Skills 
-The assassin’s class skills (and the key ability for each skill) are Acrobatics (Dex), Bluff (Cha), Climb (Str), Diplomacy (Cha), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Intimidate (Cha), Linguistics (Int), Perception (Wis), 
-Sense Motive (Wis), Sleight of Hand (Dex), Stealth (Dex), 
-Swim (Str), and Use Magic Device (Cha). 
+The assassin’s class skills (and the key ability for each skill) are Acrobatics (Dex), Bluff (Cha), Climb (Str), Diplomacy (Cha), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Intimidate (Cha), Linguistics (Int), Perception (Wis), Sense Motive (Wis), Sleight of Hand (Dex), Stealth (Dex), Swim (Str), and Use Magic Device (Cha). 
 **Skill Points at Each Level:** 4 + Int modifier. 
 +++ Class Features 
 All of the following are Class Features of the assassin prestige class. 
-Weapon and Armor Proficiency: Assassins are proficient with the crossbow (hand, light, or heavy), dagger (any type), dart, rapier, sap, shortbow (normal and composite), and short sword. Assassins are proficient with light armor but not with shields. 
-Table 12–3: Assassin 
-Base 
-Attack Fort Ref Will 
-Level Bonus Save Save Save Special 
-1st +0 +0 +1 +0 Sneak attack +1d6, death attack, poison use, spells 
-2nd +1 +1 +1 +1 +1 save against poison, uncanny dodge 
-3rd +2 +1 +2 +1 Sneak attack +2d6 
-4th +3 +1 +2 +1 +2 save against poison, hidden weapons 
-5th +3 +2 +3 +2 Improved uncanny dodge, sneak attack +3d6 
-6th +4 +2 +3 +2 +3 save against poison, quiet death 
-7th +5 +2 +4 +2 Sneak attack +4d6 
-8th +6 +3 +4 +3 +4 save against poison, hide in plain sight 
-9th +6 +3 +5 +3 Sneak attack +5d6 
-10th +7 +3 +5 +3 +5 save against poison, swift death 
-Sneak Attack: This is exactly like the rogue ability of the same name. The extra damage dealt increases by +1d6 every other level (2nd, 4th, 6th, 8th, and 10th). If an assassin gets a sneak attack bonus from another source, the bonuses on damage stack. 
-Death Attack: If an assassin studies his victim for 3 rounds and then makes a sneak attack with a melee weapon that successfully deals damage, the sneak attack has the additional effect of possibly either paralyzing or killing the target (assassin’s choice). While studying the victim, the assassin can undertake other actions so long as his attention stays focused on the target and the target does not detect the assassin or recognize the assassin as an enemy. 
-If the victim of such an attack fails a Fortitude save (DC 
-10 + the assassin’s class level + the assassin’s Int modifier) against the kill effect, she dies. If the saving throw fails against the paralysis effect, the victim is rendered helpless and unable to act for 1d6 rounds plus 1 round per level of the assassin. If the victim’s saving throw succeeds, the attack is just a normal sneak attack. Once the assassin has completed the 3 rounds of study, he must make the death attack within the next 3 rounds. 
-If a death attack is attempted and fails (the victim makes her save) or if the assassin does not launch the attack within 
-3 rounds of completing the study, 3 new rounds of study are required before he can attempt another death attack. 
-Poison Use: Assassins are trained in the use of poison and never risk accidentally poisoning themselves when applying poison to a blade. 
-Save Bonus against Poison: The assassin gains a natural saving throw bonus to all poisons gained at 2nd level that increases by +1 for every two additional levels the assassin gains. 
-Uncanny Dodge (Ex): Starting at 2nd level, an assassin retains his Dexterity bonus to AC (if any) regardless of being caught flat-footed or struck by an invisible attacker. (He still loses any Dexterity bonus to AC if immobilized.) 
+
+**Weapon and Armor Proficiency:** Assassins are proficient with the crossbow (hand, light, or heavy), dagger (any type), dart, rapier, sap, shortbow (normal and composite), and short sword. Assassins are proficient with light armor but not with shields. 
+
+**Sneak Attack:** This is exactly like the rogue ability of the same name. The extra damage dealt increases by +1d6 every other level (2nd, 4th, 6th, 8th, and 10th). If an assassin gets a sneak attack bonus from another source, the bonuses on damage stack. 
+
+**Death Attack:** If an assassin studies his victim for 3 rounds and then makes a sneak attack with a melee weapon that successfully deals damage, the sneak attack has the additional effect of possibly either paralyzing or killing the target (assassin’s choice). While studying the victim, the assassin can undertake other actions so long as his attention stays focused on the target and the target does not detect the assassin or recognize the assassin as an enemy. 
+
+If the victim of such an attack fails a Fortitude save (DC 10 + the assassin’s class level + the assassin’s Int modifier) against the kill effect, she dies. If the saving throw fails against the paralysis effect, the victim is rendered helpless and unable to act for 1d6 rounds plus 1 round per level of the assassin. If the victim’s saving throw succeeds, the attack is just a normal sneak attack. Once the assassin has completed the 3 rounds of study, he must make the death attack within the next 3 rounds. 
+
+If a death attack is attempted and fails (the victim makes her save) or if the assassin does not launch the attack within 3 rounds of completing the study, 3 new rounds of study are required before he can attempt another death attack. 
+
+**Poison Use:** Assassins are trained in the use of poison and never risk accidentally poisoning themselves when applying poison to a blade. 
+
+**Save Bonus against Poison:** The assassin gains a natural saving throw bonus to all poisons gained at 2nd level that increases by +1 for every two additional levels the assassin gains. 
+
+**Uncanny Dodge (Ex):** Starting at 2nd level, an assassin retains his Dexterity bonus to AC (if any) regardless of being caught flat-footed or struck by an invisible attacker. (He still loses any Dexterity bonus to AC if immobilized.) 
+
 If a character gains uncanny dodge from a second class, the character automatically gains improved uncanny dodge (see below). 
-Hidden Weapons (Ex): At 4th level, an assassin becomes a master at hiding weapons on his body. He adds his assassin level to all Sleight of Hand skill checks made to conceal weapons and to prevent others from noticing them. 
-Improved Uncanny Dodge (Ex): At 5th level, an assassin can no longer be flanked, since he can react to opponents on opposite sides of him as easily as he can react to a single attacker. This defense denies rogues the ability to use flank attacks to sneak attack the assassin. 
-The exception to this defense is that a rogue at least four levels higher than the assassin can flank him (and thus sneak attack him). 
+
+**Hidden Weapons (Ex):** At 4th level, an assassin becomes a master at hiding weapons on his body. He adds his assassin level to all Sleight of Hand skill checks made to conceal weapons and to prevent others from noticing them. 
+
+**Improved Uncanny Dodge (Ex):** At 5th level, an assassin can no longer be flanked, since he can react to opponents on opposite sides of him as easily as he can react to a single attacker. This defense denies rogues the ability to use flank attacks to sneak attack the assassin. The exception to this defense is that a rogue at least four levels higher than the assassin can flank him (and thus sneak attack him). 
+
 If a character gains uncanny dodge (see above) from a second class, the character automatically gains improved uncanny dodge, and the levels from those classes stack to determine the minimum rogue level required to flank the character. 
-Quiet Death: At 6th level, whenever an assassin kills a creature using his death attack, he can also make an opposed Stealth check to prevent anyone in the vicinity from identifying him as the assailant. If successful, those nearby might not even notice that the target is dead for a few moments, allowing the assassin to avoid detection. 
+
+**Quiet Death:** At 6th level, whenever an assassin kills a creature using his death attack, he can also make an opposed Stealth check to prevent anyone in the vicinity from identifying him as the assailant. If successful, those nearby might not even notice that the target is dead for a few moments, allowing the assassin to avoid detection. 
 This ability cannot be used during combat. 
-Hide in Plain Sight (Su): At 8th level, an assassin can use the Stealth skill even while being observed. As long as he is within 10 feet of some sort of shadow, an assassin can hide himself from view in the open without having anything to actually hide behind. 
-He cannot, however, hide in his own shadow. 
-Swift Death: At 10th level, once per day, an assassin can make a death attack against a foe without studying the foe beforehand. He must still sneak attack his foe using a melee weapon that deals damage. 
+
+**Hide in Plain Sight (Su):** At 8th level, an assassin can use the Stealth skill even while being observed. As long as he is within 10 feet of some sort of shadow, an assassin can hide himself from view in the open without having anything to actually hide behind. He cannot, however, hide in his own shadow. 
+
+**Swift Death:** At 10th level, once per day, an assassin can make a death attack against a foe without studying the foe beforehand. He must still sneak attack his foe using a melee weapon that deals damage. 
+
 DRAGON DISCIPLE 
 **Hit Die:** d12. 
 **Requirements**
