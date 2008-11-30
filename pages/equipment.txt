@@ -95,7 +95,6 @@ title:Equipment
 * [[[armor#arcane-spell-failure|Arcane Spell Failure]]]
 * [[[armor#casting-an-arcane-spell-in-armor|Casting an Arcane Spell in Armor]]]
 * [[[armor#speed|Speed]]]
- * [[[armor#speed-shields|Shields]]]
 * [[[armor#weight|Weight]]]
 * [[[armor#descriptions|Armor Descriptions]]]
  * [[[armor#armor-spikes| Armor Spikes]]]
