@@ -53,8 +53,8 @@ Most magic armor and shields only have enhancement bonuses. Such items can also 
 ++ [[# table-15-2-armor-special-abilities]]Table 15–2: Armor Special Abilities 
 
 ||~ Minor||~ Medium||~ Major||~ Special Ability||~ Base Price Modifier||
-||01–25|| 01–05|| 01–03|| [# galmered Glamered]|| +2,700 gp ||
-||26–32|| 06–08|| 04|| [# fortification-light Fortification, light]|| +1 bonus^^1^^ ||
+||01–25|| 01–05|| 01–03|| [#glamered Glamered]|| +2,700 gp ||
+||26–32|| 06–08|| 04|| [#fortification-light Fortification, light]|| +1 bonus^^1^^ ||
 ||33–52|| 09–11|| —|| Slick|| +3,750 gp ||
 ||53–92|| 12–17|| —|| Shadow|| +3,750 gp ||
 ||93–96|| 18–19|| —|| Spell resistance (13)|| +2 bonus^^1^^ ||
