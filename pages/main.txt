@@ -12,7 +12,7 @@ title:Main
 [[[Condition Summary]]]
 [[[Special Abilities]]]
 ----
-[[[Magic]]]
+[[[magic-index|Magic]]]
 [[[Spell Lists and Domains]]]
 [[[spells-index|Spells]]]
 ----
