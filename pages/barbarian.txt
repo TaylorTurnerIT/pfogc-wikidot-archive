@@ -47,38 +47,56 @@ A barbarian’s land speed is faster than the norm for her race by +10 feet. Thi
 
 [[# rage]]
 ++++ Rage ([[[special-abilities#extraordinary-ability|Ex]]])
-A barbarian can call upon inner reserves of strength and ferocity, granting her additional combat prowess. Starting at 1st level, a barbarian gains a number of rage points equal to 4 + her Constitution modifier. At each level after 1st, she gains an additional number of rage points equal to 2 + her Constitution modifier.
-Temporary increases to Constitution, such as those gained from rage and spells like bear’s endurance, do not increase a barbarian’s total number of rage points. A
-barbarian must spend one rage point to enter a rage and one additional point at the start of any round spent in rage. In addition, rage points can be spent to activate rage powers. A barbarian can enter rage as a free action. Rage points are renewed after resting for 8 hours, although these hours do not need to be consecutive.
+A barbarian can call upon inner reserves of strength and ferocity, granting her additional combat prowess. Starting at 1st level, a barbarian can rage for a number of rounds per day equal to 4 + her Constitution modifier. At each level after 1st, she can rage for 2 additional rounds. Temporary increases to Constitution, such as those gained from rage and spells like bear’s endurance, do not increase the total number of rounds that a barbarian can rage per day. A barbarian can enter rage as a free action. The total number of rounds of rage per day are renewed after resting for 8 hours, although these hours do not need to be consecutive.
+
 While in rage, a barbarian gains a +4 bonus to her Strength and Constitution, as well as a +2 morale bonus on Will saves. In addition, she takes a –2 penalty to Armor Class. The increase to Constitution grants the barbarian 2 hit points per Hit Dice, but these disappear when the rage ends and are not lost first like temporary hit points. While in rage, a barbarian cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration.
-A barbarian can end her rage as a free action and is fatigued after rage for a number of rounds equal to 2 times the number of rage points spent during the rage. A barbarian cannot enter a new rage while fatigued but can otherwise enter rage multiple times during a single encounter or combat.
 
-[[# rage-power]]
-++++ Rage Powers
-As a barbarian gains experience, she learns to harness her rage in new ways. Starting at 2nd level, a barbarian gains one rage power. She gains an additional rage power for every two levels of barbarian attained after 2nd level. A barbarian can use her rage powers only while raging, with each power consuming a set number of rage points. A barbarian cannot select an individual power more than once. Unless otherwise noted, these abilities are swift actions that must be performed on the barbarian’s turn.
+A barbarian can end her rage as a free action and is fatigued after rage for a number of rounds equal to 2 times the number of rounds spent in the rage. A barbarian cannot enter a new rage while fatigued but can otherwise enter rage multiple times during a single encounter or combat.
 
-: **Animal Fury ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian may make a bite attack using her full base attack bonus plus her Strength modifier. If the bite hits, it deals 1d6 points of damage (assuming the barbarian is Medium; 1d4 points of damage if Small) plus the barbarian’s Strength modifier. A barbarian can use this power while grappled. If the bite attack hits, any grapple checks made against the target this round are at a +2 bonus. (2 rage points)
+++Rage Powers
+As a barbarian gains experience, she learns to harness her rage in new ways. Starting at 2nd level, a barbarian gains one rage power. She gains an additional rage power for every two levels of barbarian attained after 2nd level. A barbarian can use her rage powers only while raging, and some of these powers are always active. Unless otherwise noted, a barbarian cannot select an individual power more than once. A barbarian can use the same power more than once during an individual rage. Unless otherwise noted, these abilities are swift actions that must be performed on the barbarian’s turn.
 
-: **Clear Mind ([[[special-abilities#supernatural-ability|Su]]])** : A barbarian may reroll a failed Will save. This power is used as an immediate action after the save is failed. The barbarian must take the second result, even if it is worse. A barbarian must be at least 8th level before selecting this power. (6 rage points)
+**Animal Fury (Ex):** The barbarian may make a bite attack using her full base attack bonus plus her Strength modifier. If the bite hits, it deals 1d6 points of damage (assuming the barbarian is Medium; 1d4 points of damage if Small) plus one half the barbarian’s Strength modifier. A barbarian can use this power while grappled. If the bite attack hits, any grapple checks made against the target this round are at a +2 bonus.
 
-: **Increased Damage Reduction ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian gains damage reduction 1/— per 4 rage points spent for 1 round. This damage reduction stacks with that granted by the barbarian class feature. The barbarian cannot increase her damage reduction by more than 3/— with this power. A barbarian must be at least 12th level before selecting this ability. (4, 8, or 12 rage points)
-:  **Elemental Rage ([[[special-abilities#supernatural-ability|Su]]])** : All of the barbarian’s attacks deal an additional 1d6 points of energy damage for 1 round. The energy type must be acid, cold, electricity, or fire. This energy damage does not stack with energy damage dealt by special weapon abilities if it is of the same type. A barbarian must be at least 12th level before selecting this power. (8 rage points)
-: **Guarded Stance ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian gains a dodge bonus to her Armor Class equal to 1/2 her barbarian level for 1 round against melee attacks. (2 rage points)
-: **Intimidating Glare ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian can make an Intimidate check against one adjacent foe as a free action. If the barbarian successfully demoralizes her opponent, the foe is shaken for 2d6 rounds. (4 rage points) Knockback ([[[special-abilities#extraordinary-ability|Ex]]]): Anyone hit by the barbarian’s melee attacks this round is pushed back 5 feet, if possible. This power is used before any attacks are made. (4 rage points) 
-: **Low-Light Vision ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian’s senses suddenly sharpen and she gains low-light vision for 1 round. (2 rage points)
-: **Mighty Swing ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian automatically confirms a critical hit. This power is used as an immediate action once a critical threat has been determined. A barbarian must be at least 8th level before selecting this power. (8 rage points)
-: **Moment of Clarity ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian does not take any of the penalties from rage for 1 round. This includes the penalty to Armor Class and the restriction on what actions can be performed. (4 rage points)
-: **Night Sight ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian’s senses grow incredibly sharp while raging and she gains darkvision 60 feet for 1 round. A barbarian must have low-light vision as a rage power or a racial trait to select this rage power. (4 rage points) 
-: **Powerful Blow ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian adds her barbarian level on one damage roll. This power is used as a swift action before the roll to hit is made. (4 rage points)
-: **Quick Reflexes ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian can make an additional attack of opportunity above the normal limit of one per round. This power is used as an immediate action when an opponent takes an action that provokes an attack of opportunity. (4 rage points)
-: **Renewed Vigor ([[[special-abilities#supernatural-ability|Su]]])** : The barbarian heals 1d8 points of damage + her Constitution modifier. This power is used as a standard action. A barbarian must be at least 6th level before selecting this power. (6 rage points)  
-: **Rolling Dodge ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian gains a dodge bonus to her Armor Class equal to 1/2 her barbarian level for 1 round against ranged attacks. (2 rage points)
-: **Roused Anger ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian may enter rage even if fatigued. This power is used as a free action when the barbarian enters rage. (4 rage points)
-: **Strength Surge ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian adds her barbarian level on one Strength check or combat maneuver check, or to her combat maneuver bonus when an opponent attempts a maneuver against her. This power is used as an immediate action. (2 rage points)
-: **Surprise Accuracy ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian adds her barbarian level on one attack roll. This power is used as a swift action before the roll to hit. (4 rage points)
-: **Swift Foot ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian gains an enhancement bonus to her speed for 1 round equal to 10 feet per 2 rage points spent. Her speed cannot be increased by more than 30 feet in this way. (2, 4, or 6 rage points)
-: **Terrifying Howl ([[[special-abilities#supernatural-ability|Su]]])** : The barbarian unleashes a terrifying howl as a standard action. All enemies within 30 feet must make a Will save (DC equal to 10 + 1/2 the barbarian’s level + the barbarian’s Strength modifier) or be panicked for 1d4+1 rounds. Once an enemy has made a save versus terrifying howl (successful or not) it is immune to this power for 24 hours. A barbarian must have the intimidating glare rage power to select this rage power. A barbarian must be at least 8th level before selecting this power. (8 rage points)
-: **Unexpected Strike ([[[special-abilities#extraordinary-ability|Ex]]])** : The barbarian can take one additional attack as part of a full-attack action at her highest bonus. This additional attack does not stack with haste or other similar effects. A barbarian must be at least 8th level before selecting this power. (8 rage points)
+**Clear Mind (Su):** A barbarian may reroll a failed Will save. This power is used as an immediate action after the save is failed. The barbarian must take the second result, even if it is worse. A barbarian must be at least 8th level before selecting this power.
+
+**Increased Damage Reduction (Ex):** The barbarian’s damage reduction increases by 1/—. This increase is always active while the barbarian is raging. A barbarian can select this rage power up to three times. Its effects stack. A barbarian must be at least 8th level before selecting this power.
+
+**Elemental Rage (Su):** All of the barbarian’s attacks deal an additional 1d6 points of energy damage for 1 round. The energy type must be acid, cold, electricity, or fire. This energy damage does not stack with energy damage dealt by special weapon abilities if it is of the same type. A barbarian must be at least 12th level before selecting this power.
+
+**Guarded Stance (Ex):** The barbarian gains a +1 dodge bonus to her Armor Class against melee attacks for one round. This bonus increases by +1 for every 6 levels the barbarian has attained.
+
+**Intimidating Glare (Ex):** The barbarian can make an Intimidate check against one adjacent foe. If the barbarian successfully demoralizes her opponent, the foe is shaken for 1d4 rounds +1 round for 5 points she exceeds the DC.
+
+**Knockback (Ex):** The barbarian can make one free bull rush attempt against one target hit in melee this round. The barbarian does not need to move back with the target if successful. This power is used as an immediate action after the attack roll is made.
+
+**Low-Light Vision (Ex):** The barbarian’s senses sharpen and she gains low-light vision while raging.
+
+**Mighty Swing (Ex):** The barbarian automatically confirms a critical hit. This power is used as an immediate action once a critical threat has been determined. A barbarian must be at least 12th level before selecting this power.
+
+**Moment of Clarity (Ex):** The barbarian does not gain any benefits or take any of the penalties from rage for 1 round. This includes the penalty to Armor Class and the restriction on what actions can be performed. This round still counts against her total number of rounds of rage per day. This power can only be used once per minute.
+
+**Night Vision (Ex):** The barbarian’s senses grow incredibly sharp while raging and she gains darkvision 60 feet for 1 round. A barbarian must have low-light vision as a rage power or a racial trait to select this rage power.
+
+**Powerful Blow (Ex):** The barbarian gains a +1 bonus to a single damage roll. This bonus increases by +1 for every 6 levels the barbarian has attained. This power is used as a swift action before the roll to hit is made.
+
+**Quick Reflexes (Ex):** The barbarian can make an additional attack of opportunity above the normal limit of one per round. This power is used as an immediate action when an opponent takes an action that provokes an attack of opportunity.
+
+**Renewed Vigor (Su):** As a standard action, the barbarian heals 1d8 points of damage + her Constitution modifier. For every four levels the barbarian has attained above 4th, this amount of damage healed increases by 1d8, to a maximum of 5d8 at 20th level. A barbarian must be at least 4th level before selecting this power. This power can only be used once per day.
+
+**Rolling Dodge (Ex):** The barbarian gains a +1 dodge bonus to her Armor Class against ranged attacks for 1 round. This bonus increases by +1 for every 6 levels the barbarian has attained.
+
+**Roused Anger (Ex):** The barbarian may enter a rage even if fatigued. Once this rage ends, the barbarian is exhausted for a number of minutes equal to the number of rounds spent raging.
+
+**Strength Surge (Ex):** The barbarian adds her barbarian level on one Strength check or combat maneuver check, or to her combat maneuver bonus when an opponent attempts a maneuver against her. This power is used as an immediate action. Once used, this power cannot be used again for 1 minute.
+
+**Surprise Accuracy (Ex):** The barbarian gains a +1 morale bonus on one attack roll. This bonus increases by +1 for every 6 levels the barbarian has attained. This power is used as a swift action before the roll to hit is made.
+
+**Swift Foot (Ex):** The barbarian gains a 5-foot enhancement bonus to her speed. This increase is always active while the barbarian is raging. A barbarian can select this rage power up to three times. Its effects stack.
+
+**Terrifying Howl (Su):** The barbarian unleashes a terrifying howl as a standard action. All shaken enemies within 30 feet must make a Will save (DC equal to 10 + 1/2 the barbarian’s level + the barbarian’s Strength modifier) or be panicked for 1d4+1 rounds. Once an enemy has made a save versus terrifying howl (successful or not) it is immune to this power for 24 hours. A barbarian must have the intimidating glare rage power to select this rage power. A barbarian must be at least 8th level before selecting this power.
+
+**Unexpected Strike (Ex):** The barbarian can make a free attack, at her highest attack bonus, against a foe that moves adjacent to the barbarian. Using this power is an immediate action that counts as an attack of opportunity. Once used, this power cannot be used again for 1 minute. A barbarian must be at least 8th level before selecting this power.
 
 [[# uncanny-dodge]]
 ++++ Uncanny Dodge ([[[special-abilities#extraordinary-ability|Ex]]])
@@ -105,5 +123,3 @@ Starting at 17th level, a barbarian no longer becomes fatigued at the end of her
 [[# mighty-rage]]
 ++++ Mighty Rage ([[[special-abilities#extraordinary-ability|Ex]]])
 At 20th level, when a barbarian enters rage, she can choose to enter mighty rage. The bonus to her Strength and Constitution increases to +8 and the morale bonus on her Will saves increases to +4. A barbarian must spend 3 rage points to enter mighty rage, and must expend 3 rage points per round to maintain her rage.
-
-[[[start |pfogc]]]:[[[classes]]]:barbarian
