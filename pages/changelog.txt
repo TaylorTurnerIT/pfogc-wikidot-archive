@@ -3,6 +3,7 @@ title:Changelog
 * Prestige classes now formatted and linked.  Tables to prestige classes linked to pfogc.com/tables
 * feats are now organized as main->feats-index->feats for easier linking.  Now incorporates new feats from supplemental material.
 * formatted [[[magic]]] and [[[magic-index]]] pages
+* made all spell description anchors lowercase for easier linking to other pages.  Standard for all anchors will be lowercase.
 
 ++ November 29
 * Web enhancement spells now incorporated with spells index and spell files.
