@@ -119,42 +119,42 @@ AC bonus are not diverted to the wearer (but the shield’s deflection bonus sti
 
 The wielder can activate or deactivate this ability with a command word. 
 
-Moderate abjuration; **CL** 8th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], entropic shield; **Price** +1 bonus. 
+Moderate abjuration; **CL** 8th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#entropic-shield|entropic shield]]]//; **Price** +1 bonus. 
 ----
 ++++ [[# arrow-deflection]]Arrow Deflection
 This shield protects the wielder as if he had the Deflect Arrows feat. Once per round when he would normally be struck by a ranged weapon, he can make a DC 20 Reflex save. If the ranged weapon has an enhancement bonus, the DC increases by that amount. If he succeeds, the shield deflects the weapon. He must be aware of the attack and not flat- footed. Attempting to deflect a ranged weapon doesn’t count as an action. Exceptional ranged weapons, such as boulders hurled by giants or acid arrows, can’t be deflected. 
 
-Faint abjuration; **CL** 5th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], shield; **Price** +2 bonus. 
+Faint abjuration; **CL** 5th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#shield|shield]]]//; **Price** +2 bonus. 
 ----
 ++++ [[# bashing]]Bashing
 A shield with this special ability is designed to perform a shield bash. A bashing shield deals damage as if it were a weapon of two size categories larger (a Medium light shield thus deals 1d6 points of damage and a Medium heavy shield deals 1d8 points of damage). The shield acts as a +1 weapon when used to bash. Only light and heavy shields can have this ability. 
 
-Moderate transmutation; **CL** 8th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], bull’s strength; **Price** +1 bonus. 
+Moderate transmutation; **CL** 8th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#bulls-strength|bull’s strength]]]//; **Price** +1 bonus. 
 ----
 ++++ [[# blinding]]Blinding
 A shield with this ability flashes with a brilliant light up to twice per day upon command of the wielder. Exceept the wielder, anyone within 20 feet must make a DC 14 Reflex save or be blinded for 1d4 rounds. 
 
-Moderate evocation; **CL** 7th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], searing light; **Price** +1 bonus. 
+Moderate evocation; **CL** 7th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#searing-light|searing light]]]//; **Price** +1 bonus. 
 ----
 ++++ [[# energy-resistance]]Energy Resistance
 A suit of armor or a shield with this property protects against one type of energy (acid, cold, electricity, f ire, or sonic) and is designed with patterns depicting the element it protects against. The armor absorbs the first 10 points of energy damage per attack that the wearer would normally take (similar to the resist energy spell). 
 
-Faint abjuration; **CL** 3rd; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], resist energy; **Price** +18,000 gp. 
+Faint abjuration; **CL** 3rd; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#resist-energy|resist energy]]]//; **Price** +18,000 gp. 
 ----
 ++++ [[# energy-resistance-improved]]Energy Resistance, Improved
 As energy resistance, except it absorbs the f irst 20 points of energy damage per attack. 
 
-Moderate abjuration; **CL** 7th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], resist energy; **Price** +42,000 gp. 
+Moderate abjuration; **CL** 7th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#resist-energy|resist energy]]]//; **Price** +42,000 gp. 
 ----
 ++++ [[# energy-resistance-greater]]Energy Resistance, Greater
 As energy resistance, except it absorbs the f irst 30 points of energy damage per attack. 
 
-Moderate abjuration; **CL** 11th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], resist energy; **Price** +66,000 gp. 
+Moderate abjuration; **CL** 11th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#resist-energy|resist energy]]]//; **Price** +66,000 gp. 
 ----
 ++++ [[# etherealness]]Etherealness
 On command, this ability allows the wearer of the armor to become ethereal (as the ethereal jaunt spell) once per day. The character can remain ethereal for as long as desired, but once he returns to normal, he cannot become ethereal again that day. 
 
-Strong transmutation; **CL** 13th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], ethereal jaunt; **Price** +49,000 gp. 
+Strong transmutation; **CL** 13th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#ethereal-jaunt|ethereal jaunt]]]//; **Price** +49,000 gp. 
 ----
 ++++ [[# fortification]]Fortification
 This suit of armor or shield produces a magical force that protects vital areas of the wearer more effectively. When a critical hit or sneak attack is scored on the wearer, there is a chance that the critical hit or sneak attack is negated and damage is instead rolled normally. 
@@ -165,88 +165,88 @@ This suit of armor or shield produces a magical force that protects vital areas 
 ||Moderate|| 75%|| +3 bonus ||
 ||Heavy|| 100%|| +5 bonus ||
 
-Strong abjuration; **CL** 13th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], limited wish or miracle; **Price** varies (see above). 
+Strong abjuration; **CL** 13th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#limited-wish|limited wish]]]// or //[[[spells#miracle|miracle]]]//; **Price** varies (see above). 
 ----
 ++++ [[# ghost-touch]]Ghost Touch
 This armor or shield seems almost translucent. Both its enhancement bonus and its armor bonus count against the attacks of incorporeal creatures. It can be picked up, moved, and worn by incorporeal creatures at any time. Incorporeal creatures gain the armor or shield’s enhancement bonus against both corporeal and incorporeal attacks, and they can still pass freely through solid objects. 
 
-Strong transmutation; **CL** 15th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], etherealness; **Price** +3 bonus. 
+Strong transmutation; **CL** 15th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#etherealness|etherealness]]]//; **Price** +3 bonus. 
 ----
 ++++ [[# glamered]]Glamered
 A suit of armor with this ability appears normal. Upon command, the armor changes shape and form to assume the appearance of a normal set of clothing. The armor retains all its properties (including weight) when glamered. Only a true seeing spell or similar magic reveals the true nature of the armor when disguised. 
 
-Moderate illusion; **CL** 10th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], disguise self; **Price** +2,700 gp. 
+Moderate illusion; **CL** 10th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#disguise-self|disguise self]]]//; **Price** +2,700 gp. 
 ----
 ++++ [[# invulnerability]]Invulnerability
 This suit of armor grants the wearer damage reduction of 5/magic. 
 
-Strong abjuration and evocation (if miracle is used); **CL** 18th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], stoneskin, wish or miracle; **Price** +3 bonus. 
+Strong abjuration and evocation (if miracle is used); **CL** 18th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#stoneskin|stoneskin]]]//, //[[[spells#wish|wish]]]// or //[[[spells#miracle|miracle]]]//; **Price** +3 bonus. 
 ----
 ++++ [[# reflecting]]Reflecting
 This shield seems like a mirror. Its surface is completely reflective. Once per day, it can be called on to reflect a spell back at its caster exactly like the spell turning spell. 
 
-Strong abjuration; **CL** 14th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], spell turning; **Price** +5 bonus. 
+Strong abjuration; **CL** 14th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#spell-turning|spell turning]]]//; **Price** +5 bonus. 
 ----
 ++++ [[# shadow]]Shadow
 This armor is jet black and blurs the wearer whenever she tries to hide, while dampening the sound around her, granting a +5 competence bonus on Stealth checks. The armor’s armor check penalty still applies normally. 
 
-Faint illusion; **CL** 5th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], invisibility, silence; **Price** +3,750 gp. 
+Faint illusion; **CL** 5th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#invisibility|invisibility]]]//, //[[[spells#silence|silence]]]//;  **Price** +3,750 gp. 
 ----
 ++++ [[# shadow-improved]]Shadow, Improved
 As stealth, except it grants a +10 competence bonus on Stealth checks. 
 
-Moderate illusion; **CL** 10th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], invisibility, silence; **Price** +15,000 gp. 
+Moderate illusion; **CL** 10th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#invisibility|invisibility]]]//, //[[[spells#silence|silence]]]//; **Price** +15,000 gp. 
 ----
 ++++ [[# shadow-greater]]Shadow, Greater
 As stealth, except it grants a +15 competence bonus on Stealth checks. 
 
-Moderate illusion; **CL** 15th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], invisibility, silence; **Price** +33,750 gp. 
+Moderate illusion; **CL** 15th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#invisibility|invisibility]]]//, //[[[spells#silence|silence]]]//;  **Price** +33,750 gp. 
 ----
 ++++ [[# slick]]Slick
 Slick armor seems coated at all times with a slightly greasy oil. It provides a +5 competence bonus on its wearer’s Escape Artist checks. The armor’s armor check penalty still applies normally. 
 
-Faint conjuration; **CL** 4th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], grease; **Price** +3,750 gp. 
+Faint conjuration; **CL** 4th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#grease|grease]]]//; **Price** +3,750 gp. 
 ----
 ++++ [[# slick-improved]]Slick, Improved
 As slick, except it grants a +10 competence bonus on Escape Artist checks. 
 
-Moderate conjuration; **CL** 10th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], grease; **Price** +15,000 gp. 
+Moderate conjuration; **CL** 10th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#grease|grease]]]//; **Price** +15,000 gp. 
 ----
 ++++ [[# slick-greater]]Slick, Greater
 As slick, except it grants a +15 competence bonus on Escape Artist checks. 
 
-Moderate conjuration; **CL** 15th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], grease; **Price** +33,750 gp. 
+Moderate conjuration; **CL** 15th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#grease|grease]]]//; **Price** +33,750 gp. 
 ----
 ++++ [[# spell-resistance]]Spell Resistance
 This property grants the armor’s wearer spell resistance while the armor is worn. The spell resistance can be 13, 15, 17, or 19, depending on the armor. 
 
-Strong abjuration; **CL** 15th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], spell resistance; **Price** +2 bonus (SR 13), +3 bonus (SR 15), +4 bonus (SR 17), or +5 bonus (SR 19). 
+Strong abjuration; **CL** 15th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#spell-resistance|spell resistance]]]//; **Price** +2 bonus (SR 13), +3 bonus (SR 15), +4 bonus (SR 17), or +5 bonus (SR 19). 
 ----
 ++++ [[# undead-controlling]]Undead Controlling
 The wearer of a suit of armor or a shield with this property may control up to 26 HD of undead per day, as the control undead spell. At dawn each day, the wearer loses control of any undead still under his sway. Armor or a shield with this ability appears to be made of bone; this feature is entirely decorative and has no other effect on the armor. 
 
-Strong necromancy; **CL** 13th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], control undead; **Price** +49,000 gp. 
+Strong necromancy; **CL** 13th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#control-undead|control undead]]]//; **Price** +49,000 gp. 
 ----
 ++++ [[# wild]]Wild
 The wearer of a suit of armor or a shield with this ability preserves his armor bonus (and any enhancement bonus) while in a wild shape. Armor and shields with this ability usually appear to be covered in leaf patterns. While the wearer is in a wild shape, the armor cannot be seen. 
 
-Moderate transmutation; **CL** 9th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], baleful polymorph; **Price** +3 bonus. 
+Moderate transmutation; **CL** 9th; [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#baleful-polymorph|baleful polymorph]]]//; **Price** +3 bonus. 
 
 ++ [[# table-15-4-specific-armors]]Table 15–4: Specific Armors 
 
 ||~ Minor||~ Medium||~ Major||~ Specific Armor||~ Market Price ||
-||01–50|| 01–25|| —|| Mithral shirt|| 1,100 gp ||
-||51–80|| 26–45|| —|| Dragonhide plate|| 3,300 gp ||
-||81–100|| 46–57|| —|| Elven chain|| 4,150 gp ||
-||—|| 58–67|| —|| Rhino hide|| 5,165 gp ||
-||—|| 68–82|| 01–10|| Adamantine breastplate|| 10,200 gp || 
-||—|| 83–97|| 11–20|| Dwarven plate|| 16,500 gp ||
-||—|| 98–100|| 21–32|| Banded mail of luck|| 18,900 gp || 
-||—|| —|| 33–50|| Celestial armor|| 22,400 gp ||
-||—|| —|| 51–60|| Plate armor of the deep|| 24,650 gp || 
-||—|| —|| 61–75|| Breastplate of command|| 25,400 gp || 
-||—|| —|| 76–90|| Mithral full plate of speed|| 26,500 gp || 
-||—|| —|| 91–100|| Demon armor|| 52,260 gp ||
+||01–50|| 01–25|| —|| [#mithral-shirt Mithral shirt]|| 1,100 gp ||
+||51–80|| 26–45|| —|| [#dragonhide-plate Dragonhide plate]|| 3,300 gp ||
+||81–100|| 46–57|| —|| [#elven-chain Elven chain]|| 4,150 gp ||
+||—|| 58–67|| —|| [#rhino-hide Rhino hide]|| 5,165 gp ||
+||—|| 68–82|| 01–10|| [#adamantine-breastplate Adamantine breastplate]|| 10,200 gp || 
+||—|| 83–97|| 11–20|| [#dwarven-plate Dwarven plate]|| 16,500 gp ||
+||—|| 98–100|| 21–32|| [#banded-mail-of-luck Banded mail of luck]|| 18,900 gp || 
+||—|| —|| 33–50|| [#celestial-armor Celestial armor]|| 22,400 gp ||
+||—|| —|| 51–60|| [#plate-armor-of-the-deep Plate armor of the deep]|| 24,650 gp || 
+||—|| —|| 61–75|| [#breastplate-of-command Breastplate of command]|| 25,400 gp || 
+||—|| —|| 76–90|| [#mithral-full-plate-of-speed Mithral full plate of speed]|| 26,500 gp || 
+||—|| —|| 91–100|| [#demon-armor Demon armor]|| 52,260 gp ||
 
 ++ [[# special-armors]]Special Armors 
 ----
