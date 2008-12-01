@@ -1,5 +1,5 @@
 title:Spells (C-D)
-++ [[# Call-Lightning]]Call Lightning
+++ [[# call-lightning]]Call Lightning
 
 **School:** evocation [electricity]
 **Level:** druid 3 
@@ -19,9 +19,7 @@ This spell functions indoors or underground but not underwater.
 
 ----
 
-
-
-++ [[# Call-Lightning-Storm]]Call Lightning Storm
+++ [[# call-lightning-Storm]]Call Lightning Storm
 
 **School:** evocation [electricity]
 **Level:** druid 5 
@@ -30,9 +28,7 @@ This spell functions like call lightning, except that each bolt deals 5d6 points
 
 ----
 
-
-
-++ [[# Calm-Animals]]Calm Animals
+++ [[# calm-animals]]Calm Animals
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** druid 1, ranger 1 
@@ -50,9 +46,7 @@ They are not helpless and defend themselves normally if attacked. Any threat bre
 
 ----
 
-
-
-++ [[# Calm-Emotions]]Calm Emotions
+++ [[# calm-emotions]]Calm Emotions
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 2, cleric 2 
@@ -70,9 +64,7 @@ It also suppresses any fear effects and removes the confused condition from all 
 
 ----
 
-
-
-++ [[# Cats-Grace]]Cat ’s Grace
+++ [[# cats-grace]]Cat ’s Grace
 
 **School:** transmutation
 **Level:** bard 2, druid 2, ranger 2, sorcerer/ wizard 2 
@@ -87,9 +79,7 @@ Dexterity modifier.
 
 ----
 
-
-
-++ [[# Cats-Grace-Mass]]Cat’s Grace, Mass
+++ [[# cats-grace-mass]]Cat’s Grace, Mass
 
 **School:** transmutation
 **Level:** bard 6, druid 6, sorcerer/wizard 6 
@@ -99,9 +89,7 @@ This spell functions like cat’s grace, except that it affects multiple creatur
 
 ----
 
-
-
-++ [[# Cause-Fear]]Cause Fear
+++ [[# cause-fear]]Cause Fear
 
 **School:** necromancy [fear, mind-affecting]
 **Level:** bard 1, cleric 1, sorcerer/wizard 1 
@@ -117,9 +105,7 @@ Cause fear counters and dispels remove fear.
 
 ----
 
-
-
-++ [[# Chain-Lightning]]Chain Lightning
+++ [[# chain-lightning]]Chain Lightning
 
 **School:** evocation [electricity]
 **Level:** sorcerer/wizard 6 
@@ -137,9 +123,7 @@ Each target can attempt a Reflex saving throw for half damage. You choose second
 
 ----
 
-
-
-++[[# Changestaff]]Changestaff 
+++ [[# changestaff]]Changestaff 
 **School:** transmutation
 **Level:**druid 7
 **Casting Time:** 1 round 
@@ -156,8 +140,7 @@ However, it is by no means a true treant; it cannot converse with actual treants
 
 ----
 
-
-++ [[# Chaos-Hammer]]Chaos Hammer
+++ [[# chaos-hammer]]Chaos Hammer
 
 **School:** evocation [chaotic]
 **Level:** cleric 4 
@@ -175,9 +158,7 @@ The spell deals only half damage against creatures who are neither lawful nor ch
 
 ----
 
-
-
-++ [[# Charm-Animal]]Charm Animal
+++ [[# charm-animal]]Charm Animal
 
 **School:** enchantment (charm) [mind-affecting]
 **Level:** druid 1, ranger 1 
@@ -186,9 +167,7 @@ This spell functions like charm person, except that it affects a creature of the
 
 ----
 
-
-
-++ [[# Charm-Monster]]Charm Monster
+++ [[# charm-monster]]Charm Monster
 
 **School:** enchantment (charm) [mind-affecting]
 **Level:** bard 3, sorcerer/ wizard 4 
@@ -198,9 +177,7 @@ This spell functions like charm person, except that the effect is not restricted
 
 ----
 
-
-
-++ [[# Charm-Monster-Mass]]Charm Monster, Mass
+++ [[# charm-monster-mass]]Charm Monster, Mass
 
 **School:** enchantment (charm) [mind-affecting]
 **Level:** bard 6, sorcerer/ wizard 8 
@@ -211,9 +188,7 @@ This spell functions like charm monster, except that mass charm monster affects 
 
 ----
 
-
-
-++ [[# Charm-Person]]Charm Person
+++ [[# charm-person]]Charm Person
 
 **School:** enchantment (charm) [mind-affecting]
 **Level:** bard 1, sorcerer/ wizard 1 
@@ -229,9 +204,7 @@ The spell does not enable you to control the charmed person as if it were an aut
 
 ----
 
-
-
-++ [[# Chill-Metal]]Chill Metal
+++ [[# chill-metal]]Chill Metal
 
 **School:** transmutation [cold]
 **Level:** druid 2 
@@ -254,9 +227,7 @@ Chill metal counters and dispels heat metal.
 
 ----
 
-
-
-++ [[# Chill-Touch]]Chill Touch
+++ [[# chill-touch]]Chill Touch
 
 **School:** necromancy
 **Level:** sorcerer/wizard 1 
@@ -275,9 +246,7 @@ An undead creature you touch takes no damage of either sort, but it must make a 
 
 ----
 
-
-
-++ [[# Circle-of-Death]]Circle of Death
+++ [[# circle-of-death]]Circle of Death
 
 **School:** necromancy [death]
 **Level:** sorcerer/wizard 6 
@@ -293,9 +262,7 @@ The spell slays 1d4 HD worth of living creatures per caster level (maximum 20d4)
 
 ----
 
-
-
-++ [[# Clairaudience-Clairvoyance]]Clairaudience/Clairvoyance
+++ [[# clairaudience-clairvoyance]]Clairaudience/Clairvoyance
 
 **School:** divination (scrying)
 **Level:** bard 3, sorcerer/wizard 3 
@@ -311,9 +278,7 @@ If it is naturally pitch black, you can see in a 10- foot radius around the cent
 
 ----
 
-
-
-++ [[# Clenched-Fist]]Clenched Fist 
+++ [[# clenched-fist]]Clenched Fist 
 **School:** evocation [Force]
 **Level:**sorcerer/wizard 8
 **Components:** V, S, F/DF (a leather glove) 
@@ -327,8 +292,7 @@ Clerics who cast this spell name it for their deities.
 
 ----
 
-
-++ [[# Cloak-of-Chaos]]Cloak of Chaos
+++ [[# cloak-of-chaos]]Cloak of Chaos
 
 **School:** abjuration [chaotic]
 **Level:** cleric 8 
@@ -352,8 +316,6 @@ Third, the abjuration blocks possession and mental influence, just as protection
 Finally, if a lawful creature succeeds on a melee attack against a warded creature, the offending attacker is confused for 1 round (Will save negates, as with the confusion spell, but against the save DC of cloak of chaos).
 
 ----
-
-
 
 ++ [[# clone]]Clone 
 **School:** necromancy
@@ -379,8 +341,7 @@ A duplicate can be grown while the original still lives, or when the original so
 
 ----
 
-
-++ [[# Cloudkill]]Cloudkill
+++ [[# cloudkill]]Cloudkill
 
 **School:** conjuration (creation)
 **Level:** sorcerer/wizard 5 
@@ -402,9 +363,7 @@ Because the vapors are heavier than air, they sink to the lowest level of the la
 
 ----
 
-
-
-++ [[# Color-Spray]]Color Spray
+++ [[# color-spray]]Color Spray
 
 **School:** illusion (pattern) [mind-affecting]
 **Level:** sorcerer/wizard 1 
@@ -421,9 +380,7 @@ Sightless creatures are not affected by color spray.
 
 ----
 
-
-
-++ [[# Command]]Command
+++ [[# command]]Command
 
 **School:** enchantment (compulsion) [language-dependent, mind- 
 Affecting]
@@ -450,9 +407,7 @@ If the subject can’t carry out your command on its next turn, the spell automa
 
 ----
 
-
-
-++ [[# Command-Greater]]Command, Greater
+++ [[# command-greater]]Command, Greater
 
 **School:** enchantment (compulsion) [language-dependent, mindaffecting]; 
 Level cleric 5 
@@ -461,8 +416,6 @@ Targets one creature/level, no two of which can be more than 30 ft. apart
 This spell functions like command, except that up to one creature per level may be affected, and the activities continue beyond 1 round. At the start of each commanded creature’s action after the first, it gets another Will save to attempt to break free from the spell. Each creature must receive the same command.
 
 ----
-
-
 
 ++ [[# command-plants]]Command Plants 
 **School:** transmutation
@@ -480,8 +433,7 @@ You can affect a number of plant creatures whose combined level or HD do not exc
 
 ----
 
-
-++ [[# Command-Undead]]Command Undead
+++ [[# command-undead]]Command Undead
 
 **School:** necromancy
 **Level:** sorcerer/wizard 2 
@@ -505,9 +457,7 @@ Your commands are not telepathic. The undead creature must be able to hear you.
 
 ----
 
-
-
-++ [[# Commune]]Commune
+++ [[# commune]]Commune
 
 **School:** divination
 **Level:** cleric 5 
@@ -524,9 +474,7 @@ If you lag, discuss the answers, or go off to do anything else, the spell ends.
 
 ----
 
-
-
-++ [[# Commune-with-Nature]]Commune with Nature
+++ [[# commune-with-nature]]Commune with Nature
 
 **School:** divination
 **Level:** druid 5, ranger 4 
@@ -541,9 +489,7 @@ In outdoor settings, the spell operates in a radius of 1 mile per caster level. 
 
 ----
 
-
-
-++ [[# Comprehend-Languages]]Comprehend Languages
+++ [[# comprehend-languages]]Comprehend Languages
 
 **School:** divination
 **Level:** bard 1, cleric 1, sorcerer/wizard 1 
@@ -560,9 +506,7 @@ Comprehend languages can be made permanent with a permanency spell.
 
 ----
 
-
-
-++ [[# Cone-of-Cold]]Cone of Cold
+++ [[# cone-of-cold]]Cone of Cold
 
 **School:** evocation [cold]
 **Level:** sorcerer/wizard 5 
@@ -577,9 +521,7 @@ Cone of cold creates an area of extreme cold, originating at your hand and exten
 
 ----
 
-
-
-++ [[# Confusion]]Confusion
+++ [[# confusion]]Confusion
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 3, sorcerer/wizard 4 
@@ -598,9 +540,7 @@ A confused character who can’t carry out the indicated action does nothing but
 
 ----
 
-
-
-++ [[# Confusion-Lesser]]Confusion, Lesser
+++ [[# confusion-lesser]]Confusion, Lesser
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 1 
@@ -614,8 +554,6 @@ Casting
 This spell causes a single creature to become confused for 1 round.
 
 ----
-
-
 
 ++ [[# consecrate]]Consecrate 
 **School:** evocation [good]
@@ -637,8 +575,7 @@ Consecrate counters and dispels desecrate.
 
 ----
 
-
-++ [[# Contact-Other-Plane]]Contact Other Plane
+++ [[# contact-other-plane]]Contact Other Plane
 
 **School:** divination
 **Level:** sorcerer/wizard 5 
@@ -671,9 +608,7 @@ Random Answer: The entity tries to lie but doesn’t know the answer, so it make
 
 ----
 
-
-
-++ [[# Contagion]]Contagion
+++ [[# contagion]]contagion
 
 **School:** necromancy [evil]
 **Level:** cleric 3, druid 3, sorcerer/wizard 4 
@@ -687,9 +622,7 @@ The subject contracts one of the following diseases: blinding sickness, cackle f
 
 ----
 
-
-
-++ [[# Contingency]]Contingency
+++ [[# contingency]]Contingency
 
 **School:** evocation
 **Level:** sorcerer/wizard 6 
@@ -710,9 +643,7 @@ You can use only one contingency spell at a time; if a second is cast, the first
 
 ----
 
-
-
-++ [[# Continual-Flame]]Continual Flame
+++ [[# continual-flame]]Continual Flame
 
 **School:** evocation [light]
 **Level:** cleric 3, sorcerer/wizard 2 
@@ -728,8 +659,6 @@ A flame, equivalent in brightness to a torch, springs forth from an object that 
 Light spells counter and dispel darkness spells of an equal or lower level.
 
 ----
-
-
 
 ++ [[# control-plants]]Control Plants 
 **School:** transmutation
@@ -747,8 +676,7 @@ Suicidal or self-destructive commands are simply ignored.
 
 ----
 
-
-++ [[# Control-Undead]]Control Undead
+++ [[# control-undead]]Control Undead
 
 **School:** necromancy
 **Level:** sorcerer/wizard 7 
@@ -763,8 +691,6 @@ This spell enables you to command undead creatures for a short period of time. Y
 Intelligent undead creatures remember that you controlled them.
 
 ----
-
-
 
 ++ [[# control-water]]Control Water 
 **School:** transmutation [Water]
@@ -792,8 +718,7 @@ With either version, you may reduce one horizontal dimension by half and double 
 
 ----
 
-
-++ [[# Control-Weather]]Control Weather
+++ [[# control-weather]]Control Weather
 
 **School:** transmutation
 **Level:** cleric 7, druid 7, sorcerer/wizard 7 
@@ -818,8 +743,6 @@ Control weather can do away with atmospheric phenomena (naturally occurring or o
 A druid casting this spell doubles the duration and affects a circle with a 3-mile radius.
 
 ----
-
-
 
 ++ [[# control-winds]]Control Winds 
 **School:** transmutation [air]
@@ -849,8 +772,7 @@ A tornado (175+ mph) destroys all nonfortified buildings and often uproots large
 
 ----
 
-
-++ [[# Create-Food-and-Water]]Create Food and Water
+++ [[# create-food-and-water]]Create Food and Water
 
 **School:** conjuration (creation)
 **Level:** cleric 3 
@@ -864,8 +786,6 @@ The food that this spell creates is simple fare of your choice—highly nourishi
 
 ----
 
-
-
 ++ [[# create-greater-undead]]Create Greater Undead 
 **School:** necromancy [evil]
 **Level:**cleric 8, sorcerer/wizard 8 
@@ -878,7 +798,6 @@ This spell functions like create undead, except that you can create more powerfu
 ||20th or higher|| Devourer||
 
 ----
-
 
 ++ [[# create-undead]]Create Undead 
 **School:** necromancy [evil]
@@ -904,8 +823,7 @@ This spell must be cast at night.
 
 ----
 
-
-++ [[# Create-Water]]Create Water
+++ [[# create-water]]Create Water
 
 **School:** conjuration (creation) [water]
 **Level:** cleric 0, druid 0, paladin 1 
@@ -921,9 +839,7 @@ Note: Conjuration spells can’t create substances or objects within a creature.
 
 ----
 
-
-
-++ [[# Creeping-Doom]]Creeping Doom
+++ [[# creeping-doom]]Creeping Doom
 
 **School:** conjuration (summoning)
 **Level:** druid 7 
@@ -940,9 +856,7 @@ You may summon the swarms so that they share the area of other creatures. As a s
 
 ----
 
-
-
-++ [[# Crushing-Despair]]Crushing Despair
+++ [[# crushing-despair]]Crushing Despair
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 3, sorcerer/wizard 4 
@@ -959,8 +873,6 @@ Crushing despair counters and dispels good hope.
 
 ----
 
-
-
 ++ [[# crushing-hand]]Crushing Hand 
 **School:** evocation [force]
 **Level:**sorcerer/wizard 9 
@@ -970,8 +882,7 @@ A crushing hand deals 2d6+12 points of damage on each successful grapple check a
 
 ----
 
-
-++ [[# Cure-Critical-Wounds]]Cure Critical Wounds
+++ [[# cure-critical-wounds]]Cure Critical Wounds
 
 **School:** conjuration (healing)
 **Level:** bard 4, cleric 4, druid 5 
@@ -979,9 +890,7 @@ This spell functions like cure light wounds, except that it cures 4d8 points of 
 
 ----
 
-
-
-++ [[# Cure-Critical-Wounds-Mass]]Cure Critical Wounds, Mass
+++ [[# cure-critical-wounds-mass]]Cure Critical Wounds, Mass
 
 **School:** conjuration (healing)
 **Level:** cleric 8, druid 9 
@@ -989,9 +898,7 @@ This spell functions like mass cure light wounds, except that it cures 4d8 point
 
 ----
 
-
-
-++ [[# Cure-Light-Wounds]]Cure Light Wounds
+++ [[# cure-light-wounds]]Cure Light Wounds
 
 **School:** conjuration (healing)
 **Level:** bard 1, cleric 1, druid 1, paladin 1, ranger 2 
@@ -1007,9 +914,7 @@ Since undead are powered by negative energy, this spell deals damage to them ins
 
 ----
 
-
-
-++ [[# Cure-Light-Wounds-Mass]]Cure Light Wounds, Mass
+++ [[# cure-light-wounds-mass]]Cure Light Wounds, Mass
 
 **School:** conjuration (healing)
 **Level:** bard 5, cleric 5, druid 6 
@@ -1026,9 +931,7 @@ Will save for half damage.
 
 ----
 
-
-
-++ [[# Cure-Moderate-Wounds]]Cure Moderate Wounds
+++ [[# cure-moderate-wounds]]Cure Moderate Wounds
 
 **School:** conjuration (healing)
 **Level:** bard 2, cleric 2, druid 3, paladin 3, ranger 3 
@@ -1036,9 +939,7 @@ This spell functions like cure light wounds, except that it cures 2d8 points of 
 
 ----
 
-
-
-++ [[# Cure-Moderate-Wounds, Mass]]Cure Moderate Wounds, Mass
+++ [[# cure-moderate-wounds-mass]]Cure Moderate Wounds, Mass
 
 **School:** conjuration (healing)
 **Level:** bard 6, cleric 6, druid 7 
@@ -1046,9 +947,7 @@ This spell functions like mass cure light wounds, except that it cures 2d8 point
 
 ----
 
-
-
-++ [[# Cure-Serious-Wounds]]Cure Serious Wounds
+++ [[# cure-serious-wounds]]Cure Serious Wounds
 
 **School:** conjuration (healing)
 **Level:** bard 3, cleric 3, druid 4, paladin 4, ranger 4 
@@ -1056,9 +955,7 @@ This spell functions like cure light wounds, except that it cures 3d8 points of 
 
 ----
 
-
-
-++ [[# Cure-Serious Wounds-Mass]]Cure Serious Wounds, Mass
+++ [[# cure-serious-wounds-mass]]Cure Serious Wounds, Mass
 
 **School:** conjuration (healing)
 **Level:** cleric 7, druid 8 
@@ -1066,9 +963,7 @@ This spell functions like mass cure light wounds, except that it cures 3d8 point
 
 ----
 
-
-
-++ [[# Curse-Water]]Curse Water
+++ [[# curse-water]]Curse Water
 
 **School:** necromancy [evil];Level cleric 1 
 **Casting Time:**  1 minute 
@@ -1081,9 +976,7 @@ This spell imbues a flask (1 pint) of water with negative energy, turning it int
 
 ----
 
-
-
-++ [[# Dancing-Lights]]Dancing Lights
+++ [[# dancing-lights]]Dancing Lights
 
 **School:** evocation [light]
 **Level:** bard 0, sorcerer/wizard 0 
@@ -1099,9 +992,7 @@ Dancing lights can be made permanent with a permanency spell.
 
 ----
 
-
-
-++ [[# Darknes]]Darknes
+++ [[# darknes]]Darknes
 
 **School:** evocation [darkness]
 **Level:** bard 2, cleric 2, sorcerer/wizard 2 
@@ -1122,9 +1013,7 @@ Darkness can be used to counter or dispel any light spell of equal or lower spel
 
 ----
 
-
-
-++ [[# Darkvision]]Darkvision
+++ [[# darkvision]]Darkvision
 
 **School:** transmutation
 **Level:** ranger 3, sorcerer/wizard 2 
@@ -1142,9 +1031,7 @@ Darkvision can be made permanent with a permanency spell.
 
 ----
 
-
-
-++ [[# Daylight]]Daylight
+++ [[# daylight]]Daylight
 
 **School:** evocation [light]
 **Level:** bard 3, cleric 3, druid 3, paladin 3, sorcerer/wizard 3 
@@ -1164,9 +1051,7 @@ Daylight counters or dispels any darkness spell of equal or lower level, such as
 
 ----
 
-
-
-++ [[# Daze]]Daze
+++ [[# daze]]Daze
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 0, sorcerer/wizard 0 
@@ -1180,9 +1065,7 @@ This enchantment clouds the mind of a humanoid creature with 4 or fewer Hit Dice
 
 ----
 
-
-
-++ [[# Daze-Monster]]Daze Monster
+++ [[# daze-monster]]Daze Monster
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 2, sorcerer/wizard 2 
@@ -1192,9 +1075,7 @@ This spell functions like daze, but daze monster can affect any one living creat
 
 ----
 
-
-
-++ [[# Death-Knell]]Death Knell
+++ [[# death-knell]]Death Knell
 
 **School:** necromancy [death, evil]
 **Level:** cleric 2 
@@ -1210,9 +1091,7 @@ Additionally, your effective caster level goes up by +1, improving spell effects
 
 ----
 
-
-
-++ [[# Death-Ward]]Death Ward
+++ [[# death-ward]]Death Ward
 
 **School:** necromancy
 **Level:** cleric 4, druid 5, paladin 4 
@@ -1231,9 +1110,7 @@ Death ward does not protect against other sorts of attacks, even if those attack
 
 ----
 
-
-
-++ [[# Deathwatch]]Deathwatch
+++ [[# deathwatch]]Deathwatch
 
 **School:** necromancy
 **Level:** cleric 1 
@@ -1250,9 +1127,7 @@ Deathwatch sees through any spell or ability that allows creatures to feign deat
 
 ----
 
-
-
-++ [[# Deeper-Darkness]]Deeper Darkness
+++ [[# deeper-darkness]]Deeper Darkness
 
 **School:** evocation [darkness]
 **Level:** cleric 3 
@@ -1263,9 +1138,7 @@ Deeper Darkness can be used to counter or dispel any light spell of equal or low
 
 ----
 
-
-
-++ [[# Deep-Slumber]]Deep Slumber
+++ [[# deep-slumber]]Deep Slumber
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 3, sorcerer/wizard 3 
@@ -1274,9 +1147,7 @@ This spell functions like sleep, except that it affects 10 HD of creatures.
 
 ----
 
-
-
-++ [[# Delayed-Blast-Fireball]]Delayed Blast Fireball
+++ [[# delayed-blast-fireball]]Delayed Blast Fireball
 
 **School:** evocation [fire]
 **Level:** sorcerer/wizard 7 
@@ -1287,9 +1158,7 @@ The glowing bead created by delayed blast fireball can detonate immediately if y
 
 ----
 
-
-
-++ [[# Delay-Poison]]Delay Poison
+++ [[# delay-poison]]Delay Poison
 
 **School:** conjuration (healing)
 **Level:** bard 2, cleric 2, druid 2, paladin 2, ranger 1 
@@ -1303,9 +1172,7 @@ The subject becomes temporarily immune to poison. Any poison in its system or an
 
 ----
 
-
-
-++ [[# Demand]]Demand
+++ [[# demand]]Demand
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** sorcerer/ wizard 8 
@@ -1315,8 +1182,6 @@ This spell functions like sending, but the message can also contain a suggestion
 The demand’s message to the creature must be 25 words or less, including the suggestion. The creature can also give a short reply immediately.
 
 ----
-
-
 
 ++ [[# desecrate]]Desecrate 
 **School:** evocation [evil]
@@ -1340,8 +1205,7 @@ Desecrate counters and dispels consecrate.
 
 ----
 
-
-++ [[# Destruction]]Destruction
+++ [[# destruction]]Destruction
 
 **School:** necromancy [death]
 **Level:** cleric 7 
@@ -1354,8 +1218,6 @@ Desecrate counters and dispels consecrate.
 This spell instantly delivers 10 points of damage per caster level. If the spell slays the target, it consumes the remains utterly in holy (or unholy) fire (but not its equipment or possessions). If the target’s Fortitude saving throw succeeds, it instead takes 10d6 points of damage. The only way to restore life to a character who has failed to save against this spell (and was slain) is to use true resurrection, a carefully worded wish spell followed by resurrection, or miracle.
 
 ----
-
-
 
 ++ [[# detect-animals-or-plants]]Detect Animals or Plants 
 **School:** divination
@@ -1391,8 +1253,7 @@ Each round you can turn to detect a kind of animal or plant in a new area. The s
 
 ----
 
-
-++ [[# Detect-Chaos]]Detect Chaos
+++ [[# detect-chaos]]Detect Chaos
 
 **School:** divination
 **Level:** cleric 1 
@@ -1400,9 +1261,7 @@ This spell functions like detect evil, except that it detects the auras of chaot
 
 ----
 
-
-
-++ [[# Detect-Evil]]Detect Evil
+++ [[# detect-evil]]Detect Evil
 
 **School:** divination
 **Level:** cleric 1 
@@ -1433,9 +1292,7 @@ Each round, you can turn to detect evil in a new area. The spell can penetrate b
 
 ----
 
-
-
-++ [[# Detect-Good]]Detect Good
+++ [[# detect-good]]Detect Good
 
 **School:** divination
 **Level:** cleric 1 
@@ -1443,9 +1300,7 @@ This spell functions like detect evil, except that it detects the auras of good 
 
 ----
 
-
-
-++ [[# Detect-Law]]Detect Law
+++ [[# detect-law]]Detect Law
 
 **School:** divination
 **Level:** cleric 1 
@@ -1453,9 +1308,7 @@ This spell functions like detect evil, except that it detects the auras of lawfu
 
 ----
 
-
-
-++ [[# Detect-Magic]]Detect Magic
+++ [[# detect-magic]]Detect Magic
 
 **School:** divination
 **Level:** bard 0, cleric 0, druid 0, sorcerer/wizard 0 
@@ -1485,9 +1338,7 @@ Detect magic can be made permanent with a permanency spell.
 
 ----
 
-
-
-++ [[# Detect-Poison]]Detect Poison
+++ [[# detect-poison]]Detect Poison
 
 **School:** divination
 **Level:** cleric 0, druid 0, paladin 1, ranger 1, sorcerer/ wizard 0 
@@ -1504,9 +1355,7 @@ The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a
 
 ----
 
-
-
-++ [[# Detect-Scrying]]Detect Scrying
+++ [[# detect-scrying]]Detect Scrying
 
 **School:** divination
 **Level:** bard 4, sorcerer/wizard 4 
@@ -1523,9 +1372,7 @@ If the scrying attempt originates within the area, you also know its location; o
 
 ----
 
-
-
-++ [[# Detect-Secret-Doors]]Detect Secret Doors
+++ [[# detect-secret-doors]]Detect Secret Doors
 
 **School:** divination
 **Level:** bard 1, sorcerer/wizard 1 
@@ -1542,9 +1389,7 @@ Each Additional Round: The mechanism or trigger for one particular secret portal
 
 ----
 
-
-
-++ [[# Detect-Snares-and-Pits]]Detect Snares and Pits
+++ [[# detect-snares-and-pits]]Detect Snares and Pits
 
 **School:** divination
 **Level:** druid 1, ranger 1 
@@ -1567,9 +1412,7 @@ Each round, you can turn to detect snares and pits in a new area. The spell can 
 
 ----
 
-
-
-++ [[# Detect-Thoughts]]Detect Thoughts
+++ [[# detect-thoughts]]Detect Thoughts
 
 **School:** divination [mind-affecting]
 **Level:** bard 2, sorcerer/wizard 2 
@@ -1586,9 +1429,7 @@ Each round, you can turn to detect thoughts in a new area. The spell can penetra
 
 ----
 
-
-
-++ [[# Detect-Undead]]Detect Undead
+++ [[# detect-undead]]Detect Undead
 
 **School:** divination
 **Level:** cleric 1, paladin 1, sorcerer/wizard 1 
@@ -1615,8 +1456,6 @@ Overwhelming 1d6 days
 Each round, you can turn to detect undead in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
 ----
-
-
 
 ++ [[# dictum]]Dictum 
 **School:** evocation [lawful, sonic]
@@ -1652,8 +1491,7 @@ Creatures whose Hit Dice exceed your caster level are unaffected by dictum.
 
 ----
 
-
-++ [[# Dimensional-Anchor]]Dimensional Anchor
+++ [[# dimensional-anchor]]Dimensional Anchor
 
 **School:** abjuration
 **Level:** cleric 4, sorcerer/wizard 4 
@@ -1669,9 +1507,7 @@ A dimensional anchor does not interfere with the movement of creatures already i
 
 ----
 
-
-
-++ [[# Dimensional-Lock]]Dimensional Lock
+++ [[# dimensional-lock]]Dimensional Lock
 
 **School:** abjuration
 **Level:** cleric 8, sorcerer/wizard 8 
@@ -1687,9 +1523,7 @@ A dimensional lock does not interfere with the movement of creatures already in 
 
 ----
 
-
-
-++ [[# Dimension-Door]]Dimension Door
+++ [[# dimension-door]]Dimension Door
 
 **School:** conjuration (teleportation)
 **Level:** bard 4, sorcerer/wizard 4 
@@ -1709,8 +1543,6 @@ If you arrive in a place that is already occupied by a solid body, you and each 
 If there is no free space within 100 feet, you and each creature traveling with you take an additional 2d6 points of damage and are shunted to a free space within 1,000 feet. If there is no free space within 1,000 feet, you and each creature travelling with you take an additional 4d6 points of damage and the spell simply fails.
 
 ----
-
-
 
 ++ [[# diminish-plants]]Diminish Plants 
 **School:** transmutation
@@ -1737,8 +1569,7 @@ This spell has no effect on plant creatures.
 
 ----
 
-
-++ [[# Discern-Lies]]Discern Lies
+++ [[# discern-lies]]Discern Lies
 
 **School:** divination
 **Level:** cleric 4, paladin 3 
@@ -1754,9 +1585,7 @@ Each round, you may concentrate on a different target.
 
 ----
 
-
-
-++ [[# Discern-Location]]Discern Location
+++ [[# discern-location]]Discern Location
 
 **School:** divination
 **Level:** cleric 8, sorcerer/wizard 8 
@@ -1772,9 +1601,7 @@ To find a creature with the spell, you must have seen the creature or have some 
 
 ----
 
-
-
-++ [[# Disguise-Self]]Disguise Self
+++ [[# disguise-self]]Disguise Self
 
 **School:** illusion (glamer)
 **Level:** bard 1, sorcerer/wizard 1 
@@ -1789,9 +1616,7 @@ The spell does not provide the abilities or mannerisms of the chosen form, nor d
 
 ----
 
-
-
-++ [[# Disintegrate]]Disintegrate
+++ [[# disintegrate]]Disintegrate
 
 **School:** transmutation
 **Level:** sorcerer/wizard 6 
@@ -1813,9 +1638,7 @@ Only the first creature or object struck can be affected; that is, the ray affec
 
 ----
 
-
-
-++ [[# Dismissal]]Dismissal
+++ [[# dismissal]]Dismissal
 
 **School:** abjuration
 **Level:** cleric 4, sorcerer/wizard 5 
@@ -1829,9 +1652,7 @@ This spell forces an extraplanar creature back to its proper plane if it fails a
 
 ----
 
-
-
-++ [[# Dispel-Chaos]]Dispel Chaos
+++ [[# dispel-chaos]]Dispel Chaos
 
 **School:** abjuration [lawful]
 **Level:** cleric 5, paladin 4 
@@ -1839,9 +1660,7 @@ This spell functions like dispel evil, except that you are surrounded by constan
 
 ----
 
-
-
-++ [[# Dispel-Evil]]Dispel Evil
+++ [[# dispel-evil]]Dispel Evil
 
 **School:** abjuration [good]
 **Level:** cleric 5, paladin 4 
@@ -1859,9 +1678,7 @@ Third, with a touch you can automatically dispel any one enchantment spell cast 
 
 ----
 
-
-
-++ [[# Dispel-Good]]Dispel Good
+++ [[# dispel-good]]Dispel Good
 
 **School:** abjuration [evil]
 **Level:** cleric 5 
@@ -1869,9 +1686,7 @@ This spell functions like dispel evil, except that you are surrounded by dark, w
 
 ----
 
-
-
-++ [[# Dispel-Law]]Dispel Law
+++ [[# dispel-law]]Dispel Law
 
 **School:** abjuration [chaotic]
 **Level:** cleric 5 
@@ -1879,9 +1694,7 @@ This spell functions like dispel evil, except that you are surrounded by flicker
 
 ----
 
-
-
-++ [[# Dispel-Magic]]Dispel Magic
+++ [[# dispel-magic]]Dispel Magic
 
 **School:** abjuration
 **Level:** bard 3, cleric 3, druid 4, paladin 3, sorcerer/ wizard 3 
@@ -1921,9 +1734,7 @@ Counterspell: When dispel magic is used in this way, the spell targets a spellca
 
 ----
 
-
-
-++ [[# Dispel-Magic-Greater]]Dispel Magic, Greater
+++ [[# dispel-magic-greater]]Dispel Magic, Greater
 
 **School:** abjuration
 **Level:** bard 5, cleric 6, druid 6, sorcerer/wizard 6 
@@ -1933,9 +1744,7 @@ Additionally, greater dispel magic has a chance to dispel any effect that remove
 
 ----
 
-
-
-++ [[# Displacement]]Displacement
+++ [[# displacement]]Displacement
 
 **School:** illusion (glamer)
 **Level:** bard 3, sorcerer/wizard 3 
@@ -1949,9 +1758,7 @@ The subject of this spell appears to be about 2 feet away from its true location
 
 ----
 
-
-
-++ [[# Disrupting-Weapon]]Disrupting Weapon
+++ [[# disrupting-weapon]]Disrupting Weapon
 
 **School:** transmutation
 **Level:** cleric 5 
@@ -1965,9 +1772,7 @@ This spell makes a melee weapon deadly to undead. Any undead creature with HD eq
 
 ----
 
-
-
-++ [[# Disrupt-Undead]]Disrupt Undead
+++ [[# disrupt-undead]]Disrupt Undead
 
 **School:** necromancy
 **Level:** sorcerer/wizard 0 
@@ -1981,9 +1786,7 @@ You direct a ray of positive energy. You must make a ranged touch attack to hit,
 
 ----
 
-
-
-++ [[# Divination]]Divination
+++ [[# divination]]Divination
 
 **School:** divination
 **Level:** cleric 4 
@@ -2000,9 +1803,7 @@ As with augury, multiple divinations about the same topic by the same caster use
 
 ----
 
-
-
-++ [[# Divine-Favor]]Divine Favor
+++ [[# divine-favor]]Divine Favor
 
 **School:** evocation
 **Level:** cleric 1, paladin 1 
@@ -2015,9 +1816,7 @@ Calling upon the strength and wisdom of a deity, you gain a +1 luck bonus on att
 
 ----
 
-
-
-++ [[# Divine-Power]]Divine Power
+++ [[# divine-power]]Divine Power
 
 **School:** evocation
 **Level:** cleric 4 
@@ -2030,9 +1829,7 @@ Calling upon the divine power of your patron, you imbue yourself with strength a
 
 ----
 
-
-
-++ [[# Dominate-Animal]]Dominate Animal
+++ [[# dominate-animal]]Dominate Animal
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** druid 3 
@@ -2048,9 +1845,7 @@ Dominate animal establishes a mental link between you and the subject creature. 
 
 ----
 
-
-
-++ [[# Dominate-Monster]]Dominate Monster
+++ [[# dominate-monster]]Dominate Monster
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** sorcerer/ wizard 9 
@@ -2059,9 +1854,7 @@ This spell functions like dominate person, except that the spell is not restrict
 
 ----
 
-
-
-++ [[# Dominate-Person]]Dominate Person
+++ [[# dominate-person]]Dominate Person
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 4, sorcerer/wizard 5 
@@ -2092,9 +1885,7 @@ Protection from evil or a similar spell can prevent you from exercising control 
 
 ----
 
-
-
-++ [[# Doom]]Doom
+++ [[# doom]]Doom
 
 **School:** necromancy [fear, mind-affecting]
 **Level:** cleric 1 
@@ -2107,7 +1898,6 @@ Protection from evil or a similar spell can prevent you from exercising control 
 This spell fills a single subject with a feeling of horrible dread that causes it to become shaken.
 
 ----
-
 
 ++ [[# dream]]Dream 
 **School:** illusion (phantasm) [mind-affecting]
