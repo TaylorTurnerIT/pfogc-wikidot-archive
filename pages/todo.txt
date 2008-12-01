@@ -2,6 +2,7 @@ title:Todo
 --* Spells need web enhancement material added in coherent way (1)--
 --* Prestige classes (1)--
 --* Magic items from web enhancement need to be added (1)--
+* add links in magic items pages to spell names, feat names, and other reference material (1)
 * reformat magic items for easier updating, and to include web enhancement material organically. (1)
 --* NPC's need formatting (1)--
 --* Magic Items need formatting.  (1)--
