@@ -1,5 +1,5 @@
 title:Spells M P
-++ [[# Mage-Armor]]Mage Armor
+++ [[# mage-armor]]Mage Armor
 
 **School:** conjuration (creation) [force]
 **Level:** sorcerer/wizard 1 
@@ -16,7 +16,7 @@ An invisible but tangible field of force surrounds the subject of a mage armor s
 Unlike mundane armor, mage armor entails no armor check penalty, arcane spell failure chance, or speed reduction. Since mage armor is made of force, incorporeal creatures can’t bypass it the way they do normal armor.
 ----
 
-++ [[# Mage-Hand]]Mage Hand
+++ [[# mage-hand]]Mage Hand
 
 **School:** transmutation
 **Level:** bard 0, sorcerer/wizard 0 
@@ -32,7 +32,7 @@ Unlike mundane armor, mage armor entails no armor check penalty, arcane spell fa
 You point your finger at an object and can lift it and move it at will from a distance. As a move action, you can propel the object as far as 15 feet in any direction, though the spell ends if the distance between you and the object ever exceeds the spell’s range.
 ----
 
-++ [[# Mages-Disjunction]]Mage’s Disjunction
+++ [[# mages-disjunction]]Mage’s Disjunction
 
 **School:** abjuration
 **Level:** sorcerer/wizard 9 
@@ -87,7 +87,7 @@ If the recalled spell requires material components, you must provide them. The r
 ----
 
 
-++[[# mages-magnificent-mansion]]Mage’s Magnificent Mansion 
+++ [[# mages-magnificent-mansion]]Mage’s Magnificent Mansion 
 **School:** conjuration (creation)
 **Level:**sorcerer/wizard 7
 **Casting Time:** 1 standard action 
@@ -179,7 +179,7 @@ Note: A magic weapon, shield, or suit of armor must be a masterwork item, so a s
 ----
 
 
-++ [[# Magic-Circle-against-Chaos]]Magic Circle against Chaos
+++ [[# magic-circle-against-chaos]]Magic Circle against Chaos
 
 **School:** abjuration [lawful]
 **Level:** cleric 3, paladin 3, sorcerer/wizard 3 
@@ -187,7 +187,7 @@ Note: A magic weapon, shield, or suit of armor must be a masterwork item, so a s
 This spell functions like magic circle against evil, except that it is similar to protection from chaos instead of protection from evil, and it can imprison a nonlawful called creature.
 ----
 
-++ [[# Magic-Circle-against-Evil]]Magic Circle against Evil
+++ [[# magic-circle-against-evil]]Magic Circle against Evil
 
 **School:** abjuration [good]
 **Level:** cleric 3, paladin 3, sorcerer/wizard 3 
@@ -210,7 +210,7 @@ The anchor holds any called creatures in the magic circle for 24 hours per caste
 This spell is not cumulative with protection from evil and vice versa.
 ----
 
-++ [[# Magic-Circle-against-Good]]Magic Circle against Good
+++ [[# magic-circle-against-good]]Magic Circle against Good
 
 **School:** abjuration [evil]
 **Level:** cleric 3, sorcerer/wizard 3 
@@ -218,7 +218,7 @@ This spell is not cumulative with protection from evil and vice versa.
 This spell functions like magic circle against evil, except that it is similar to protection from good instead of protection from evil, and it can imprison a nonevil called creature.
 ----
 
-++ [[# Magic-Circle-against-Law]]Magic Circle against Law
+++ [[# magic-circle-against-law]]Magic Circle against Law
 
 **School:** abjuration [chaotic]
 **Level:** cleric 3, sorcerer/wizard 3 
@@ -226,7 +226,7 @@ This spell functions like magic circle against evil, except that it is similar t
 This spell functions like magic circle against evil, except that it is similar to protection from law instead of protection from evil, and it can imprison a nonchaotic called creature.
 ----
 
-++ [[# Magic-Fang-Greater]]Magic Fang, Greater
+++ [[# magic-fang-greater]]Magic Fang, Greater
 
 **School:** transmutation
 **Level:** druid 3, ranger 3 
@@ -240,7 +240,7 @@ Alternatively, you may imbue all of the creature’s natural weapons with a +1 e
 Greater magic fang can be made permanent with a permanency spell.
 ----
 
-++ [[# Magic-Fang]]Magic Fang
+++ [[# magic-fang]]Magic Fang
 
 **School:** transmutation
 **Level:** druid 1, ranger 1 
@@ -257,7 +257,7 @@ Magic fang gives one natural weapon of the subject a +1 enhancement bonus on att
 Magic fang can be made permanent with a permanency spell.
 ----
 
-++ [[# magic-jar]]Ma gic Jar 
+++ [[# magic-jar]]Magic Jar 
 **School:** necromancy
 **Level:**sorcerer/wizard 5
 **Casting Time:** 1 standard action 
@@ -290,7 +290,7 @@ If the spell ends while you are in the magic jar, you return to your body (or di
 ----
 
 
-++ [[# Magic-Missile]]Magic Missile
+++ [[# magic-missile]]Magic Missile
 
 **School:** evocation [force]
 **Level:** sorcerer/wizard 1 
@@ -329,7 +329,7 @@ Magic mouth can be made permanent with a permanency spell.
 ----
 
 
-++ [[# Magic-Stone]]Magic Stone
+++ [[# magic-stone]]Magic Stone
 
 **School:** transmutation
 **Level:** cleric 1, druid 1 
@@ -346,7 +346,7 @@ You transmute as many as three pebbles, which can be no larger than sling bullet
 If hurled, they have a range increment of 20 feet. If slung, treat them as sling bullets (range increment 50 feet). The spell gives them a +1 enhancement bonus on attack and damage rolls. The user of the stones makes a normal ranged attack. Each stone that hits deals 1d6+1 points of damage (including the spell’s enhancement bonus), or 2d6+2 points against undead.
 ----
 
-++ [[# Magic-Vestment]]Magic Vestment
+++ [[# magic-vestment]]Magic Vestment
 
 **School:** transmutation
 **Level:** cleric 3 
@@ -363,7 +363,7 @@ You imbue a suit of armor or a shield with an enhancement bonus of +1 per four c
 An outfit of regular clothing counts as armor that grants no AC bonus for the purpose of this spell.
 ----
 
-++ [[# Magic-Weapon-Greater]]Magic Weapon, Greater
+++ [[# magic-weapon-greater]]Magic Weapon, Greater
 
 **School:** transmutation
 **Level:** cleric 4, paladin 3, sorcerer/wizard 3 
@@ -381,7 +381,7 @@ Alternatively, you can affect as many as fifty arrows, bolts, or bullets.
 The projectiles must be of the same kind, and they have to be together (in the same quiver or other container). Projectiles, but not thrown weapons, lose their transmutation when used. Treat shuriken as projectiles, rather than as thrown weapons, for the purpose of this spell.
 ----
 
-++ [[# Magic-Weapon]]Magic Weapon
+++ [[# magic-weapon]]Magic Weapon
 
 **School:** transmutation
 **Level:** cleric 1, paladin 1, sorcerer/wizard 1 
@@ -417,7 +417,7 @@ This spell functions like minor creation, except that you can also create an obj
 ----
 
 
-++ [[# Major-Image]]Major Image
+++ [[# major-image]]Major Image
 
 **School:** illusion (figment)
 **Level:** bard 3, sorcerer/wizard 3 
@@ -428,7 +428,7 @@ This spell functions like silent image, except that sound, smell, and thermal il
 The image disappears when struck by an opponent unless you cause the illusion to react appropriately.
 ----
 
-++ [[# Make-Whole]]Make Whole
+++ [[# make-whole]]Make Whole
 
 **School:** transmutation
 **Level:** cleric 2, sorcerer/wizard 2 
@@ -439,7 +439,7 @@ The image disappears when struck by an opponent unless you cause the illusion to
 This spell functions as mending, except that it repairs 1d6 points of damage per level. In addition, make whole can be used on broken magic items (at 0 hit points or less) and it restores the magic abilities of the item if your caster level is at least twice that of the item. Items with charges (such as wands) and single use items (such as potions and scrolls) cannot be repaired in this way. This spell repairs damage done to construct creatures, bypassing their immunity to magic as if it did not allow spell resistance. When used in this way, make whole can restore no more than 5d6 points of damage.
 ----
 
-++ [[# Mark-of-Justice]]Mark of Justice
+++ [[# mark-of-justice]]Mark of Justice
 
 **School:** necromancy
 **Level:** cleric 5, paladin 4 
@@ -460,7 +460,7 @@ Mass (Spell Name)
 Any spell whose name begins with mass is alphabetized in this chapter according to the spell name. Thus, the description of a mass spell appears near the description of the spell on which it is based. Spell chains that have mass spells in them include those based on the spells bear’s endurance, bull’s strength, cat’s grace, charm monster, cure critical wounds, cure light wounds, cure moderate wounds, cure serious wounds, eagle’s splendor, enlarge person, fox’s cunning, heal, hold monster, hold person, inflict critical wounds, inflict light wounds, inflict moderate wounds, inflict serious wounds, invisibility, owl’s wisdom, reduce person, and suggestion.
 ----
 
-++ [[# Maze]]Maze
+++ [[# maze]]Maze
 
 **School:** conjuration (teleportation)
 **Level:** sorcerer/wizard 8 
@@ -477,7 +477,7 @@ You banish the subject into an extradimensional labyrinth of force planes. Each 
 On escaping or leaving the maze, the subject reappears where it had been when the maze spell was cast. If this location is filled with a solid object, the subject appears in the nearest open space. Spells and abilities that move a creature within a plane, such as teleport and dimension door, do not help a creature escape a maze spell, although a plane shift spell allows it to exit to whatever plane is designated in that spell. Minotaurs are not affected by this spell.
 ----
 
-++ [[# Meld-into-Stone]]Meld into Stone
+++ [[# meld-into-stone]]Meld into Stone
 
 **School:** transmutation [earth]
 **Level:** cleric 3, druid 3 
@@ -500,7 +500,7 @@ Transmute rock to mud expels you and then slays you instantly unless you make a 
 Finally, passwall expels you without damage.
 ----
 
-++ [[# Mending]]Mending
+++ [[# mending]]Mending
 
 **School:** transmutation
 **Level:** bard 0, cleric 0, druid 0, sorcerer/wizard 0 
@@ -517,7 +517,7 @@ This spell repairs damaged objects, restoring 1d4 hit points to the object. If t
 This spell has no effect on objects that have been warped or otherwise transmuted, but it can still repair damage done to such items.
 ----
 
-++ [[# Message]]Message
+++ [[# message]]Message
 
 **School:** transmutation [language-dependent]
 **Level:** bard 0, sorcerer/ wizard 0 
@@ -533,7 +533,7 @@ Targets one creature/level
 You can whisper messages and receive whispered replies with little chance of being overheard. You point your finger at each creature you want to receive the message. When you whisper, the whispered message is audible to all targeted creatures within range. Magical silence, 1 foot of stone, 1 inch of common metal (or a thin sheet of lead), or 3 feet of wood or dirt blocks the spell. The message does not have to travel in a straight line. It can circumvent a barrier if there is an open path between you and the subject, and the path’s entire length lies within the spell’s range. The creatures that receive the message can whisper a reply that you hear. The spell transmits sound, not meaning. It doesn’t transcend language barriers. To speak a message, you must mouth the words and whisper, possibly allowing observers the opportunity to read your lips.
 ----
 
-++ [[# Meteor-Swarm]]Meteor Swarm
+++ [[# meteor-swarm]]Meteor Swarm
 
 **School:** evocation [fire]
 **Level:** sorcerer/wizard 9 
@@ -553,7 +553,7 @@ Once a sphere reaches its destination, it explodes in a 40-foot-radius spread, d
 If a creature is within the area of more than one sphere, it must save separately against each. Despite stemming from separate spheres, all of the fire damage is added together after the saves have been made, and fire resistance is applied only once.
 ----
 
-++ [[# Mind-Blank]]Mind Blank
+++ [[# mind-blank]]Mind Blank
 
 **School:** abjuration
 **Level:** sorcerer/wizard 8 
@@ -608,7 +608,7 @@ Attempting to use any created object as a material component causes the spell to
 ----
 
 
-++ [[# Minor-Image]]Minor Image
+++ [[# minor-image]]Minor Image
 
 **School:** illusion (figment)
 **Level:** bard 2, sorcerer/wizard 2 
@@ -618,7 +618,7 @@ Attempting to use any created object as a material component causes the spell to
 This spell functions like silent image, except that minor image includes some minor sounds but not understandable speech.
 ----
 
-++ [[# Miracle]]Miracle
+++ [[# miracle]]Miracle
 
 **School:** evocation
 **Level:** cleric 9 
@@ -638,7 +638,7 @@ In any event, a request that is out of line with the deity’s (or alignment’s
 A duplicated spell allows saving throws and spell resistance as normal, but the save DCs are as for a 9th-level spell. When a miracle spell duplicates a spell with a material component that costs more than 100 gp, you must provide that component.
 ----
 
-++ [[# Mirage-Arcana]]Mirage Arcana
+++ [[# mirage-arcana]]Mirage Arcana
 
 **School:** illusion (glamer)
 **Level:** bard 5, sorcerer/wizard 5 
@@ -652,7 +652,7 @@ A duplicated spell allows saving throws and spell resistance as normal, but the 
 This spell functions like hallucinatory terrain, except that it enables you to make any area appear to be something other than it is. The illusion includes audible, visual, tactile, and olfactory elements. Unlike hallucinatory terrain, the spell can alter the appearance of structures (or add them where none are present). Still, it can’t disguise, conceal, or add creatures (though creatures within the area might hide themselves within the illusion just as they can hide themselves within a real location).
 ----
 
-++ [[# Mirror-Image]]Mirror Image
+++ [[# mirror-image]]Mirror Image
 
 **School:** illusion (figment)
 **Level:** bard 2, sorcerer/wizard 2 
@@ -669,7 +669,7 @@ When mirror image is cast, 1d4 images plus one image per three caster levels (ma
 An attacker must be able to see the figments to be fooled. If you are invisible or the attacker is blind, the spell has no effect (although the normal miss chances still apply).
 ----
 
-++ [[# Misdirection]]Misdirection
+++ [[# misdirection]]Misdirection
 
 **School:** illusion (glamer)
 **Level:** bard 2, sorcerer/wizard 2 
@@ -686,7 +686,7 @@ By means of this spell, you misdirect the information from divination spells tha
 On casting the spell, you choose another object within range. For the duration of the spell, the subject of misdirection is detected as if it were the other object. Neither the subject nor the other object gets a saving throw against this effect. Detection spells provide information based on the second object rather than on the actual target of the detection unless the caster of the detection succeeds on a Will save. For instance, you could make yourself detect as a tree if one were within range at casting: not evil, not lying, not magical, neutral in alignment, and so forth. This spell does not affect other types of divination magic (augury, detect thoughts, clairaudienc./clairvoyance, and the like).
 ----
 
-++ [[# Mislead]]Mislead
+++ [[# mislead]]Mislead
 
 **School:** Illusion (figment, glamer)
 **Level:** bard 5, sorcerer/wizard 6 
@@ -725,7 +725,7 @@ In either event, the spell or spells prepared or retained fade after 24 hours (i
 ----
 
 
-++ [[# Modify-Memory]]Modify Memory
+++ [[# modify-memory]]Modify Memory
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 4 
@@ -744,7 +744,7 @@ Casting the spell takes 1 round. If the subject fails to save, you proceed with 
 A modified memory does not necessarily affect the subject’s actions, particularly if it contradicts the creature’s natural inclinations. An illogical modified memory is dismissed by the creature as a bad dream, too much wine, or another similar excuse.
 ----
 
-++ [[# Moment-of-Prescience]]Moment of Prescience
+++ [[# moment-of-prescience]]Moment of Prescience
 
 **School:** divination
 **Level:** sorcerer/wizard 8 
@@ -762,7 +762,7 @@ You must choose to use the moment of prescience before you make the roll it is t
 You can’t have more than one moment of prescience active on you at the same time.
 ----
 
-++ [[# Mount]]Mount
+++ [[# mount]]Mount
 
 **School:** conjuration (summoning)
 **Level:** sorcerer/wizard 1 
@@ -778,7 +778,7 @@ You can’t have more than one moment of prescience active on you at the same ti
 You summon a light horse or a pony (your choice) to serve you as a mount. The steed serves willingly and well. The mount comes with a bit and bridle and a riding saddle.
 ----
 
-++ [[# Move-Earth]]Move Earth
+++ [[# move-earth]]Move Earth
 
 **School:** transmutation [earth]
 **Level:** druid 6, sorcerer/wizard 6 
@@ -798,7 +798,7 @@ The spell cannot be used for tunneling and is generally too slow to trap or bury
 This spell has no effect on earth creatures.
 ----
 
-++ [[# Neutralize-Poison]]Neutralize Poison
+++ [[# neutralize-poison]]Neutralize Poison
 
 **School:** conjuration (healing)
 **Level:** Bard 4, Cleric 4, Druid 4, Paladin 4, Ranger 3 
@@ -857,7 +857,7 @@ Creatures who don’t sleep (such as elves, but not half-elves) or dream are imm
 ----
 
 
-++ [[# Nondetection]]Nondetection
+++ [[# nondetection]]Nondetection
 
 **School:** abjuration
 **Level:** ranger 4, sorcerer/wizard 3 
@@ -875,7 +875,7 @@ Nondetection also prevents location by such magic items as crystal balls. If a d
 If cast on a creature, nondetection wards the creature’s gear as well as the creature itself.
 ----
 
-++ [[# Obscure-Object]]Obscure Object
+++ [[# obscure-object]]Obscure Object
 
 **School:** abjuration
 **Level:** bard 1, cleric 3, sorcerer/wizard 2 
@@ -891,7 +891,7 @@ If cast on a creature, nondetection wards the creature’s gear as well as the c
 This spell hides an object from location by divination (scrying) effects, such as the scrying spell or a crystal ball. Such an attempt automatically fails (if the divination is targeted on the object) or fails to perceive the object (if the divination is targeted on a nearby location, object, or person).
 ----
 
-++ [[# Obscuring-Mist]]Obscuring Mist
+++ [[# obscuring-mist]]Obscuring Mist
 
 **School:** conjuration (creation)
 **Level:** cleric 1, druid 1, sorcerer/wizard 1 
@@ -910,7 +910,7 @@ A fireball, flame strike, or similar spell burns away the fog in the explosive o
 This spell does not function underwater.
 ----
 
-++ [[# Open-Close]]Open/Close
+++ [[# open-close]]Open/Close
 
 **School:** transmutation
 **Level:** bard 0, sorcerer/wizard 0 
@@ -927,7 +927,7 @@ You can open or close (your choice) a door, chest, box, window, bag, pouch, bott
 Thus, doors, chests, and similar objects sized for enormous creatures may be beyond this spell’s ability to affect.
 ----
 
-++ [[# Orders-Wrath]]Order’s Wrath
+++ [[# orders-wrath]]Order’s Wrath
 
 **School:** evocation [lawful]
 **Level:** cleric 4 
@@ -945,7 +945,7 @@ The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to chao
 The spell deals only half damage to creatures who are neither chaotic nor lawful, and they are not dazed. They can reduce the damage in half again (down to one-quarter of the roll) with a successful Will save.
 ----
 
-++ [[# Overland-Flight]]Overland Flight
+++ [[# overland-flight]]Overland Flight
 
 **School:** transmutation
 **Level:** sorcerer/wizard 5 
@@ -960,7 +960,7 @@ This spell functions like a fly spell, except you can fly at a speed of 40 feet 
 Constitution checks). This means you can cover 64 miles in an eighthour period of flight (or 48 miles at a speed of 30 feet).
 ----
 
-++ [[# Owls-Wisdom, Mass]]Owl’s Wisdom, Mass
+++ [[# owls-wisdom-mass]]Owl’s Wisdom, Mass
 
 **School:** transmutation
 **Level:** cleric 6, druid 6, sorcerer/wizard 6 
@@ -971,7 +971,7 @@ Constitution checks). This means you can cover 64 miles in an eighthour period o
 This spell functions like owl’s wisdom, except that it affects multiple creatures.
 ----
 
-++ [[# Owls-Wisdom]]Owl’s Wisdom
+++ [[# owls-wisdom]]Owl’s Wisdom
 
 **School:** transmutation
 **Level:** cleric 2, druid 2, paladin 2, ranger 2, sorcerer/wizard 2 
@@ -987,7 +987,7 @@ This spell functions like owl’s wisdom, except that it affects multiple creatu
 The transmuted creature becomes wiser. The spell grants a +4 enhancement bonus to Wisdom, adding the usual benefit to Wisdomrelated skills. Clerics, druids, and rangers (and other Wisdom-based spellcasters) who receive owl’s wisdom do not gain any additional bonus spells for the increased Wisdom, but the save DCs for their spells increase.
 ----
 
-++ [[# Passwall]]Passwall
+++ [[# passwall]]Passwall
 
 **School:** transmutation
 **Level:** sorcerer/wizard 5 
@@ -1003,7 +1003,7 @@ The transmuted creature becomes wiser. The spell grants a +4 enhancement bonus t
 You create a passage through wooden, plaster, or stone walls, but not through metal or other harder materials. The passage is 10 feet deep plus an additional 5 feet deep per three caster levels above 9th (15 feet at 12th, 20 feet at 15th, and a maximum of 25 feet deep at 18th level). If the wall’s thickness is more than the depth of the passage created, then a single passwall simply makes a niche or short tunnel. Several passwall spells can then form a continuing passage to breach very thick walls. When passwall ends, creatures within the passage are ejected out the nearest exit. If someone dispels the passwall or you dismiss it, creatures in the passage are ejected out the far exit, if there is one, or out the sole exit if there is only one.
 ----
 
-++ [[# Pass-without-Trace]]Pass without Trace
+++ [[# pass-without-trace]]Pass without Trace
 
 **School:** transmutation
 **Level:** druid 1, ranger 1 
@@ -1092,7 +1092,7 @@ Spells cast on other creatures, objects, or locations (not on you) are vulnerabl
 ----
 
 
-++ [[# Permanent-Image]]Permanent Image
+++ [[# permanent-image]]Permanent Image
 
 **School:** illusion (figment)
 **Level:** bard 6, sorcerer/wizard 6 
@@ -1104,7 +1104,7 @@ This spell functions like silent image, except that the figment includes visual,
 Material Component: A bit of fleece plus powdered jade worth 100 gp.
 ----
 
-++ [[# Persistent-Image]]Persistent Image
+++ [[# persistent-image]]Persistent Image
 
 **School:** illusion (figment)
 **Level:** bard 5, sorcerer/wizard 5 
@@ -1114,7 +1114,7 @@ Material Component: A bit of fleece plus powdered jade worth 100 gp.
 This spell functions like silent image, except that the figment includes visual, auditory, olfactory, and thermal components, and the figment follows a script determined by you. The figment follows that script without your having to concentrate on it. The illusion can include intelligible speech if you wish.
 ----
 
-++ [[# Phantasmal-Killer]]Phantasmal Killer
+++ [[# phantasmal-killer]]Phantasmal Killer
 
 **School:** illusion (phantasm) [fear, mind-affecting]
 **Level:** sorcerer/wizard 4 
@@ -1168,7 +1168,7 @@ If another phantom trap is active within 50 feet when the spell is cast, the cas
 ----
 
 
-++ [[# Phase-Door]]Phase Door
+++ [[# phase-door]]Phase Door
 
 **School:** conjuration (creation)
 **Level:** sorcerer/wizard 7 
@@ -1283,7 +1283,7 @@ This spell functions like lesser planar binding, except that you may call a sing
 ----
 
 
-++ [[# Plane-Shift]]Plane Shift
+++ [[# plane-shift]]Plane Shift
 
 **School:** conjuration (teleportation)
 **Level:** cleric 5, sorcerer/wizard 7 
@@ -1325,7 +1325,7 @@ This spell has no effect on plant creatures.
 ----
 
 
-++ [[# Plant-Shape-II]]Plant Shape II
+++ [[# plant-shape-ii]]Plant Shape II
 
 **School:** transmutation (polymorph)
 **Level:** wizar./sorcerer 6 
@@ -1335,7 +1335,7 @@ Large plant: If the form you take is that of a Large plant, you gain a +4 enhanc
 Constitution, and a +4 natural armor bonus.
 ----
 
-++ [[# Plant-Shape-II]]Plant Shape II
+++ [[# plant-shape-ii]]Plant Shape III
 
 **School:** transmutation (polymorph)
 **Level:** wizar./sorcerer 7 
@@ -1344,7 +1344,7 @@ This spell functions as plant shape I except that it also allows you to assume t
 Huge plant: If the form you take is that of a Huge plant, you gain a +8 enhancement bonus to your Strength, a –2 penalty to your Dexterity, a +4 enhancement bonus to your Constitution, and a +6 natural armor bonus.
 ----
 
-++ [[# Plant-Shape-I]]Plant Shape I
+++ [[# plant-shape-i]]Plant Shape I
 
 **School:** transmutation (polymorph)
 **Level:** wizar./sorcerer 5 
@@ -1362,7 +1362,7 @@ Small plant: If the form you take is that of a Small plant, you gain a +2 enhanc
 Medium plant: If the form you take is that of a Medium plant, you gain a +2 enhancement bonus to your Strength, a +2 enhancement bonus to your Constitution, and a +2 natural armor bonus.
 ----
 
-++ [[# Poison]]Poison
+++ [[# poison]]Poison
 
 **School:** necromancy
 **Level:** cleric 4, druid 3 
@@ -1379,7 +1379,7 @@ Calling upon the venomous powers of natural predators, you infect the subject wi
 Fortitude save (DC 10 + ./2 your caster level + your Wis modifier).
 ----
 
-++ [[# Polar-Ray]]Polar Ray
+++ [[# polar-ray]]Polar Ray
 
 **School:** evocation [cold]
 **Level:** sorcerer/wizard 8 
@@ -1437,7 +1437,7 @@ This spell can also be used to duplicate the effects of baleful polymorph, polym
 ----
 
 
-++ [[# Polymorph-Greater]]Polymorph, Greater
+++ [[# polymorph-greater]]Polymorph, Greater
 
 **School:** transmutation (polymorph)
 **Level:** wizar./sorcerer 7 
@@ -1446,7 +1446,7 @@ This spell functions as polymorph except that it allows the creature to take on 
 The subject may choose to resume its normal form as a full-round action; doing so ends the spell.
 ----
 
-++ [[# Polymorph]]Polymorph
+++ [[# polymorph]]Polymorph
 
 **School:** transmutation (polymorph)
 **Level:** wizar./sorcerer 5 
@@ -1462,7 +1462,7 @@ Casting
 This spell transforms a willing creature into an animal, humanoid or elemental of your choosing; the spell has no effect on unwilling creatures. If you use this spell to cause the target to take on the form of an animal or magical beast, it functions as beast shape II. If the form is that of an elemental, the spell functions as elemental body I. If the form is that of a humanoid, the spell functions as alter self. The subject may choose to resume its normal form as a full-round action; doing so ends the spell for that subject alone.
 ----
 
-++ [[# Power-Word-Blind]]Power Word Blind
+++ [[# power-word-blind]]Power Word Blind
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** sorcerer/ wizard 7 
@@ -1480,7 +1480,7 @@ Any creature that currently has 201 or more hit points is unaffected by power wo
 Hit Points D uration 50 or less Permanent 51–100 1d4+1 minutes 101–200 1d4+1 rounds 
 ----
 
-++ [[# Power-Word-Kill]]Power Word Kill
+++ [[# power-word-kill]]Power Word Kill
 
 **School:** enchantment (compulsion) [death, mind-affecting]
 **Level:** sorcerer/wizard 9 
@@ -1496,7 +1496,7 @@ Hit Points D uration 50 or less Permanent 51–100 1d4+1 minutes 101–200 1d4+1
 You utter a single word of power that instantly kills one creature of your choice, whether the creature can hear the word or not. Any creature that currently has 101 or more hit points is unaffected by power word kill.
 ----
 
-++ [[# Power-Word-Stun]]Power Word Stun
+++ [[# power-word-stun]]Power Word Stun
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** sorcerer/ wizard 8 
@@ -1513,7 +1513,7 @@ You utter a single word of power that instantly causes one creature of your choi
 Hit Points D uration 50 or less 4d4 rounds 51–100 2d4 rounds 101–150 1d4 rounds 
 ----
 
-++ [[# Prayer]]Prayer
+++ [[# prayer]]Prayer
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** cleric 3, paladin 3 
@@ -1529,7 +1529,7 @@ Hit Points D uration 50 or less 4d4 rounds 51–100 2d4 rounds 101–150 1d4 rou
 You bring special favor upon yourself and your allies while bringing disfavor to your enemies. You and each of your allies gain a +1 luck bonus on attack rolls, weapon damage rolls, saves, and skill checks, while each of your foes takes a –1 penalty on such rolls.
 ----
 
-++ [[# Prestidigitation]]Prestidigitation
+++ [[# prestidigitation]]Prestidigitation
 
 **School:** universal
 **Level:** bard 0, sorcerer/wizard 0 
@@ -1547,7 +1547,7 @@ It cannot deal damage or affect the concentration of spellcasters.
 Prestidigitation can create small objects, but they look crude and artificial. The materials created by a prestidigitation spell are extremely fragile, and they cannot be used as tools, weapons, or spell components. Finally, a prestidigitation lacks the power to duplicate any other spell effects. Any actual change to an object (beyond just moving, cleaning, or soiling it) persists only 1 hour.
 ----
 
-++ [[# Prismatic-Sphere]]Prismatic Sphere
+++ [[# prismatic-sphere]]Prismatic Sphere
 
 **School:** abjuration
 **Level:** sorcerer/wizard 9 
@@ -1566,7 +1566,7 @@ The colors of the sphere have the same effects as the colors of a prismatic wall
 Prismatic sphere can be made permanent with a permanency spell.
 ----
 
-++ [[# Prismatic-Spray]]Prismatic Spray
+++ [[# prismatic-spray]]Prismatic Spray
 
 **School:** evocation
 **Level:** sorcerer/wizard 7 
@@ -1583,7 +1583,7 @@ This spell causes seven shimmering, intertwined, multicolored beams of light to 
 Creatures in the area of the spell with 8 HD or less are automatically blinded for 2d4 rounds. Every creature in the area is randomly struck by one or more beams, which have additional effects. 1d8 C olor of Beam Effect 1 Red 20 points fire damage (Reflex half ) 2 Orange 40 points acid damage (Reflex half ) 3 Yellow 80 points electricity damage (Reflex half ) 4 Green Poison (Kills; Fortitude partial, take 1d6 points of Con damage instead) 5 Blue Turned to stone (Fortitude negates) 6 Indigo Insane, as insanity spell (Will negates) 7 Violet Sent to another plane (Will negates) 8 Struck by two rays; roll twice more, ignoring any “8” results.
 ----
 
-++ [[# Prismatic-Wall]]Prismatic Wall
+++ [[# prismatic-wall]]Prismatic Wall
 
 **School:** abjuration
 **Level:** sorcerer/wizard 8 
@@ -1604,7 +1604,7 @@ The wall can be destroyed, color by color, in consecutive order, by various magi
 Prismatic wall can be made permanent with a permanency spell.
 ----
 
-++ [[# Produce-Flame]]Produce Flame
+++ [[# produce-flame]]Produce Flame
 
 **School:** evocation [fire]
 **Level:** druid 1 
@@ -1624,7 +1624,7 @@ When doing so, you attack with a ranged touch attack (with no range penalty) and
 This spell does not function underwater.
 ----
 
-++ [[# Programmed-Image]]Programmed Image
+++ [[# programmed-image]]Programmed Image
 
 **School:** illusion (figment)
 **Level:** bard 6, sorcerer/wizard 6 
@@ -1638,7 +1638,7 @@ This spell functions like silent image, except that this spell’s figment activ
 You set the triggering condition (which may be a special word) when casting the spell. The event that triggers the illusion can be as general or as specific and detailed as desired but must be based on an audible, tactile, olfactory, or visual trigger. The trigger cannot be based on some quality not normally obvious to the senses, such as alignment. See magic mouth for more details about such triggers.
 ----
 
-++ [[# Project-Image]]Project Image
+++ [[# project-image]]Project Image
 
 **School:** illusion (shadow)
 **Level:** bard 6, sorcerer/wizard 7 
@@ -1659,7 +1659,7 @@ Objects are affected by the projected image as if they had succeeded on their Wi
 You must maintain line of effect to the projected image at all times. If your line of effect is obstructed, the spell ends. If you use dimension door, teleport, plane shift, or a similar spell that breaks your line of effect, even momentarily, the spell ends.
 ----
 
-++ [[# Protection-from-Arrows]]Protection from Arrows
+++ [[# protection-from-arrows]]Protection from Arrows
 
 **School:** abjuration
 **Level:** sorcerer/wizard 2 
@@ -1675,7 +1675,7 @@ You must maintain line of effect to the projected image at all times. If your li
 The warded creature gains resistance to ranged weapons. The subject gains damage reduction 1./magic against ranged weapons. This spell doesn’t grant you the ability to damage creatures with similar damage reduction. Once the spell has prevented a total of 10 points of damage per caster level (maximum 100 points), it is discharged.
 ----
 
-++ [[# Protection-from-Chaos]]Protection from Chaos
+++ [[# protection-from-chaos]]Protection from Chaos
 
 **School:** abjuration [lawful]
 **Level:** cleric 1, paladin 1, sorcerer/wizard 1 
@@ -1683,7 +1683,7 @@ The warded creature gains resistance to ranged weapons. The subject gains damage
 This spell functions like protection from evil, except that the deflection and resistance bonuses apply to attacks from chaotic creatures, and chaotic summoned creatures cannot touch the subject.
 ----
 
-++ [[# Protection-from-Energy]]Protection from Energy
+++ [[# protection-from-energy]]Protection from Energy
 
 **School:** abjuration
 **Level:** cleric 3, druid 3, ranger 2, sorcerer/wizard 3 
@@ -1702,7 +1702,7 @@ Protection from energy overlaps (and does not stack with) resist energy.
 If a character is warded by protection from energy and resist energy, the protection spell absorbs damage until its power is exhausted.
 ----
 
-++ [[# Protection-from-Evil]]Protection from Evil
+++ [[# protection-from-evil]]Protection from Evil
 
 **School:** abjuration [good]
 **Level:** cleric 1, paladin 1, sorcerer/wizard 1 
@@ -1723,7 +1723,7 @@ This causes the natural weapon attacks of such creatures to fail and the creatur
 Good summoned creatures are immune to this effect. The protection against contact by summoned creatures ends if the warded creature makes an attack against or tries to force the barrier against the blocked creature. Spell resistance can allow a creature to overcome this protection and touch the warded creature.
 ----
 
-++ [[# Protection-from-Good]]Protection from Good
+++ [[# protection-from-good]]Protection from Good
 
 **School:** abjuration [evil]
 **Level:** cleric 1, sorcerer/wizard 1 
@@ -1731,7 +1731,7 @@ Good summoned creatures are immune to this effect. The protection against contac
 This spell functions like protection from evil, except that the deflection and resistance bonuses apply to attacks from good creatures, and good summoned creatures cannot touch the subject.
 ----
 
-++ [[# Protection-from-Law]]Protection from Law
+++ [[# protection-from-law]]Protection from Law
 
 **School:** abjuration [chaotic]
 **Level:** cleric 1, sorcerer/wizard 1 
@@ -1739,7 +1739,7 @@ This spell functions like protection from evil, except that the deflection and r
 This spell functions like protection from evil, except that the deflection and resistance bonuses apply to attacks from lawful creatures, and lawful summoned creatures cannot touch the subject.
 ----
 
-++ [[# Protection-from-Spells]]Protection from Spells
+++ [[# protection-from-spells]]Protection from Spells
 
 **School:** abjuration
 **Level:** sorcerer/wizard 8 
@@ -1792,7 +1792,7 @@ The eyes exist for up to 1 hour per caster level or until they return to you. Di
 ----
 
 
-++ [[# Purify-Food-and-Drink]]Purify Food and Drink
+++ [[# purify-food-and-drink]]Purify Food and Drink
 
 **School:** transmutation
 **Level:** cleric 0, druid 0 
@@ -1809,7 +1809,7 @@ This spell makes spoiled, rotten, diseased, poisonous, or otherwise contaminated
 This spell does not prevent subsequent natural decay or spoilage. Unholy water and similar food and drink of significance is spoiled by purify food and drink, but the spell has no effect on creatures of any type nor upon magic potions. Water weighs about 8 pounds per gallon. One cubic foot of water contains roughly 8 gallons and weighs about 60 pounds.
 ----
 
-++ [[# Pyrotechnics]]Pyrotechnics
+++ [[# pyrotechnics]]Pyrotechnics
 
 **School:** transmutation
 **Level:** bard 2, sorcerer/wizard 2 
