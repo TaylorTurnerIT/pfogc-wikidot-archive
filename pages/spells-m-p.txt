@@ -1832,10 +1832,6 @@ Smoke Cloud: A writhing stream of smoke billows out from the source, forming a c
 Spell resistance does not apply.
 ----
 
-
-----
-
-
 ++ [[# quench]]Quench 
 **School:** transmutation
 **Level:**druid 3
