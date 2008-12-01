@@ -402,5 +402,5 @@ Once per day, it can be commanded to fly (as the spell), carrying the wielder. T
 ||96–100|| 71–85|| 01–20|| [#casters-shield Caster’s shield]|| 3,153 gp ||
 ||—|| 86–90|| 21–40|| [#spined-shield Spined shield]|| 5,580 gp ||
 ||—|| 91–95|| 41–60|| [#lions-shield Lion’s shield]|| 9,170 gp ||
-||—|| 96–100|| 61–90|| [#winged-shield Winged shield||] 17,257 gp ||
+||—|| 96–100|| 61–90|| [#winged-shield Winged shield]|| 17,257 gp ||
 ||—|| —|| 91–100|| [#absorbing-shield Absorbing shield]|| 50,170 gp ||
