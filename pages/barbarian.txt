@@ -53,7 +53,7 @@ While in rage, a barbarian gains a +4 bonus to her Strength and Constitution, as
 
 A barbarian can end her rage as a free action and is fatigued after rage for a number of rounds equal to 2 times the number of rounds spent in the rage. A barbarian cannot enter a new rage while fatigued but can otherwise enter rage multiple times during a single encounter or combat.
 
-++Rage Powers
+++ Rage Powers
 As a barbarian gains experience, she learns to harness her rage in new ways. Starting at 2nd level, a barbarian gains one rage power. She gains an additional rage power for every two levels of barbarian attained after 2nd level. A barbarian can use her rage powers only while raging, and some of these powers are always active. Unless otherwise noted, a barbarian cannot select an individual power more than once. A barbarian can use the same power more than once during an individual rage. Unless otherwise noted, these abilities are swift actions that must be performed on the barbarian’s turn.
 
 **Animal Fury (Ex):** The barbarian may make a bite attack using her full base attack bonus plus her Strength modifier. If the bite hits, it deals 1d6 points of damage (assuming the barbarian is Medium; 1d4 points of damage if Small) plus one half the barbarian’s Strength modifier. A barbarian can use this power while grappled. If the bite attack hits, any grapple checks made against the target this round are at a +2 bonus.
