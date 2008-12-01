@@ -1,5 +1,5 @@
 title:Spells (E-G)
-++ [[# Eagles-Splendor]]Eagle’s Splendor
+++ [[# eagles-splendor]]Eagle’s Splendor
 
 **School:** transmutation; Level bard 2, cleric 2, paladin 2, sorcerer/wizard 2 
  
@@ -15,7 +15,7 @@ The transmuted creature becomes more poised, articulate, and personally forceful
 Charisma, adding the usual benefits to Charisma-based skill checks and other uses of the Charisma modifier. Bards, paladins, and sorcerers (and other spellcasters who rely on Charisma) affected by this spell do not gain any additional bonus spells for the increased Charisma, but the save DCs for spells they cast while under this spell’s effect do increase.
 ----
 
-++ [[# Eagles-Splendor-Mass]]Eagle’s Splendor, Mass
+++ [[# eagles-splendor-mass]]Eagle’s Splendor, Mass
 
 **School:** transmutation; Level bard 6, cleric 6, sorcerer/wizard 6 
  
@@ -54,7 +54,7 @@ The effect lasts for 1 round, during which time creatures on the ground can’t 
 ----
 
 
-++ [[# Elemental-Body-I]]Elemental Body I
+++ [[# elemental-body-i]]Elemental Body I
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 4 
  
@@ -72,7 +72,7 @@ Fire elemental: If the form you take is that of a Small fire elemental, you gain
 Water elemental: If the form you take is that of a Small water elemental, you gain a +2 enhancement bonus to your Constitution and a +4 natural armor bonus. You also gain swim 60 feet, darkvision 60 feet, and the ability to create a vortex.
 ----
 
-++ [[# Elemental-Body-II]]Elemental Body II
+++ [[# elemental-body-ii]]Elemental Body II
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 5 
 Description 
@@ -83,7 +83,7 @@ Fire elemental: As elemental body I except that you gain a +4 enhancement bonus 
 Water elemental: As elemental body I except that you gain a +4 enhancement bonus to your Constitution and a +5 natural armor bonus.
 ----
 
-++ [[# Elemental-Body-II]]Elemental Body II
+++ [[# elemental-body-iii]]Elemental Body II
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 6 
 Description 
@@ -95,7 +95,7 @@ Fire elemental: As elemental body I except that you gain a +4 enhancement bonus 
 Water elemental: As elemental body I except that you gain a +2 enhancement bonus to your Strength, a –2 penalty on your Dexterity, a +6 enhancement bonus to your Constitution, and a +6 natural armor bonus.
 ----
 
-++ [[# Elemental-Body-IV]]Elemental Body IV
+++ [[# elemental-body-iv]]Elemental Body IV
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 7 
 Description 
@@ -108,7 +108,7 @@ Fire elemental: As elemental body I except that you gain a +6 enhancement bonus 
 Water elemental: As elemental body I except that you gain a +4 enhancement bonus to your Strength, a –2 penalty on your Dexterity, a +8 enhancement bonus to your Constitution, and a +6 natural armor bonus. You also gain swim 120 feet.
 ----
 
-++ [[# Elemental-Swarm]]Elemental Swarm
+++ [[# elemental-swarm]]Elemental Swarm
 
 **School:** conjuration (summoning) [see text]; Level druid 9 
  
@@ -127,7 +127,7 @@ The elementals obey you explicitly and never attack you, even if someone else ma
 When you use a summoning spell to summon an air, earth, fire, or water creature, it is a spell of that type.
 ----
 
-++ [[# Endure-Elements]]Endure Elements
+++ [[# endure-elements]]Endure Elements
 
 **School:** abjuration; Level cleric 1, druid 1, paladin 1, ranger 1, sorcerer/ wizard 1 
  
@@ -144,7 +144,7 @@ Fortitude saves. The creature’s equipment is likewise protected.
 Endure elements doesn’t provide any protection from fire or cold damage, nor does it protect against other environmental hazards such as smoke, lack of air, and so forth.
 ----
 
-++ [[# Energy-Drain]]Energy Drain
+++ [[# energy-drain]]Energy Drain
 
 **School:** necromancy; Level cleric 9, sorcerer/wizard 9 
  
@@ -155,7 +155,7 @@ There is no saving throw to avoid gaining the negative levels, but 24 hours afte
 An undead creature struck by the ray gains 2d4x5 temporary hit points for 1 hour.
 ----
 
-++ [[# Enervation]]Enervation
+++ [[# enervation]]Enervation
 
 **School:** necromancy; Level sorcerer/wizard 4 
  
@@ -173,7 +173,7 @@ Assuming the subject survives, it regains lost levels after a number of hours eq
 An undead creature struck by the ray gains 1d4x5 temporary hit points for 1 hour.
 ----
 
-++ [[# Enlarge-Person]]Enlarge Person
+++ [[# enlarge-person]]Enlarge Person
 
 **School:** transmutation; Level sorcerer/wizard 1 
  
@@ -194,7 +194,7 @@ Enlarge person counters and dispels reduce person.
 Enlarge person can be made permanent with a permanency spell.
 ----
 
-++ [[# Enlarge-Person-Mass]]Enlarge Person, Mass
+++ [[# enlarge-person-mass]]Enlarge Person, Mass
 
 **School:** transmutation; Level sorcerer/wizard 4 
  
@@ -203,7 +203,7 @@ Enlarge person can be made permanent with a permanency spell.
 This spell functions like enlarge person, except that it affects multiple creatures.
 ----
 
-++ [[# Entangle]]Entangle
+++ [[# entangle]]Entangle
 
 **School:** transmutation; Level druid 1, ranger 1 
 
@@ -220,7 +220,7 @@ Those that fail must end their movement and gain the entangled condition. Entang
 If the plants in the area are covered in thorns, those in the area take 1 point of damage each time they fail a save versus the entangle or fail a check made to break free. Other effects, depending on the local plants, might be possible at GM discretion.
 ----
 
-++ [[# Enthrall]]Enthrall
+++ [[# enthrall]]Enthrall
 
 **School:** enchantment (charm) [language dependent, mind-affecting, sonic]; Level bard 2, cleric 2 
  
@@ -243,7 +243,7 @@ If any member of the audience is attacked or subjected to some other overtly hos
 HD or with a Wisdom score of 16 or higher becomes hostile.
 ----
 
-++ [[# Entropic-Shield]]Entropic Shield
+++ [[# entropic-shield]]Entropic Shield
 
 **School:** abjuration; Level cleric 1 
  
@@ -257,7 +257,7 @@ HD or with a Wisdom score of 16 or higher becomes hostile.
 A magical field appears around you, glowing with a chaotic blast of multicolored hues. This field deflects incoming arrows, rays, and other ranged attacks. Each ranged attack directed at you for which the attacker must make an attack roll has a 20% miss chance (similar to the effects of concealment). Other attacks that simply work at a distance are not affected.
 ----
 
-++ [[# Erase]]Erase
+++ [[# erase]]Erase
 
 **School:** transmutation; Level bard 1, sorcerer/wizard 1 
  
@@ -311,7 +311,7 @@ When the spell expires, all affected creatures on the Ethereal Plane return to m
 ----
 
 
-++ [[# Expeditious-Retreat]]Expeditious Retreat
+++ [[# expeditious-retreat]]Expeditious Retreat
 
 **School:** transmutation; Level bard 1, sorcerer/wizard 1 
  
@@ -325,7 +325,7 @@ When the spell expires, all affected creatures on the Ethereal Plane return to m
 This spell increases your base land speed by 30 feet. This adjustment is treated as an enhancement bonus. There is no effect on other modes of movement, such as burrow, climb, fly, or swim. As with any effect that increases your speed, this spell affects your jumping distance (see the Acrobatics skill).
 ----
 
-++ [[# Explosive-Runes]]Explosive Runes
+++ [[# explosive-runes]]Explosive Runes
 
 **School:** abjuration [force]; Level sorcerer/wizard 3 
  
@@ -343,7 +343,7 @@ Magic traps such as explosive runes are hard to detect and disable. A rogue (onl
 Disable Device to thwart them. The DC in each case is 25 + spell level, or 28 for explosive runes.
 ----
 
-++ [[# Eyebite]]Eyebite
+++ [[# eyebite]]Eyebite
 
 **School:** necromancy; Level bard 6, sorcerer/wizard 6 
 
@@ -384,7 +384,7 @@ Casting requires 1 round per 10 cubic feet (or 1 cubic foot) of material to be a
 ----
 
 
-++ [[# Faerie-Fire]]Faerie Fire
+++ [[# faerie-fire]]Faerie Fire
 
 **School:** evocation [light]; Level druid 1 
  
@@ -399,7 +399,7 @@ Casting requires 1 round per 10 cubic feet (or 1 cubic foot) of material to be a
 A pale glow surrounds and outlines the subjects. Outlined subjects shed light as candles. Outlined creatures do not benefit from the concealment normally provided by darkness (though a 2nd-level or higher magical darkness effect functions normally), blur, displacement, invisibility, or similar effects. The light is too dim to have any special effect on undead or dark-dwelling creatures vulnerable to light. The faerie fire can be blue, green, or violet, according to your choice at the time of casting. The faerie fire does not cause any harm to the objects or creatures thus outlined.
 ----
 
-++ [[# False-Life]]False Life
+++ [[# false-life]]False Life
 
 **School:** necromancy; Level sorcerer/wizard 2 
  
@@ -413,7 +413,7 @@ A pale glow surrounds and outlines the subjects. Outlined subjects shed light as
 You harness the power of unlife to grant yourself a limited ability to avoid death. While this spell is in effect, you gain temporary hit points equal to 1d10 +1 per caster level (maximum +10).
 ----
 
-++ [[# False-Vision]]False Vision
+++ [[# false-vision]]False Vision
 
 **School:** illusion (glamer); Level bard 5, sorcerer/wizard 5 
  
@@ -428,7 +428,7 @@ You harness the power of unlife to grant yourself a limited ability to avoid dea
 Any divination (scrying) spell used to view anything within the area of this spell instead receives a false image (as the major image spell), as defined by you at the time of casting. As long as the duration lasts, you can concentrate to change the image as desired. While you aren’t concentrating, the image remains static.
 ----
 
-++ [[# Fear]]Fear
+++ [[# fear]]Fear
 
 **School:** necromancy [fear, mind-affecting]; Level bard 3, sorcerer/wizard 4 
  
@@ -443,7 +443,7 @@ Any divination (scrying) spell used to view anything within the area of this spe
 An invisible cone of terror causes each living creature in the area to become panicked unless it succeeds on a Will save. If cornered, a panicked creature begins cowering. If the Will save succeeds, the creature is shaken for 1 round.
 ----
 
-++ [[# Feather-Fall]]Feather Fall
+++ [[# feather-fall]]Feather Fall
 
 **School:** transmutation; Level bard 1, sorcerer/wizard 1 
  
@@ -462,7 +462,7 @@ This spell has no special effect on ranged weapons unless they are falling quite
 Feather fall works only upon free-falling objects. It does not affect a sword blow or a charging or flying creature.
 ----
 
-++ [[# Feeblemind]]Feeblemind
+++ [[# feeblemind]]Feeblemind
 
 **School:** enchantment (compulsion) [mind-affecting]; Level sorcerer/ wizard 5 
  
@@ -478,7 +478,7 @@ If the target creature fails the Will saving throw, its Intelligence and
 Charisma scores each drop to 1. The affected creature is unable to use Intelligence- or Charisma-based skills, cast spells, understand language, or communicate coherently. Still, it knows who its friends are and can follow them and even protect them. The subject remains in this state until a heal, limited wish, miracle, or wish spell is used to cancel the effect of the feeblemind. A creature that can cast arcane spells, such as a sorcerer or a wizard, takes a –4 penalty on its saving throw.
 ----
 
-++ [[# Find-the-Path]]Find the Path
+++ [[# find-the-path]]Find the Path
 
 **School:** divination; Level bard 6, cleric 6, druid 6 
 
@@ -495,7 +495,7 @@ The spell enables the subject to sense the correct direction that will eventuall
 This divination is keyed to the recipient, not its companions, and its effect does not predict or allow for the actions of creatures (including guardians).
 ----
 
-++ [[# Find-Traps]]Find Traps
+++ [[# find-traps]]Find Traps
 
 **School:** divination; Level cleric 2 
  
@@ -512,7 +512,7 @@ Perception checks made to find traps while the spell is in effect.
 Note that find traps grants no ability to disable the traps that you may find.
 ----
 
-++ [[# Finger-of-Death]]Finger of Death
+++ [[# finger-of-death]]Finger of Death
 
 **School:** necromancy [death]; Level druid 8, sorcerer/wizard 7 
  
@@ -527,7 +527,7 @@ Note that find traps grants no ability to disable the traps that you may find.
 This spell instantly delivers 10 points of damage per caster level. If the target’s Fortitude saving throw succeeds, it instead takes 3d6 points of damage +1 point per caster level. The subject might die from damage even if it succeeds on its saving throw.
 ----
 
-++ [[# Fireball]]Fireball
+++ [[# fireball]]Fireball
 
 **School:** evocation [fire]; Level sorcerer/wizard 3 
  
@@ -565,7 +565,7 @@ Each acorn explodes upon striking any hard surface. In addition to its regular f
 ----
 
 
-++ [[# Fire-Shield]]Fire Shield
+++ [[# fire-shield]]Fire Shield
 
 **School:** evocation [fire or cold]; Level sorcerer/wizard 4 
  
@@ -583,7 +583,7 @@ Warm Shield: The flames are warm to the touch. You take only half damage from co
 Chill Shield: The flames are cool to the touch. You take only half damage from fire-based attacks. If such an attack allows a Reflex save for half damage, you take no damage on a successful save.
 ----
 
-++ [[# Fire-Storm]]Fire Storm
+++ [[# fire-storm]]Fire Storm
 
 **School:** evocation [fire]; Level cleric 8, druid 7 
 
@@ -598,7 +598,7 @@ Description
 When a fire storm spell is cast, the whole area is shot through with sheets of roaring flame. The raging flames do not harm natural vegetation, ground cover, and any plant creatures in the area that you wish to exclude from damage. Any other creature within the area takes 1d6 points of fire damage per caster level (maximum 20d6). Creatures that fail their Reflex save catch on fire, taking 4d6 points of fire damage each round until the flames are extinguished. Extinguishing the flames is a full-round action that requires a DC 20 Reflex save.
 ----
 
-++ [[# Fire-Trap]]Fire Trap
+++ [[# fire-trap]]Fire Trap
 
 **School:** abjuration [fire]; Level druid 2, sorcerer/wizard 4 
  
@@ -619,7 +619,7 @@ Attuning a fire trapped object to an individual usually involves setting a passw
 Magic traps such as fire trap are hard to detect and disable. A rogue (only) can use the Perception skill to find a fire trap and Disable Device to thwart it. The DC in each case is 25 + spell level (DC 27 for a druid’s fire trap or DC 29 for the arcane version).
 ----
 
-++ [[# Flame-Arrow]]Flame Arrow
+++ [[# flame-arrow]]Flame Arrow
 
 **School:** transmutation [fire]; Level sorcerer/wizard 3 
  
@@ -634,7 +634,7 @@ Magic traps such as fire trap are hard to detect and disable. A rogue (only) can
 You turn ammunition (such as arrows, bolts, shuriken, and stones) into fiery projectiles. Each piece of ammunition deals an extra 1d6 points of fire damage to any target it hits. A flaming projectile can easily ignite a flammable object or structure, but it won’t ignite a creature it strikes.
 ----
 
-++ [[# Flame-Blade]]Flame Blade
+++ [[# flame-blade]]Flame Blade
 
 **School:** evocation [fire]; Level druid 2 
  
@@ -651,7 +651,7 @@ Since the blade is immaterial, your Strength modifier does not apply to the dama
 The spell does not function underwater.
 ----
 
-++ [[# Flame-Strike]]Flame Strike
+++ [[# flame-strike]]Flame Strike
 
 **School:** evocation [fire]; Level cleric 5, druid 4 
  
@@ -668,7 +668,7 @@ The spell deals 1d6 points of damage per caster level (maximum 15d6).
 Half the damage is fire damage, but the other half results directly from divine power and is therefore not subject to being reduced by resistance to fire-based attacks.
 ----
 
-++ [[# Flaming-Sphere]]Flaming Sphere
+++ [[# flaming-sphere]]Flaming Sphere
 
 **School:** evocation [fire]; Level druid 2, sorcerer/wizard 2 
  
@@ -684,7 +684,7 @@ A burning globe of fire rolls in whichever direction you point and burns those i
 The sphere moves as long as you actively direct it (a move action for you); otherwise, it merely stays at rest and burns. It can be extinguished by any means that would put out a normal fire of its size. The surface of the sphere has a spongy, yielding consistency and so does not cause damage except by its flame. It cannot push aside unwilling creatures or batter down large obstacles. A flaming sphere winks out if it exceeds the spell’s range.
 ----
 
-++ [[# Flare]]Flare
+++ [[# flare]]Flare
 
 **School:** evocation [light]; Level bard 0, druid 0, sorcerer/wizard 0 
  
@@ -699,7 +699,7 @@ The sphere moves as long as you actively direct it (a move action for you); othe
 This cantrip creates a burst of light. If you cause the light to burst directly in front of a single creature, that creature is dazzled for 1 minute unless it makes a successful Fortitude save. Sightless creatures, as well as creatures already dazzled, are not affected by flare.
 ----
 
-++ [[# Flesh-to-Stone]]Flesh to Stone
+++ [[# flesh-to-stone]]Flesh to Stone
 
 **School:** transmutation; Level sorcerer/wizard 6 
  
@@ -715,7 +715,7 @@ The subject, along with all its carried gear, turns into a mindless, inert statu
 Only creatures made of flesh are affected by this spell.
 ----
 
-++ [[# Floating-Disk]]Floating Disk
+++ [[# floating-disk]]Floating Disk
 
 **School:** evocation [force]; Level sorcerer/wizard 1 
  
@@ -732,7 +732,7 @@ If used to transport a liquid, its capacity is 2 gallons. The disk floats approx
 The disk also winks out if you move beyond its range or try to take the disk more than 3 feet away from the surface beneath it. When the disk winks out, whatever it was supporting falls to the surface beneath it.
 ----
 
-++ [[# Fly]]Fly
+++ [[# fly]]Fly
 
 **School:** transmutation; Level sorcerer/wizard 3 
  
@@ -748,7 +748,7 @@ The subject can fly at a speed of 60 feet (or 40 feet if it wears medium or heav
 Should the spell duration expire while the subject is still aloft, the magic fails slowly. The subject floats downward 60 feet per round for 1d6 rounds. If it reaches the ground in that amount of time, it lands safely. If not, it falls the rest of the distance, taking 1d6 points of damage per 10 feet of fall. Since dispelling a spell effectively ends it, the subject also descends safely in this way if the fly spell is dispelled, but not if it is negated by an antimagic field.
 ----
 
-++ [[# Fog-Cloud]]Fog Cloud
+++ [[# fog-cloud]]Fog Cloud
 
 **School:** conjuration (creation); Level druid 2, sorcerer/wizard 2 
  
@@ -794,7 +794,7 @@ You can’t have multiple overlapping forbiddance effects. In such a case, the m
 ----
 
 
-++ [[# Forcecage]]Forcecage
+++ [[# forcecage]]Forcecage
 
 **School:** evocation [force]; Level sorcerer/wizard 7 
 
@@ -825,7 +825,7 @@ Directing the spell to a new target is a move action. Forceful hand prevents the
 ----
 
 
-++ [[# Foresight]]Foresight
+++ [[# foresight]]Foresight
 
 **School:** divination; Level druid 9, sorcerer/wizard 9 
  
@@ -841,7 +841,7 @@ This spell grants you a powerful sixth sense in relation to yourself or another.
 When another creature is the subject of the spell, you receive warnings about that creature. You must communicate what you learn to the other creature for the warning to be useful, and the creature can be caught unprepared in the absence of such a warning. Shouting a warning, yanking a person back, and even telepathically communicating (via an appropriate spell) can all be accomplished before some danger befalls the subject, provided you act on the warning without delay. The subject, however, does not gain the insight bonus to AC and Reflex saves.
 ----
 
-++ [[# Form-of-the-Dragon-I]]Form of the Dragon I
+++ [[# form-of-the-dragon-i]]Form of the Dragon I
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 6 
 
@@ -866,14 +866,14 @@ Gold dragon: 30-foot cone of fire, resist fire 20, swim 60 feet
 Silver dragon: 30-foot cone of cold, resist cold 30, vulnerability to fire 
 ----
 
-++ [[# Form-of-the-Dragon-II]]Form of the Dragon II
+++ [[# form-of-the-dragon-ii]]Form of the Dragon II
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 7 
 Description 
 This spell functions as form of the dragon I except that it also allows you to assume the form of a Large chromatic or metallic dragon. You gain the following abilities: a +6 enhancement bonus to Strength, a +4 enhancement bonus to Constitution, a +6 natural armor bonus, fly 90 feet (poor), darkvision 60 feet, a breath weapon, DR ./magic, and resistance to one element. You also gain one bite (2d6), two claws (1d8), two wing attacks (1d6), and one tail slap attack (1d8). You can only use the breath weapon twice per casting of this spell, and you must wait 1d4 rounds between uses. All breath weapons deal 8d8 points of damage and allow a Reflex save for half damage. Line breath weapons increase to 80-foot lines and cones increase to 40-foot cones.
 ----
 
-++ [[# Form-of-the-Dragon-III]]Form of the Dragon III
+++ [[# form-of-the-dragon-iii]]Form of the Dragon III
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 8 
 Description 
@@ -881,7 +881,7 @@ This spell functions as form of the dragon I except that it also allows you to a
 DR 1./magic, frightful presence (DC equal to the DC for this spell), and immunity to one element (of the same type form of the dragon I grants resistance to). You also gain one bite (2d8), two claws (2d6), two wing attacks (1d8), and one tail slap attack (2d6). You can use the breath weapon as often as you like, but you must wait 1d4 rounds between uses. All breath weapons deal 12d8 points of damage and allow a Reflex save for half damage. Line breath weapons increase to 100-foot lines and cones increase to 50-foot cones.
 ----
 
-++ [[# Foxs-Cunning]]Fox’s Cunning
+++ [[# foxs-cunning]]Fox’s Cunning
 
 **School:** transmutation; Level bard 2, sorcerer/wizard 2 
  
@@ -897,7 +897,7 @@ The transmuted creature becomes smarter. The spell grants a +4 enhancement bonus
 Intelligence-based skill checks and other uses of the Intelligence modifier. Wizards (and other spellcasters who rely on Intelligence) affected by this spell do not gain any additional bonus spells for the increased Intelligence, but the save DCs for spells they cast while under this spell’s effect do increase. This spell doesn’t grant extra skill points.
 ----
 
-++ [[# Foxs-Cunning-Mass]]Fox’s Cunning , Mass
+++ [[# foxs-cunning-mass]]Fox’s Cunning , Mass
 
 **School:** transmutation; Level bard 6, sorcerer/wizard 6 
  
@@ -907,7 +907,7 @@ Intelligence-based skill checks and other uses of the Intelligence modifier. Wiz
 This spell functions like fox’s cunning, except that it affects multiple creatures.
 ----
 
-++ [[# Freedom]]Freedom
+++ [[# freedom]]Freedom
 
 **School:** abjuration; Level sorcerer/wizard 9 
  
@@ -923,7 +923,7 @@ The subject is freed from spells and effects that restrict its movement, includi
 To free a creature from imprisonment or maze, you must know its name and background, and you must cast this spell at the spot where it was entombed or banished into the maze.
 ----
 
-++ [[# Freedom-of-Movement]]Freedom of Movement
+++ [[# freedom-of-movement]]Freedom of Movement
 
 **School:** abjuration; Level bard 4, cleric 4, druid 4, ranger 4 
  
@@ -960,7 +960,7 @@ You can refrain from firing the globe after completing the spell, if you wish. T
 ----
 
 
-++ [[# Gaseous-Form]]Gaseous Form
+++ [[# gaseous-form]]Gaseous Form
 
 **School:** transmutation; Level bard 3, sorcerer/wizard 3 
  
@@ -1014,7 +1014,7 @@ Note: When you use a calling spell such as gate to call an air, chaotic, earth, 
 ----
 
 
-++ [[# Geas-Lesser]]Geas, Lesser
+++ [[# geas-lesser]]Geas, Lesser
 
 **School:** enchantment (compulsion) [language-dependent, mindaffecting]; 
 Level bard 3, sorcerer/wizard 4 
@@ -1034,7 +1034,7 @@ If the subject is prevented from obeying the lesser geas for 24 hours, it takes 
 A lesser geas (and all ability score penalties) can be ended by break enchantment, limited wish, remove curse, miracle, or wish. Dispel magic does not affect a lesser geas.
 ----
 
-++ [[# Geas-Quest]]Geas/Quest
+++ [[# geas-quest]]Geas/Quest
 
 **School:** enchantment (compulsion) [language-dependent, mindaffecting]; 
 Level bard 6, cleric 6, sorcerer/wizard 6 
@@ -1050,7 +1050,7 @@ A remove curse spell ends a gea./quest spell only if its caster level is at leas
 Bards, sorcerers, and wizards usually refer to this spell as geas, while clerics call the same spell quest.
 ----
 
-++ [[# Gentle-Repose]]Gentle Repose
+++ [[# gentle-repose]]Gentle Repose
 
 **School:** necromancy; Level cleric 2, sorcerer/wizard 3 
  
@@ -1067,7 +1067,7 @@ Doing so effectively extends the time limit on raising that creature from the de
 The spell also works on severed body parts and the like.
 ----
 
-++ [[# Ghost-Sound]]Ghost Sound
+++ [[# ghost-sound]]Ghost Sound
 
 **School:** illusion (figment); Level bard 0, sorcerer/wizard 0 
  
@@ -1084,7 +1084,7 @@ The volume of sound created depends on your level. You can produce as much noise
 Ghost sound can enhance the effectiveness of a silent image spell.Ghost sound can be made permanent with a permanency spell.
 ----
 
-++ [[# Ghoultouch]]Ghoultouch
+++ [[# ghoultouch]]Ghoultouch
 
 **School:** necromancy; Level sorcerer/wizard 2 
  
@@ -1100,7 +1100,7 @@ Imbuing you with negative energy, this spell allows you to paralyze a single liv
 Additionally, the paralyzed subject exudes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become sickened (Fortitude negates). A neutralize poison spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench.
 ----
 
-++ [[# Giant-Form-I]]Giant Form I
+++ [[# giant-form-i]]Giant Form I
 
 **School:** transmutation (polymorph); Level sorcerer/wizard 7 
 
@@ -1114,7 +1114,7 @@ Description
 When you cast this spell you can assume the form of any Large creature of the giant type. You gain the following abilities: a +6 enhancement bonus to Strength, a –2 penalty to Dexterity, a +4 enhancement bonus to Constitution, a +4 natural armor bonus, low-light vision, and a +10 foot enhancement bonus to your speed. If the form you assume has any of the following abilities, you gain the listed ability: darkvision 60 feet, rend (2d6 damage), regeneration 5, rock catching, and rock throwing (range 60 feet, 2d6 damage). If the creature has immunity or resistance to any elements, you gain resistance 20 to those elements. If the creature has vulnerability to an element, you gain that vulnerability.
 ----
 
-++ [[# Giant-Form-II]]Giant Form II
+++ [[# giant-form-ii]]Giant Form II
 
 **School:** Transmutation (polymorph); Level sorcerer/wizard 8 
 Description 
@@ -1145,7 +1145,7 @@ Any giant vermin created by this spell do not attempt to harm you, but your cont
 ----
 
 
-++ [[# Glibness]]Glibness
+++ [[# glibness]]Glibness
 
 **School:** transmutation; Level bard 3 
  
@@ -1161,7 +1161,7 @@ This bonus doesn’t apply to other uses of the Bluff skill, such as feinting in
 If a magical effect is used against you that would detect your lies or force you to speak the truth, the user of the effect must succeed on a caster level check (1d20 + caster level) against a DC of 15 + your caster level to succeed. Failure means the effect does not detect your lies or force you to speak only the truth.
 ----
 
-++ [[# Glitterdust]]Glitterdust
+++ [[# glitterdust]]Glitterdust
 
 **School:** conjuration (creation); Level bard 2, sorcerer/wizard 2 
 
@@ -1177,14 +1177,14 @@ A cloud of golden particles covers everyone and everything in the area, causing 
 Any creature covered by the dust takes a –40 penalty on Stealth checks.
 ----
 
-++ [[# Globe-of-Invulnerability]]Globe of Invulnerability
+++ [[# globe-of-invulnerability]]Globe of Invulnerability
 
 **School:** abjuration; Level sorcerer/wizard 6 
  
 This spell functions like lesser globe of invulnerability, except that it also excludes 4th-level spells and spell-like effects.
 ----
 
-++ [[# Globe-of-Invulnerability-Lesser]]Globe of Invulnerability, Lesser
+++ [[# globe-of-invulnerability-lesser]]Globe of Invulnerability, Lesser
 
 **School:** abjuration; Level sorcerer/wizard 4 
  
@@ -1242,7 +1242,7 @@ Material Component: You trace the glyph with incense, which must first be sprink
 ----
 
 
-++ [[# Goodberry]]Goodberry
+++ [[# goodberry]]Goodberry
 
 **School:** transmutation; Level druid 1 
  
@@ -1257,7 +1257,7 @@ Targets 2d4 fresh berries touched
 Casting goodberry upon a handful of freshly picked berries makes 2d4 of them magical. You (as well as any other druid of 3rd or higher level) can immediately discern which berries are affected. Each transmuted berry provides nourishment as if it were a normal meal for a Medium creature. The berry also cures 1 point of damage when eaten, subject to a maximum of 8 points of such curing in any 24-hour period.
 ----
 
-++ [[# Good-Hope]]Good Hope
+++ [[# good-hope]]Good Hope
 
 **School:** enchantment (compulsion) [mind-affecting]; Level bard 3 
  
@@ -1283,7 +1283,7 @@ The grasping hand can instead be directed to bull rush a target, using the same 
 ----
 
 
-++ [[# Grease]]Grease
+++ [[# grease]]Grease
 
 **School:** conjuration (creation); Level bard 1, sorcerer/wizard 1 
 
@@ -1303,7 +1303,7 @@ Reflex saving throw to avoid the effect. If the initial saving throw fails, the 
 A creature wearing greased armor or clothing gains a +10 circumstance bonus on Escape Artist checks and on their combat maneuver bonus in regards to being grappled and checks made to escape a grapple.
 ----
 
-++ [[# Greater-Spell-Name]]Greater (Spell Name) 
+++ [[# greater-spell-name]]Greater (Spell Name) 
 Any spell whose name begins with greater is alphabetized in this chapter according to the spell name. Thus, the description of a greater spell appears near the description of the spell on which it is based. Spell chains that have greater spells in them include those based on the spells arcane sight, command, dispel magic, glyph of warding, invisibility, magic fang, magic weapon, planar ally, planar binding, polymorph, prying eyes, restoration, scrying, shadow conjuration, shadow evocation, shout, and teleport.
 ----
 
@@ -1342,7 +1342,7 @@ The whole warded area radiates strong magic of the abjuration school. A dispel m
 ----
 
 
-++ [[# Guidance]]Guidance
+++ [[# guidance]]Guidance
 
 **School:** divination; Level cleric 0, druid 0 
  
