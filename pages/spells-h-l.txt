@@ -26,7 +26,7 @@ An area can receive only one hallow spell (and its associated spell effect) at a
 ----
 
 
-++ [[# Hallucinatory-Terrain]]Hallucinatory Terrain
+++ [[# hallucinatory-terrain]]Hallucinatory Terrain
 
 **School:** illusion (glamer)
 **Level:** bard 4, sorcerer/wizard 4 
@@ -57,7 +57,7 @@ This spell renders as many as three undead creatures immobile. A nonintelligent 
 ----
 
 
-++ [[# Harm]]Harm
+++ [[# harm]]Harm
 
 **School:** necromancy
 **Level:** cleric 6 
@@ -74,7 +74,7 @@ Harm charges a subject with negative energy that deals 10 points of damage per c
 If used on an undead creature, harm acts like heal.
 ----
 
-++ [[# Haste]]Haste
+++ [[# haste]]Haste
 
 **School:** transmutation
 **Level:** bard 3, sorcerer/wizard 3 
@@ -94,7 +94,7 @@ All of the hasted creature’s modes of movement (including land movement, burro
 Multiple haste effects don’t stack. Haste dispels and counters slow.
 ----
 
-++ [[# Heal]]Heal
+++ [[# heal]]Heal
 
 **School:** conjuration (healing)
 **Level:** cleric 6, druid 7 
@@ -112,7 +112,7 @@ Heal does not remove negative levels or restore permanently drained ability scor
 If used against an undead creature, heal instead acts like harm.
 ----
 
-++ [[# Heal-Mass]]Heal , Mass
+++ [[# heal-mass]]Heal , Mass
 
 **School:** conjuration (healing)
 **Level:** cleric 9 
@@ -123,7 +123,7 @@ Targets one or more creatures, no two of which can be more than 30 ft. apart
 This spell functions like heal, except as noted above. The maximum number of hit points restored to each creature is 250.
 ----
 
-++ [[# Heal-Mount]]Heal Mount
+++ [[# heal-mount]]Heal Mount
 
 **School:** conjuration (healing)
 **Level:** paladin 3 
@@ -139,7 +139,7 @@ This spell functions like heal, except as noted above. The maximum number of hit
 This spell functions like heal, but it affects only the paladin’s special mount (typically a warhorse).
 ----
 
-++ [[# Heat-Metal]]Heat Metal
+++ [[# heat-metal]]Heat Metal
 
 **School:** transmutation [fire]
 **Level:** druid 2 
@@ -196,7 +196,7 @@ The ghostly hand has no physical form. It is invisible to anyone except you and 
 ----
 
 
-++ [[# Heroes-Feast]]Heroes’ Feast
+++ [[# heroes-feast]]Heroes’ Feast
 
 **School:** conjuration [creation]
 **Level:** bard 6, cleric 6 
@@ -213,7 +213,7 @@ You bring forth a great feast, including a magnificent table, chairs, service, a
 If the feast is interrupted for any reason, the spell is ruined and all effects of the spell are negated.
 ----
 
-++ [[# Heroism-Greater]]Heroism, Greater
+++ [[# heroism-greater]]Heroism, Greater
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 5, sorcerer/wizard 6 
@@ -223,7 +223,7 @@ If the feast is interrupted for any reason, the spell is ruined and all effects 
 This spell functions like heroism, except the creature gains a +4 morale bonus on attack rolls, saves, and skill checks, immunity to fear effects, and temporary hit points equal to your caster level (maximum 20).
 ----
 
-++ [[# Heroism]]Heroism
+++ [[# heroism]]Heroism
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 2, sorcerer/wizard 3 
@@ -239,7 +239,7 @@ This spell functions like heroism, except the creature gains a +4 morale bonus o
 This spell imbues a single creature with great bravery and morale in battle. The target gains a +2 morale bonus on attack rolls, saves, and skill checks.
 ----
 
-++ [[# Hide-from-Animals]]Hide from Animals
+++ [[# hide-from-animals]]Hide from Animals
 
 **School:** abjuration
 **Level:** druid 1, ranger 1 
@@ -255,7 +255,7 @@ Targets one creature touched/level
 Animals cannot see, hear, or smell the warded creatures. Even extraordinary or supernatural sensory capabilities, such as blindsense, blindsight, scent, and tremorsense, cannot detect or locate warded creatures. Animals simply act as though the warded creatures are not there. If a warded character touches an animal or attacks any creature, even with a spell, the spell ends for all recipients.
 ----
 
-++ [[# Hide-from-Undead]]Hide from Undead
+++ [[# hide-from-undead]]Hide from Undead
 
 **School:** abjuration
 **Level:** cleric 1 
@@ -272,7 +272,7 @@ Undead cannot see, hear, or smell the warded creatures. Even extraordinary or su
 If a warded creature attempts to turn or command undead, touches an undead creature, or attacks any creature (even with a spell), the spell ends for all recipients.
 ----
 
-++ [[# Hideous-Laughter]]Hideous Laughter
+++ [[# hideous-laughter]]Hideous Laughter
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 1, sorcerer/wizard 2 
@@ -289,7 +289,7 @@ This spell afflicts the subject with uncontrollable laughter. It collapses into 
 A creature with an Intelligence score of 2 or lower is not affected. A creature whose type is different from the caster’s receives a +4 bonus on its saving throw, because humor doesn’t “translate” well.
 ----
 
-++ [[# Hold-Animal]]Hold Animal
+++ [[# hold-animal]]Hold Animal
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** druid 2, ranger 2 
@@ -301,7 +301,7 @@ A creature with an Intelligence score of 2 or lower is not affected. A creature 
 This spell functions like hold person, except that it affects an animal instead of a humanoid.
 ----
 
-++ [[# Hold-Monster]]Hold Monster
+++ [[# hold-monster]]Hold Monster
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 4, sorcerer/wizard 5 
@@ -313,7 +313,7 @@ This spell functions like hold person, except that it affects an animal instead 
 This spell functions like hold person, except that it affects any living creature that fails its Will save.
 ----
 
-++ [[# Hold-Monster-Mass]]Hold Monster, Mass
+++ [[# hold-monster-mass]]Hold Monster, Mass
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** sorcerer/ wizard 9 
@@ -323,7 +323,7 @@ Targets one or more creatures, no two of which can be more than 30 ft. apart
 This spell functions like hold person, except that it affects multiple creatures and holds any living creature that fails its Will save.
 ----
 
-++ [[# Hold-Person]]Hold Person
+++ [[# hold-person]]Hold Person
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 2, cleric 2, sorcerer/wizard 3 
@@ -340,7 +340,7 @@ The subject becomes paralyzed and freezes in place. It is aware and breathes nor
 A winged creature who is paralyzed cannot flap its wings and falls. A swimmer can’t swim and may drown.
 ----
 
-++ [[# Hold-Person-Mass]]Hold Person, Mass
+++ [[# hold-person-mass]]Hold Person, Mass
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** sorcerer/ wizard 7 
@@ -350,7 +350,7 @@ Targets one or more humanoid creatures, no two of which can be more than 30 ft. 
 This spell functions like hold person, except as noted above.
 ----
 
-++ [[# Hold-Portal]]Hold Portal
+++ [[# hold-portal]]Hold Portal
 
 **School:** abjuration
 **Level:** sorcerer/wizard 1 
@@ -367,7 +367,7 @@ This spell magically holds shut a door, gate, window, or shutter of wood, metal,
 For a portal affected by this spell, add 5 to the normal DC for forcing open the portal.
 ----
 
-++ [[# Holy-Aura]]Holy Aura
+++ [[# holy-aura]]Holy Aura
 
 **School:** abjuration [good]
 **Level:** cleric 8 
@@ -388,7 +388,7 @@ Third, the abjuration blocks possession and mental influence, just as protection
 Finally, if an evil creature succeeds on a melee attack against a warded creature, the offending attacker is blinded (Fortitude save negates, as blindnes./deafness, but against holy aura’s save DC).
 ----
 
-++ [[# Holy-Smite]]Holy Smite
+++ [[# holy-smite]]Holy Smite
 
 **School:** evocation [good]
 **Level:** cleric 4 
@@ -407,7 +407,7 @@ The spell deals only half damage to creatures who are neither good nor evil, and
 Will save.
 ----
 
-++ [[# Holy-Sword]]Holy Sword
+++ [[# holy-sword]]Holy Sword
 
 **School:** evocation [good]
 **Level:** paladin 4 
@@ -459,7 +459,7 @@ Creatures whose Hit Dice exceed your caster level are unaffected by holy word.
 ----
 
 
-++ [[# Horrid-Wilting]]Horrid Wilting
+++ [[# horrid-wilting]]Horrid Wilting
 
 **School:** necromancy
 **Level:** sorcerer/wizard 8 
@@ -475,7 +475,7 @@ Targets living creatures, no two of which can be more than 60 ft. apart
 This spell evaporates moisture from the body of each subject living creature, dealing 1d6 points of damage per caster level (maximum 20d6). This spell is especially devastating to water elementals and plant creatures, which instead take 1d8 points of damage per caster level (maximum 20d8).
 ----
 
-++ [[# Hypnotic-Pattern]]Hypnotic Pattern
+++ [[# hypnotic-pattern]]Hypnotic Pattern
 
 **School:** illusion (pattern) [mind-affecting]
 **Level:** bard 2, sorcerer/ wizard 2 
@@ -492,7 +492,7 @@ A twisting pattern of subtle, shifting colors weaves through the air, fascinatin
 A wizard or sorcerer need not utter a sound to cast this spell, but a bard must perform as a verbal component.
 ----
 
-++ [[# Hypnotism]]Hypnotism
+++ [[# hypnotism]]Hypnotism
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 1, sorcerer/wizard 1 
@@ -512,7 +512,7 @@ The request must be brief and reasonable. Even after the spell ends, the creatur
 A creature that fails its saving throw does not remember that you enspelled it.
 ----
 
-++ [[# Ice-Storm]]Ice Storm
+++ [[# ice-storm]]Ice Storm
 
 **School:** evocation [cold]
 **Level:** druid 4, sorcerer/wizard 4 
@@ -528,7 +528,7 @@ A creature that fails its saving throw does not remember that you enspelled it.
 Great magical hailstones pound down for 1 full round, dealing 3d6 points of bludgeoning damage and 2d6 points of cold damage to every creature in the area. A –4 penalty applies to each Perception check made within the ice storm’s effect, and all land movement within its area is at half speed. At the end of the duration, the hail disappears, leaving no aftereffects (other than the damage dealt).
 ----
 
-++ [[# Identify]]Identify
+++ [[# identify]]Identify
 
 **School:** divination
 **Level:** bard 1, sorcerer/wizard 1 
@@ -565,7 +565,7 @@ The casting time depends on how long a message you wish to write, but it is alwa
 ----
 
 
-++ [[# Illusory-Wall]]Illusory Wall
+++ [[# illusory-wall]]Illusory Wall
 
 **School:** illusion (figment)
 **Level:** sorcerer/wizard 4 
@@ -583,7 +583,7 @@ It appears absolutely real when viewed, but physical objects can pass through it
 Pathfinder RPG: Spells 11 
 ----
 
-++ [[# Imbue-with-Spell-Ability]]Imbue with Spell Ability
+++ [[# imbue-with-spell-ability]]Imbue with Spell Ability
 
 **School:** evocation
 **Level:** cleric 4 
@@ -603,7 +603,7 @@ Once you cast imbue with spell ability, you cannot prepare a new 4thlevel spell 
 To cast a spell with a verbal component, the subject must be able to speak. To cast a spell with a somatic component, it must have humanlike hands. To cast a spell with a material component or focus, it must have the materials or focus.
 ----
 
-++ [[# Implosion]]Implosion
+++ [[# implosion]]Implosion
 
 **School:** evocation
 **Level:** cleric 9 
@@ -620,7 +620,7 @@ This spell causes a destructive resonance in a corporeal creature’s body. Each
 You can target a particular creature only once with each casting of the spell. Implosion has no effect on creatures in gaseous form or on incorporeal creatures.
 ----
 
-++ [[# Imprisonment]]Imprisonment
+++ [[# imprisonment]]Imprisonment
 
 **School:** abjuration
 **Level:** sorcerer/wizard 9 
@@ -636,7 +636,7 @@ You can target a particular creature only once with each casting of the spell. I
 When you cast imprisonment and touch a creature, it is entombed in a state of suspended animation (see the temporal stasis spell) in a small sphere far beneath the surface of the earth. The subject remains there unless a freedom spell is cast at the locale where the imprisonment took place. Magical search by a crystal ball, a locate object spell, or some other similar divination does not reveal the fact that a creature is imprisoned, but discern location does. A wish or miracle spell will not free the recipient, but will reveal where it is entombed. If you know the target’s name and some facts about its life, the target takes a –4 penalty on its save.
 ----
 
-++ [[# Incendiary-Cloud]]Incendiary Cloud
+++ [[# incendiary-cloud]]Incendiary Cloud
 
 **School:** conjuration (creation) [fire]
 **Level:** sorcerer/wizard 8 
@@ -655,7 +655,7 @@ As with a cloudkill spell, the smoke moves away from you at 10 feet per round. F
 As with fog cloud, wind disperses the smoke, and the spell can’t be cast underwater.
 ----
 
-++ [[# Inflict-Critical-Wounds]]Inflict Critical Wounds
+++ [[# inflict-critical-wounds]]Inflict Critical Wounds
 
 **School:** necromancy
 **Level:** cleric 4 
@@ -663,7 +663,7 @@ As with fog cloud, wind disperses the smoke, and the spell can’t be cast under
 This spell functions like inflict light wounds, except that you deal 4d8 points of damage +1 point per caster level (maximum +20).
 ----
 
-++ [[# Inflict Critical Wounds, Mass]]Inflict Critical Wounds, Mass
+++ [[# inflict-critical-wounds-mass]]Inflict Critical Wounds, Mass
 
 **School:** necromancy
 **Level:** cleric 8 
@@ -671,7 +671,7 @@ This spell functions like inflict light wounds, except that you deal 4d8 points 
 This spell functions like mass inflict light wounds, except that it deals 4d8 points of damage +1 point per caster level (maximum +40).
 ----
 
-++ [[# Inflict-Light-Wounds]]Inflict Light Wounds
+++ [[# inflict-light-wounds]]Inflict Light Wounds
 
 **School:** necromancy
 **Level:** cleric 1 
@@ -688,7 +688,7 @@ When laying your hand upon a creature, you channel negative energy that deals 1d
 Since undead are powered by negative energy, this spell cures such a creature of a like amount of damage, rather than harming it.
 ----
 
-++ [[# Inflict-Light-Wounds-Mass]]Inflict Light Wounds, Mass
+++ [[# inflict-light-wounds-mass]]Inflict Light Wounds, Mass
 
 **School:** necromancy
 **Level:** cleric 5 
@@ -705,7 +705,7 @@ Negative energy spreads out in all directions from the point of origin, dealing 
 Like other inflict spells, mass inflict light wounds cures undead in its area rather than damaging them. A cleric capable of spontaneously casting inflict spells can also spontaneously cast mass inflict spells.
 ----
 
-++ [[# Inflict-Moderate-Wounds]]Inflict Moderate Wounds
+++ [[# inflict-moderate-wounds]]Inflict Moderate Wounds
 
 **School:** necromancy
 **Level:** cleric 2 
@@ -713,7 +713,7 @@ Like other inflict spells, mass inflict light wounds cures undead in its area ra
 This spell functions like inflict light wounds, except that you deal 2d8 points of damage +1 point per caster level (maximum +10).
 ----
 
-++ [[# Inflict-Moderate-Wounds-Mass]]Inflict Moderate Wounds, Mass
+++ [[# inflict-moderate-wounds-mass]]Inflict Moderate Wounds, Mass
 
 **School:** necromancy
 **Level:** cleric 6 
@@ -721,7 +721,7 @@ This spell functions like inflict light wounds, except that you deal 2d8 points 
 This spell functions like mass inflict light wounds, except that it deals 2d8 points of damage +1 point per caster level (maximum +30).
 ----
 
-++ [[# Inflict-Serious-Wounds]]Inflict Serious Wounds
+++ [[# inflict-serious-wounds]]Inflict Serious Wounds
 
 **School:** necromancy
 **Level:** cleric 3 
@@ -729,7 +729,7 @@ This spell functions like mass inflict light wounds, except that it deals 2d8 po
 This spell functions like inflict light wounds, except that you deal 3d8 points of damage +1 point per caster level (maximum +15).
 ----
 
-++ [[# Inflict-Serious-Wounds-Mass]]Inflict Serious Wounds, Mass
+++ [[# inflict-serious-wounds-mass]]Inflict Serious Wounds, Mass
 
 **School:** necromancy
 **Level:** cleric 7 
@@ -737,7 +737,7 @@ This spell functions like inflict light wounds, except that you deal 3d8 points 
 This spell functions like mass inflict light wounds, except that it deals 3d8 points of damage +1 point per caster level (maximum +35).
 ----
 
-++ [[# Insanity]]Insanity
+++ [[# insanity]]Insanity
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** sorcerer/ wizard 7 
@@ -754,7 +754,7 @@ The affected creature suffers from a continuous confusion effect, as the spell.
 Remove curse does not remove insanity. Greater restoration, heal, limited wish, miracle, or wish can restore the creature.
 ----
 
-++ [[# Insect-Plague]]Insect Plague
+++ [[# insect-plague]]Insect Plague
 
 **School:** conjuration (summoning)
 **Level:** cleric 5, druid 5 
@@ -818,7 +818,7 @@ Directing the spell to a new target is a move action.
 ----
 
 
-++ [[# Invisibility-Greater]]Invisibility, Greater
+++ [[# invisibility-greater]]Invisibility, Greater
 
 **School:** illusion (glamer)
 **Level:** bard 4, sorcerer/wizard 4 
@@ -832,7 +832,7 @@ Directing the spell to a new target is a move action.
 This spell functions like invisibility, except that it doesn’t end if the subject attacks.
 ----
 
-++ [[# Invisibility]]Invisibility
+++ [[# invisibility]]Invisibility
 
 **School:** illusion (glamer)
 **Level:** bard 2, sorcerer/wizard 2 
@@ -852,7 +852,7 @@ Of course, the subject is not magically silenced, and certain other conditions c
 Invisibility can be made permanent (on objects only) with a permanency spell.
 ----
 
-++ [[# Invisibility-Mass]]Invisibility, Mass
+++ [[# invisibility-mass]]Invisibility, Mass
 
 **School:** illusion (glamer)
 **Level:** sorcerer/wizard 7 
@@ -864,7 +864,7 @@ This spell functions like invisibility, except that the effect is mobile with th
 Individuals in the group cannot see each other. The spell is broken for any individual who moves more than 180 feet from the nearest member of the group. If only two individuals are affected, the one moving away from the other one loses its invisibility. If both are moving away from each other, they both become visible when the distance between them exceeds 180 feet.
 ----
 
-++ [[# Invisibility-Purge]]Invisibility Purge
+++ [[# invisibility-purge]]Invisibility Purge
 
 **School:** evocation
 **Level:** cleric 3 
@@ -880,7 +880,7 @@ You surround yourself with a sphere of power with a radius of 5 feet per caster 
 Anything invisible becomes visible while in the area.
 ----
 
-++ [[# Invisibility-Sphere]]Invisibility Sphere
+++ [[# invisibility-sphere]]Invisibility Sphere
 
 **School:** illusion (glamer)
 **Level:** bard 3, sorcerer/wizard 3 
@@ -914,7 +914,7 @@ Your weight increases by a factor of 10, causing you to sink in water like a sto
 ----
 
 
-++ [[# Ironwood]]Ironwood
+++ [[# ironwood]]Ironwood
 
 **School:** transmutation
 **Level:** druid 6 
@@ -933,7 +933,7 @@ These items are freely usable by druids.
 Further, if you make only half as much ironwood as the spell would normally allow, any weapon, shield, or suit of armor so created is treated as a magic item with a +1 enhancement bonus.
 ----
 
-++ [[# Irresistible-Dance]]Irresistible Dance
+++ [[# irresistible-dance]]Irresistible Dance
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 6, sorcerer/wizard 8 
@@ -950,7 +950,7 @@ The subject feels an undeniable urge to dance and begins doing so, complete with
 Will save reduces the duration of this effect to 1 round.
 ----
 
-++ [[# Jump]]Jump
+++ [[# jump]]Jump
 
 **School:** transmutation
 **Level:** druid 1, ranger 1, sorcerer/wizard 1 
@@ -966,7 +966,7 @@ Will save reduces the duration of this effect to 1 round.
 The subject gets a +10 enhancement bonus on Acrobatics checks made to attempt high jumps or long jumps. The enhancement bonus increases to +20 at caster level 5th, and to +30 (the maximum) at caster level 9th.
 ----
 
-++ [[# Keen-Edge]]Keen Edge
+++ [[# keen-edge]]Keen Edge
 
 **School:** transmutation
 **Level:** sorcerer/wizard 3 
@@ -984,7 +984,7 @@ A threat range of 20 becomes 19–20, a threat range of 19–20 becomes 17–20,
 Multiple effects that increase a weapon’s threat range (such as the keen special weapon property and the Improved Critical feat) don’t stack. You can’t cast this spell on a natural weapon, such as a claw.
 ----
 
-++ [[# Knock]]Knock
+++ [[# knock]]Knock
 
 **School:** transmutation
 **Level:** sorcerer/wizard 2 
@@ -1002,7 +1002,7 @@ When you complete the casting of this spell, make a caster level check against t
 Each spell can undo as many as two means of preventing egress.
 ----
 
-++ [[# Know-Direction]]Know Direction
+++ [[# know-direction]]Know Direction
 
 **School:** divination
 **Level:** bard 0, druid 0 
@@ -1018,7 +1018,7 @@ You instantly know the direction of north from your current position.
 The spell is effective in any environment in which “north” exists, but it may not work in extraplanar settings. Your knowledge of north is correct at the moment of casting, but you can get lost again within moments if you don’t find some external reference point to help you keep track of direction.
 ----
 
-++ [[# Legend-Lore]]Legend Lore
+++ [[# legend-lore]]Legend Lore
 
 **School:** divination
 **Level:** bard 4, sorcerer/wizard 6 
@@ -1036,7 +1036,7 @@ Lesse r (Spell Name)
 Any spell whose name begins with lesser is alphabetized in this chapter according to the spell name. Thus, the description of a lesser spell appears near the description of the spell on which it is based. Spell chains that have lesser spells in them include those based on the spells confusion, geas, globe of invulnerability, planar ally, planar binding, and restoration.
 ----
 
-++ [[# Levitate]]Levitate
+++ [[# levitate]]Levitate
 
 **School:** transmutation
 **Level:** sorcerer/wizard 2 
@@ -1053,7 +1053,7 @@ Levitate allows you to move yourself, another creature, or an object up and down
 A levitating creature that attacks with a melee or ranged weapon finds itself increasingly unstable; the first attack has a –1 penalty on attack rolls, the second –2, and so on, to a maximum penalty of –5. A full round spent stabilizing allows the creature to begin again at –1.
 ----
 
-++ [[# Light]]Light
+++ [[# light]]Light
 
 **School:** evocation [light]
 **Level:** bard 0, cleric 0, druid 0, sorcerer/ wizard 0 
@@ -1070,7 +1070,7 @@ This spell causes an object to glow like a torch, shedding bright light in a 20-
 Light can be used to counter or dispel any darkness spell of equal or lower spell level.
 ----
 
-++ [[# Lightning-Bolt]]Lightning Bolt
+++ [[# lightning-bolt]]Lightning Bolt
 
 **School:** evocation [electricity]
 **Level:** sorcerer/wizard 3 
@@ -1087,7 +1087,7 @@ You release a powerful stroke of electrical energy that deals 1d6 points of elec
 The lightning bolt sets fire to combustibles and damages objects in its path. It can melt metals with a low melting point, such as lead, gold, copper, silver, or bronze. If the damage caused to an interposing barrier shatters or breaks through it, the bolt may continue beyond the barrier if the spell’s range permits; otherwise, it stops at the barrier just as any other spell effect does.
 ----
 
-++ [[# Limited-Wish]]Limited Wish
+++ [[# limited-wish]]Limited Wish
 
 **School:** universal
 **Level:** sorcerer/wizard 7 
@@ -1123,7 +1123,7 @@ If liveoak is dispelled, the tree takes root immediately wherever it happens to 
 ----
 
 
-++ [[# Locate-Creature]]Locate Creature
+++ [[# locate-creature]]Locate Creature
 
 **School:** divination
 **Level:** bard 4, sorcerer/wizard 4 
@@ -1138,7 +1138,7 @@ The spell can locate a creature of a specific kind or a specific creature known 
 Running water blocks the spell. It cannot detect objects. It can be fooled by mislead, nondetection, and polymorph spells.
 ----
 
-++ [[# Locate-Object]]Locate Object
+++ [[# locate-object]]Locate Object
 
 **School:** divination
 **Level:** bard 2, cleric 3, sorcerer/wizard 2 
@@ -1155,7 +1155,7 @@ You sense the direction of a well-known or clearly visualized object. You can se
 The spell is blocked by even a thin sheet of lead. Creatures cannot be found by this spell. Polymorph any object fools it.
 ----
 
-++ [[# Longstrider]]Longstrider
+++ [[# longstrider]]Longstrider
 
 **School:** transmutation
 **Level:** druid 1, ranger 1 
@@ -1171,7 +1171,7 @@ This spell gives you a +10 foot enhancement bonus to your base speed.
 It has no effect on other modes of movement, such as burrow, climb, fly, or swim.
 ----
 
-++ [[# Lullaby]]Lullaby
+++ [[# lullaby]]Lullaby
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** bard 0 
