@@ -55,7 +55,7 @@ You can move the sphere telekinetically even if you are in it.
 ----
 
 
-++ [[# Telepathic-Bond]]Telepathic Bond
+++ [[# telepathic-bond]]Telepathic Bond
 
 **School:** divination
 **Level:** sorcerer/wizard 5 
@@ -75,7 +75,7 @@ This decision must be made at the time of casting.
 Telepathic bond can be made permanent with a permanency spell, though it only bonds two creatures per casting of permanency.
 ----
 
-++ [[# Teleportation-Circle]]Teleportation Circle
+++ [[# teleportation-circle]]Teleportation Circle
 
 **School:** conjuration (teleportation)
 **Level:** sorcerer/wizard 9 
@@ -99,7 +99,7 @@ A rogue (only) can use the Perception skill to find the circle and Disable
 Device to thwart it. The DC in each case is 25 + spell level, or 34 in the case of teleportation circle.
 ----
 
-++ [[# Teleport-Greater]]Teleport, Greater
+++ [[# teleport-greater]]Teleport, Greater
 
 **School:** conjuration (teleportation)
 **Level:** sorcerer/wizard 7 
@@ -107,7 +107,7 @@ Device to thwart it. The DC in each case is 25 + spell level, or 34 in the case 
 This spell functions like teleport, except that there is no range limit and there is no chance you arrive off target. In addition, you need not have seen the destination, but in that case you must have at least a reliable description of the place to which you are teleporting. If you attempt to teleport with insufficient information (or with misleading information), you disappear and simply reappear in your original location. Interplanar travel is not possible.
 ----
 
-++ [[# Teleport-Object]]Teleport Object
+++ [[# teleport-object]]Teleport Object
 
 **School:** conjuration (teleportation)
 **Level:** sorcerer/wizard 7 
@@ -121,7 +121,7 @@ If desired, the target object can be sent to a distant location on the
 Ethereal Plane. In this case, the point from which the object was teleported remains faintly magical until the item is retrieved. A successful targeted dispel magic spell cast on that point brings the vanished item back from the Ethereal Plane.
 ----
 
-++ [[# Teleport]]Teleport
+++ [[# teleport]]Teleport
 
 **School:** conjuration (teleportation)
 **Level:** sorcerer/wizard 5 
@@ -153,7 +153,7 @@ Viewed once 01–76 77–88 89–96 97–100
 False destination (1d20+80) — — 81–92 93–100 
 ----
 
-++ [[# Temporal-Stasis]]Temporal Stasis
+++ [[# temporal-stasis]]Temporal Stasis
 
 **School:** transmutation
 **Level:** sorcerer/wizard 8 
@@ -169,7 +169,7 @@ False destination (1d20+80) — — 81–92 93–100
 You must succeed on a melee touch attack. You place the subject into a state of suspended animation. For the creature, time ceases to flow and its condition becomes fixed. The creature does not grow older. Its body functions virtually cease, and no force or effect can harm it. This state persists until the magic is removed (such as by a successful dispel magic spell or a freedom spell).
 ----
 
-++ [[# Time-Stop]]Time Stop
+++ [[# time-stop]]Time Stop
 
 **School:** transmutation
 **Level:** sorcerer/wizard 9 
@@ -207,7 +207,7 @@ Although the force field is opaque from the outside, it is transparent from with
 ----
 
 
-++ [[# Tongues]]Tongues
+++ [[# tongues]]Tongues
 
 **School:** divination
 **Level:** bard 2, cleric 4, sorcerer/wizard 3 
@@ -224,7 +224,7 @@ This spell grants the creature touched the ability to speak and understand the l
 Tongues can be made permanent with a permanency spell.
 ----
 
-++ [[# Touch-of-Fatigue]]Touch of Fatigue
+++ [[# touch-of-fatigue]]Touch of Fatigue
 
 **School:** necromancy
 **Level:** sorcerer/wizard 0 
@@ -242,7 +242,7 @@ You must succeed on a touch attack to strike a target. The subject is immediatel
 This spell has no effect on a creature that is already fatigued. Unlike with normal fatigue, the effect ends as soon as the spell’s duration expires.
 ----
 
-++ [[# Touch-of-Idiocy]]Touch of Idiocy
+++ [[# touch-of-idiocy]]Touch of Idiocy
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** sorcerer/ wizard 2 
@@ -378,7 +378,7 @@ Depending on the version selected, the spell can be triggered in one of two ways
 ----
 
 
-++ [[# Tree-Shape]]Tree Shape
+++ [[# tree-shape]]Tree Shape
 
 **School:** transmutation
 **Level:** druid 2, ranger 3 
@@ -397,7 +397,7 @@ Dexterity score of 0 and a speed of 0 feet. You are immune to critical hits whil
 You can dismiss tree shape as a free action (instead of as a standard action).
 ----
 
-++ [[# Tree-Stride]]Tree Stride
+++ [[# tree-stride]]Tree Stride
 
 **School:** conjuration (teleportation)
 **Level:** druid 5, ranger 4 
@@ -421,7 +421,7 @@ You may move into a tree up to one time per caster level (passing from one tree 
 You can, at your option, remain within a tree without transporting yourself, but you are forced out when the spell ends. If the tree in which you are concealed is chopped down or burned, you are slain if you do not exit before the process is complete.
 ----
 
-++ [[# True-Resurrection]]True Resurrection
+++ [[# true-resurrection]]True Resurrection
 
 **School:** conjuration (healing)
 **Level:** cleric 9 
@@ -436,7 +436,7 @@ You can revive someone killed by a death effect or someone who has been turned i
 Even true resurrection can’t restore to life a creature who has died of old age.
 ----
 
-++ [[# True-Seeing]]True Seeing
+++ [[# true-seeing]]True Seeing
 
 **School:** divination
 **Level:** cleric 5, druid 7, sorcerer/wizard 6 
@@ -455,7 +455,7 @@ True seeing, however, does not penetrate solid objects. It in no way confers
 X-ray vision or its equivalent. It does not negate concealment, including that caused by fog and the like. True seeing does not help the viewer see through mundane disguises, spot creatures who are simply hiding, or notice secret doors hidden by mundane means. In addition, the spell effects cannot be further enhanced with known magic, so one cannot use true seeing through a crystal ball or in conjunction with clairaudienc./clairvoyance.
 ----
 
-++ [[# True-Strike]]True Strike
+++ [[# true-strike]]True Strike
 
 **School:** divination
 **Level:** sorcerer/wizard 1 
@@ -470,7 +470,7 @@ X-ray vision or its equivalent. It does not negate concealment, including that c
 You gain temporary, intuitive insight into the immediate future during your next attack. Your next single attack roll (if it is made before the end of the next round) gains a +20 insight bonus. Additionally, you are not affected by the miss chance that applies to attackers trying to strike a concealed target.
 ----
 
-++ [[# Undeath-to-Death]]Undeath to Death
+++ [[# undeath-to-death]]Undeath to Death
 
 **School:** necromancy
 **Level:** cleric 6, sorcerer/wizard 6 
@@ -483,7 +483,7 @@ You gain temporary, intuitive insight into the immediate future during your next
 This spell functions like circle of death, except that it destroys undead creatures as noted above.
 ----
 
-++ [[# Undetectable-Alignment]]Undetectable Alignment
+++ [[# undetectable-alignment]]Undetectable Alignment
 
 **School:** abjuration
 **Level:** bard 1, cleric 2, paladin 2 
@@ -528,7 +528,7 @@ Unhallow counters but does not dispel hallow.
 ----
 
 
-++ [[# Unholy-Aura]]Unholy Aura
+++ [[# unholy-aura]]Unholy Aura
 
 **School:** abjuration [evil]
 **Level:** cleric 8 
@@ -548,7 +548,7 @@ Third, the abjuration blocks possession and mental influence, just as protection
 Finally, if a good creature succeeds on a melee attack against a warded creature, the offending attacker takes 1d6 points of temporary Strength damage (Fortitude negates).
 ----
 
-++ [[# Unholy-Blight]]Unholy Blight
+++ [[# unholy-blight]]Unholy Blight
 
 **School:** evocation [evil]
 **Level:** cleric 4 
@@ -568,7 +568,7 @@ Will save reduces damage to half and negates the sickened effect. The effects ca
 The spell deals only half damage to creatures who are neither evil nor good, and they are not sickened. Such a creature can reduce the damage in half again (down to one-quarter) with a successful Will save.
 ----
 
-++ [[# Unseen-Servant]]Unseen Servant
+++ [[# unseen-servant]]Unseen Servant
 
 **School:** conjuration (creation)
 **Level:** bard 1, sorcerer/wizard 1 
@@ -586,7 +586,7 @@ The servant cannot attack in any way; it is never allowed an attack roll.
 It cannot be killed, but it dissipates if it takes 6 points of damage from area attacks. (It gets no saves against attacks.) If you attempt to send it beyond the spell’s range (measured from your current position), the servant ceases to exist.
 ----
 
-++ [[# Vampiric-touch]]Vampiric touch
+++ [[# vampiric-touch]]Vampiric touch
 
 **School:** necromancy
 **Level:** sorcerer/wizard 3 
@@ -621,7 +621,7 @@ Unwilling targets can negate the spell’s effect on them by making Will saves o
 ----
 
 
-++ [[# Ventriloquism]]Ventriloquism
+++ [[# ventriloquism]]Ventriloquism
 
 **School:** illusion (figment)
 **Level:** bard 1, sorcerer/wizard 1 
@@ -637,7 +637,7 @@ Unwilling targets can negate the spell’s effect on them by making Will saves o
 You can make your voice (or any sound that you can normally make vocally) seem to issue from someplace else. You can speak in any language you know. With respect to such voices and sounds, anyone who hears the sound and rolls a successful save recognizes it as illusory (but still hears it).
 ----
 
-++ [[# Virtue]]Virtue
+++ [[# virtue]]Virtue
 
 **School:** transmutation
 **Level:** cleric 0, druid 0, paladin 1 
@@ -653,7 +653,7 @@ You can make your voice (or any sound that you can normally make vocally) seem t
 The subject gains 1 temporary hit point.
 ----
 
-++ [[# Vision]]Vision
+++ [[# vision]]Vision
 
 **School:** divination
 **Level:** sorcerer/wizard 7 
@@ -663,7 +663,7 @@ The subject gains 1 temporary hit point.
 This spell functions like legend lore, except that it works more quickly and produces some strain on you. You pose a question about some person, place, or object, then cast the spell. If the person or object is at hand or if you are in the place in question, you receive a vision about it by succeeding on a caster level check (1d20 +1 per caster level; maximum +25) against DC 20. If only detailed information on the person, place, or object is known, the DC is 25, and the information gained is incomplete. If only rumors are known, the DC is 30, and the information gained is vague.
 ----
 
-++ [[# Wail-of-the-Banshee]]Wail of the Banshee
+++ [[# wail-of-the-banshee]]Wail of the Banshee
 
 **School:** necromancy [death, sonic]
 **Level:** sorcerer/wizard 9 
@@ -679,7 +679,7 @@ This spell functions like legend lore, except that it works more quickly and pro
 You emit a terrible scream that possibly kills creatures that hear it (except for yourself ). The spell affects up to one creature per caster level, inflicting 10 points of damage per caster level. Creatures closest to the point of origin are affected first.
 ----
 
-++ [[# Wall-of-Fire]]Wall of Fire
+++ [[# wall-of-fire]]Wall of Fire
 
 **School:** evocation [fire]
 **Level:** druid 5, sorcerer/wizard 4 
@@ -697,7 +697,7 @@ If you evoke the wall so that it appears where creatures are, each creature take
 Wall of fire can be made permanent with a permanency spell. A permanent wall of fire that is extinguished by cold damage becomes inactive for 10 minutes, then reforms at normal strength.
 ----
 
-++ [[# Wall-of-Force]]Wall of Force
+++ [[# wall-of-force]]Wall of Force
 
 **School:** evocation [force]
 **Level:** sorcerer/wizard 5 
@@ -715,7 +715,7 @@ The caster can form the wall into a flat, vertical plane whose area is up to one
 Wall of force can be made permanent with a permanency spell.
 ----
 
-++ [[# Wall-of-Ice]]Wall of Ice
+++ [[# wall-of-ice]]Wall of Ice
 
 **School:** evocation [cold]
 **Level:** sorcerer/wizard 4 
@@ -762,7 +762,7 @@ Like any iron wall, this wall is subject to rust, perforation, and other natural
 ----
 
 
-++ [[# Wall-of-Stone]]Wall of Stone
+++ [[# wall-of-stone]]Wall of Stone
 
 **School:** conjuration (creation) [earth]
 **Level:** cleric 5, druid 6, sorcerer/ wizard 5 
@@ -813,7 +813,7 @@ A wall of thorns can be breached by slow work with edged weapons. Chopping away 
 ----
 
 
-++ [[# Warp-Wood]]Warp Wood
+++ [[# warp-wood]]Warp Wood
 
 **School:** transmutation
 **Level:** druid 2 
@@ -835,7 +835,7 @@ You can combine multiple consecutive warp wood spells to warp (or unwarp) an obj
 Until the object is completely warped, it suffers no ill effects.
 ----
 
-++ [[# Water-Breathing]]Water Breathing
+++ [[# water-breathing]]Water Breathing
 
 **School:** transmutation
 **Level:** cleric 3, druid 3, sorcerer/wizard 3 
@@ -851,7 +851,7 @@ Until the object is completely warped, it suffers no ill effects.
 The transmuted creatures can breathe water freely. Divide the duration evenly among all the creatures you touch. The spell does not make creatures unable to breathe air.
 ----
 
-++ [[# Water-Walk]]Water Walk
+++ [[# water-walk]]Water Walk
 
 **School:** transmutation [water]
 **Level:** cleric 3, ranger 3 
@@ -868,7 +868,7 @@ The transmuted creatures can tread on any liquid as if it were firm ground. Mud,
 If the spell is cast underwater (or while the subjects are partially or wholly submerged in whatever liquid they are in), the subjects are borne toward the surface at 60 feet per round until they can stand on it.
 ----
 
-++ [[# Waves-of-Exhaustion]]Waves of Exhaustion
+++ [[# waves-of-exhaustion]]Waves of Exhaustion
 
 **School:** necromancy
 **Level:** sorcerer/wizard 7 
@@ -884,7 +884,7 @@ If the spell is cast underwater (or while the subjects are partially or wholly s
 Waves of negative energy cause all living creatures in the spell’s area to become exhausted. This spell has no effect on a creature that is already exhausted.
 ----
 
-++ [[# Waves-of-Fatigue]]Waves of Fatigue
+++ [[# waves-of-fatigue]]Waves of Fatigue
 
 **School:** necromancy
 **Level:** sorcerer/wizard 5 
@@ -900,7 +900,7 @@ Waves of negative energy cause all living creatures in the spell’s area to bec
 Waves of negative energy render all living creatures in the spell’s area fatigued. This spell has no effect on a creature that is already fatigued.
 ----
 
-++ [[# Web]]Web
+++ [[# web]]Web
 
 **School:** conjuration (creation)
 **Level:** sorcerer/wizard 2 
@@ -920,7 +920,7 @@ The strands of a web spell are flammable. A magic flaming sword can slash them a
 Web can be made permanent with a permanency spell. A permanent web that is damaged (but not destroyed) regrows in 10 minutes.
 ----
 
-++ [[# Weird]]Weird
+++ [[# weird]]Weird
 
 **School:** illusion (phantasm) [fear, mind-affecting]
 **Level:** sorcerer/wizard 9 
@@ -948,7 +948,7 @@ Any Large or smaller creature that comes in contact with the spell effect must s
 ----
 
 
-++ [[# Whispering-Wind]]Whispering Wind
+++ [[# whispering-wind]]Whispering Wind
 
 **School:** transmutation [air]
 **Level:** bard 2, sorcerer/wizard 2 
@@ -967,7 +967,7 @@ You can prepare the spell to bear a message of no more than twentyfive words, ca
 When the spell reaches its objective, it swirls and remains in place until the message is delivered. As with magic mouth, whispering wind cannot speak verbal components, use command words, or activate magical effects.
 ----
 
-++ [[# Wind-Walk]]Wind Walk
+++ [[# wind-walk]]Wind Walk
 
 **School:** transmutation [air]
 **Level:** cleric 6, druid 7 
@@ -987,7 +987,7 @@ A wind walker can regain its physical form as desired and later resume the cloud
 For the last minute of the spell’s duration, a wind walker in cloud form automatically descends 60 feet per round (for a total of 600 feet), though it may descend faster if it wishes. This descent serves as a warning that the spell is about to end.
 ----
 
-++ [[# Wind-Wall]]Wind Wall
+++ [[# wind-wall]]Wind Wall
 
 **School:** evocation [air]
 **Level:** cleric 3, druid 3, ranger 2, sorcerer/wizard 3 
@@ -1004,7 +1004,7 @@ An invisible vertical curtain of wind appears. It is 2 feet thick and of conside
 While the wall must be vertical, you can shape it in any continuous path along the ground that you like. It is possible to create cylindrical or square wind walls to enclose specific points.
 ----
 
-++ [[# Wish]]Wish
+++ [[# wish]]Wish
 
 **School:** universal
 **Level:** sorcerer/wizard 9 
@@ -1024,7 +1024,7 @@ DCs are for 9th-level spells).
 When a wish duplicates a spell with a material component that costs more than 10,000 gp, you must provide that component (in addition to the 25,000 gp diamond component for this spell).
 ----
 
-++ [[# Wood-Shape]]Wood Shape
+++ [[# wood-shape]]Wood Shape
 
 **School:** transmutation
 **Level:** druid 2 
@@ -1074,7 +1074,7 @@ Creatures whose Hit Dice exceed your caster level are unaffected by word of chao
 
 ----
 
-++ [[# Word-of-Recall]]Word of Recall
+++ [[# word-of-recall]]Word of Recall
 
 **School:** conjuration (teleportation)
 **Level:** cleric 6, druid 8 
@@ -1091,7 +1091,7 @@ Word of recall teleports you instantly back to your sanctuary when the word is u
 An unwilling creature can’t be teleported by word of recall. Likewise, a creature’s Will save (or spell resistance) prevents items in its possession from being teleported. Unattended, nonmagical objects receive no saving throw.
 ----
 
-++ [[# Zone-of-Silence]]Zone of Silence
+++ [[# zone-of-silence]]Zone of Silence
 
 **School:** illusion (glamer)
 **Level:** bard 4 
@@ -1106,7 +1106,7 @@ An unwilling creature can’t be teleported by word of recall. Likewise, a creat
 By casting zone of silence, you manipulate sound waves in your immediate vicinity so that you and those within the spell’s area can converse normally, yet no one outside can hear your voices or any other noises from within, including language-dependent or sonic spell effects. This effect is centered on you and moves with you. Anyone who enters the zone immediately becomes subject to its effects, but those who leave are no longer affected. Note, however, that a successful Perception check to read lips can still reveal what’s said inside a zone of silence.
 ----
 
-++ [[# Zone-of-Truth]]Zone of Truth
+++ [[# zone-of-truth]]Zone of Truth
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** cleric 2, paladin 2 
