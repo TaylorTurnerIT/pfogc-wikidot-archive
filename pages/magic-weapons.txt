@@ -66,7 +66,7 @@ Moderate evocation [chaotic]; **CL** 7th; [[[feats#craft-magic-arms-and-armor|Cr
 ||28–37|| 20–26|| 07–09|| [#frost Frost]|| +1 bonus ||
 ||38–47|| 27–33|| 10–12|| [#shock Shock]|| +1 bonus ||
 ||48–56|| 34–38|| 13–15|| [#ghost-touch Ghost touch]|| +1 bonus ||
-||57–67|| 39–44|| —|| [#keen Keen^^2^^]|| +1 bonus ||
+||57–67|| 39–44|| —|| [#keen Keen]^^2^^|| +1 bonus ||
 ||68–71|| 45–48|| 16–19|| [#ki-focus Ki Focus]|| +1 bonus ||
 ||72–75|| 49–50|| —|| [#merciful Merciful]|| +1 bonus ||
 ||76–82|| 51–54|| 20–21|| [#mighty-cleaving Mighty cleaving]|| +1 bonus ||
