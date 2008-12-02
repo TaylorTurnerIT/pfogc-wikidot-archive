@@ -348,12 +348,14 @@ Moderate [[[magic#evocation|evocation]]]; **CL** 10th; [[[feats#craft-magic-arms
 ++++ [[# adamantine-battleaxe]]Adamantine Battleaxe 
 **Aura** no aura (nonmagical); **CL** — 
 **Slot** none; **Price** 3,010 gp; **Weight** 6 lb. 
+
 This nonmagical axe is made out of adamantine. As a masterwork weapon, it has a +1 enhancement bonus on attack rolls. 
 
 ----
 ++++ [[# adamantine-dagger]]Adamantine Dagger 
 **Aura** no aura (nonmagical); **CL** — 
 **Slot** none; **Price** 3,002 gp; **Weight** 1 lb. 
+
 This nonmagical dagger is made out of adamantine. As a masterwork weapon, it has a +1 enhancement bonus on attack rolls. 
 
 ----
@@ -369,52 +371,64 @@ This wicked-looking, curved +2 dagger provides a +1 bonus to the DC of a Fortitu
 ++++ [[# dagger-of-venom]]Dagger of Venom 
 **Aura** faint [[[magic#necromancy|necromancy]]]; **CL** 5th 
 **Slot** none; **Price** 8,302 gp; **Weight** 1 lb. 
+
 This black +1 dagger has a serrated edge. It allows the wielder to use a poison effect (as the spell, save DC 14) upon a creature struck by the blade once per day. The wielder can decide to use the power after he has struck. Doing so is a free action, but the poison effect must be invoked in the same round that the dagger strikes. 
+
 **Requirements** [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#poison|poison]]]//; Cost 4,302 gp. 
 
 ----
 ++++ [[# dwarven-thrower]] Dwarven Thrower 
 **Aura** moderate [[[magic#evocation|evocation]]]; **CL** 10th 
 **Slot** none; **Price** 60,312 gp; **Weight** 5 lb. 
+
 This weapon commonly functions as a +2 warhammer. In the hands of a dwarf, the warhammer gains an additional +1 enhancement bonus (for a total enhancement bonus of +3) and gains the returning special ability. 
 
 It can be hurled with a 30-foot range increment. When hurled, it deals an extra 2d8 points of damage against giants or an extra 1d8 points of damage against any other target. 
+
 **Requirements** [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], creator must be a dwarf of at least 10th level; Cost 30,312 gp. 
 
 ----
 ++++ [[# flame-tongue]]Flame Tongue 
 **Aura** moderate [[[magic#evocation|evocation]]]; **CL** 12th 
 **Slot** none; **Price** 20,715 gp; **Weight** 4 lb. 
+
 This is a +1 flaming burst longsword. Once per day, the sword can blast forth a fiery ray at any target within 30 feet as a ranged touch attack. The ray deals 4d6 points of fire damage on a successful hit. 
+
 **Requirements** [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#scorching-ray|scorching ray]]]// and //[[[spells#fireball|fireball]]]//, //[[[spells#flame-blade|flame blade]]]//, or //[[[spells#flame-strike|flame strike]]]//; Cost 10,515 gp. 
 
 ----
 ++++ [[# frost-brand]]Frost Brand 
 **Aura** strong [[[magic#evocation|evocation]]]; **CL** 14th 
 **Slot** none; **Price** 54,475 gp; **Weight** 8 lb. 
+
 This +3 frost greatsword sheds light as a torch when the temperature drops below 0°F. At such times it cannot be concealed when drawn, nor can its light be shut off. 
 
 Its wielder is protected from fire; the sword absorbs the first 10 points of fire damage each round that the wielder would otherwise take. 
 
 A frost brand extinguishes all nonmagical fires in its area. As a standard action, it can also dispel lasting fire spells, but not instantaneous effects. You must succeed on a dispel check (1d20 +14) against each spell to dispel it. The DC to dispel such spells is 11 + the caster level of the fire spell. 
+
 **Requirements** [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#ice-storm|ice storm]]]//, //[[[spells#dispel-magic|dispel magic]]]//, //[[[spells#protection-from-energy|protection from energy]]]//; Cost 27,375 gp and 5 sp 
 
 ----
 ++++ [[# holy-avenger]]Holy Avenger 
 **Aura** strong [[[magic#abjuration|abjuration]]];; **CL** 18th 
 **Slot** none; **Price** 120,630 gp; **Weight** 4 lb. 
+
 This +2 cold iron longsword becomes a +5 holy cold iron longsword in the hands of a paladin. 
 
 It provides spell resistance of 5 + the paladin’s level to the wielder and anyone adjacent to her. It also enables the wielder to use greater dispel magic (once per round as a standard action) at the class level of the paladin. Only the area dispel is possible, not the targeted dispel or counterspell versions of greater dispel magic. 
+
 **Requirements** [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#holy-aura|holy aura]]]//, creator must be good; Cost 60,630 gp. 
 
 ----
 ++++ [[# javelin-of-lightning]]Javelin of lightning 
 **Aura** faint [[[magic#evocation|evocation]]]; **CL** 5th 
 **Slot** none; **Price** 1,500 gp; **Weight** 2 lb. 
+
 This javelin becomes a 5d6 lightning bolt when thrown (Reflex DC 14 half ). 
 
 It is consumed in the attack. 
+
 **Requirements** [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#lightning-bolt|lightning bolt]]]//; **Cost** 750 gp. 
 
 ----
@@ -432,13 +446,16 @@ Each time a life-drinker deals damage to a foe, it also bestows one negative lev
 ++++ [[# longsword-cold-iron-masterwork]]Longsword, Cold Iron Masterwork 
 **Aura** no aura (nonmagical); **CL** — 
 **Slot** none; **Price** 330 gp; **Weight** 4 lb. 
+
 This nonmagical longsword is crafted out of cold iron. As a masterwork weapon, it has a +1 enhancement bonus on attack rolls. 
 
 ----
 ++++ [[# luck-blade]]Luck Blade 
 **Aura** strong [[[magic#evocation|evocation]]]; **CL** 17th 
 **Slot** none; **Price** 22,060 gp (0 wishes), 62,360 gp (1 wish), 102,660 gp (2 wishes), 142,960 gp (3 wishes); Weight 2 lb. 
+
 This +2 short sword gives its possessor a +1 luck bonus on all saving throws. Its possessor also gains the power of good fortune, usable once per day. This extraordinary ability allows its possessor to reroll one roll that she just made. She must take the result of the reroll, even if it’s worse than the original roll. In addition, a luck blade may contain up to three wishes (when randomly rolled, a luck blade holds 1d4–1 wishes, minimum 0). When the last wish is used, the sword remains a +2 short sword, still grants the +1 luck bonus, and still grants its reroll power. 
+
 **Requirements** [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#wish|wish]]]// or //[[[spells#miracle|miracle]]]//; **Cost** 11,185 gp (0 wishes), 43,835 gp (1 wish), 76,485 gp (2 wishes), 109,135 gp (3 wishes). 
 
 ----
@@ -463,9 +480,11 @@ On command, this +2 heavy mace causes the wielder’s clothes and appearance to 
 ++++ [[# nine-lives-stealer]]Nine Lives Stealer 
 **Aura** strong [[[magic#necromancy|necromancy]]] [evil]; **CL** 13th 
 **Slot** none; **Price** 23,057 gp; **Weight** 4 lb. 
+
 This longsword always performs as a +2 longsword, but it also has the power to draw the life force from an opponent. It can do this nine times before the ability is lost. At that point, the sword becomes a simple +2 longsword (with a hint of evil about it). A critical hit must be dealt for the sword’s death-dealing ability to function, and this weapon has no effect on creatures not subject to critical hits. The victim is entitled to a DC 20 
 
 Fortitude save to avoid death. If the save is successful, the sword’s deathdealing ability does not function, no use of the ability is expended, and normal critical damage is determined. This sword is evil, and any good character attempting to wield it gains two negative levels. These negative levels remain as long as the sword is in hand and disappear when the sword is no longer wielded. These negative levels never result in actual level loss, but they cannot be overcome in any way (including restoration spells) while the sword is wielded. 
+
 **Requirements** [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#finger-of-death|finger of death]]]//; **Cost** 11,528 gp 5 sp. 
 
 ----
@@ -523,6 +542,7 @@ The weapon deals an extra 2d6 points of damage against any creature with the sha
 ++++ [[# silver-dagger-masterwork]]Silver Dagger, Masterwork 
 **Aura** no aura (nonmagical); **CL** — 
 **Slot** none; **Price** 322 gp; **Weight** 1 lb. 
+
 This masterwork alchemical silver dagger is nonmagical. As a masterwork weapon, it has a +1 enhancement bonus on attack rolls.
 
 ----
