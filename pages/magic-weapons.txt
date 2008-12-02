@@ -52,7 +52,7 @@ Ammunition fired from a projectile weapon with an enhancement bonus of +1 or hig
 ++ [[# magic-weapon-special-ability-descriptions]]Magic Weapon Special Ability Descriptions 
 
 
-[[# table-15-7-melee-weapon-special-abilities]]Table 15–7: Melee Weapon Special Abilities 
+++ [[# table-15-7-melee-weapon-special-abilities]]Table 15–7: Melee Weapon Special Abilities 
 
 ||~ Minor||~ Medium||~ Major||~ Special Ability||~ Base Price Modifier^^1^^ ||
 ||01–10|| 01–06|| 01–03|| [#bane Bane]|| +1 bonus ||
