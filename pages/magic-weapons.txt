@@ -65,28 +65,28 @@ Moderate evocation [chaotic]; **CL** 7th; [[[feats#craft-magic-arms-and-armor|Cr
 ||18–27|| 13–19|| 04–06|| [#flaming Flaming]|| +1 bonus ||
 ||28–37|| 20–26|| 07–09|| [#frost Frost]|| +1 bonus ||
 ||38–47|| 27–33|| 10–12|| [#shock Shock]|| +1 bonus ||
-||48–56|| 34–38|| 13–15|| Ghost touch|| +1 bonus ||
-||57–67|| 39–44|| —|| Keen^^2^^|| +1 bonus ||
-||68–71|| 45–48|| 16–19|| Ki Focus|| +1 bonus ||
-||72–75|| 49–50|| —|| Merciful|| +1 bonus ||
-||76–82|| 51–54|| 20–21|| Mighty cleaving|| +1 bonus ||
-||83–87|| 55–59|| 22–24|| Spell storing|| +1 bonus ||
-||88–91|| 60–63|| 25–28|| Throwing|| +1 bonus ||
-||92–95|| 64–65|| 29–32|| Thundering|| +1 bonus ||
-||96–99|| 66–69|| 33–36|| Vicious|| +1 bonus ||
-||—|| 70–72|| 37–41|| Anarchic|| +2 bonus ||
-||—|| 73–75|| 42–46|| Axiomatic|| +2 bonus ||
-||—|| 76–78|| 47–49|| Disruption^^3^^|| +2 bonus ||
-||—|| 79–81|| 50–54|| Flaming burst|| +2 bonus ||
-||—|| 82–84|| 55–59|| Icy burst|| +2 bonus ||
-||—|| 85–87|| 60–64|| Holy|| +2 bonus ||
-||—|| 88–90|| 65–69|| Shocking burst|| +2 bonus ||
-||—|| 91–93|| 70–74|| Unholy|| +2 bonus ||
-||—|| 94–95|| 75–78|| Wounding|| +2 bonus ||
-||—|| —|| 79–83|| Speed|| +3 bonus ||
-||—|| —|| 84–86|| Brilliant energy|| +4 bonus ||
-||—|| —|| 87–88|| Dancing|| +4 bonus ||
-||—|| —|| 89–90|| Vorpal^^2^^|| +5 bonus ||
+||48–56|| 34–38|| 13–15|| [#ghost-touch Ghost touch]|| +1 bonus ||
+||57–67|| 39–44|| —|| [#keen Keen^^2^^]|| +1 bonus ||
+||68–71|| 45–48|| 16–19|| [#ki-focus Ki Focus]|| +1 bonus ||
+||72–75|| 49–50|| —|| [#merciful Merciful]|| +1 bonus ||
+||76–82|| 51–54|| 20–21|| [#mighty-cleaving Mighty cleaving]|| +1 bonus ||
+||83–87|| 55–59|| 22–24|| [#spell-storing Spell storing]|| +1 bonus ||
+||88–91|| 60–63|| 25–28|| [#throwing Throwing]|| +1 bonus ||
+||92–95|| 64–65|| 29–32|| [#thundering Thundering]|| +1 bonus ||
+||96–99|| 66–69|| 33–36|| [#vicious Vicious]|| +1 bonus ||
+||—|| 70–72|| 37–41|| [#anarchic Anarchic]|| +2 bonus ||
+||—|| 73–75|| 42–46|| [#axiomatic Axiomatic]|| +2 bonus ||
+||—|| 76–78|| 47–49|| [#disruption Disruption^^3^^]|| +2 bonus ||
+||—|| 79–81|| 50–54|| [#flaming-burst Flaming burst]|| +2 bonus ||
+||—|| 82–84|| 55–59|| [#icy-burst Icy burst]|| +2 bonus ||
+||—|| 85–87|| 60–64|| [#holy Holy]|| +2 bonus ||
+||—|| 88–90|| 65–69|| [#shocking-burst Shocking burst]|| +2 bonus ||
+||—|| 91–93|| 70–74|| [#unholy Unholy]|| +2 bonus ||
+||—|| 94–95|| 75–78|| [#wounding Wounding]|| +2 bonus ||
+||—|| —|| 79–83|| [#speed Speed]|| +3 bonus ||
+||—|| —|| 84–86|| [#brilliant-energy Brilliant energy]|| +4 bonus ||
+||—|| —|| 87–88|| [#dancing Dancing]|| +4 bonus ||
+||—|| —|| 89–90|| [#vorpal Vorpal^^2^^]|| +5 bonus ||
 ||100|| 96–100|| 91–100|| Roll again twice^^4^^|| — ||
 ||||||||||^^1^^ Add to enhancement bonus on Table 15–6 to determine total market price. ||
 ||||||||||^^2^^ Piercing or slashing weapons only. Reroll if randomly generated for a bludgeoning weapon. ||
@@ -96,24 +96,24 @@ Moderate evocation [chaotic]; **CL** 7th; [[[feats#craft-magic-arms-and-armor|Cr
 ++ [[# table-15-8-ranged-weapon-special-abilities]]Table 15–8: Ranged Weapon Special Abilities 
 
 ||~ Minor||~ Medium||~ Major||~ Special Ability||~ Base Price Modifier^^1^^ ||
-||01–12|| 01–08|| 01–04|| Bane^^2^^|| +1 bonus|| 
-||13–25|| 09–16|| 05–08|| Distance|| +1 bonus|| 
-||26–40|| 15–28|| 09–12|| Flaming^^2^^|| +1 bonus|| 
-||41–55|| 29–40|| 13–16|| Frost^^2^^|| +1 bonus|| 
-||56–60|| 41–42|| —|| Merciful^^2^^|| +1 bonus|| 
-||61–68|| 43–47|| 17–21|| Returning|| +1 bonus|| 
-||69–83|| 48–59|| 22–25|| Shock^^2^^|| +1 bonus|| 
-||84–93|| 60–64|| 26–27|| Seeking|| +1 bonus|| 
-||94–99|| 65–68|| 28–29|| Thundering^^2^^|| +1 bonus|| 
-||—|| 69–71|| 30–34|| Anarchic^^2^^|| +2 bonus|| 
-||—|| 72–74|| 35–39|| Axiomatic^^2^^|| +2 bonus|| 
-||—|| 75–79|| 40–49|| Flaming burst^^2^^|| +2 bonus|| 
-||—|| 80–82|| 50–54|| Holy^^2^^|| +2 bonus|| 
-||—|| 83–87|| 55–64|| Icy burst^^2^^|| +2 bonus|| 
-||—|| 88–92|| 65–74|| Shocking burst^^2^^|| +2 bonus|| 
-||—|| 93–95|| 75–79|| Unholy^^2^^|| +2 bonus|| 
-||—|| —|| 80–84|| Speed|| +3 bonus|| 
-||—|| —|| 85–90|| Brilliant energy|| +4 bonus|| 
+||01–12|| 01–08|| 01–04||[#bane Bane^^2^^]|| +1 bonus|| 
+||13–25|| 09–16|| 05–08||[#distance Distance]|| +1 bonus|| 
+||26–40|| 15–28|| 09–12||[#flaming Flaming^^2^^]|| +1 bonus|| 
+||41–55|| 29–40|| 13–16||[#frost Frost^^2^^]|| +1 bonus|| 
+||56–60|| 41–42|| —||[#merciful Merciful^^2^^]|| +1 bonus|| 
+||61–68|| 43–47|| 17–21||[#returning Returning]|| +1 bonus|| 
+||69–83|| 48–59|| 22–25||[#shock Shock^^2^^]|| +1 bonus|| 
+||84–93|| 60–64|| 26–27||[#seeking Seeking]|| +1 bonus|| 
+||94–99|| 65–68|| 28–29||[#thundering Thundering^^2^^]|| +1 bonus|| 
+||—|| 69–71|| 30–34||[#anarchic Anarchic^^2^^]|| +2 bonus|| 
+||—|| 72–74|| 35–39||[#axiomatic Axiomatic^^2^^]|| +2 bonus|| 
+||—|| 75–79|| 40–49||[#flaming-burst Flaming burst^^2^^]|| +2 bonus|| 
+||—|| 80–82|| 50–54||[#holy Holy^^2^^]|| +2 bonus|| 
+||—|| 83–87|| 55–64||[#icy-burst Icy burst^^2^^]|| +2 bonus|| 
+||—|| 88–92|| 65–74||[#shocking-burst Shocking burst^^2^^]|| +2 bonus|| 
+||—|| 93–95|| 75–79||[#unholy Unholy^^2^^]|| +2 bonus|| 
+||—|| —|| 80–84||[#speed Speed]|| +3 bonus|| 
+||—|| —|| 85–90||[#brilliant-energy Brilliant energy]|| +4 bonus|| 
 ||100|| 96–100|| 91–100|| Roll again twice^^2^^|| —||
 ||||||||||^^1^^ Add to enhancement bonus on Table 15–6 to determine total market price. ||
 ||||||||||^^2^^ Bows, crossbows, and slings crafted with this ability bestow this power upon their ammunition. ||
