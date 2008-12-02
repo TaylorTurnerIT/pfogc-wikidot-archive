@@ -9,7 +9,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 
 Wondrous items with charges can never be intelligent. 
 
-[[div style="float:left; width: 25%; padding: 0 2%"]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 ++ [[# table-15-16-minor-wondrous-items]]Table 15–16: Minor Wondrous Items 
 
 ||~ d%||~ Item||~ Market Price||
@@ -114,7 +114,7 @@ Wondrous items with charges can never be intelligent.
 ||99||Bag of holding type III||7,400 gp||
 ||100||Periapt of health||7,400 gp||
 [[/div]]
-[[div style="float:left; width: 25%; padding: 0 2%"]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 ++ [[# table-15-17-medium-wondrous-items]]Table 15–17: Medium Wondrous Items
 
 ||~ d% ||~ Item ||~ Market Price||
@@ -219,7 +219,7 @@ Wondrous items with charges can never be intelligent.
 ||99 ||Tome of leadership and influence +1|| 27,500 gp||
 ||100 ||Tome of understanding +1|| 27,500 gp||
 [[/div]]
-[[div style="float:left; width: 25%; padding: 0 2%"]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 ++ [[# table-15-18-major-wondrous-items]]Table 15–18: Major Wondrous Items
 ||~ d% ||~ Item||~ Market Price||
 ||01 ||Dimensional shackles|| 28,000 gp||
