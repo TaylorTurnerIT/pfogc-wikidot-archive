@@ -1,4 +1,7 @@
 title:Changelog
+++ December 2
+* formatted rings to include links to feats, spells, magic schools, and internal links
+
 ++ December 1
 * Updated barbarian rage powers
 * formatted magic armor and magic weapons to include links to feats, spells, and internal links.
