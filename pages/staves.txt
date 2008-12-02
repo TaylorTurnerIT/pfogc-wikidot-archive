@@ -20,27 +20,27 @@ Furthermore, a staff can hold a spell of any level, unlike a wand, which is limi
 ++ [[# table-15-14-staves]]Table 15–14: Staves 
 
 ||~ Medium||~ Major||~ Staff||~ Market Price||
-||01–15||01–03||Charming||17,600 gp||
-||16–30||04–09||Fire||18,950 gp||
-||31–40||10–11||Swarming insects||22,800 gp||
-||41–55||12–13||Size alteration||26,150 gp||
-||56–75||14–19||Healing||29,600 gp||
-||76–90||20–24||Frost||41,400 gp||
-||91–95||25–31||Illumination||51,500 gp||
-||96–100||32–38||Defense||62,000 gp||
-||—||39–45||Abjuration||82,000 gp||
-||—||46–50||Conjuration||82,000 gp||
-||—||51–55||Divination||82,000 gp||
-||—||56–60||Enchantment||82,000 gp||
-||—||61–65||Evocation||82,000 gp||
-||—||66–70||Illusion||82,000 gp||
-||—||71–75||Necromancy||82,000 gp||
-||—||76–80||Transmutation||82,000 gp||
-||—||81–85||Earth and stone||85,800 gp||
-||—||86–90||Woodlands||100,400 gp||
-||—||91–95||Life||109,400 gp||
-||—||96–98||Passage||206,900 gp||
-||—||99–100||Power||235,000 gp||
+||01–15||01–03||[#staff-of-charming Charming]||17,600 gp||
+||16–30||04–09||[#staff-of-fire Fire]||18,950 gp||
+||31–40||10–11||[#staff-of-swarming-insects Swarming insects]||22,800 gp||
+||41–55||12–13||[#staff-of-size-alteration Size alteration]||26,150 gp||
+||56–75||14–19||[#staff-of-healing Healing]||29,600 gp||
+||76–90||20–24||[#staff-of-frost Frost]||41,400 gp||
+||91–95||25–31||[#staff-of-illumination Illumination]||51,500 gp||
+||96–100||32–38||[#staff-of-defense Defense]||62,000 gp||
+||—||39–45||[#staff-of-abjuration Abjuration]||82,000 gp||
+||—||46–50||[#staff-of-conjuration Conjuration]||82,000 gp||
+||—||51–55||[#staff-of-divination Divination]||82,000 gp||
+||—||56–60||[#staff-of-enchantment Enchantment]||82,000 gp||
+||—||61–65||[#staff-of-evocation Evocation]||82,000 gp||
+||—||66–70||[#staff-of-illusion Illusion]||82,000 gp||
+||—||71–75||[#staff-of-necromancy Necromancy]||82,000 gp||
+||—||76–80||[#staff-of-transmutation Transmutation]||82,000 gp||
+||—||81–85||[#staff-of-earth-and-stone Earth and stone]||85,800 gp||
+||—||86–90||[#staff-of-the-woodlands Woodlands]||100,400 gp||
+||—||91–95||[#staff-of-life Life]||109,400 gp||
+||—||96–98||[#staff-of-passage Passage]||206,900 gp||
+||—||99–100||[#staff-of-power Power]||235,000 gp||
 
 ----
 ++++ [[# staff-of-abjuration]]Staff of Abjuration 
