@@ -16,46 +16,46 @@ Rods with charges can never be intelligent.
 ++ [[# table-15-12-rods]]Table 15–12: Rods 
 
 ||~ Medium||~ Major||~ Rod||~ Market Price||
-||01–07|| —|| Metamagic, Enlarge, lesser|| 3,000 gp||
-||08–14|| —|| Metamagic, Extend, lesser|| 3,000 gp||
-||15–21|| —|| Metamagic, Silent, lesser|| 3,000 gp||
-||22–28|| —|| Immovable|| 5,000 gp||
-||29–35|| —|| Metamagic, Empower, lesser|| 9,000 gp||
-||36–42|| —|| Metal and mineral detection|| 10,500 gp||
-||43–53|| 01–04|| Cancellation|| 11,000 gp||
-||54–57|| 05–06|| Metamagic, Enlarge|| 11,000 gp||
-||58–61|| 07–08|| Metamagic, Extend|| 11,000 gp||
-||62–65|| 09–10|| Metamagic, Silent|| 11,000 gp||
-||66–71|| 11–14|| Wonder|| 12,000 gp||
-||72–79|| 15–19|| Python|| 13,000 gp||
-||80–83|| —|| Metamagic, Maximize, lesser|| 14,000 gp||
-||84–89|| 19–21|| Flame extinguishing|| 15,000 gp||
-||90–97|| 22–25|| Viper|| 19,000 gp||
-||—|| 26–30|| Enemy detection|| 23,500 gp||
-||—|| 31–36|| Metamagic, Enlarge, greater|| 24,500 gp||
-||—|| 37–42|| Metamagic, Extend, greater|| 24,500 gp||
-||—|| 43–48|| Metamagic, Silent, greater|| 24,500 gp||
-||—|| 49–53|| Splendor|| 25,000 gp||
-||—|| 54–58|| Withering|| 25,000 gp||
-||98–99|| 59–64|| Metamagic, Empower|| 32,500 gp||
-||—|| 65–69|| Thunder and lightning|| 33,000 gp||
-||100|| 70–73|| Metamagic, Quicken, lesser|| 35,000 gp||
-||—|| 74–77|| Negation|| 37,000 gp||
-||—|| 78–80|| Absorption|| 50,000 gp||
-||—|| 81–84|| Flailing|| 50,000 gp||
-||—|| 85–86|| Metamagic, Maximize|| 54,000 gp||
-||—|| 87–88|| Rulership|| 60,000 gp||
-||—|| 89–90|| Security|| 61,000 gp||
-||—|| 91–92|| Lordly might|| 70,000 gp||
-||—|| 93–94|| Metamagic, Empower, greater|| 73,000 gp||
-||—|| 95–96|| Metamagic, Quicken|| 75,500 gp||
-||—|| 97–98|| Alertness|| 85,000 gp||
-||—|| 99|| Metamagic, Maximize, greater|| 121,500 gp||
-||—|| 100|| Metamagic, Quicken, greater|| 170,000 gp||
+||01–07|| —|| [#metamagic-enlarge Metamagic, Enlarge, lesser]|| 3,000 gp||
+||08–14|| —|| [#metamagic-extend Metamagic, Extend, lesser]|| 3,000 gp||
+||15–21|| —|| [#metamagic-silent Metamagic, Silent, lesser]|| 3,000 gp||
+||22–28|| —|| [#immovable-rod Immovable]|| 5,000 gp||
+||29–35|| —|| [#metamagic-empower Metamagic, Empower, lesser]|| 9,000 gp||
+||36–42|| —|| [#rod-of-metal-and-mineral-detection Metal and mineral detection]|| 10,500 gp||
+||43–53|| 01–04|| [#rod-of-cancellation Cancellation]|| 11,000 gp||
+||54–57|| 05–06|| [#metamagic-enlarge Metamagic, Enlarge]|| 11,000 gp||
+||58–61|| 07–08|| [#metamagic-extend Metamagic, Extend]|| 11,000 gp||
+||62–65|| 09–10|| [#metamagic-silent Metamagic, Silent]|| 11,000 gp||
+||66–71|| 11–14|| [#rod-of-wonder Wonder]|| 12,000 gp||
+||72–79|| 15–19|| [#rod-of-the-python Python]|| 13,000 gp||
+||80–83|| —|| [#metamagic-maximize Metamagic, Maximize, lesser]|| 14,000 gp||
+||84–89|| 19–21|| [#rod-of-flame-extinguishing Flame extinguishing]|| 15,000 gp||
+||90–97|| 22–25|| [#rod-of-the-viper Viper]|| 19,000 gp||
+||—|| 26–30|| [#rod-of-enemy-detection Enemy detection]|| 23,500 gp||
+||—|| 31–36|| [#metamagic-enlarge Metamagic, Enlarge, greater]|| 24,500 gp||
+||—|| 37–42|| [#metamagic-extend Metamagic, Extend, greater]|| 24,500 gp||
+||—|| 43–48|| [#metamagic-silent Metamagic, Silent, greater]|| 24,500 gp||
+||—|| 49–53|| [#rod-of-splendor Splendor]|| 25,000 gp||
+||—|| 54–58|| [#rod-of-withering Withering]|| 25,000 gp||
+||98–99|| 59–64|| [#metamagic-empower Metamagic, Empower]|| 32,500 gp||
+||—|| 65–69|| [#rod-of-thunder-and-lightning Thunder and lightning]|| 33,000 gp||
+||100|| 70–73|| [#metamagic-quicken Metamagic, Quicken, lesser]|| 35,000 gp||
+||—|| 74–77|| [#rod-of-negation Negation]|| 37,000 gp||
+||—|| 78–80|| [#rod-of-absorption Absorption]|| 50,000 gp||
+||—|| 81–84|| [#rod-of-flailing Flailing]|| 50,000 gp||
+||—|| 85–86|| [#metamagic-maximize Metamagic, Maximize]|| 54,000 gp||
+||—|| 87–88|| [#rod-of-rulership Rulership]|| 60,000 gp||
+||—|| 89–90|| [#rod-of-security Security]|| 61,000 gp||
+||—|| 91–92|| [#rod-of-lordly-might Lordly might]|| 70,000 gp||
+||—|| 93–94|| [#metamagic-empower Metamagic, Empower, greater]|| 73,000 gp||
+||—|| 95–96|| [#metamagic-quicken Metamagic, Quicken]|| 75,500 gp||
+||—|| 97–98|| [#rod-of-alertness Alertness]|| 85,000 gp||
+||—|| 99|| [#metamagic-maximize Metamagic, Maximize, greater]|| 121,500 gp||
+||—|| 100|| [#metamagic-quicken Metamagic, Quicken, greater]|| 170,000 gp||
 
 ----
 ++++ [[# rod-of-absorption]]Rod of Absorption 
-**Aura** strong abjuration; **CL** 15th 
+**Aura** strong [[[magic#abjuration|abjuration]]]; **CL** 15th 
 **Slot** none; **Price** 50,000 gp; **Weight** 5 lb. 
 
 This rod acts as a magnet, drawing spells or spell-like abilities into itself. The magic absorbed must be a single-target spell or a ray directed at either the character possessing the rod or her gear. The rod then nullifies the spell’s effect and stores its potential until the wielder releases this energy in the form of spells of her own. She can instantly detect a spell’s level as the rod absorbs that spell’s energy. Absorption requires no action on the part of the user if the rod is in hand at the time. 
@@ -70,7 +70,7 @@ To determine the absorption potential remaining in a newly found rod, roll d% an
 
 ----
 ++++ [[# rod-of-alertness]]Rod of Alertness 
-**Aura** moderate abjuration, divination, enchantment, and evocation; **CL** 11th 
+**Aura** moderate [[[magic#abjuration|abjuration]]], [[[magic#divination|divination]]], [[[magic#enchantment|enchantment]]], and [[[magic#evocation|evocation]]]; **CL** 11th 
 **Slot** none; **Price** 85,000 gp; **Weight** 4 lb. 
 
 This rod is indistinguishable from a +1 light mace. It has eight flanges on its macelike head. The rod bestows a +1 insight bonus on initiative checks. If grasped firmly, the rod enables the holder to use detect evil, detect good, detect chaos, detect law, detect magic, discern lies, light, or see invisibility. Each different use is a standard action. 
@@ -81,7 +81,7 @@ If the head of a rod of alertness is planted in the ground and the possessor wil
 
 ----
 ++++ [[# rod-of-cancellation]]Rod of Cancellation 
-**Aura** strong abjuration; **CL** 17th 
+**Aura** strong [[[magic#abjuration|abjuration]]]; **CL** 17th 
 **Slot** none; **Price** 11,000 gp; **Weight** 5 lb. 
 
 This dreaded rod is a bane to magic items, for its touch drains an item of all magical properties. The item touched must make a DC 23 Will save to prevent the rod from draining it. If a creature is holding it at the time, then the item can use the holder’s Will save bonus in place of its own if the holder’s is better. In such cases, contact is made by making a melee touch attack roll. Upon draining an item, the rod itself becomes brittle and cannot be used again. Drained items are only restorable by wish or miracle. If a sphere of annihilation and a rod of cancellation negate each other, nothing can restore either of them. 
@@ -90,7 +90,7 @@ This dreaded rod is a bane to magic items, for its touch drains an item of all m
 
 ----
 ++++ [[# rod-of-enemy-detection]]Rod of Enemy Detection 
-**Aura** moderate divination; **CL** 10th 
+**Aura** moderate [[[magic#divination|divination]]]; **CL** 10th 
 **Slot** none; **Price** 23,500 gp; **Weight** 5 lb. 
 This device pulses in the wielder’s hand and points in the direction of any creature or creatures hostile to the bearer of the device (nearest ones first). 
 
@@ -100,7 +100,7 @@ These creatures can be invisible, ethereal, hidden, disguised, or in plain sight
 
 ----
 ++++ [[# rod-of-flailing]]Rod of Flailing 
-**Aura** moderate enchantment; **CL** 9th 
+**Aura** moderate [[[magic#enchantment|enchantment]]]; **CL** 9th 
 **Slot** none; **Price** 50,000 gp; **Weight** 5 lb. 
 
 Upon the command of its possessor, the rod activates, changing from a normal-seeming rod to a +3 dire flail. The dire flail is a double weapon, which means that each of the weapon’s heads can be used to attack. The wielder can gain an extra attack (with the second head) at the cost of making all attacks at a –2 penalty (as if she had the Two- Weapon Fighting feat). 
@@ -112,7 +112,7 @@ Transforming it into a weapon or back into a rod is a move action.
 
 ----
 ++++ [[# rod-of-flame-extinguishing]]Rod of Flame Extinguishing 
-**Aura** strong transmutation; **CL** 12th 
+**Aura** strong [[[magic#transmutation|transmutation]]]; **CL** 12th 
 **Slot** none; **Price** 15,000 gp; **Weight** 5 lb. 
 This rod can extinguish Medium or smaller nonmagical fires with simply a touch (a standard action). For the rod to be effective against other sorts of fires, the wielder must expend 1 or more of the rod’s charges. 
 
@@ -127,7 +127,7 @@ A rod of flame extinguishing has 10 charges when found. Spent charges are renewe
 
 ----
 ++++ [[# immovable-rod]]Immovable Rod 
-**Aura** moderate transmutation; **CL** 10th 
+**Aura** moderate [[[magic#transmutation|transmutation]]]; **CL** 10th 
 **Slot** none; **Price** 5,000 gp; **Weight** 5 lb. 
 
 This rod is a flat iron bar with a small button on one end. When the button is pushed (a move action), the rod does not move from where it is, even if staying in place defies gravity. Thus, the owner can lift or place the rod wherever he wishes, push the button, and let go. Several immovable rods can even make a ladder when used together (although only two are needed). An immovable rod can support up to 8,000 pounds before falling to the ground. If a creature pushes against an immovable rod, it must make a DC 30 Strength check to move the rod up to 10 feet in a single round. 
@@ -136,7 +136,7 @@ This rod is a flat iron bar with a small button on one end. When the button is p
 
 ----
 ++++ [[# rod-of-lordly-might]]Rod of Lordly Might 
-**Aura** strong enchantment, evocation, necromancy, and transmutation; **CL** 19th 
+**Aura** strong [[[magic#enchantment|enchantment]]], [[[magic#evocation|evocation]]], [[[magic#necromancy|necromancy]]], and [[[magic#transmutation|transmutation]]]; **CL** 19th 
 **Slot** none; **Price** 70,000 gp; **Weight** 10 lb. 
 
 This rod has functions that are spell-like, and it can also be used as a magic weapon of various sorts. It also has several more mundane uses. The rod of lordly might is metal, thicker than other rods, with a flanged ball at one end and six studlike buttons along its length. (Pushing any of the rod’s buttons is equivalent to drawing a weapon.) It weighs 10 pounds. 
@@ -161,7 +161,7 @@ The wielder plants the rod’s base 30 feet or less from the portal to be forced
 
 ----
 ++++ [[# rod-of-metal-and-mineral-detection]]Rod of Metal and Mineral Detection 
-**Aura** moderate divination; **CL** 9th 
+**Aura** moderate [[[magic#divination|divination]]]; **CL** 9th 
 **Slot** none; **Price** 10,500 gp; **Weight** 5 lb. 
 
 This rod pulses in the wielder’s hand and points to the largest mass of metal within 30 feet. However, the wielder can concentrate on a specific metal or mineral. If the specific mineral is within 30 feet, the rod points to any places it is located, and the rod wielder knows the approximate quantity as well. If more than one deposit of the specified metal or mineral is within range, the rod points to the largest cache first. Each operation requires a full-round action. 
@@ -242,7 +242,7 @@ This device negates the spell or spell-like function or functions of magic items
 
 ----
 ++++ [[# rod-of-the-python]]Rod of the Python 
-**Aura** moderate transmutation; **CL** 10th 
+**Aura** moderate [[[magic#transmutation|transmutation]]]; **CL** 10th 
 **Slot** none; **Price** 13,000 gp; **Weight** 5 lb. 
 
 This rod is longer than normal rods. It is about 4 feet long and weighs 10 pounds. It strikes as a +1/+1 quarterstaff. If the user throws the rod to the ground (a standard action), it grows to become a giant constrictor snake by the end of the round. The python obeys all commands of the owner. (In animal form, it retains the +1 enhancement bonus on attacks and damage possessed by the rod form.) The serpent returns to rod form (a full-round action) whenever the wielder desires, or whenever it moves farther than 100 feet from the owner. If the snake form is slain, it returns to rod form and cannot be activated again for three days. A python rod only functions if the possessor is good. 
@@ -251,7 +251,7 @@ This rod is longer than normal rods. It is about 4 feet long and weighs 10 pound
 
 ----
 ++++ [[# rod-of-rulership]]Rod of Rulership 
-**Aura** strong enchantment; **CL** 20th 
+**Aura** strong [[[magic#enchantment|enchantment]]]; **CL** 20th 
 **Slot** none; **Price** 60,000 gp; **Weight** 8 lb. 
 
 This rod looks like a royal scepter worth at least 5,000 gp in materials and workmanship alone. The wielder can command the obedience and fealty of creatures within 120 feet when she activates the device (a standard action). Creatures totaling 300 Hit Dice can be ruled, but creatures with 
@@ -262,7 +262,7 @@ Intelligence scores of 12 or higher are entitled to a DC 16 Will save to negate 
 
 ----
 ++++ [[# rod-of-security]]Rod of Security 
-**Aura** strong conjuuration; **CL** 20th 
+**Aura** strong [[[magic#conjuration|conjuration]]]; **CL** 20th 
 **Slot** none; **Price** 61,000 gp; **Weight** 5 lb. 
 
 This item creates a nondimensional space, a pocket paradise. There the rod’s possessor and as many as 199 other creatures can stay in complete safety for a period of time, up to 200 days divided by the number of creatures affected. All fractions are rounded down. 
@@ -277,7 +277,7 @@ When the rod’s effect expires or is dispelled, all the affected creatures inst
 
 ----
 ++++ [[# rod-of-splendor]]Rod of Splendor 
-**Aura** strong conjuration and transmutation; **CL** 12th 
+**Aura** strong [[[magic#conjuration|conjuration]]] and [[[magic#transmutation|transmutation]]]; **CL** 12th 
 **Slot** none; **Price** 25,000 gp; **Weight** 5 lb. 
 
 The possessor of this rod gains a +4 enhancement bonus to her Charisma score for as long as she holds or carries the item. Once per day, the rod creates and garbs her in clothing of the finest fabrics, plus adornments of furs and jewels. 
@@ -292,7 +292,7 @@ In addition, the rod has a second special power, usable once per week. Upon comm
 
 ----
 ++++ [[# rod-of-thunder-and-lightning]]Rod of Thunder and Lightning 
-**Aura** moderate evocation; **CL** 9th 
+**Aura** moderate [[[magic#evocation|evocation]]]; **CL** 9th 
 **Slot** none; **Price** 33,000 gp; **Weight** 5 lb. 
 
 Constructed of iron set with silver rivets, this rod has the properties of a +2 light mace. Its other powers are as follows. 
@@ -310,7 +310,7 @@ The lightning stroke deals 9d6 points of electricity damage (count rolls of 1 or
 
 ----
 ++++ [[# rod-of-the-viper]]Rod of the Viper 
-**Aura** moderate necromancy; **CL** 10th 
+**Aura** moderate [[[magic#necromancy|necromancy]]]; **CL** 10th 
 **Slot** none; **Price** 19,000 gp; **Weight** 5 lb. 
 
 This rod strikes as a +2 heavy mace. Once per day, upon command, the head of the rod becomes that of an actual serpent for 10 minutes. During this period, any successful strike with the rod deals its usual damage and also poisons the creature hit. The poison deals 1d10 points of Constitution damage immediately (Fortitude DC 14 negates) and another 1d10 points of Constitution damage 1 minute later (Fortitude DC 14 negates). The rod only functions if its possessor is evil. 
@@ -319,7 +319,7 @@ This rod strikes as a +2 heavy mace. Once per day, upon command, the head of the
 
 ----
 ++++ [[# rod-of-withering]]Rod of Withering 
-**Aura** strong necromancy; **CL** 13th 
+**Aura** strong [[[magic#necromancy|necromancy]]]; **CL** 13th 
 **Slot** none; **Price** 25,000 gp; **Weight** 5 lb. 
 
 A rod of withering acts as a +1 light mace that deals no hit point damage. 
@@ -330,7 +330,7 @@ Instead, the wielder deals 1d4 points of Strength damage and 1d4 points of Const
 
 ----
 ++++ [[# rod-of-wonder]]Rod of Wonder 
-**Aura** moderate enchantment; **CL** 10th 
+**Aura** moderate [[[magic#enchantment|enchantment]]]; **CL** 10th 
 **Slot** none; **Price** 12,000 gp; **Weight** 5 lb. 
 
 A rod of wonder is a strange and unpredictable device that randomly generates any number of weird effects each time it is used. (Activating the rod is a standard action.) Typical powers of the rod include the following. 
@@ -353,7 +353,7 @@ A rod of wonder is a strange and unpredictable device that randomly generates an
 ||66–69|| Reduce wielder two size categories (no save) for 1 day.||
 ||70–79|| //[[[spells#fireball|Fireball]]]// at target or 100 ft. straight ahead, 6d6 damage (Reflex DC 15 half ).||
 ||80–84|| //[[[spells#invisibility|Invisibility]]]// covers rod wielder.||
-||85–87 Leaves grow from target if within 60 ft. of rod. These last 24 hours. ||
+||85–87|| Leaves grow from target if within 60 ft. of rod. These last 24 hours. ||
 ||88–90|| 10–40 gems, value 1 gp each, shoot forth in a 30-ft.- long stream. Each gem deals 1 point of damage to any creature in its path: Roll 5d4 for the number of hits and divide them among the available targets.||
 ||91–95|| Shimmering colors dance and play over a 40-ft.-by- 30-ft. area in front of rod. Creatures therein are blinded for 1d6 rounds (Fortitude DC 15 negates).||
 ||96–97|| Wielder (50% chance) or target (50% chance) turns permanently blue, green, or purple (no save).||
