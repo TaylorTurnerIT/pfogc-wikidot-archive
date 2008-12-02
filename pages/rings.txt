@@ -1,4 +1,14 @@
 title:Rings
+Rings bestow magical powers upon their wearers. Only a rare few have charges. Anyone can use a ring. 
+
+A character can only effectively wear two magic rings. A third magic ring doesn’t work if the wearer is already wearing two magic rings. 
+
+**Physical Description:** Rings have no appreciable weight. Although exceptions exist that are crafted from glass or bone, the vast majority of rings are forged from metal— usually precious metals such as gold, silver, and platinum. A ring has AC 13, 2 hit points, hardness 10, and a break DC of 25. 
+
+**Activation:** Usually, a ring’s ability is activated by a command word (a standard action that does not provoke attacks of opportunity) or it works continually. Some rings have exceptional activation methods, according to their s. 
+
+**Special Qualities:** Roll d%. A result of 01 indicates the ring is intelligent, 02–31 indicates that something (a design, inscription, or the like) provides a clue to its function, and 32–100 indicates no special qualities. Intelligent items have extra abilities and sometimes extraordinary powers and special purposes. Rings with charges can never be intelligent. 
+
 ++ [[# table-15-11-rings]]Table 15–11: Rings 
 
 ||~ Minor||~ Medium||~ Major||~ Ring||~ Market Price|| 
@@ -48,17 +58,6 @@ title:Rings
 ||—|| —|| 98||[#ring-of-elemental-command Elemental command (fire)]|| 200,000 gp|| 
 ||—|| —|| 99||[#ring-of-elemental-command Elemental command (water)]|| 200,000 gp|| 
 ||—|| —|| 100||[#ring-of-spell-storing Spell storing, major]|| 200,000 gp||
-
-
-Rings bestow magical powers upon their wearers. Only a rare few have charges. Anyone can use a ring. 
-
-A character can only effectively wear two magic rings. A third magic ring doesn’t work if the wearer is already wearing two magic rings. 
-
-**Physical Description:** Rings have no appreciable weight. Although exceptions exist that are crafted from glass or bone, the vast majority of rings are forged from metal— usually precious metals such as gold, silver, and platinum. A ring has AC 13, 2 hit points, hardness 10, and a break DC of 25. 
-
-**Activation:** Usually, a ring’s ability is activated by a command word (a standard action that does not provoke attacks of opportunity) or it works continually. Some rings have exceptional activation methods, according to their s. 
-
-**Special Qualities:** Roll d%. A result of 01 indicates the ring is intelligent, 02–31 indicates that something (a design, inscription, or the like) provides a clue to its function, and 32–100 indicates no special qualities. Intelligent items have extra abilities and sometimes extraordinary powers and special purposes. Rings with charges can never be intelligent. 
 
 ----
 ++++ [[# ring-of-animal-friendship]]Ring of Animal Friendship 
