@@ -380,3 +380,5 @@ title:Magic Items
 
 [[/div]]
 ~~~~
+
+[[[New Items]]]
