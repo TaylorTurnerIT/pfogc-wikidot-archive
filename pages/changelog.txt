@@ -2,6 +2,7 @@ title:Changelog
 ++ December 2
 * formatted rings to include links to feats, spells, magic schools, and internal links
 * formatted rods to include links to feats, spells, magic schools, and internal links
+* formatted staves to include links to feats, spells, magic schools, and internal links
 
 ++ December 1
 * Updated barbarian rage powers
