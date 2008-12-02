@@ -492,7 +492,7 @@ Three times per day, this +2 wounding rapier allows the wielder to make a touch 
 
 ----
 ++++ [[# screaming-bolt]]Screaming Bolt 
-**Aura** faint enchantment; **CL** 5th 
+**Aura** faint [[[magic#enchantment|enchantment]]]; **CL** 5th 
 **Slot** none; **Price** 267gp; **Weight** 1/10 lb. 
 
 One of these +2 bolts screams when fired, forcing all enemies of the wielder within 20 feet of the path of the bolt to succeed on a DC 14 Will save or become shaken. This is a mindaffecting fear effect. 
@@ -571,7 +571,7 @@ A greater slaying arrow functions just like a normal slaying arrow, but the DC t
 
 ----
 ++++ [[# sleep-arrow]]Sleep Arrow 
-**Aura** faint enchantment; **CL** 5th 
+**Aura** faint [[[magic#enchantment|enchantment]]]; **CL** 5th 
 **Slot** none; **Price** 132 gp; **Weight** 1/10 lb. 
 
 This +1 arrow is painted white and has white fletching. If it strikes a foe so that it would normally deal damage, it instead bursts into magical energy that deals nonlethal damage (in the same amount as would be lethal damage) and forces the target to make a DC 11 Will save or fall asleep. 
@@ -631,7 +631,7 @@ This +3 scimitar, when used outdoors in a temperate climate, grants its wielder 
 
 ----
 ++++ [[# trident-of-fish-command]]Trident of Fish Command 
-**Aura** moderate enchantment; **CL** 7th 
+**Aura** moderate [[[magic#enchantment|enchantment]]]; **CL** 7th 
 **Slot** none; **Price** 18,650 gp; **Weight** 4 lb. 
 
 The magical properties of this +1 trident with a 6-foot-long haft enable its wielder to charm up to 14 HD of aquatic animals (Will DC 16 negates, animals get a +5 bonus if currently under attack by the wielder or his allies), no two of which can be more than 30 feet apart. The wielder can use this effect up to three times per day. The wielder can communicate with the animals as if using a speak with animals spell. Animals making their saving throw are free of control, but they will not approach within 10 feet of the trident. 
