@@ -42,189 +42,240 @@ Furthermore, a staff can hold a spell of any level, unlike a wand, which is limi
 ||—||96–98||Passage||206,900 gp||
 ||—||99–100||Power||235,000 gp||
 
+----
 ++++ [[# staff-of-abjuration]]Staff of Abjuration 
-**Aura** strong abjuration; **CL** 13th 
+**Aura** strong [[[magic#abjuration|abjuration]]]; **CL** 13th 
 **Slot** none; **Price** 82,000 gp; **Weight** 5 lb. 
+
 Usually carved from the heartwood of an ancient oak or other large tree, this staff allows use of the following spells: 
-* Shield (1 charge) 
-* Resist energy (1 charge) 
-* Dispel magic (1 charge) 
-* Lesser globe of invulnerability (2 charges) 
-* Dismissal (2 charges) 
-* Repulsion (3 charges) 
-**Requirements** Craft Staff, dismissal, dispel magic, lesser globe of invulnerability, repulsion, resist energy, shield; **Cost** 41,000 gp 
+* //[[[spells#shield|Shield]]]// (1 charge) 
+* //[[[spells#resist-energy|Resist energy]]]// (1 charge) 
+* //[[[spells#dispel-magic|Dispel magic]]]// (1 charge) 
+* //[[[spells#globe-of-invulnerability-lesser|Lesser globe of invulnerability]]]// (2 charges) 
+* //[[[spells#dismissal|Dismissal]]]// (2 charges) 
+* //[[[spells#repulsion|Repulsion]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#dismissal|dismissal]]]//, //[[[spells#dispel-magic|dispel magic]]]//, //[[[spells#globe-of-invulnerability-lesser|lesser globe of invulnerability]]]//, //[[[spells#repulsion|repulsion]]]//, //[[[spells#resist-energy|resist energy]]]//, //[[[spells#shield|shield]]]//; **Cost** 41,000 gp 
+
+----
 ++++ [[# staff-of-charming]]Staff of Charming 
-**Aura** moderate enchantment; **CL** 8th 
+**Aura** moderate [[[magic#enchantment|enchantment]]]; **CL** 8th 
 **Slot** none; **Price** 17,600 gp; **Weight** 5 lb. 
-Made of twisting wood ornately shaped and carved, this staff allows use of the following spells: 
-* Charm person (1 charge) 
-* Charm monster (2 charges) 
-**Requirements** Craft Staff, charm person, charm monster; **Cost** 8,800 gp 
 
+Made of twisting wood ornately shaped and carved, this staff allows use of the following spells: 
+* //[[[spells#charm-person|Charm person]]]// (1 charge) 
+* //[[[spells#charm-monster|Charm monster]]]// (2 charges) 
+
+**Requirements** [[[feats#craft-staff|Craft Staff]]], charm person, charm monster; **Cost** 8,800 gp 
+
+----
 ++++ [[# staff-of-conjuration]]Staff of Conjuration 
-**Aura** strong conjuration; **CL** 13th 
+**Aura** strong [[[magic#conjuration|conjuration]]]; **CL** 13th 
 **Slot** none; **Price** 82,000 gp; **Weight** 5 lb. 
+
 This staff is usually made of ash or walnut and bears ornate carvings of many different kinds of creatures. 
 
 It allows use of the following spells: 
-* Unseen servant (1 charge) 
-* Summon swarm (1 charge) 
-* Stinking cloud (1 charge) 
-* Minor creation (2 charges) 
-* Cloudkill (2 charges) 
-* Summon monster VI (3 charges) 
-**Requirements** Craft Staff, cloudkill, stinking cloud, summon monster VI, summon swarm, unseen servant; **Cost** 41,000 gp 
+* //[[[spells#unseen-servant|Unseen servant]]]// (1 charge) 
+* //[[[spells#summon-swarm|Summon swarm]]]// (1 charge) 
+* //[[[spells#stinking-cloud|Stinking cloud]]]// (1 charge) 
+* //[[[spells#minor-creation|Minor creation]]]// (2 charges) 
+* //[[[spells#cloudkill|Cloudkill]]]// (2 charges) 
+* //[[[spells#summon-monster-vi|Summon monster VI]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#cloudkill|cloudkill]]]//, //[[[spells#stinking-cloud|stinking cloud]]]//, //[[[spells#summon-monster-vi|summon monster VI]]]//, //[[[spells#summon-swarm|summon swarm]]]//, //[[[spells#unseen-servant|unseen servant]]]//; **Cost** 41,000 gp 
+
+----
 ++++ [[# staff-of-defense]]Staff of Defense 
-**Aura** strong abjuration; **CL** 15th 
+**Aura** strong [[[magic#abjuration|abjuration]]]; **CL** 15th 
 **Slot** none; **Price** 62,000 gp; **Weight** 5 lb. 
+
 The staff of defense is a simple-looking staff that throbs with power when held defensively. It allows use of the following spells: 
-* Shield (1 charge) 
-* Shield of faith (1 charge) 
-* Shield other (1 charge) 
-* Shield of law (3 charges) 
-**Requirements** Craft Staff, shield, shield of faith, shield of law, shield other, creator must be lawful; **Cost** 31,000 gp 
+* //[[[spells#shield|Shield]]]// (1 charge) 
+* //[[[spells#shield-of-faith|Shield of faith]]]// (1 charge) 
+* //[[[spells#shield-other|Shield other]]]// (1 charge) 
+* //[[[spells#shield-of-law|Shield of law]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#shield|shield]]]//, //[[[spells#shield-of-faith|shield of faith]]]//, //[[[spells#shield-of-law|shield of law]]]//, //[[[spells#shield-other|shield other]]]//, creator must be lawful; **Cost** 31,000 gp 
+
+----
 ++++ [[# staff-of-divination]]Staff of Divination 
-**Aura** strong divination; **CL** 13th 
+**Aura** strong [[[magic#divination|divination]]]; **CL** 13th 
 **Slot** none; **Price** 82,000 gp; **Weight** 5 lb. 
+
 Made from a supple length of willow, often with a forked tip, this staff allows use of the following spells: 
-* Detect secret doors (1 charge) 
-* Locate object (1 charge) 
-* Tongues (1 charge) 
-* Locate creature (2 charges) 
-* Prying eyes (2 charges) 
-* True seeing (3 charges) 
-**Requirements** Craft Staff, detect secret doors, locate creature, locate object, prying eyes, tongues, true seeing; **Cost** 41,000 gp 
+* //[[[spells#detect-secret-doors|Detect secret doors]]]// (1 charge) 
+* //[[[spells#locate-object|Locate object]]]// (1 charge) 
+* //[[[spells#tongues|Tongues]]]// (1 charge) 
+* //[[[spells#locate-creature|Locate creature]]]// (2 charges) 
+* //[[[spells#prying-eyes|Prying eyes]]]// (2 charges) 
+* //[[[spells#true-seeing|True seeing]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#detect-secret-doors|detect secret doors]]]//, //[[[spells#locate-creature|locate creature]]]//, //[[[spells#locate-object|locate object]]]//, //[[[spells#prying-eyes|prying eyes]]]//, //[[[spells#tongues|tongues]]]//, //[[[spells#true-seeing|true seeing]]]//; **Cost** 41,000 gp 
+
+----
 ++++ [[# staff-of-earth-and-stone]]Staff of Earth and Stone 
-**Aura** moderate transmutation; **CL** 11th 
+**Aura** moderate [[[magic#transmutation|transmutation]]]; **CL** 11th 
 **Slot** none; **Price** 85,800 gp; **Weight** 5 lb. 
+
 This staff is topped with a fist-sized emerald that gleams with smoldering power. It allows the use of the following spells: 
-* Passwall (1 charge) 
-* Move earth (1 charge) 
-**Requirements** Craft Staff, move earth, passwall; **Cost** 42,900 gp 
+* //[[[spells#passwall|Passwall]]]// (1 charge) 
+* //[[[spells#move-earth|Move earth]]]// (1 charge) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#move-earth|move earth]]]//, //[[[spells#passwall|passwall]]]//; **Cost** 42,900 gp 
+
+----
 ++++ [[# staff-of-enchantment]]Staff of Enchantment 
-**Aura** strong enchantment; **CL** 13th 
+**Aura** strong [[[magic#enchantment|enchantment]]]; **CL** 13th 
 **Slot** none; **Price** 82,000 gp; **Weight** 5 lb. 
+
 Often made from applewood and topped with a clear crystal, this staff allows use of the following spells: 
-* Sleep (1 charge) 
-* Hideous laughter (1 charge) 
-* Suggestion (1 charge) 
-* Crushing despair (2 charges) 
-* Mind fog (2 charges) 
-* Suggestion, mass (3 charges) 
-**Requirements** Craft Staff, crushing despair, hideous laughter, mass suggestion, mind fog, sleep, suggestion; **Cost** 41,000 gp 
+* //[[[spells#sleep|Sleep]]]// (1 charge) 
+* //[[[spells#hideous-laughter|Hideous laughter]]]// (1 charge) 
+* //[[[spells#suggestion|Suggestion]]]// (1 charge) 
+* //[[[spells#crushing-despair|Crushing despair]]]// (2 charges) 
+* //[[[spells#mind-fog|Mind fog]]]// (2 charges) 
+* //[[[spells#suggestion-mass|Suggestion, mass]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#crushing-despair|crushing despair]]]//, //[[[spells#hideous-laughter|hideous laughter]]]//, //[[[spells#suggestion-mass|mass suggestion]]]//, //[[[spells#mind-fog|mind fog]]]//, //[[[spells#sleep|sleep]]]//, //[[[spells#suggestion|suggestion]]]//; **Cost** 41,000 gp 
+
+----
 ++++ [[# staff-of-evocation]]Staff of Evocation 
-**Aura** strong evocation; **CL** 13th 
+**Aura** strong [[[magic#evocation|evocation]]]; **CL** 13th 
 **Slot** none; **Price** 82,000 gp; **Weight** 5 lb. 
+
 Usually very smooth and carved from hickory, willow, or yew, this staff allows use of the following spells: 
-* Magic missile (1 charge) 
-* Shatter (1 charge) 
-* Fireball (1 charge) 
-* Ice storm (2 charges) 
-* Wall of force (2 charges) 
-* Chain lightning (3 charges) 
-**Requirements** Craft Staff, chain lightning, fireball, ice storm, magic missile, shatter, wall of force; **Cost** 41,000 gp 
+* //[[[spells#magic-missile|Magic missile]]]// (1 charge) 
+* //[[[spells#shatter|Shatter]]]// (1 charge) 
+* //[[[spells#fireball|Fireball]]]// (1 charge) 
+* //[[[spells#ice-storm|Ice storm]]]// (2 charges) 
+* //[[[spells#wall-of-force|Wall of force]]]// (2 charges) 
+* //[[[spells#chain-lightning|Chain lightning]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#chain-lightning|chain lightning]]]//, //[[[spells#fireball|fireball]]]//, //[[[spells#ice-storm|ice storm]]]//, //[[[spells#magic-missile|magic missile]]]//, //[[[spells#shatter|shatter]]]//, //[[[spells#wall-of-force|wall of force]]]//; **Cost** 41,000 gp 
+
+----
 ++++ [[# staff-of-fire]]Staff of Fire 
-**Aura** moderate evocation; **CL** 8th 
+**Aura** moderate [[[magic#evocation|evocation]]]; **CL** 8th 
 **Slot** none; **Price** 18,950 gp; **Weight** 5 lb. 
+
 Crafted from bronzewood with brass bindings, this staff allows use of the following spells: 
-* Burning hands (1 charge) 
-* Fireball (2 charges) 
-* Wall of fire (3 charges) 
-**Requirements** Craft Staff, burning hands, fireball, wall of fire; **Cost** 9,475 gp 
+* //[[[spells#burning-hands|Burning hands]]]// (1 charge) 
+* //[[[spells#fireball|Fireball]]]// (2 charges) 
+* //[[[spells#wall-of-fire|Wall of fire]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#burning-hands|burning hands]]]//, //[[[spells#fireball|fireball]]]//, //[[[spells#wall-of-fire|wall of fire]]]//; **Cost** 9,475 gp 
+
+----
 ++++ [[# staff-of-frost]]Staff of Frost 
-**Aura** moderate evocation; **CL** 10th 
+**Aura** moderate [[[magic#evocation|evocation]]]; **CL** 10th 
 **Slot** none; **Price** 41,400 gp; **Weight** 5 lb. 
+
 Tipped on either end with a glistening diamond, this runecovered staff allows use of the following spells: 
-* Ice storm (1 charge) 
-* Wall of ice (2 charges) 
-* Cone of cold (3 charges) 
-**Requirements** Craft Staff, cone of cold, ice storm, wall of ice; **Cost** 20,700 gp 
+* //[[[spells#ice-storm|Ice storm]]]// (1 charge) 
+* //[[[spells#wall-of-ice|Wall of ice]]]// (2 charges) 
+* //[[[spells#cone-of-cold|Cone of cold]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#cone-of-cold|cone of cold]]]//, //[[[spells#ice-storm|ice storm]]]//, //[[[spells#wall-of-ice|wall of ice]]]//; **Cost** 20,700 gp 
+
+----
 ++++ [[# staff-of-healing]]Staff of Healing 
-**Aura** moderate conjuration; **CL** 8th 
+**Aura** moderate [[[magic#conjuration|conjuration]]]; **CL** 8th 
 **Slot** none; **Price** 29,600 gp; **Weight** 5 lb. 
+
 This white ash staff, with inlaid silver runes, allows use of the following spells: 
-* Lesser restoration (1 charge) 
-* Cure serious wounds (1 charge) 
-* Remove blindness/deafness (2 charges) 
-* Remove disease (3 charges) 
-**Requirements** Craft Staff, cure serious wounds, lesser restoration, remove blindness/deafness, remove disease; **Cost** 14,800 gp 
+* //[[[spells#lesser-restoration|Lesser restoration]]]// (1 charge) 
+* //[[[spells#cure-serious-wounds|Cure serious wounds]]]// (1 charge) 
+* //[[[spells#remove-blindness-deafness|Remove blindness/deafness]]]// (2 charges) 
+* //[[[spells#remove-disease|Remove disease]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#cure-serious-wounds|cure serious wounds]]]//, //[[[spells#lesser-restoration|lesser restoration]]]//, //[[[spells#remove-blindness-deafness|remove blindness/deafness]]]//, //[[[spells#remove-disease|remove disease]]]//; **Cost** 14,800 gp 
+
+----
 ++++ [[# staff-of-illumination]]Staff of Illumination 
-**Aura** strong evocation; **CL** 15th 
+**Aura** strong [[[magic#evocation|evocation]]]; **CL** 15th 
 **Slot** none; **Price** 51,500 gp; **Weight** 5 lb. 
+
 This staff is usually sheathed in silver and decorated with sunbursts. It allows use of the following spells: 
-* Dancing lights (1 charge) 
-* Flare (1 charge) 
-* Daylight (2 charges) 
-* Sunburst (3 charges) 
-**Requirements** Craft Staff, dancing lights, daylight, flare, sunburst; **Cost** 20,750 gp 
+* //[[[spells#dancing-lights|Dancing lights]]]// (1 charge) 
+* //[[[spells#flare|Flare]]]// (1 charge) 
+* //[[[spells#daylight|Daylight]]]// (2 charges) 
+* //[[[spells#sunburst|Sunburst]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#dancing-lights|dancing lights]]]//, //[[[spells#daylight|daylight]]]//, //[[[spells#flare|flare]]]//, //[[[spells#sunburst|sunburst]]]//; **Cost** 20,750 gp 
+
+----
 ++++ [[# staff-of-illusion]]Staff of Illusion 
-**Aura** strong illusion; **CL** 13th 
+**Aura** strong [[[magic#illusion|illusion]]]; **CL** 13th 
 **Slot** none; **Price** 82,000 gp; **Weight** 5 lb. 
+
 This staff is made from ebony or other dark wood and carved into an intricately twisted, fluted, or spiral shape. It allows use of the following spells: 
-* Disguise self (1 charge) 
-* Mirror image (1 charge) 
-* Major image (1 charge) 
-* Rainbow pattern (2 charges) 
-* Persistent image (2 charges) 
-* Mislead (3 charges) 
-**Requirements** Craft Staff, disguise self, major image, mirror image, persistent image, project image, rainbow pattern; **Cost** 41,000 gp 
+* //[[[spells#disguise-self|Disguise self]]]// (1 charge) 
+* //[[[spells#mirror-image|Mirror image]]]// (1 charge) 
+* //[[[spells#major-image|Major image]]]// (1 charge) 
+* //[[[spells#rainbow-pattern|Rainbow pattern]]]// (2 charges) 
+* //[[[spells#persistent-image|Persistent image]]]// (2 charges) 
+* //[[[spells#mislead|Mislead]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#disguise-self|disguise self]]]//, //[[[spells#major-image|major image]]]//, //[[[spells#mirror-image|mirror image]]]//, //[[[spells#persistent-image|persistent image]]]//, //[[[spells#project-image|project image]]]//, //[[[spells#rainbow-pattern|rainbow pattern]]]//; **Cost** 41,000 gp 
+
+----
 ++++ [[# staff-of-life]]Staff of Life 
-**Aura** moderate conjuration; **CL** 11th 
+**Aura** moderate [[[magic#conjuration|conjuration]]]; **CL** 11th 
 **Slot** none; **Price** 109,400 gp; **Weight** 5 lb. 
+
 Made of thick oak shod ingold, this staff allows use of the following spells: 
-* Heal (1 charge) 
-* Raise dead (5 charges) 
-**Requirements** Craft Staff, heal, raise dead; **Cost** 79,700 gp 
 
+* //[[[spells#heal|Heal]]]// (1 charge) 
+* //[[[spells#raise-dead|Raise dead]]]// (5 charges) 
+
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#heal|heal]]]//, //[[[spells#raise-dead|raise dead]]]//; **Cost** 79,700 gp 
+
+----
 ++++ [[# staff-of-necromancy]]Staff of Necromancy 
-**Aura** strong necromancy; **CL** 13th 
+**Aura** strong [[[magic#necromancy|necromancy]]]; **CL** 13th 
 **Slot** none; **Price** 82,000 gp; **Weight** 5 lb. 
-This staff is made from ebony or other dark wood and carved with the images of bones and skulls. It allows use of the following spells: 
-* Cause fear (1 charge) 
-* Ghoul touch (1 charge) 
-* Halt undead (1 charge) 
-* Enervation (2 charges) 
-* Waves of fatigue (2 charges) 
-* Circle of death (3 charges) 
-**Requirements** Craft Staff, cause fear, circle of death, enervation, ghoul touch, halt undead, waves of fatigue; **Cost** 41,000 gp 
 
+This staff is made from ebony or other dark wood and carved with the images of bones and skulls. It allows use of the following spells: 
+* //[[[spells#cause-fear|Cause fear]]]// (1 charge) 
+* //[[[spells#ghoul-touch|Ghoul touch]]]// (1 charge) 
+* //[[[spells#halt-undead|Halt undead]]]// (1 charge) 
+* //[[[spells#enervation|Enervation]]]// (2 charges) 
+* //[[[spells#waves-of-fatigue|Waves of fatigue]]]// (2 charges) 
+* //[[[spells#circle-of-death|Circle of death]]]// (3 charges) 
+
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#cause-fear|cause fear]]]//, //[[[spells#circle-of-death|circle of death]]]//, //[[[spells#enervation|enervation]]]//, //[[[spells#ghoul-touch|ghoul touch]]]//, //[[[spells#halt-undead|halt undead]]]//, //[[[spells#waves-of-fatigue|waves of fatigue]]]//; **Cost** 41,000 gp 
+
+----
 ++++ [[# staff-of-passage]]Staff of Passage 
 **Aura** strong varied; **CL** 17th 
 **Slot** none; **Price** 206,900 gp; **Weight** 5 lb. 
-This potent item allows use of the following spells: 
-* Dimension door (1 charge) 
-* Passwall (1 charge) 
-* Phase door (2 charges) 
-* Greater teleport (2 charges) 
-* Astral projection (2 charges) 
-**Requirements** Craft Staff, astral projection, dimension door, greater teleport, passwall, phase door; **Cost** 115,950 gp 
 
+This potent item allows use of the following spells: 
+* //[[[spells#dimension-door|Dimension door]]]// (1 charge) 
+* //[[[spells#passwall|Passwall]]]// (1 charge) 
+* //[[[spells#phase-door|Phase door]]]// (2 charges) 
+* //[[[spells#teleport-greater|Greater teleport]]]// (2 charges) 
+* //[[[spells#astral-projection|Astral projection]]]// (2 charges) 
+
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#astral-projection|astral projection]]]//, //[[[spells#dimension-door|dimension door]]]//, //[[[spells#teleport-greater|greater teleport]]]//, //[[[spells#passwall|passwall]]]//, //[[[spells#phase-door|phase door]]]//; **Cost** 115,950 gp 
+
+----
 ++++ [[# staff-of-power]]Staff of Power 
 **Aura** Strong varied; **CL** 15th 
 **Slot** none; **Price** 235,000 gp; **Weight** 5 lb. 
+
 The staff of power is a very potent magic item, with offensive and defensive abilities. It is usually topped with a glistening gem, its shaft straight and smooth. It has the following powers: 
-* Magic missile (1 charge) 
-* Ray of enfeeblement (heightened to 5th level) (1 charge) 
-* Continual flame (1 charge) 
-* Levitate (1 charge) 
-* Lightning bolt (heightened to 5th level) (1 charge) 
-* Fireball (heightened to 5th level) (1 charge) 
-* Cone of cold (2 charges) 
-* Hold monster (2 charges) 
-* Wall of force (in a 10-ft.-diameter hemisphere around the caster only) (2 charges) 
-* Globe of invulnerability (2 charges) 
+* //[[[spells#magic-missile|Magic missile]]]// (1 charge) 
+* //[[[spells#ray-of-enfeeblement|Ray of enfeeblement (heightened to 5th level)]]]// (1 charge) 
+* //[[[spells#continual-flame|Continual flame]]]// (1 charge) 
+* //[[[spells#levitate|Levitate]]]// (1 charge) 
+* //[[[spells#lightning-bolt|Lightning bolt (heightened to 5th level)]]]// (1 charge) 
+* //[[[spells#fireball|Fireball (heightened to 5th level)]]]// (1 charge) 
+* //[[[spells#cone-of-cold|Cone of cold]]]// (2 charges) 
+* //[[[spells#hold-monster|Hold monster]]]// (2 charges) 
+* //[[[spells#wall-of-force|Wall of force]]]// (in a 10-ft.-diameter hemisphere around the caster only) (2 charges) 
+* //[[[spells#globe-of-invulnerability|Globe of invulnerability]]]// (2 charges) 
 
 The wielder of a staff of power gains a +2 luck bonus to AC and on saving throws. The staff is also a +2 quarterstaff, and its wielder may use it to smite opponents. If 1 charge is expended (as a free action), the staff causes double damage (x3 on a critical hit) for 1 round. 
 
@@ -232,49 +283,61 @@ A staff of power can be used for a retributive strike, requiring it to be broken
 
 The character breaking the staff has a 50% chance of traveling to another plane of existence, but if he does not, the explosive release of spell energy destroys him. Only certain items, including the staff of the magi and the staff of power, are capable of being used for a retributive strike. 
 
-**Requirements** Craft Staff, Craft Magic Arms and Armor, magic missile, heightened ray of enfeeblement, continual flame, levitate, heightened fireball, heightened lightning bolt, cone of cold, hold monster, wall of force, globe of invulnerability; **Cost** 117,500 gp 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#magic-missile|magic missile]]]//, //[[[spells#ray-of-enfeeblement|heightened ray of enfeeblement]]]//, //[[[spells#continual-flame|continual flame]]]//, //[[[spells#levitate|levitate]]]//, //[[[spells#fireball|heightened fireball]]]//, //[[[spells#lightning-bolt|heightened lightning bolt]]]//, //[[[spells#cone-of-cold|cone of cold]]]//, //[[[spells#hold-monster|hold monster]]]//, //[[[spells#wall-of-force|wall of force]]]//, //[[[spells#globe-of-invulnerability|globe of invulnerability]]]//; **Cost** 117,500 gp 
 
+----
 ++++ [[# staff-of-size-alteration]]Staff of Size Alteration 
-**Aura** Moderate transmutation; **CL** 8th 
+**Aura** Moderate [[[magic#transmutation|transmutation]]]; **CL** 8th 
 **Slot** none; **Price** 26,150 gp; **Weight** 5 lb. 
+
 Stout and sturdy, this staff of dark wood allows use of the following spells: 
-* Enlarge person (1 charge) 
-* Reduce person (1 charge) 
-* Shrink item (2 charges) 
-* Enlarge person, mass (3 charges) 
-* Reduce person, mass (3 charges) 
-**Requirements** Craft Staff, enlarge person, mass enlarge person, reduce person, mass reduce person, shrink item; **Cost** 13,075 gp 
+* //[[[spells#enlarge-person|Enlarge person]]]// (1 charge) 
+* //[[[spells#reduce-person|Reduce person]]]// (1 charge) 
+* //[[[spells#shrink-item|Shrink item]]]// (2 charges) 
+* //[[[spells#enlarge-person-mass|Enlarge person, mass]]]// (3 charges) 
+* //[[[spells#reduce-person-mass|Reduce person, mass]]]// (3 charges) 
 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#enlarge-person|enlarge person]]]//, //[[[spells#enlarge-person-mass|mass enlarge person]]]//, //[[[spells#reduce-person|reduce person]]]//, //[[[spells#reduce-person-mass|mass reduce person]]]//, //[[[spells#shrink-item|shrink item]]]//; **Cost** 13,075 gp 
+
+----
 ++++ [[# staff-of-swarming-insects]]Staff of Swarming Insects 
-**Aura** moderate conjuration; **CL** 9th 
+**Aura** moderate [[[magic#conjuration|conjuration]]]; **CL** 9th 
 **Slot** none; **Price** 22,800 gp; **Weight** 5 lb. 
+
 Made of twisted dark wood with dark spots resembling crawling insects (which occasionally seem to move), this staff allows use of the following spells: 
-* Summon swarm (1 charge) 
-* Insect plague (3 charges) 
-**Requirements** Craft Staff, insect plague, summon swarm; **Cost** 11,400 gp
+* //[[[spells#summon-swarm|Summon swarm]]]// (1 charge) 
+* //[[[spells#insect-plague|Insect plague]]]// (3 charges) 
 
-++++ [[# staff-of-transmutation]]Staff of Transmutation 
-**Aura** strong transmutation; **CL** 13th 
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#insect-plague|insect plague]]]//, //[[[spells#summon-swarm|summon swarm]]]//; **Cost** 11,400 gp
+
+----
+++++ [[# staff-of-[[[magic#transmutation|transmutation]]]]]Staff of Transmutation 
+**Aura** strong [[[magic#transmutation|transmutation]]]; **CL** 13th 
 **Slot** none; **Price** 82,000 gp; **Weight** 5 lb. 
-This staff is generally carved from or decorated with petrified wood and allows use of the following spells: 
-* Expeditious retreat (1 charge) 
-* Alter self (1 charge) 
-* Blink (1 charge) 
-* Polymorph (2 charges) 
-* Baleful polymorph (2 charges) 
-* Disintegrate (3 charges) 
-**Requirements** Craft Staff, alter self, baleful polymorph, blink, disintegrate, expeditious retreat, polymorph; **Cost** 41,000 gp 
 
+This staff is generally carved from or decorated with petrified wood and allows use of the following spells: 
+* //[[[spells#expeditious-retreat|Expeditious retreat]]]// (1 charge) 
+* //[[[spells#alter-self|Alter self]]]// (1 charge) 
+* //[[[spells#blink|Blink]]]// (1 charge) 
+* //[[[spells#polymorph|Polymorph]]]// (2 charges) 
+* //[[[spells#baleful-polymorph|Baleful polymorph]]]// (2 charges) 
+* //[[[spells#disintegrate|Disintegrate]]]// (3 charges) 
+
+**Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#alter-self|alter self]]]//, //[[[spells#baleful-polymorph|baleful polymorph]]]//, //[[[spells#blink|blink]]]//, //[[[spells#disintegrate|disintegrate]]]//, //[[[spells#expeditious-retreat|expeditious retreat]]]//, //[[[spells#polymorph|polymorph]]]//; **Cost** 41,000 gp 
+
+----
 ++++ [[# staff-of-the-woodlands]]Staff of the Woodlands 
 **Aura** moderate varied; **CL** 13th 
 **Slot** none; **Price** 100,400 gp; **Weight** 5 lb. 
-Appearing to have grown naturally into its shape, this oak, ash, or yew staff allows use of the following spells: 
-* Charm animal (1 charge) 
-* Speak with animals (1 charge) 
-* Barkskin (2 charges) 
-* Wall of thorns (3 charges) 
-* Summon nature’s ally VI (3 charges) 
-* Animate plants (4 charges) 
 
-The staff may be used as a weapon, functioning as a +2 quarterstaff. The staff of the woodlands also allows its wielder to pass without trace at will, with no charge cost. These two attributes continue to function after all the charges are expended. 
-**Requirements** Craft Magic Arms and Armor, Craft Staff, animate plants, barkskin, charm animal, pass without trace, speak with animals, summon nature’s ally VI, wall of thorns; **Cost** 50,500 gp
+Appearing to have grown naturally into its shape, this oak, ash, or yew staff allows use of the following spells: 
+* //[[[spells#charm-animal|Charm animal]]]// (1 charge) 
+* //[[[spells#speak-with-animals|Speak with animals]]]// (1 charge) 
+* //[[[spells#barkskin|Barkskin]]]// (2 charges) 
+* //[[[spells#wall-of-thorns|Wall of thorns]]]// (3 charges) 
+* //[[[spells#summon-natures-ally-vi|Summon nature’s ally VI]]]// (3 charges) 
+* //[[[spells#animate-plants|Animate plants]]]// (4 charges) 
+
+The staff may be used as a weapon, functioning as a +2 quarterstaff. The staff of the woodlands also allows its wielder to //[[[spells#pass-without-trace|pass without trace]]]// at will, with no charge cost. These two attributes continue to function after all the charges are expended. 
+
+**Requirements** [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], [[[feats#craft-staff|Craft Staff]]], //[[[spells#animate-plants|animate plants]]]//, //[[[spells#barkskin|barkskin]]]//, //[[[spells#charm-animal|charm animal]]]//, //[[[spells#pass-without-trace|pass without trace]]]//, //[[[spells#speak-with-animals|speak with animals]]]//, //[[[spells#summon-natures-ally-vi|summon nature’s ally VI]]]//, //[[[spells#wall-of-thorns|wall of thorns]]]//; **Cost** 50,500 gp
