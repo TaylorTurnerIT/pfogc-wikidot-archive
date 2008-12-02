@@ -1,4 +1,55 @@
 title:Rings
+++ [[# table-15-11-rings]]Table 15–11: Rings 
+
+||~ Minor||~ Medium||~ Major||~ Ring||~ Market Price|| 
+||01–18|| —|| —||[#ring-of-protection Protection +1]|| 2,000 gp|| 
+||19–28|| —|| —||[#ring-of-feather-falling Feather falling]|| 2,200 gp|| 
+||29–36|| —|| —||[#ring-of-sustenance Sustenance]|| 2,500 gp|| 
+||37–44|| —|| —||[#ring-of-climbing Climbing]|| 2,500 gp|| 
+||45–52|| —|| —||[#ring-of-jumping Jumping]|| 2,500 gp|| 
+||53–60|| —|| —||[#ring-of-swimming Swimming]|| 2,500 gp|| 
+||61–70|| 01–05|| —||[#ring-of-counterspells Counterspells]|| 4,000 gp|| 
+||71–75|| 06–08|| —||[#ring-of-mind-shielding Mind shielding]|| 8,000 gp|| 
+||76–80|| 09–18|| —||[#ring-of-protection Protection +2]|| 8,000 gp|| 
+||81–85|| 19–23|| —||[#ring-of-force-shield Force shield]|| 8,500 gp|| 
+||86–90|| 24–28|| —||[#ring-of-ram Ram]|| 8,600 gp|| 
+||—|| 29–34|| —||[#ring-of-climbing-improved Climbing, improved]|| 10,000 gp|| 
+||—|| 35–40|| —||[#ring-of-jumping-improved Jumping, improved]|| 10,000 gp|| 
+||—|| 41–46|| —||[#ring-of-swimming-improved Swimming, improved]|| 10,000 gp|| 
+||91–93|| 47–50|| —||[#ring-of-animal-friendship Animal friendship]|| 10,800 gp|| 
+||94–96|| 51–56|| 01–02||[#ring-of-energy-resistance Energy resistance, minor]|| 12,000 gp|| 
+||97–98|| 57–61|| —||[#ring-of-chameleon-power Chameleon power]|| 12,700 gp|| 
+||99–100|| 62–66|| —||[#ring-of-water-walking Water walking]|| 15,000 gp|| 
+||—|| 67–71|| 03–07||[#ring-of-protection Protection +3]|| 18,000 gp|| 
+||—|| 72–76|| 08–10||[#ring-of-spell-storing Spell storing, minor]|| 18,000 gp|| 
+||—|| 77–81|| 11–15||[#ring-of-invisibility Invisibility]|| 20,000 gp|| 
+||—|| 82–85|| 16–19||[#ring-of-wizardry Wizardry (I)]|| 20,000 gp|| 
+||—|| 86–90|| 20–25||[#ring-of-evasion Evasion]|| 25,000 gp|| 
+||—|| 91–93|| 26–28||[#ring-of-xray-vision X-ray vision]|| 25,000 gp|| 
+||—|| 94–97|| 29–32||[#ring-of-blinking Blinking]|| 27,000 gp|| 
+||—|| 98–100|| 33–39||[#ring-of-energy-resistance Energy resistance, major]|| 28,000 gp|| 
+||—|| —|| 40–49||[#ring-of-protection Protection +4]|| 32,000 gp|| 
+||—|| —|| 50–55||[#ring-of-wizardry Wizardry (II)]|| 40,000 gp|| 
+||—|| —|| 56–60||[#ring-of-freedom-of-movement Freedom of movement]|| 40,000 gp|| 
+||—|| —|| 61–63||[#ring-of-energy-resistance Energy resistance, greater]|| 44,000 gp|| 
+||—|| —|| 64–65||[#ring-of-friend-shield Friend shield (pair)]|| 50,000 gp|| 
+||—|| —|| 66–70||[#ring-of-protection Protection +5]|| 50,000 gp|| 
+||—|| —|| 71–74||[#ring-of-shooting-stars Shooting stars]|| 50,000 gp|| 
+||—|| —|| 75–79||[#ring-of-spell-storing Spell storing]|| 50,000 gp|| 
+||—|| —|| 80–83||[#ring-of-wizardry Wizardry (III)]|| 70,000 gp|| 
+||—|| —|| 84–86||[#ring-of-telekinesis Telekinesis]|| 75,000 gp|| 
+||—|| —|| 87–88||[#ring-of-regeneration Regeneration]|| 90,000 gp|| 
+||—|| —|| 89–91||[#ring-of-spell-turning Spell turning]|| 100,000 gp|| 
+||—|| —|| 92–93||[#ring-of-wizardry Wizardry (IV)]|| 100,000 gp|| 
+||—|| —|| 94||[#ring-of-three-wishes Three wishes]|| 120,000 gp|| 
+||—|| —|| 95||[#ring-of-djinni-calling Djinni calling]|| 125,000 gp|| 
+||—|| —|| 96||[#ring-of-elemental-command Elemental command (air)]|| 200,000 gp|| 
+||—|| —|| 97||[#ring-of-elemental-command Elemental command (earth)]|| 200,000 gp|| 
+||—|| —|| 98||[#ring-of-elemental-command Elemental command (fire)]|| 200,000 gp|| 
+||—|| —|| 99||[#ring-of-elemental-command Elemental command (water)]|| 200,000 gp|| 
+||—|| —|| 100||[#ring-of-spell-storing Spell storing, major]|| 200,000 gp||
+
+
 Rings bestow magical powers upon their wearers. Only a rare few have charges. Anyone can use a ring. 
 
 A character can only effectively wear two magic rings. A third magic ring doesn’t work if the wearer is already wearing two magic rings. 
@@ -399,53 +450,3 @@ On command, this ring gives its possessor the ability to see into and through so
 Using the ring is physically exhausting, causing the wearer 1 point of Constitution damage per minute after the first 10 minutes of use in a single day. 
 
 **Requirements** [[[feats#forge-ring|Forge Ring]]], //[[[spells#true-seeing|true seeing]]]//; Cost 12,500 gp
-
-++ [[# table-15-11-rings]]Table 15–11: Rings 
-
-||~ Minor||~ Medium||~ Major||~ Ring||~ Market Price|| 
-||01–18|| —|| —||[#ring-of-protection Protection +1]|| 2,000 gp|| 
-||19–28|| —|| —||[#ring-of-feather-falling Feather falling]|| 2,200 gp|| 
-||29–36|| —|| —||[#ring-of-sustenance Sustenance]|| 2,500 gp|| 
-||37–44|| —|| —||[#ring-of-climbing Climbing]|| 2,500 gp|| 
-||45–52|| —|| —||[#ring-of-jumping Jumping]|| 2,500 gp|| 
-||53–60|| —|| —||[#ring-of-swimming Swimming]|| 2,500 gp|| 
-||61–70|| 01–05|| —||[#ring-of-counterspells Counterspells]|| 4,000 gp|| 
-||71–75|| 06–08|| —||[#ring-of-mind-shielding Mind shielding]|| 8,000 gp|| 
-||76–80|| 09–18|| —||[#ring-of-protection Protection +2]|| 8,000 gp|| 
-||81–85|| 19–23|| —||[#ring-of-force-shield Force shield]|| 8,500 gp|| 
-||86–90|| 24–28|| —||[#ring-of-ram Ram]|| 8,600 gp|| 
-||—|| 29–34|| —||[#ring-of-climbing-improved Climbing, improved]|| 10,000 gp|| 
-||—|| 35–40|| —||[#ring-of-jumping-improved Jumping, improved]|| 10,000 gp|| 
-||—|| 41–46|| —||[#ring-of-swimming-improved Swimming, improved]|| 10,000 gp|| 
-||91–93|| 47–50|| —||[#ring-of-animal-friendship Animal friendship]|| 10,800 gp|| 
-||94–96|| 51–56|| 01–02||[#ring-of-energy-resistance Energy resistance, minor]|| 12,000 gp|| 
-||97–98|| 57–61|| —||[#ring-of-chameleon-power Chameleon power]|| 12,700 gp|| 
-||99–100|| 62–66|| —||[#ring-of-water-walking Water walking]|| 15,000 gp|| 
-||—|| 67–71|| 03–07||[#ring-of-protection Protection +3]|| 18,000 gp|| 
-||—|| 72–76|| 08–10||[#ring-of-spell-storing Spell storing, minor]|| 18,000 gp|| 
-||—|| 77–81|| 11–15||[#ring-of-invisibility Invisibility]|| 20,000 gp|| 
-||—|| 82–85|| 16–19||[#ring-of-wizardry Wizardry (I)]|| 20,000 gp|| 
-||—|| 86–90|| 20–25||[#ring-of-evasion Evasion]|| 25,000 gp|| 
-||—|| 91–93|| 26–28||[#ring-of-xray-vision X-ray vision]|| 25,000 gp|| 
-||—|| 94–97|| 29–32||[#ring-of-blinking Blinking]|| 27,000 gp|| 
-||—|| 98–100|| 33–39||[#ring-of-energy-resistance Energy resistance, major]|| 28,000 gp|| 
-||—|| —|| 40–49||[#ring-of-protection Protection +4]|| 32,000 gp|| 
-||—|| —|| 50–55||[#ring-of-wizardry Wizardry (II)]|| 40,000 gp|| 
-||—|| —|| 56–60||[#ring-of-freedom-of-movement Freedom of movement]|| 40,000 gp|| 
-||—|| —|| 61–63||[#ring-of-energy-resistance Energy resistance, greater]|| 44,000 gp|| 
-||—|| —|| 64–65||[#ring-of-friend-shield Friend shield (pair)]|| 50,000 gp|| 
-||—|| —|| 66–70||[#ring-of-protection Protection +5]|| 50,000 gp|| 
-||—|| —|| 71–74||[#ring-of-shooting-stars Shooting stars]|| 50,000 gp|| 
-||—|| —|| 75–79||[#ring-of-spell-storing Spell storing]|| 50,000 gp|| 
-||—|| —|| 80–83||[#ring-of-wizardry Wizardry (III)]|| 70,000 gp|| 
-||—|| —|| 84–86||[#ring-of-telekinesis Telekinesis]|| 75,000 gp|| 
-||—|| —|| 87–88||[#ring-of-regeneration Regeneration]|| 90,000 gp|| 
-||—|| —|| 89–91||[#ring-of-spell-turning Spell turning]|| 100,000 gp|| 
-||—|| —|| 92–93||[#ring-of-wizardry Wizardry (IV)]|| 100,000 gp|| 
-||—|| —|| 94||[#ring-of-three-wishes Three wishes]|| 120,000 gp|| 
-||—|| —|| 95||[#ring-of-djinni-calling Djinni calling]|| 125,000 gp|| 
-||—|| —|| 96||[#ring-of-elemental-command Elemental command (air)]|| 200,000 gp|| 
-||—|| —|| 97||[#ring-of-elemental-command Elemental command (earth)]|| 200,000 gp|| 
-||—|| —|| 98||[#ring-of-elemental-command Elemental command (fire)]|| 200,000 gp|| 
-||—|| —|| 99||[#ring-of-elemental-command Elemental command (water)]|| 200,000 gp|| 
-||—|| —|| 100||[#ring-of-spell-storing Spell storing, major]|| 200,000 gp||
