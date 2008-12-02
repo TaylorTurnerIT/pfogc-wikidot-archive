@@ -311,7 +311,7 @@ Made of twisted dark wood with dark spots resembling crawling insects (which occ
 **Requirements** [[[feats#craft-staff|Craft Staff]]], //[[[spells#insect-plague|insect plague]]]//, //[[[spells#summon-swarm|summon swarm]]]//; **Cost** 11,400 gp
 
 ----
-++++ [[# staff-of-[[[magic#transmutation|transmutation]]]]]Staff of Transmutation 
+++++ [[# staff-of-transmutation]]Staff of Transmutation 
 **Aura** strong [[[magic#transmutation|transmutation]]]; **CL** 13th 
 **Slot** none; **Price** 82,000 gp; **Weight** 5 lb. 
 
