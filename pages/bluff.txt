@@ -1,4 +1,5 @@
 title:Bluff (Cha)
+parent:skills
 You know how to tell a lie.
 +++ Check
 You can convince others that what you are saying is true. Bluff is an opposed skill check versus your opponent’s Sense Motive skill. If you are actively using Bluff to fool another, with a successful check you convince your opponent that what you are saying is true. Bluff checks are modified depending upon the believability of the lie. The following modifiers are applied to the roll of the creature attempting to tell the lie.
