@@ -345,7 +345,7 @@ Roll on the table below to generate a drawback that (unless otherwise indicated)
 ||73–75|| [#bag-of-devouring Bag of devouring] ||
 ||76–80|| [#mace-of-blood Mace of blood] ||
 ||81–85|| [#robe-of-vermin Robe of vermin] ||
-||86–88|| [periapt-of-foul-rotting Periapt of foul rotting] ||
+||86–88|| [#periapt-of-foul-rotting Periapt of foul rotting] ||
 ||89–92|| [#sword-berserking Sword, berserking] ||
 ||93–96|| [#boots-of-dancing Boots of dancing] ||
 ||97|| [#crystal-hypnosis-ball Crystal hypnosis ball] ||
