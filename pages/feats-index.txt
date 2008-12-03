@@ -1,4 +1,5 @@
 title:Feats Index
+parent:main
 ++ [[# table-6-1-feats]]Table 6–1: Feats
 
 ||||||||~ Feat||~ Prerequisites||~ Benefits||
