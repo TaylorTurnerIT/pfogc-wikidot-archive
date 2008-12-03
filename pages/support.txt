@@ -5,4 +5,7 @@ If it is, then when you have a spare second, click on a banner ad (down at the b
 
 If you are feeling especially generous, consider leaving a tip by hitting the "Donate" button.  I will sincerely appreciate any size tip that you leave.  
 
+[[iframe http://pfogc.com/local--files/nav:side/Tipjar%20Button
+frameborder="0" scrolling="no" width="90" height="30"]]
+
 Drop me a line (via the contact link at the top) and tell me what is useful, and what you would like to see added.  I'll put it on my to-do list.
