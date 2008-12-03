@@ -1,5 +1,5 @@
 title:Skill Basics
-parent:classes
+parent:skills
 Skills represent some of the more mundane abilities your character possesses. As your character advances in level, you can gain new skills and your existing skills improve.
 
 [[div style="float:right; width: 25%; padding: 0 2%"]]
