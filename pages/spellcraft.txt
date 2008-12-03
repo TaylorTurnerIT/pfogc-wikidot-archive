@@ -1,4 +1,5 @@
 title:Spellcraft (Int)
+parent:skills
 You are skilled at the art of casting spells and can identify spells as they are being cast. You can also use this skill to avoid losing your spell if you are damaged or distracted while casting.
 +++ Check
 Spellcraft is used whenever your knowledge and skill of the technical art of casting a spell comes into question. The DC of this check varies depending upon the task at hand. If you are casting a spell, and you succeed at the check, you may continue casting the spell as normal. If the check fails, the spell is wasted. Use the same DCs for any Spellcraft checks made due to distraction while concentrating on a spell or effect. 
