@@ -1,4 +1,6 @@
 title:Druid
+[[div style="float:right; width: 70%; padding: 0 2%"]]
+
 ||~         ||~         ||~ ||~ ||~ ||~ ||||||||||||||||||||~ Spells Per Day||
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ 0th||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||~ 7th||~ 8th||~ 9th||
 ||1st||+0||+2||+0||+2||Nature bond, nature sense, orisons, wild empathy||3||1||—||—||—||—||—||—||—||—||
@@ -21,6 +23,7 @@ title:Druid
 ||18th||+13/+8/+3||+11||+6||+11||Wild shape (8/day)||4||4||4||4||4||4||4||3||3||2||
 ||19th||+14/+9/+4||+11||+6||+11|| ||4||4||4||4||4||4||4||4||3||3||
 ||20th||+15/+10/+5||+12||+6||+12||Wild shape (at will)||4||4||4||4||4||4||4||4||4||4||
+[[/div]]
 
 ++++ Alignment
 Neutral good, lawful neutral, neutral, chaotic neutral, or neutral evil.
