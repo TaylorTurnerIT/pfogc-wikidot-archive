@@ -1,4 +1,5 @@
 title:Escape Artist (Dex; Armor Check Penalty)
+parent:skills
 Your training allows you to slip bonds and escape from grapples.
 +++ Check
 The table below gives the DCs to escape various forms of restraints.
