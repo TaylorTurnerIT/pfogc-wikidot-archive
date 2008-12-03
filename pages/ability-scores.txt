@@ -1,4 +1,5 @@
 title:Ability Scores
+parent:basicsracesdescription
 [[div style="float:right; width: 30%; padding: 0 2%"]]
 ++ [[# table-2-1]]Table 2-1: Ability Score Costs
 
