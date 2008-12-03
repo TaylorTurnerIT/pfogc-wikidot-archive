@@ -1,4 +1,5 @@
 title:Disable Device (Dex; Armor Check Penalty; Trained Only)
+parent:skills
 You are skilled at disarming traps and opening locks. In addition, this skill lets you sabotage simple mechanical devices, such as catapults, wagon wheels, and doors. 
 +++ Check
 When disarming a trap or other device, the Disable Device check is made secretly, so that you don’t necessarily know whether you’ve succeeded. 
