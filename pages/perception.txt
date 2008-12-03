@@ -1,4 +1,5 @@
 title:Perception (Wis)
+parent:skills
 Your senses allow you to notice fine details and alert you to danger. Perception covers all five senses, including sight, sound, touch, taste, and smell.
 +++ Check
 Perception has a number of uses, the most common of which is an opposed check versus an opponent’s Stealth check to avoid being surprised. If you are successful, you notice the opponent and can react accordingly. If you fail, your opponent can take a variety of actions, including sneaking past you and attacking you. 
