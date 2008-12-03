@@ -1,4 +1,5 @@
 title:Bard
+parent:classes
 [[div style="float:right; width: 65%; padding: 0 2%"]]
 ++ Table 4–3: Bard
 ||~         ||~         ||~ ||~ ||~ ||~ ||||||||||||~ Spells Per Day||
