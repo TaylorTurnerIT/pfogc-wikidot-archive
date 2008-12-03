@@ -1,4 +1,5 @@
 title:Climb (Str; Armor Check Penalty)
+parent:skills
 You are skilled at scaling vertical surfaces, from smooth city walls to rocky cliffs.
 +++ Check
 With a successful Climb check, you can advance up, down, or across a slope, a wall, or some other steep incline (or even a ceiling with handholds) at onequarter your normal speed. A slope is considered to be any incline at an angle measuring less than 60 degrees; a wall is any incline at an angle measuring 60 degrees or more.
