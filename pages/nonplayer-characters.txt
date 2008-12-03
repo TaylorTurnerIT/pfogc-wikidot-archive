@@ -1,4 +1,5 @@
 title:Non-Player Characters
+parent:classes
 Aside from the players, everyone else in the game world is a non-player character (NPC). These characters are designed and controlled by the GM to fill every role from noble king to simple baker. While some of these characters use player classes, most rely upon simple NPC classes, allowing them to be easily generated. The following rules govern all of the NPC classes and include information on generating quick NPCs for an evening’s game. 
 
 
