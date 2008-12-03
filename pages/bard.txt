@@ -1,8 +1,6 @@
 title:Bard
-Table 4–3: Bard
-
-
-
+[[div style="float:right; width: 60%; padding: 0 2%"]]
+++ Table 4–3: Bard
 ||~         ||~         ||~ ||~ ||~ ||~ ||||||||||||~ Spells Per Day||
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
 ||1st||+0||+0||+2||+2||Bardic knowledge, bardic performance,cantrips, countersong, distraction, fascinate, inspire courage +1||1||—||—||—||—||—||
@@ -25,7 +23,7 @@ Table 4–3: Bard
 ||18th||+13/+8/+3||+6||+11||+11||Mass suggestion||5||5||5||5||4||3||
 ||19th||+14/+9/+4||+6||+11||+11||Jack of all trades||5||5||5||5||5||4||
 ||20th||+15/+10/+5||+6||+12||+12||Deadly performance||5||5||5||5||5||5||
-
+[[/div]]
 
 
 ++++ Alignment
