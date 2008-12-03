@@ -1,4 +1,5 @@
 title:Prestige Classes
+parent:classes
 Prestige classes offer a new form of multiclassing. 
 
 Unlike the basic classes, characters must meet specific requirements before they can take their first level of a prestige class. If a character does not meet the Requirements for a prestige class before gaining any benefits of that level, that character cannot take that prestige class. Characters that take levels in prestige classes do not gain any favored class bonuses for those levels. 
