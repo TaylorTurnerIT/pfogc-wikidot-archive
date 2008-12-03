@@ -745,7 +745,7 @@ Each time a card is taken from the deck, it is replaced (making it possible to d
 ||Sun|| XIX. The Sun|| King of diamonds|| Gain beneficial medium wondrous item and 50,000 XP.||
 ||Talons|| Queen of pentacles|| Ace of clubs|| All magic items you possess disappear permanently.||
 ||Throne|| Four of staves|| King of hearts|| Gain a +6 bonus on Diplomacy checks plus a small keep.||
-||Vizier|| IX. The Hermit|| Ace of diamonds Know the answer to your next dilemma.||
+||Vizier|| IX. The Hermit|| Ace of diamonds|| Know the answer to your next dilemma.||
 ||The Void|| Eight of swords|| King of clubs|| Body functions, but soul is trapped elsewhere.||
 
 //Balance:// The character must change to a radically different alignment. If the character fails to act according to the new alignment, she gains a negative level.  
