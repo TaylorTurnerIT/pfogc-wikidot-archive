@@ -1,24 +1,6 @@
 title:Special Magic Items
 + [[# intelligent-items]]INTELLIGENT ITEMS 
-
-Magic items sometimes have intelligence of their own. Magically imbued with sentience, these items think and feel the same way characters do and should be treated as NPCs. Intelligent items have extra abilities and sometimes extraordinary powers and special purposes. Only permanent magic items (as opposed to single-use items or those with charges) can be intelligent. (This means that potions, scrolls, and wands, among other items, are never intelligent.) In general, less than 1% of magic items have intelligence. 
-
-Intelligent items can actually be considered creatures because they have Intelligence, Wisdom, and Charisma scores. Treat them as constructs. Intelligent items often have the ability to illuminate their surroundings at will (as magic weapons do); many cannot see otherwise. 
-
-Unlike most magic items, intelligent items can activate their own powers without waiting for a command word from their owner. Intelligent items act during their owner’s turn in the initiative order. 
-
-++ [[# designing-an-intelligent-item]]Designing an Intelligent Item 
-
-Creating a magic item with intelligence follows these simple guidelines. Intelligent items must have an alignment, mental ability scores, languages, senses, and at least one other special ability. These statistics and abilities can be improved during creation, increasing the item’s overall cost. Many of these abilities add to an items Ego score. Intelligent items with high Ego scores are difficult to control and can sometimes take control of their owner, making them dangerous to possess. 
-
-An intelligent magic item has a base cost increase of 500 gp. When determining the total value of an intelligent item, add this cost to the cost of all of its additional abilities gained through being intelligent, before adding them to the magic item’s base cost. 
-
-++ [[# intelligent-item-alignment]]Intelligent Item Alignment 
-
-Any item with intelligence has an alignment. Note that intelligent weapons already have alignments, either stated or by implication. If you’re generating a random intelligent weapon, that weapon’s alignment must fit with any alignmentoriented special abilities it has. 
-
-Any character whose alignment does not correspond to that of the item (except as noted by the asterisks on the table) gains one negative level if he or she so much as picks up the item. Although this negative level never results in actual level loss, it remains as long as the item is in hand and cannot be overcome in any way (including restoration spells). This negative level is cumulative with any other penalties the item might place on inappropriate wielders. Items with Ego scores (see below) of 20 to 29 bestow two negative levels. Items with Ego scores of 30 or higher bestow three negative levels. 
-
+[[div style="float:right; width: 25%; padding: 0 2%"]]
 ++ [[# table-15-19-intelligent-item-alignment]]Table 15–19: Intelligent Item Alignment
 ||~ d%||~ Alignment of Item||
 ||01–10|| Chaotic good||
@@ -31,10 +13,6 @@ Any character whose alignment does not correspond to that of the item (except as
 ||81–90|| Neutral good^^*^^||
 ||91–100|| Neutral||
 ||||^^*^^ The item can also be used by any character whose alignment corresponds to the non-neutral portion of the item’s alignment.||
-
-++ [[# intelligent-item-ability-scores]]Intelligent Item Ability Scores 
-
-Intelligent magic items possess all three mental ability scores, Intelligence, Wisdom, and Charisma. Each one of these ability scores begins at a value of 10, but can be increased to as high as 20. Table 15–20 shows the cost to increase one of the item’s ability scores. This cost must be paid for each ability score raised above 10. For example, an intelligent magic item with a 15 Intelligence, 12 Wisdom, and 10 Charisma would cost at least 2,400 gp more than the base item (including the 500 gp for being an intelligent item). 
 
 ++ [[# table-15-20-intelligent-item-ability-scores]]Table 15–20: Intelligent Item Ability Scores 
 
@@ -50,13 +28,52 @@ Intelligent magic items possess all three mental ability scores, Intelligence, W
 ||18|| +4,000 gp|| +4 ||
 ||19|| +5,200 gp|| +4 ||
 ||20|| +8,000 gp|| +5 ||
+[[/div]]
+Magic items sometimes have intelligence of their own. Magically imbued with sentience, these items think and feel the same way characters do and should be treated as NPCs. Intelligent items have extra abilities and sometimes extraordinary powers and special purposes. Only permanent magic items (as opposed to single-use items or those with charges) can be intelligent. (This means that potions, scrolls, and wands, among other items, are never intelligent.) In general, less than 1% of magic items have intelligence. 
+
+Intelligent items can actually be considered creatures because they have Intelligence, Wisdom, and Charisma scores. Treat them as constructs. Intelligent items often have the ability to illuminate their surroundings at will (as magic weapons do); many cannot see otherwise. 
+
+Unlike most magic items, intelligent items can activate their own powers without waiting for a command word from their owner. Intelligent items act during their owner’s turn in the initiative order. 
+
+++ [[# designing-an-intelligent-item]]Designing an Intelligent Item 
+
+Creating a magic item with intelligence follows these simple guidelines. Intelligent items must have an alignment, mental ability scores, languages, senses, and at least one other special ability. These statistics and abilities can be improved during creation, increasing the item’s overall cost. Many of these abilities add to an items Ego score. Intelligent items with high Ego scores are difficult to control and can sometimes take control of their owner, making them dangerous to possess. 
+
+An intelligent magic item has a base cost increase of 500 gp. When determining the total value of an intelligent item, add this cost to the cost of all of its additional abilities gained through being intelligent, before adding them to the magic item’s base cost. 
+
+++ [[# intelligent-item-alignment]]Intelligent Item Alignment 
+
+
+Any item with intelligence has an alignment. Note that intelligent weapons already have alignments, either stated or by implication. If you’re generating a random intelligent weapon, that weapon’s alignment must fit with any alignmentoriented special abilities it has. 
+
+Any character whose alignment does not correspond to that of the item (except as noted by the asterisks on the table) gains one negative level if he or she so much as picks up the item. Although this negative level never results in actual level loss, it remains as long as the item is in hand and cannot be overcome in any way (including restoration spells). This negative level is cumulative with any other penalties the item might place on inappropriate wielders. Items with Ego scores (see below) of 20 to 29 bestow two negative levels. Items with Ego scores of 30 or higher bestow three negative levels. 
+
+++ [[# intelligent-item-ability-scores]]Intelligent Item Ability Scores 
+
+
+Intelligent magic items possess all three mental ability scores, Intelligence, Wisdom, and Charisma. Each one of these ability scores begins at a value of 10, but can be increased to as high as 20. Table 15–20 shows the cost to increase one of the item’s ability scores. This cost must be paid for each ability score raised above 10. For example, an intelligent magic item with a 15 Intelligence, 12 Wisdom, and 10 Charisma would cost at least 2,400 gp more than the base item (including the 500 gp for being an intelligent item). 
+
 
 ++ [[# languages-spoken-by-item]]Languages Spoken by Item 
 
 Like a character, an intelligent item understands Common plus one additional language per point of Intelligence bonus. Choose appropriate languages, taking into account the item’s origin and purposes. If the item does not possess speech, it can still read and understand the languages it knows. 
 
 ++ [[# senses-and-communication]]Senses and Communication 
+[[div style="float:right; width: 35%; padding: 0 2%"]]
+++ [[# table-15-21-intelligent-item-communication-and-senses]]Table 15–21: Intelligent Item Communication and Senses 
 
+||~ Ability ||~ Base Price Modifier ||~ Ego Modifier ||
+||Empathy|| —|| —|| 
+||Speech|| +500 gp|| — ||
+||Telepathy|| +1,000 gp|| +1 ||
+||Senses (30 ft.)|| —|| — ||
+||Senses (60 ft.)|| +500 gp|| — ||
+||Senses (120 ft.)|| +1,000 gp|| — ||
+||Darkvision|| +500 gp|| — ||
+||Blindsense|| +2,000 gp|| +1 ||
+||Read languages|| +1,000 gp|| +1 ||
+||Read magic|| +2,000 gp|| +1  ||
+[[/div]]
 Every intelligent magic item begins with the ability to see and hear within 30 feet, as well as the ability to communicate empathically with its owner. Empathy only allows the item to encourage or discourage certain actions through urges and emotions. Additional forms of communication and better senses increase the item’s cost and Ego score, as noted on Table 15–21. 
 
 **Empathy (Su):** Empathy allows the item to encourage or discourage certain actions by communicating emotions and urges. It does not allow for verbal communication. 
@@ -71,24 +88,9 @@ Every intelligent magic item begins with the ability to see and hear within 30 f
 
 **//[[[spells#read-magic|Read Magic]]]// (Sp):** An intelligent magic item with this ability can read magical writings and scrolls as if through read magic. This ability does not allow the magic item to activate scrolls or other items. An intelligent magic item can suppress and resume this ability as a free action. 
 
-++ [[# table-15-21-intelligent-item-communication-and-senses]]Table 15–21: Intelligent Item Communication and Senses 
 
-||~ Ability ||~ Base Price Modifier ||~ Ego Modifier ||
-||Empathy|| —|| —|| 
-||Speech|| +500 gp|| — ||
-||Telepathy|| +1,000 gp|| +1 ||
-||Senses (30 ft.)|| —|| — ||
-||Senses (60 ft.)|| +500 gp|| — ||
-||Senses (120 ft.)|| +1,000 gp|| — ||
-||Darkvision|| +500 gp|| — ||
-||Blindsense|| +2,000 gp|| +1 ||
-||Read languages|| +1,000 gp|| +1 ||
-||Read magic|| +2,000 gp|| +1  ||
 
-++ [[# intelligent-item-powers]]Intelligent Item Powers 
-
-Each intelligent item should possess at least one power, although more powerful items might posses a host of powers. To find the item’s specific powers, choose or roll on Table 15–22. All powers function at the direction of the item, although intelligent items generally follow the wishes of their owner. Activating a power or concentrating on an active one is a standard action the item takes. The caster level for these effects is equal to the item’s caster level. Save DC’s are based off the item’s highest mental ability score. 
-
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-15-22-intelligent-item-powers]]Table 15–22: Intelligent Item Powers
 
 ||~ d%||~ Item Power||~ Base Price Modifier||~ Ego Modifier ||
@@ -96,7 +98,7 @@ Each intelligent item should possess at least one power, although more powerful 
 ||11–20|| Item can cast a 1st-level spell 3/day|| +1,200 gp|| +1 ||
 ||21–25|| Item can use magic aura on itself at will|| +2,000 gp|| +1 ||
 ||26–35|| Item can cast a 2nd-level spell 1/day|| +2,400 gp|| +1 ||
-||36–45|| Item has 5 ranks in one skill^^*^^|| +2,500|| gp +1 ||
+||36–45|| Item has 5 ranks in one skill^^*^^|| +2,500 gp|| +1 ||
 ||46–50|| Item can sprout limbs and move with a speed of 10 feet|| +5,000 gp|| +1 ||
 ||51–55|| Item can cast a 3rd-level spell 1/day|| +6,000 gp|| +1 ||
 ||56–60|| Item can cast a 2nd-level spell 3/day|| +7,200 gp|| +1 ||
@@ -108,6 +110,12 @@ Each intelligent item should possess at least one power, although more powerful 
 ||91–95|| Item can cast a 3rd-level spell 3/day|| +18,000 gp|| +2 ||
 ||96–100|| Item can cast a 4th-level spell 3/day|| +33,600 gp|| +2||
 |||||||| ^^*^^ Intelligent items can only possess Intelligence-, Wisdom-, or Charisma-based skills, unless they possess also possess some form of movement.  ||
+[[/div]]
+++ [[# intelligent-item-powers]]Intelligent Item Powers 
+
+Each intelligent item should possess at least one power, although more powerful items might posses a host of powers. To find the item’s specific powers, choose or roll on Table 15–22. All powers function at the direction of the item, although intelligent items generally follow the wishes of their owner. Activating a power or concentrating on an active one is a standard action the item takes. The caster level for these effects is equal to the item’s caster level. Save DC’s are based off the item’s highest mental ability score. 
+
+
 
 ++ [[# special-purpose-items]]Special Purpose Items 
 
@@ -135,6 +143,7 @@ Table 15–23 has a number of sample purposes that a magic item might possess. I
 
 A dedicated power operates only when an intelligent item is in pursuit of its special purpose. This determination is always made by the item. It should always be easy and straightforward to see how the ends justify the means. Unlike its other powers, an intelligent item can refuse to use its dedicated powers even if the owner is dominant (see Items Against Characters, below). The caster level for these effects is equal to the item’s caster level. Save DC’s are based off the item’s highest mental ability score. 
 
+[[div style="float:right; width: 65%; padding: 0 2%"]]
 ++ [[# table-15-24-special-purpose-item-dedicated-powers]]Table 15–24: Special Purpose Item Dedicated Powers 
 
 ||~ d% ||~ Dedicated Power||~ Base Price Modifier||~ Ego Modifier ||
@@ -145,11 +154,17 @@ A dedicated power operates only when an intelligent item is in pursuit of its sp
 ||66–80|| Item can use a 6th-level spell at will|| +132,000 gp|| +2 ||
 ||81–95|| Item can use a 7th-level spell at will|| +182,000 gp|| +2 ||
 ||96–100|| Item can use true resurrection on wielder, once per month|| +200,000 gp|| +2 ||
-
+[[/div]]
 ++ [[# item-ego]]Item Ego 
 
 Ego is a measure of the total power and force of personality that an item possesses. An item’s Ego score is the sum of all of its Ego modifiers plus an additional bonus for the cost of the base magic item (excluding the cost of all of the intelligent item enhancements). An item’s Ego score helps determine whether the item or the character is dominant in their relationship, as detailed below. 
 
+++ [[# items-against-characters]]Items Against Characters 
+
+When an item has an Ego of its own, it has a will of its own. The item is absolutely true to its alignment. If the character who possesses the item is not true to that alignment’s goals or the item’s special purpose, personality conf lict—item against character—results. Similarly, any item with an Ego score of 20 or higher always considers itself superior to any character, and a personality conf lict results if the possessor does not always agree with the item. 
+
+When a personality conf lict occurs, the possessor must make a Will saving throw (DC = item’s Ego). If the possessor succeeds, she is dominant. If she fails, the item is dominant. Dominance lasts for one day or until a critical situation occurs (such as a major battle, a serious threat to either the item or the character, and so on). Should an item gain dominance, it resists the character’s desires and demands concessions such as any of the following. 
+[[div style="float:right; width: 30%; padding: 0 2%"]]
 ||~ Base Magic Item Value||~ Ego Modifier ||
 ||Up to 1,000 gp|| — ||
 ||1,001 gp to 5,000 gp|| +1 ||
@@ -159,13 +174,7 @@ Ego is a measure of the total power and force of personality that an item posses
 ||50,001 gp to 100,000 gp|| +6 ||
 ||100,001 gp to 200,000 gp|| +8 ||
 ||200,001 gp and higher|| +12 ||
-
-++ [[# items-against-characters]]Items Against Characters 
-
-When an item has an Ego of its own, it has a will of its own. The item is absolutely true to its alignment. If the character who possesses the item is not true to that alignment’s goals or the item’s special purpose, personality conf lict—item against character—results. Similarly, any item with an Ego score of 20 or higher always considers itself superior to any character, and a personality conf lict results if the possessor does not always agree with the item. 
-
-When a personality conf lict occurs, the possessor must make a Will saving throw (DC = item’s Ego). If the possessor succeeds, she is dominant. If she fails, the item is dominant. Dominance lasts for one day or until a critical situation occurs (such as a major battle, a serious threat to either the item or the character, and so on). Should an item gain dominance, it resists the character’s desires and demands concessions such as any of the following. 
-
+[[/div]]
 * Removal of associates or items whose alignment or personality is distasteful to the item. 
 * The character divesting herself of all other magic items or items of a certain type. 
 * Obedience from the character so the item can direct where they go for its own purposes. 
@@ -197,6 +206,7 @@ While many of these items still have a function, they either do not work as inte
 
 **Removing Cursed Items:** While some cursed items can be simple discarded, others force a compulsion upon the user to keep the item, no matter the costs. Others reappear even if discarded or are impossible to throw away. These items can only be discarded after the character or item is targeted by a remove curse or similar magic. The DC of the caster level check to undo the curse is equal to 10 + the item’s caster level. If the spell is successful, the item can be discarded on the following round, but the curse reasserts itself if the item is used again. 
 
+[[div style="float:right; width: 30%; padding: 0 2%"]]
 ++ [[# table-15-25-common-item-curses]]Table 15–25: Common Item Curses 
 
 ||~ d%||~ Curse ||
@@ -207,7 +217,7 @@ While many of these items still have a function, they either do not work as inte
 ||61–75 ||Drawback ||
 ||76–90 ||Completely different effect ||
 ||91–100 ||Substitute specific cursed item  ||
-
+[[/div]]
 ++ [[# common-cursed-item-effects]]Common Cursed Item Effects 
 
 The following are some of the most common cursed item effects. GMs should feel free to invent new cursed item effects to fit a specific item. 
@@ -221,7 +231,7 @@ The following are some of the most common cursed item effects. GMs should feel f
 //Unreliable:// Each time the item is activated, there is a 5% chance (01–05 on d%) that it does not function. 
 
 //Dependent:// The item only functions in certain situations. To determine what the situation is, either select a situation or roll on the following table. 
-
+[[div style="float:right; width: 30%; padding: 0 2%"]]
 ||~ d%||~ Situation ||
 ||01–03|| Temperature below freezing ||
 ||04–05|| Temperature above freezing ||
@@ -243,6 +253,7 @@ The following are some of the most common cursed item effects. GMs should feel f
 ||96|| In the hands of a creature of particular gender ||
 ||97–99|| On nonholy days or during particular astrological events ||
 ||100|| More than 100 miles from a particular site ||
+[[/div]]
 
 //Uncontrolled:// An uncontrolled item occasionally activates at random times. Roll d% every day. On a result of 01–05 the item activates at some random point during that day. 
 
@@ -308,11 +319,7 @@ Roll on the table below to generate a drawback that (unless otherwise indicated)
 ||100|| Either pick one of the above that’s appropriate or create a drawback specifically for that item. ||
 
 + [[# specific-cursed-items]]SPECIFIC CURSED ITEMS 
-
-The following are provided as specific examples of cursed items. Instead of prerequisites, each cursed item is associated with one or more ordinary magic items, whose creation might result in the cursed item. Cursed items can be sold, if the curse is not known to the buyer, as if they were the item they appear to be. Deceiving a buyer in this way is often considered a severe crime. 
-
-Cursed suits of armor and weapons can actually come in many forms and the examples listed here are merely the most common. For example, a cursed –2 sword, might appear as a +3 shortsword or a +1 dagger, with a similar negative instead of the listed –2. 
-
+[[div style="float:right; width: 30%; padding: 0 2%"]]
 ++ [[# table-15-26-specific-cursed-items]]Table 15–26: Specific Cursed Items
 
 ||~ d%||~ Item ||
@@ -345,6 +352,11 @@ Cursed suits of armor and weapons can actually come in many forms and the exampl
 ||98|| Necklace of strangulation ||
 ||99|| Poisonous cloak ||
 ||100|| Scarab of death ||
+[[/div]]
+The following are provided as specific examples of cursed items. Instead of prerequisites, each cursed item is associated with one or more ordinary magic items, whose creation might result in the cursed item. Cursed items can be sold, if the curse is not known to the buyer, as if they were the item they appear to be. Deceiving a buyer in this way is often considered a severe crime. 
+
+Cursed suits of armor and weapons can actually come in many forms and the examples listed here are merely the most common. For example, a cursed –2 sword, might appear as a +3 shortsword or a +1 dagger, with a similar negative instead of the listed –2. 
+
 
 ----
 ++++ [[# amulet-of-inescapable-location]]Amulet of Inescapable Location 
