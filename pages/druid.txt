@@ -1,4 +1,5 @@
 title:Druid
+parent:classes
 [[div style="float:right; width: 70%; padding: 0 2%"]]
 [[size xx-small]]
 ||~         ||~         ||~ ||~ ||~ ||~ ||||||||||||||||||||~ Spells Per Day||
