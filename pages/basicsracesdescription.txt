@@ -1,4 +1,5 @@
 title:Basics, Races and Description
+parent:main
 [[div style="float:left; width: 25%; padding: 0 2%"]]
 ++ [[[Ability Scores|Basics - Ability Scores]]]
 * [[[ability-scores#determine-bonuses|Determine Bonuses]]]
