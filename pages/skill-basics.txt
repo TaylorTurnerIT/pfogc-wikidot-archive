@@ -1,22 +1,7 @@
 title:Skill Basics
 Skills represent some of the more mundane abilities your character possesses. As your character advances in level, you can gain new skills and your existing skills improve.
 
-[[# acquiring-skills]]
-+++ Acquiring Skills
-At first level, your character gains a number of skill points dependent upon your class plus your Intelligence modifier. At every level after that, you gain additional skill points. These skill points can be spent to purchase ranks of any skill, but you can only acquire a number of ranks in a specific skill equal to your total Hit Dice. In addition, each class has a number of  favored skills, called class skills. Your character is most proficient in these skills, as they represent part of his professional training and constant practice. You gain a +3 bonus on all class skills that you put ranks into. If you have more than one class and both grant you a class skill bonus, these bonuses do not stack.
-The number of skill ranks you gain when taking a level in one of the base classes is shown on table 5–1. Humans gain one additional skill point per class level. Character’s who take levels in their favored class can also chose to gain 1 additional skill point. At each level after 1st, you gain a number of skill ranks dependant upon your class. If you select a level in a new class, all of its class skills are automatically added to your list of class skills, and you gain a +3 bonus on these skills if you have ranks in them.
-
-[[# skill-checks]]
-+++ Skill Checks
-Whenever your character is required to make a skill check, roll 1d20 and add the appropriate modifier. If the skill is one that you have put ranks into, you are considered trained. Each rank you place in a skill gives you a +1 bonus on checks made using that skill. When making a skill check, add your ranks and the appropriate ability score modifier to a 1d20 check. If the skill is a class skill and you have invested ranks into that skill, you also add +3 to the check. If you are not trained in the skill (and it may be tried untrained) you may attempt the skill using only the bonus (or penalty) provided by the associated ability score modifier. Any racial modifiers apply to all of these rolls. These values are summarized on Table 5–2.
-
-[[# skill-summary]]
-+++ Skill Summary
-The following skill descriptions are either entirely new or altered from recent editions. For a complete summary of all of the skills, see Table 5–4. Some previous skills have been combined into one unified skill. For a summary of these changes, see Table 5–3.
-
-[[# designer-notes-prestige-skills]]
-> +++ Designer Notes: Prestige Skills
-> With the changes to the skill system, the requirements to enter various prestige classes must change as well. Whenever a prestige class calls for a number of skill ranks, you can qualify for the prestige class if you meet that number of ranks –3 if you also have the skill as a class skill. If you do not have the skill as a class skill, you must possess double that number of ranks. For example, a 3.5 prestige class might require eight ranks in Move Silently. In the Pathfinder RPG, it instead requires five ranks of the Stealth skill if Stealth is one of your class skills and ten ranks if it is not.
+[[div style="float:right; width: 25%; padding: 0 2%"]]
 
 [[# table-5-1-skill-points]]
 +++ Table 5–1: Skill Points
@@ -33,6 +18,19 @@ The following skill descriptions are either entirely new or altered from recent 
 ||Sorcerer|| 2 + Int modifier||
 ||Wizard|| 2 + Int modifier||
 
+[[/div]]
+
+
+
+[[# acquiring-skills]]
++++ Acquiring Skills
+At first level, your character gains a number of skill points dependent upon your class plus your Intelligence modifier. At every level after that, you gain additional skill points. These skill points can be spent to purchase ranks of any skill, but you can only acquire a number of ranks in a specific skill equal to your total Hit Dice. In addition, each class has a number of  favored skills, called class skills. Your character is most proficient in these skills, as they represent part of his professional training and constant practice. You gain a +3 bonus on all class skills that you put ranks into. If you have more than one class and both grant you a class skill bonus, these bonuses do not stack.
+
+The number of skill ranks you gain when taking a level in one of the base classes is shown on table 5–1. Humans gain one additional skill point per class level. Character’s who take levels in their favored class can also chose to gain 1 additional skill point. At each level after 1st, you gain a number of skill ranks dependant upon your class. If you select a level in a new class, all of its class skills are automatically added to your list of class skills, and you gain a +3 bonus on these skills if you have ranks in them.
+
+[[# skill-checks]]
+
+[[div style="float:right; width: 45%; padding: 0 2%"]]
 [[# table-5-2-skill-check-bonuses]]
 +++ Table 5–2: Skill Check Bonuses
 ||~ Skill||~ Skill Check is Equal To^^1^^||
@@ -40,7 +38,13 @@ The following skill descriptions are either entirely new or altered from recent 
 ||Trained|| 1d20 + Skill ranks + ability modifier + racial modifier||
 ||Trained Class Skill|| 1d20 + Skill ranks + ability modifier + racial modifier + 3||
 ||||^^1^^ Armor check penalty applies to all Strength and Dexterity-based skill checks.||
+[[/div]]
 
++++ Skill Checks
+Whenever your character is required to make a skill check, roll 1d20 and add the appropriate modifier. If the skill is one that you have put ranks into, you are considered trained. Each rank you place in a skill gives you a +1 bonus on checks made using that skill. When making a skill check, add your ranks and the appropriate ability score modifier to a 1d20 check. If the skill is a class skill and you have invested ranks into that skill, you also add +3 to the check. If you are not trained in the skill (and it may be tried untrained) you may attempt the skill using only the bonus (or penalty) provided by the associated ability score modifier. Any racial modifiers apply to all of these rolls. These values are summarized on Table 5–2.
+
+[[# skill-summary]]
+[[div style="float:right; width: 25%; padding: 0 2%"]]
 [[# table-5-3-altered-skills]]
 +++ Table 5–3: Altered Skills
 ||~ Old Skill||~ New Skill||
@@ -59,6 +63,13 @@ The following skill descriptions are either entirely new or altered from recent 
 ||Spot|| Perception||
 ||Tumble|| Acrobatics||
 ||Use Rope|| —||
+[[/div]]
+
+
+
++++ Skill Summary
+The following skill descriptions are either entirely new or altered from recent editions. For a complete summary of all of the skills, see Table 5–4. Some previous skills have been combined into one unified skill. For a summary of these changes, see Table 5–3.
+
 
 [[# table-5-4-new-skills]]
 +++ Table 5–4: New Skills
@@ -99,3 +110,8 @@ The following skill descriptions are either entirely new or altered from recent 
 ||Swim||C||—||—||C||C||C||—||C||C||—||—||Yes||Str^^1^^||
 ||Use Magic Device||—||C||—||—||—||—||—||—||C||C||—||No||Cha||
 ||||||||||||||||||||||||||||C = Class Skill; ^^1^^Armor check penalty applies||
+
+
+[[# designer-notes-prestige-skills]]
+> +++ Designer Notes: Prestige Skills
+> With the changes to the skill system, the requirements to enter various prestige classes must change as well. Whenever a prestige class calls for a number of skill ranks, you can qualify for the prestige class if you meet that number of ranks –3 if you also have the skill as a class skill. If you do not have the skill as a class skill, you must possess double that number of ranks. For example, a 3.5 prestige class might require eight ranks in Move Silently. In the Pathfinder RPG, it instead requires five ranks of the Stealth skill if Stealth is one of your class skills and ten ranks if it is not.
