@@ -18,6 +18,7 @@ Here are definitions of some terms used in this section.
 
 + [[# arcane-archer]]ARCANE ARCHER 
 
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-12-1-arcane-archer]]Table 12–1: Arcane Archer 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special ||
 ||1st|| +1|| +1|| +1|| +0|| Enhance arrows (magic) ||
@@ -30,6 +31,7 @@ Here are definitions of some terms used in this section.
 ||8th|| +8|| +4|| +4|| +3|| //Hail of arrows// ||
 ||9th|| +9|| +5|| +5|| +3|| Enhance arrows (aligned) ||
 ||10th|| +10|| +5|| +5|| +3|| //Arrow of death// ||
+[[/div]]
 
 **Hit Die:** d10. 
 +++ Requirements
@@ -70,6 +72,7 @@ At 9th level, every nonmagical arrow fired by an arcane archer gains the anarchi
 
 + [[# arcane-trickster]]ARCANE TRICKSTER 
 
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-12-2-arcane-trickster]]Table 12–2: Arcane Trickster 
 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Spells per Day ||
@@ -83,6 +86,7 @@ At 9th level, every nonmagical arrow fired by an arcane archer gains the anarchi
 ||8th|| +4|| +3|| +4|| +4|| Sneak attack +4d6|| +1 level of existing class ||
 ||9th|| +4|| +3|| +5|| +5|| Ranged legerdemain 3/day|| +1 level of existing class ||
 ||10th|| +5|| +3|| +5|| +5|| Sneak attack +5d6, Surprise Spells|| +1 level of existing class ||
+[[/div]]
 
 **Hit Die:** d6. 
 +++ Requirements
@@ -118,6 +122,8 @@ At 7th level, an arcane trickster can use this ability twice per day.
 
 + [[# assassin]]ASSASSIN 
 
+
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-12-3-assassin]]Table 12–3: Assassin 
 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special ||
@@ -131,6 +137,7 @@ At 7th level, an arcane trickster can use this ability twice per day.
 ||8th|| +6|| +3|| +4|| +3|| +4 save against poison, hide in plain sight ||
 ||9th|| +6|| +3|| +5|| +3|| Sneak attack +5d6 ||
 ||10th|| +7|| +3|| +5|| +3|| +5 save against poison, swift death ||
+[[/div]]
 
 **Hit Die:** d8. 
 +++ Requirements
@@ -179,6 +186,8 @@ This ability cannot be used during combat.
 
 + [[# dragon-disciple]]DRAGON DISCIPLE 
 
+
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-12-4-dragon-disciple]]Table 12–4: Dragon Disciple 
  
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Spells Per Day ||
@@ -192,6 +201,7 @@ This ability cannot be used during combat.
 ||8th|| +6|| +4|| +3|| +4|| Ability boost (Int +2), bloodline feat|| — ||
 ||9th|| +6|| +5|| +3|| +5|| Wings|| +1 level of existing arcane spellcasting class ||
 ||10th|| +7|| +5|| +3|| +5|| Blindsense 60 ft., form of the dragon (2/day)|| +1 level of existing arcane spellcasting class ||
+[[/div]]
 
 **Hit Die:** d12. 
 +++ Requirements
@@ -238,9 +248,9 @@ Any opponent the dragon disciple cannot see still has total concealment against 
 
 + [[# duelist]]DUELIST 
 
+
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-12-5-duelist]]Table 12–5: Duelist 
-Base 
-Attack Fort Ref Will 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special ||
 ||1st|| +1|| +0|| +1|| +0|| Canny defense, precise strike ||
 ||2nd|| +2|| +1|| +1|| +1|| Improved reaction +2, parry ||
@@ -252,6 +262,7 @@ Attack Fort Ref Will
 ||8th|| +8|| +3|| +4|| +3|| Improved reaction +4 ||
 ||9th|| +9|| +3|| +5|| +3|| Deflect Arrows, no retreat ||
 ||10th|| +10|| +3|| +5|| +3|| Crippling critical||
+[[/div]]
 
 **Hit Die:** d10. 
 +++ Requirements
@@ -310,6 +321,7 @@ These penalties last for 1 minute, except for ability damage, which must be heal
 
 + [[# eldrich-kinght]]ELDRITCH KNIGHT 
 
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-12-6-eldritch-knight]]Table 12–6: Eldritch Knight 
  
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Spells Per Day ||
@@ -323,6 +335,7 @@ These penalties last for 1 minute, except for ability damage, which must be heal
 ||8th|| +8|| +4|| +3|| +3|| —|| +1 level of existing arcane spellcasting class ||
 ||9th|| +9|| +5|| +3|| +3|| Bonus feat|| +1 level of existing arcane spellcasting class ||
 ||10th|| +10|| +5|| +3|| +3|| Spell critical|| +1 level of existing arcane spellcasting class ||
+[[/div]]
 
 **Hit Die:** d10. 
 +++ Requirements
@@ -351,6 +364,7 @@ If a character had more than one arcane spellcasting class before she became an 
 ----
 + [[# loremaster]]LOREMASTER 
 
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-12-7-loremaster]]Table 12–7: Loremaster 
 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Spells per Day ||
@@ -364,6 +378,7 @@ If a character had more than one arcane spellcasting class before she became an 
 ||8th|| +4|| +3|| +3|| +4|| Bonus language|| +1 level of existing class ||
 ||9th|| +4|| +3|| +3|| +5|| Secret|| +1 level of existing class ||
 ||10th|| +5|| +3|| +3|| +5|| True lore|| +1 level of existing class ||
+[[/div]]
 
 **Hit Die:** d6. 
 +++ Requirements
@@ -391,6 +406,7 @@ All of the following are Class Features of the loremaster prestige class.
 
 **True Lore (Ex):** At 10th level, once per day a loremaster can use her knowledge to gain the effect of a legend lore spell or an analyze dweomer spell. 
 
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# loremaster-secrets]]Loremaster Secrets 
 ||~ Level + Int Modifier||~ Secret||~ Effect ||
 ||1|| Instant mastery|| 4 ranks of a skill in which the character has no ranks ||
@@ -404,10 +420,11 @@ All of the following are Class Features of the loremaster prestige class.
 ||9|| Newfound arcana|| 1 bonus 1st-level spell^^*^^ ||
 ||10|| More newfound arcana|| 1 bonus 2nd-level spell^^*^^||
 ||||||^^*^^ As if gained through having a high ability score.||
-
+[[/div]]
 ----
 + [[# mystic-theurge]]MYSTIC THEURGE 
 
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-12-8-mystic-theurge]]Table 12–8: Mystic Theurge 
 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Spells per Day ||
@@ -421,6 +438,7 @@ All of the following are Class Features of the loremaster prestige class.
 ||8th|| +4|| +3|| +3|| +4|| || +1 level of existing arcane spellcasting class/ +1 level of existing divine spellcasting class ||
 ||9th|| +4|| +3|| +3|| +5|| Combined magic (5th)|| +1 level of existing arcane spellcasting class/ +1 level of existing divine spellcasting class ||
 ||10th|| +5|| +3|| +3|| +5|| Spell synthesis|| +1 level of existing arcane spellcasting class/ +1 level of existing divine spellcasting class ||
+[[/div]]
 
 **Hit Die:** d6. 
 +++ Requirements
@@ -444,6 +462,7 @@ All of the following are features of the mystic theurge prestige class.
 ----
 + [[# pathfinder-chronicler]]Pathfinder Chronicler 
 
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-12-9-pathfinder-chronicler]]Table 12–9: Pathfinder Chronicler 
 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special ||
@@ -457,6 +476,7 @@ All of the following are features of the mystic theurge prestige class.
 ||8th|| +6|| +3|| +4|| +4|| Greater epic tales ||
 ||9th|| +6|| +3|| +5|| +5|| Inspired action (standard) ||
 ||10th|| +7|| +3|| +5|| +5|| Lay of the exalted dead||
+[[/div]]
 
 **Hit Dice:** d8. 
 +++ Requirements
@@ -505,9 +525,9 @@ At 9th level, she can enable an ally to immediately take a standard action inste
 ----
 + [[# shadowdancer]]SHADOWDANCER 
 
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 ++ [[# table-12-10-shadowdancer]]Table 12–10: Shadowdancer 
-Base 
-Attack Fort Ref Will 
+
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special ||
 ||1st|| +0|| +0|| +1|| +0|| Hide in plain sight ||
 ||2nd|| +1|| +1|| +1|| +1|| Evasion, darkvision, uncanny dodge ||
@@ -519,6 +539,7 @@ Attack Fort Ref Will
 ||8th|| +6|| +3|| +4|| +3|| Shadow jump 80 ft. ||
 ||9th|| +6|| +3|| +5|| +3|| Summon shadow ||
 ||10th|| +7|| +3|| +5|| +3|| Shadow jump 160 ft., improved evasion ||
+[[/div]]
 
 **Hit Die:** d8. 
 +++ Requirements
