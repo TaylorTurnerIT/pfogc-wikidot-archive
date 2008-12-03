@@ -1,5 +1,6 @@
 title:Cleric
-++++ Table 4–5: Cleric
+[[div style="float:right; width: 60%; padding: 0 2%"]]
+++ Table 4–5: Cleric
 
 ||~         ||~         ||~ ||~ ||~ ||~ ||||||||||||||||||||~ Spells Per Day||
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ 0th||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||~ 7th||~ 8th||~ 9th||
@@ -23,7 +24,7 @@ title:Cleric
 ||18th||+13/+8/+3||+11||+6||+11|| ||4||4||4||4||4||4||4||3||3||2||
 ||19th||+14/+9/+4||+11||+6||+11|| ||4||4||4||4||4||4||4||4||3||3||
 ||20th||+15/+10/+5||+12||+6||+12||Domain powers||4||4||4||4||4||4||4||4||4||4||
-
+[[/div]]
 ++++ Alignment
 A cleric’s alignment must be within one step of her deity’s, along either the law/chaos axis or the good evil axis.
 ++++ Hit Die
