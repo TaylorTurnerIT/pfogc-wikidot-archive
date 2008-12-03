@@ -1,4 +1,5 @@
 title:Sense Motive (Wis)
+parent:skills
 You are skilled at detecting falsehoods and discerning a creature’s true intentions. 
 +++ Check
 A successful check lets you avoid being bluffed (see the Bluff skill). You can also use this skill to determine when “something is up” (that is, something odd is going on) or to assess someone’s trustworthiness.
