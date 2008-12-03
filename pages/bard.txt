@@ -1,5 +1,5 @@
 title:Bard
-[[div style="float:right; width: 60%; padding: 0 2%"]]
+[[div style="float:right; width: 65%; padding: 0 2%"]]
 ++ Table 4–3: Bard
 ||~         ||~         ||~ ||~ ||~ ||~ ||||||||||||~ Spells Per Day||
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
