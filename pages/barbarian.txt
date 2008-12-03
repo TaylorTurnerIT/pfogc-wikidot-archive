@@ -1,4 +1,5 @@
 title:Barbarian
+[[div style="float:right; width: 60%; padding: 0 2%"]]
 +++ Table 4–2: Barbarian
 ||~ Level||~ [[[combat#base-attack-bonus|Base Attack Bonus]]]||~ [[[combat#fort-save|Fort Save]]]||~ [[[combat#ref-save|Ref Save]]]||~ [[[combat#will-save|Will Save]]]||~ Special||
 ||1st||+1||+2||+0||+0||[#fast-movement Fast movement], [#rage rage]||
@@ -21,7 +22,7 @@ title:Barbarian
 ||18th||+18/+13/+8/+3||+11||+6||+6||[#rage-power Rage power], [#trap-sense trap sense +6]||
 ||19th||+19/+14/+9/+4||+11||+6||+6||[#damage-reduction Damage reduction 5/—]||
 ||20th||+20/+15/+10/+5||+12||+6||+6||[#mighty-rage Mighty rage], [#rage-power rage power]||
-
+[[/div]]
 ++++ Alignment
 Any nonlawful.
 
