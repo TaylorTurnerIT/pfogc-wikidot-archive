@@ -1,6 +1,7 @@
 title:Intimidate (Cha)
 parent:skills
-You can use this skill to frighten your opponents or to get them to act in a way that benefits you. This skill includes verbal threats and displays of prowess. +++++ Check
+You can use this skill to frighten your opponents or to get them to act in a way that benefits you. This skill includes verbal threats and displays of prowess.
++++++ Check
 You can use Intimidate to force an opponent to act friendly toward you for 1d6 × 10 minutes with a successful check. The DC of this check is equal to 10 + the target’s Hit Dice + the target’s Wisdom modifier. If successful, the target will give you information you desire, take actions that do not endanger it, or otherwise offer limited assistance. After the Intimidate expires, the target treats you as unfriendly and may report you to local authorities. If you fail this check by 5 or more, the target attempts to deceive you or otherwise hinder your activities. 
 +++ Demoralize
 You can use this skill to cause your opponents to become shaken for a number of rounds. The DC of this check is equal to 10 + the target’s Hit Dice + the target’s Wisdom modifier. If you are successful, the target is shaken for one round. This duration increases by 1 round for every 5 by which you beat the DC. You can only threaten opponents in this way if they are within 30 feet and can clearly see and hear you.
