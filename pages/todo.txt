@@ -21,5 +21,6 @@ title:Todo
 
 * Main page should be different than side window navigation.  (What?) (3)
 * --Non-player characters needs content-- 
+* Set parent pages to aid in navigation (1)
 Priority
 1 - Highest to 3 - Lowest
