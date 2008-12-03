@@ -1,4 +1,5 @@
 title:Character Advancement
+parent:classes
 As player characters successfully overcome the challenges set before them, they gain valuable experience that ultimately leads to greater powers and abilities. This progression is represented by a simple experience system that rewards characters for facing challenges, defeating monsters, disarming traps, and accomplishing story goals. As experience points accumulate, characters advance in level, gaining new abilities, feats, spells, skills, and other class-related powers. The rate of this  advancement depends on the type of game that you and your GM would like to play. Some prefer a fast-paced game, where characters gain levels every few sessions, while others prefer a game where advancement occurs less frequently. In the end, it is up to your group to decide what rate f its you best. Characters advance in level according to table 4–1.
 
 ++ [[# table-4-1-character-advancement]]Table 4–1: Character Advancement and Level-Dependent Bonuses
