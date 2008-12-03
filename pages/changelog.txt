@@ -3,6 +3,7 @@ title:Changelog
 * formatted rings to include links to feats, spells, magic schools, and internal links
 * formatted rods to include links to feats, spells, magic schools, and internal links
 * formatted staves to include links to feats, spells, magic schools, and internal links
+* formatted new magic item material Artifacts, cursed, intelligent and creation of.
 
 ++ December 1
 * Updated barbarian rage powers
