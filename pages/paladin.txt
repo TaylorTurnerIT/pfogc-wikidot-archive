@@ -1,4 +1,5 @@
 title:Paladin
+parent:classes
 ++ Table 4-9: Paladin
 
 ||~ ||~ ||~ ||~ ||~ ||~ ||||||||~ Spells Per Day||
