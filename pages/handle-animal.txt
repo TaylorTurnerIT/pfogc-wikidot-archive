@@ -1,4 +1,5 @@
 title:Handle Animal (Cha; Trained Only)
+parent:skills
 You are trained at working with animals, from teaching them tricks to getting them to follow your simple commands. 
 +++ Check
 The DC depends on what you are trying to do. 
