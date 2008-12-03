@@ -1201,7 +1201,7 @@ Crafting a wand requires 1 day per each 1,000 gp of the base price.
 **Skill Used in Creation:** [[[skills#spellcraft|Spellcraft]]], [[[skills#craft|Craft (blacksmithing)]]], [[[skills#craft|Craft (sculpting)]]], or [[[skills#profession|Profession (woodcutter)]]]. 
 
 ++ [[# wand-base-prices]]Wand Base Prices (By Crafter’s Class) 
-||~ Spell Level||~ Clr, Drd, Wiz||~ Sor Brd||~ Pal, Rgr^^*^^|| 
+||~ Spell Level||~ Clr, Drd, Wiz||~ Sor||~ Brd||~ Pal, Rgr^^*^^|| 
 ||0|| 375 gp|| 375 gp|| 375 gp|| — ||
 ||1st|| 750 gp|| 750 gp|| 750 gp|| 750 gp ||
 ||2nd|| 4,500 gp|| 6,000 gp|| 6,000 gp|| 6,000 gp ||
