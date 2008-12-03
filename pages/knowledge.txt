@@ -1,4 +1,5 @@
 title:Knowledge (Int; Trained Only)
+parent:skills
 You are educated in one field of study and are capable of answering both simple and complex questions. Like the Craft, Perform, and Profession skills, Knowledge actually encompasses a number of unrelated skills. Knowledge represents a study of some body of lore, possibly an academic or even scientific discipline. Below are listed typical fields of study.
 * Arcana (ancient mysteries, magic traditions, arcane symbols, cryptic phrases, constructs, dragons, magical beasts)
 * Dungeoneering (aberrations, caverns, oozes, spelunking) 
