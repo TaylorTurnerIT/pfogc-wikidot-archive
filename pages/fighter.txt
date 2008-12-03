@@ -1,4 +1,5 @@
 title:Fighter
+parent:classes
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||
 ||1st||+1||+2||+0||+0||Bonus feat||
 ||2nd||+2||+3||+0||+0||Bonus feat, bravery||
