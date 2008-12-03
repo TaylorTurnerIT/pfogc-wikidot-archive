@@ -1,4 +1,5 @@
 title:Disguise (Cha)
+parent:skills
 You are skilled at changing your appearance to avoid notice or appear as someone else.
 +++ Check
 Your Disguise check result determines how good the disguise is, and it is opposed by others’ Perception check results. If you don’t draw any attention to yourself, others do not get to make Perception checks. If you come to the attention of people who are suspicious (such as a guard who is watching commoners walking through a city gate), it can be assumed that such observers are taking 10 on their Perception checks.
