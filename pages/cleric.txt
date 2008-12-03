@@ -1,4 +1,5 @@
 title:Cleric
+parent:classes
 [[div style="float:right; width: 70%; padding: 0 2%"]]
 ++ Table 4–5: Cleric
 
