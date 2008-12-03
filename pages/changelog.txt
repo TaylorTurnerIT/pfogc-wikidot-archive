@@ -1,4 +1,8 @@
 title:Changelog
+++ December 3
+* Finished formatting new magic item material, and incorporating into magic items page.
+* Added tip jar to sidebar.
+
 ++ December 2
 * formatted rings to include links to feats, spells, magic schools, and internal links
 * formatted rods to include links to feats, spells, magic schools, and internal links
