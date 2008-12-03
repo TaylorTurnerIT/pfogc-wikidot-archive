@@ -1,4 +1,5 @@
 title:Rogue
+parent:classes
 +++ Table 4–11: Rogue
 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||
