@@ -1,4 +1,5 @@
 title:Fly (Dex; Armor Check Penalty; Trained Only)
+parent:skills
 You are skilled at flying, either through the use of wings or magic, and you can perform daring maneuvers while airborne. Note that this skill does not give you the ability to fly.
 +++ Check
 You can perform maneuvers while flying. Without making a check, a flying creature can remain flying at the end of its turn so long as it moves a distance greater than half its speed. It can also turn up to 45 degrees by sacrificing 5 feet of movement, can rise at half speed at an angle of 45 degrees, and can descend at any angle at normal speed. Note that these restrictions only apply to movement taken during your current turn. At the beginning of the next turn, you can move in a different direction than you did the previous turn without making a check. Taking any action that violates these rules requires a check. The difficulty of these maneuvers varies, as noted on the following chart.
