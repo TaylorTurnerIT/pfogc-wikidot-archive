@@ -135,6 +135,17 @@ Table 15–23 has a number of sample purposes that a magic item might possess. I
 
 A dedicated power operates only when an intelligent item is in pursuit of its special purpose. This determination is always made by the item. It should always be easy and straightforward to see how the ends justify the means. Unlike its other powers, an intelligent item can refuse to use its dedicated powers even if the owner is dominant (see Items Against Characters, below). The caster level for these effects is equal to the item’s caster level. Save DC’s are based off the item’s highest mental ability score. 
 
+++ [[# table-15-24-special-purpose-item-dedicated-powers]]Table 15–24: Special Purpose Item Dedicated Powers 
+
+||~ d% ||~ Dedicated Power||~ Base Price Modifier||~ Ego Modifier ||
+||01–20|| Item can detect any special purpose foes within 60 feet|| +10,000 gp|| +1 ||
+||21–35|| Item can use a 4th-level spell at will|| +56,000 gp|| +2 ||
+||36–50|| Wielder gets +2 luck bonus on attacks, saves, and checks|| +80,000 gp|| +2 ||
+||51–65|| Item can use a 5th-level spell at will|| +90,000 gp|| +2 ||
+||66–80|| Item can use a 6th-level spell at will|| +132,000 gp|| +2 ||
+||81–95|| Item can use a 7th-level spell at will|| +182,000 gp|| +2 ||
+||96–100|| Item can use true resurrection on wielder, once per month|| +200,000 gp|| +2 ||
+
 ++ [[# item-ego]]Item Ego 
 
 Ego is a measure of the total power and force of personality that an item possesses. An item’s Ego score is the sum of all of its Ego modifiers plus an additional bonus for the cost of the base magic item (excluding the cost of all of the intelligent item enhancements). An item’s Ego score helps determine whether the item or the character is dominant in their relationship, as detailed below. 
@@ -149,31 +160,26 @@ Ego is a measure of the total power and force of personality that an item posses
 ||100,001 gp to 200,000 gp|| +8 ||
 ||200,001 gp and higher|| +12 ||
 
-Items Against Characters 
+++ [[# items-against-characters]]Items Against Characters 
 
 When an item has an Ego of its own, it has a will of its own. The item is absolutely true to its alignment. If the character who possesses the item is not true to that alignment’s goals or the item’s special purpose, personality conf lict—item against character—results. Similarly, any item with an Ego score of 20 or higher always considers itself superior to any character, and a personality conf lict results if the possessor does not always agree with the item. 
 
-When a personality conf lict occurs, the possessor must make a Will saving throw (DC = item’s Ego). If the possessor succeeds, she is dominant. If she fails, the item is dominant. 
+When a personality conf lict occurs, the possessor must make a Will saving throw (DC = item’s Ego). If the possessor succeeds, she is dominant. If she fails, the item is dominant. Dominance lasts for one day or until a critical situation occurs (such as a major battle, a serious threat to either the item or the character, and so on). Should an item gain dominance, it resists the character’s desires and demands concessions such as any of the following. 
 
-Dominance lasts for one day or until a critical situation occurs (such as a major battle, a serious threat to either the item or the character, and so on). Should an item gain dominance, it resists the character’s desires and demands concessions such as any of the following. • Removal of associates or items whose alignment or personality is distasteful to the item. • The character divesting herself of all other magic items or items of a certain type. 
+* Removal of associates or items whose alignment or personality is distasteful to the item. 
+* The character divesting herself of all other magic items or items of a certain type. 
+* Obedience from the character so the item can direct where they go for its own purposes. 
+* Immediate seeking out and slaying of creatures hateful to the item. 
+* Magical protections and devices to safeguard the item from molestation when it is not in use. 
+* That the character carry the item with her on all occasions. 
+* That the character relinquish the item to a more suitable possessor due to alignment differences or conduct. 
 
-Table 15–24: Special Purpose Item Dedicated Powers d% Dedicated Power Base Price Modifier Ego Modifier 
-
-01–20 Item can detect any special purpose foes within 60 feet +10,000 gp +1 
-
-21–35 Item can use a 4th-level spell at will +56,000 gp +2 
-
-36–50 Wielder gets +2 luck bonus on attacks, saves, and checks +80,000 gp +2 
-
-51–65 Item can use a 5th-level spell at will +90,000 gp +2 
-
-66–80 Item can use a 6th-level spell at will +132,000 gp +2 
-
-81–95 Item can use a 7th-level spell at will +182,000 gp +2 
-
-96–100 Item can use true resurrection on wielder, once per month +200,000 gp +2  • Obedience from the character so the item can direct where they go for its own purposes. • Immediate seeking out and slaying of creatures hateful to the item. • Magical protections and devices to safeguard the item from molestation when it is not in use. • That the character carry the item with her on all occasions. • That the character relinquish the item to a more suitable possessor due to alignment differences or conduct. 
-
-In extreme circumstances, the item can resort to even harsher measures, such as the following acts: • Force its possessor into combat. • Refuse to strike opponents. • Strike at its wielder or her associates. • Force its possessor to surrender to an opponent. • Cause itself to drop from the character’s grasp. 
+In extreme circumstances, the item can resort to even harsher measures, such as the following acts: 
+* Force its possessor into combat. 
+* Refuse to strike opponents. 
+* Strike at its wielder or her associates. 
+* Force its possessor to surrender to an opponent. 
+* Cause itself to drop from the character’s grasp. 
 
 Naturally, such actions are unlikely when harmony reigns between the character’s and item’s alignments or when their purposes and personalities are well matched. Even so, an item might wish to have a lesser character possess it in order to easily establish and maintain dominance over him, or a higher-level possessor so as to better accomplish its goals. 
 
@@ -181,7 +187,7 @@ All magic items with personalities desire to play an important role in whatever 
 
 Items with personalities are never totally controlled or silenced by the characters that possess them, even though they may never successfully control their possessors. They may be powerless to force their demands, but most remain undaunted and continue to air their wishes and demands. 
 
-CURSED ITEMS 
++ [[# cursed-items]]CURSED ITEMS 
 
 Cursed items are magic items with some sort of potentially negative impact. Occasionally they mix bad with good, forcing characters to make difficult choices. Cursed items are almost never made intentionally. Instead they are the result of rushed work, inexperienced crafters, or a lack of proper components. 
 
