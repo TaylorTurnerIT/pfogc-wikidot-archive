@@ -1,4 +1,5 @@
 title:Stealth (Dex; Armor Check Penalty)
+parent:skills
 You are skilled at avoiding detection, allowing you to slip past foes or strike from an unseen position. This skill covers hiding and moving silently. 
 +++ Check
 Your Stealth check is opposed by the Perception check of anyone who might notice you. You can move up to one-half your normal speed and use Stealth at no penalty. When moving at a speed greater than one-half but less than your normal speed, you take a –5 penalty. It’s impossible to use Stealth while attacking, running, or charging.
