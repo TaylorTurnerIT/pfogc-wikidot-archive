@@ -1,4 +1,5 @@
 title:Barbarian
+parent:classes
 [[div style="float:right; width: 60%; padding: 0 2%"]]
 +++ Table 4–2: Barbarian
 ||~ Level||~ [[[combat#base-attack-bonus|Base Attack Bonus]]]||~ [[[combat#fort-save|Fort Save]]]||~ [[[combat#ref-save|Ref Save]]]||~ [[[combat#will-save|Will Save]]]||~ Special||
