@@ -2,7 +2,6 @@ title:Magic Items
 [[div style="float:left; width: 21%; padding: 0 2%"]]
 [[[specialmagic#magic-item-creation|MAGIC ITEM CREATION]]]
 * [[[specialmagic#magic-item-gold-piece-values|Magic Item Gold Piece Values]]]
-* [[[specialmagic#table-15-27-estimating-magic-item-gold-piece-values|Table 15–27: Estimating Magic Item Gold Piece Values]]]
 * [[[specialmagic#creating-magic-armor|Creating Magic Armor]]]
 * [[[specialmagic#creating-magic-weapons|Creating Magic Weapons]]]
 * [[[specialmagic#creating-potions|Creating Potions]]]
