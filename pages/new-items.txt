@@ -1221,6 +1221,7 @@ Crafting a wondrous item requires 1 day for each 1,000 gp of the base price.
 **Item Creation Feat Required:** [[[feats#craft-wondrous-item|Craft Wondrous Item]]]. 
 **Skill Used In Creation:** [[[skills#spellcraft|Spellcraft]]] or an applicable [[[skills#craft|Craft]]] or [[[skills#profession|Profession]]] skill check. 
 
+----
 ++ [[# adding-new-abilities]]Adding New Abilities 
 
 A creator can add new magical abilities to a magic item with no restrictions. The cost to do this is the same as if the item was not magical. Thus, a +1 longsword can be made into a +2 vorpal longsword, with the cost to create it being equal to that of a +2 vorpal sword minus the cost of a +1 longsword. 
