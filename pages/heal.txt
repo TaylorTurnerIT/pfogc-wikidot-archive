@@ -1,4 +1,5 @@
 title:Heal (Wis)
+parent:skills
 You are skilled at tending to the ailments of others. 
 +++ Check
 The DC and effect depend on the task you attempt.
