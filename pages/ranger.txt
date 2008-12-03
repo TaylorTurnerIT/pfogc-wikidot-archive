@@ -1,4 +1,5 @@
 title:Ranger
+parent:classes
 ++ Table 4–10: Ranger
 
 ||~ ||~ ||~ ||~ ||~ ||~ ||||||||~ Spells Per Day|| 
