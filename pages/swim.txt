@@ -1,4 +1,5 @@
 title:Swim (Str; Armor Check Penalty)
+parent:skills
 You know how to swim and can do so even in stormy water.
 +++ Check
 Make a Swim check once per round while you are in the water. Success means you may swim at up to one-half your speed (as a full-round action) or at onequarter your speed (as a move action). If you fail by 4 or less, you make no progress through the water. If you fail by 5 or more, you go underwater. 
