@@ -893,7 +893,7 @@ The geyser effect causes considerable back pressure, requiring the holder to mak
 **Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], control water; **Cost** 4,500 gp 
 
 ----
-++++ [[# deck-of-[[[magic#illusion|illusion]]]s]]Deck of Illusions 
+++++ [[# deck-of-illusions]]Deck of Illusions 
 **Aura** faint [[[magic#illusion|illusion]]]; **CL** 6th 
 **Slot** —; **Price** 8,100 gp; **Weight** 1/2 lb. 
 This set of parchment cards is usually found in an ivory, leather, or wooden box. A full deck consists of 34 cards. 
