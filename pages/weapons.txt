@@ -1,4 +1,5 @@
 title:Weapons
+parent:equipment
 + [[# weapon-categories]]WEAPON CATEGORIES
 From the common longsword to the exotic dwarven urgosh, weapons come in a wide variety. Weapons are grouped into several interlocking sets of categories. 
 
