@@ -1,6 +1,4 @@
 title:Flannel Css Correction
-Bold Text indicates changes from the base Flannel CSS style
-
 [[code]]
 /* LAYOUT */
 
@@ -14,7 +12,7 @@ Bold Text indicates changes from the base Flannel CSS style
     border-bottom: 3px solid #800202;
     background-image: url(http://pfogc.wdfiles.com/local--files/start/flannel-bg-1.png);
     background-repeat: repeat-x;
-    background-position: 0 **40px;** 
+    background-position: 0 40px; 
 }
 
 
@@ -46,7 +44,7 @@ Bold Text indicates changes from the base Flannel CSS style
     position: absolute;
     top:0; left:0; right:0;
     width: 100%;
-    height: **38px;**
+    height: 38px;
     background-color: #700404;
     background-image: url(/common--theme/flannel/images/flannel-bg-2.png);
 }
