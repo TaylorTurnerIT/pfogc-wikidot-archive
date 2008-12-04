@@ -5,7 +5,7 @@ parent:main
 * Added tip jar to sidebar.
 * Began floating tables to the right side of pages.  NPC Classes and Adventuring pages done.
 * Parent page metadata input complete up to magic items.
-
+* Revised CSS script to custom script to correct formating issues of topbar on some browsers see /flannel-css-corrected
 ++ December 2
 * formatted rings to include links to feats, spells, magic schools, and internal links
 * formatted rods to include links to feats, spells, magic schools, and internal links
