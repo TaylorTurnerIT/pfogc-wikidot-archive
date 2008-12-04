@@ -4,7 +4,7 @@ parent:main
 * Finished formatting new magic item material, and incorporating into magic items page.
 * Added tip jar to sidebar.
 * Began floating tables to the right side of pages.  NPC Classes and Adventuring pages done.
-* Parent page metadata input.
+* Parent page metadata input complete up to magic items.
 
 ++ December 2
 * formatted rings to include links to feats, spells, magic schools, and internal links
