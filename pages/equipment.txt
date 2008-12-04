@@ -1,4 +1,5 @@
 title:Equipment
+parent:main
 [[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[Wealth and Money]]]
 * [[[wealth-and-money#basic-clothes|Basic Clothes]]]
