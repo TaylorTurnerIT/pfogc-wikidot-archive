@@ -81,7 +81,7 @@ Wondrous items with charges can never be intelligent.
 ||65||[#headband-of-alluring-charisma Headband of alluring charisma +2]||4,000 gp||
 ||66||[#headband-of-inspired-wisdom Headband of inspired wisdom +2]||4,000 gp||
 ||67||[#headband-of-vast-intelligence Headband of vast intelligence +2]||4,000 gp||
-||68||[#ioun-stone Ioun stone, clear spindle]||4,000 gp||
+||68||[#ioun-stones Ioun stone, clear spindle]||4,000 gp||
 ||69||[#restorative-ointment Restorative ointment]||4,000 gp||
 ||70||[#marvelous-pigments Marvelous pigments]||4,000 gp||
 ||71||[#pearl-of-power Pearl of power, 2nd-level spell]||4,000 gp||
@@ -93,7 +93,7 @@ Wondrous items with charges can never be intelligent.
 ||77||[#amulet-of-mighty-fists Amulet of mighty fists +1]||5,000 gp||
 ||78||[#bag-of-holding Bag of holding type II]||5,000 gp||
 ||79||[#bracers-of-archery-lesser Bracers of archery, lesser]||5,000 gp||
-||80||[#ioun-stone Ioun stone, dusty rose prism]||5,000 gp||
+||80||[#ioun-stones Ioun stone, dusty rose prism]||5,000 gp||
 ||81||[#helm-of-comprehend-languages-and-read-magic Helm of comprehend languages and read magic]||5,200 gp||
 ||82||[#vest-of-escape Vest of escape]||5,200 gp||
 ||83||[#eversmoking-bottle Eversmoking bottle]||5,400 gp||
@@ -124,12 +124,12 @@ Wondrous items with charges can never be intelligent.
 ||3||[#amulet-of-natural-armor Amulet of natural armor +2]|| 8,000 gp||
 ||4||[#golem-manual Golem manual, flesh]|| 8,000 gp||
 ||5||[#hand-of-glory Hand of glory]|| 8,000 gp||
-||6||[#ioun-stone Ioun stone, deep red sphere]|| 8,000 gp||
-||7||[#ioun-stone Ioun stone, incandescent blue sphere]|| 8,000 gp||
-||8||[#ioun-stone Ioun stone, pale blue rhomboid]|| 8,000 gp||
-||9||[#ioun-stone Ioun stone, pink and green sphere]|| 8,000 gp||
-||10||[#ioun-stone Ioun stone, pink rhomboid]|| 8,000 gp||
-||11||[#ioun-stone Ioun stone, scarlet and blue sphere]|| 8,000 gp||
+||6||[#ioun-stones Ioun stone, deep red sphere]|| 8,000 gp||
+||7||[#ioun-stones Ioun stone, incandescent blue sphere]|| 8,000 gp||
+||8||[#ioun-stones Ioun stone, pale blue rhomboid]|| 8,000 gp||
+||9||[#ioun-stones Ioun stone, pink and green sphere]|| 8,000 gp||
+||10||[#ioun-stones Ioun stone, pink rhomboid]|| 8,000 gp||
+||11||[#ioun-stones Ioun stone, scarlet and blue sphere]|| 8,000 gp||
 ||12||[#deck-of-illusion Deck of illusion]|| 8,100 gp||
 ||13||[#necklace-of-fireballs Necklace of fireballs type VI]|| 8,100 gp||
 ||14||[#candle-of-invocation Candle of invocation]|| 8,400 gp||
@@ -148,7 +148,7 @@ Wondrous items with charges can never be intelligent.
 ||27||[#figurine-of-wondrous-power Figurine of wondrous power, ebony fly]|| 10,000 gp||
 ||28||[#glove-of-storing Glove of storing]|| 10,000 gp||
 ||29||[#headband-of-mental-prowess Headband of mental prowess +2]|| 10,000 gp||
-||30||[#ioun-stone Ioun stone, dark blue rhomboid]|| 10,000 gp||
+||30||[#ioun-stones Ioun stone, dark blue rhomboid]|| 10,000 gp||
 ||31||[#cape-of-the-mountebank Cape of the mountebank]|| 10,080 gp||
 ||32||[#phylactery-of-undead-turning Phylactery of undead turning]|| 11,000 gp||
 ||33||[#gauntlet-of-rust Gauntlet of rust]|| 11,500 gp||
@@ -183,13 +183,13 @@ Wondrous items with charges can never be intelligent.
 ||62||[#broom-of-flying Broom of flying]|| 17,000 gp||
 ||63||[#figurine-of-wondrous-power Figurine of wondrous power, marble elephant]|| 17,000 gp||
 ||64||[#amulet-of-natural-armor Amulet of natural armor +3]|| 18,000 gp||
-||65||[#ioun-stone Ioun stone, iridescent spindle]|| 18,000 gp||
+||65||[#ioun-stones Ioun stone, iridescent spindle]|| 18,000 gp||
 ||66||[#bracelet-of-friends Bracelet of friends]|| 19,000 gp||
 ||67||[#amulet-of-mighty-fists Amulet of mighty fists +2]|| 20,000 gp||
 ||68||[#carpet-of-flying Carpet of flying, 5 ft. by 5 ft.]|| 20,000 gp||
 ||69||[#horn-of-blasting Horn of blasting]|| 20,000 gp||
-||70||[#ioun-stone Ioun stone, pale lavender ellipsoid]|| 20,000 gp||
-||71||[#ioun-stone Ioun stone, pearly white spindle]|| 20,000 gp||
+||70||[#ioun-stones Ioun stone, pale lavender ellipsoid]|| 20,000 gp||
+||71||[#ioun-stones Ioun stone, pearly white spindle]|| 20,000 gp||
 ||72||[#portable-hole Portable hole]|| 20,000 gp||
 ||73||[#stone-of-good-luck Stone of good luck (luckstone)]|| 20,000 gp||
 ||74||[#figurine-of-wondrous-power Figurine of wondrous power, ivory goats]|| 21,000 gp||
@@ -225,8 +225,8 @@ Wondrous items with charges can never be intelligent.
 ||1||[#dimensional-shackles Dimensional shackles]|| 28,000 gp||
 ||2||[#figurine-of-wondrous-power Figurine of wondrous power, obsidian steed]|| 28,500 gp||
 ||3||[#drums-of-panic Drums of panic]|| 30,000 gp||
-||4||[#ioun-stone Ioun stone, orange]|| 30,000 gp||
-||5||[#ioun-stone Ioun stone, pale green prism]|| 30,000 gp||
+||4||[#ioun-stones Ioun stone, orange]|| 30,000 gp||
+||5||[#ioun-stones Ioun stone, pale green prism]|| 30,000 gp||
 ||6||[#lantern-of-revealing Lantern of revealing]|| 30,000 gp||
 ||7||[#robe-of-blending Robe of blending]|| 30,000 gp||
 ||8||[#amulet-of-natural-armor Amulet of natural armor +4]|| 32,000 gp||
@@ -240,12 +240,12 @@ Wondrous items with charges can never be intelligent.
 ||16||[#headband-of-alluring-charisma Headband of alluring charisma +6]|| 36,000 gp||
 ||17||[#headband-of-inspired-wisdom Headband of inspired wisdom +6]|| 36,000 gp||
 ||18||[#headband-of-vast-intelligence Headband of vast intelligence +6]|| 36,000 gp||
-||19||[#ioun-stone Ioun stone, vibrant purple prism]|| 36,000 gp||
+||19||[#ioun-stones Ioun stone, vibrant purple prism]|| 36,000 gp||
 ||20||[#pearl-of-power Pearl of power, 6th-level spell]|| 36,000 gp||
 ||21||[#scarab-of-protection Scarab of protection]|| 38,000 gp||
 ||22||[#belt-of-physical-might Belt of physical might +4]|| 40,000 gp||
 ||23||[#headband-of-mental-prowess Headband of mental prowess +4]|| 40,000 gp||
-||24||[#ioun-stone Ioun stone, lavender and green ellipsoid]|| 40,000 gp||
+||24||[#ioun-stones Ioun stone, lavender and green ellipsoid]|| 40,000 gp||
 ||25||[#ring-gates Ring gates]|| 40,000 gp||
 ||26||[#crystal-ball Crystal ball]|| 42,000 gp||
 ||27||[#golem-manual Golem manual, greater stone]|| 44,000 gp||
@@ -332,7 +332,7 @@ Wondrous items with charges can never be intelligent.
 This amulet grants an enhancement bonus of +1 to +5 on attack and damage rolls with unarmed attacks and natural weapons. 
 
 Alternatively, this amulet can be enchanted with melee weapon special abilities, so long as they can be applied to unarmed attacks. See Table 15–7 for a list of abilities. Special abilities count as additional bonuses for determining the market value of the item, but do not modify attack or damage bonuses. An amulet of mighty fists cannot have a modified bonus (enhancement bonus plus special ability bonus equivalents) higher than +5. An amulet of mighty fists does not need to have a +1 enhancement bonus to grant a melee weapon special ability. 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], greater magic fang, creator’s caster level must be at least three times the amulet’s bonus, plus any Requirements of the melee weapon special abilities; **Cost** 2,500 gp (+1), 10,000 gp (+2), 22,500 gp (+3), 40,000 gp (+4), 62,500 gp (+5) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#magic-fang-greater|greater magic fang]]]//, creator’s caster level must be at least three times the amulet’s bonus, plus any Requirements of the melee weapon special abilities; **Cost** 2,500 gp (+1), 10,000 gp (+2), 22,500 gp (+3), 40,000 gp (+4), 62,500 gp (+5) 
 
 ----
 ++++ [[# amulet-of-natural-armor]]Amulet of Natural Armor 
@@ -340,7 +340,7 @@ Alternatively, this amulet can be enchanted with melee weapon special abilities,
 **Slot** neck; **Price** 2,000 gp (+1), 8,000 gp (+2), 18,000 gp (+3), 32,000 gp (+4), or 50,000 gp (+5); **Weight** — 
 This amulet, usually crafted from bone or beast scales, toughens the wearer’s body and flesh, giving him an enhancement bonus to his natural armor bonus of from +1 to +5, depending on the kind of amulet. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], barkskin, creator’s caster level must be at least three times the amulet’s bonus; **Cost** 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#barkskin|barkskin]]]//, creator’s caster level must be at least three times the amulet’s bonus; **Cost** 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5) 
 
 ----
 ++++ [[# amulet-of-the-planes]]Amulet of the Planes 
@@ -348,7 +348,7 @@ This amulet, usually crafted from bone or beast scales, toughens the wearer’s 
 **Slot** neck; **Price** 120,000 gp; **Weight** — 
 This device usually appears to be a black circular amulet, although any character looking closely at it sees a dark, moving swirl of color. The amulet allows its wearer to utilize plane shift. However, this is a difficult item to master. The user must make a DC 15 Intelligence check in order to get the amulet to take her to the plane (and the specific location on that plane) that she wants. If she fails, the amulet transports her and all those traveling with her to a random location on that plane (01–60 on d%) or to a random plane (61–100). 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], plane shift; **Cost** 60,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#plane-shift|plane shift]]]//; **Cost** 60,000 gp 
 
 ----
 ++++ [[# amulet-of-proof-against-detection-and-location]]Amulet of Proof against Detection and Location 
@@ -356,39 +356,32 @@ This device usually appears to be a black circular amulet, although any characte
 **Slot** neck; **Price** 35,000 gp; **Weight** — 
 This silver amulet protects the wearer from scrying and magical location just as a nondetection spell does. If a [[[magic#divination|divination]]] spell is attempted against the wearer, the caster of the [[[magic#divination|divination]]] must succeed on a caster level check (1d20 + caster level) against a DC of 19 (as if the caster had cast nondetection on herself ). 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], nondetection; **Cost** 17,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#nondetection|nondetection]]]//; **Cost** 17,500 gp 
 
 ----
 ++++ [[# bag-of-holding]]Bag of Holding 
 **Aura** moderate [[[magic#conjuration|conjuration]]]; **CL** 9th 
 **Slot** —; **Price** see below; **Weight** — 
-This appears to be a common cloth sack about 2 feet by 4 feet in size. The bag of holding opens into a nondimensional space: Its inside is larger than its outside dimensions. Regardless of what is put into the bag, it weighs a fixed amount. This weight, and the limits in weight and volume of the bag’s contents, depend on the bag’s type, as shown on the table below. 
-
+This appears to be a common cloth sack about 2 feet by 4 feet in size. The bag of holding opens into a nondimensional space: Its inside is larger than its outside dimensions. Regardless of what is put into the bag, it weighs a fixed amount. This weight, and the limits in weight and volume of the bag’s contents, depend on the bag’s type, as shown on the table. 
+[[div style="float:right; padding: 0 2%"]]
 ||~ Bag||~ Bag||~ Contents||~ Contents||~ Market ||
 ||~ ||~ Weight||~ Limit||~ Volume Limit||~ Price ||
 ||Type I|| 15 lb.|| 250 lb.|| 30 cu. ft.|| 2,500 gp ||
 ||Type II|| 25 lb.|| 500 lb.|| 70 cu. ft.|| 5,000 gp ||
 ||Type III|| 35 lb.|| 1,000 lb.|| 150 cu. ft.|| 7,400 gp ||
 ||Type IV|| 60 lb.|| 1,500 lb.|| 250 cu. ft.|| 10,000 gp ||
-
+[[/div]]
 If the bag is overloaded, or if sharp objects pierce it (from inside or outside), the bag ruptures and is ruined. All contents are lost forever. If a bag of holding is turned inside out, its contents spill out, unharmed, but the bag must be put right before it can be used again. If living creatures are placed within the bag, they can survive for up to 10 minutes, after which time they suffocate. Retrieving a specific item from a bag of holding is a move action, unless the bag contains more than an ordinary backpack would hold, in which case retrieving a specific item is a fullround action. 
 
 If a bag of holding is placed within a portable hole, a rift to the Astral Plane is torn in the space: Bag and hole alike are sucked into the void and forever lost. If a portable hole is placed within a bag of holding, it opens a gate to the Astral Plane: The hole, the bag, and any creatures within a 10-foot radius are drawn there, destroying the portable hole and bag of holding in the process. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], secret chest; **Cost** 1,250 gp (type I), 2,500 gp (type II), 3,700 gp (type III), 5,000 gp (type IV) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#secret-chest|secret chest]]]//; **Cost** 1,250 gp (type I), 2,500 gp (type II), 3,700 gp (type III), 5,000 gp (type IV) 
 
 ----
 ++++ [[# bag-of-tricks]]Bag of Tricks 
 **Aura** faint or moderate [[[magic#conjuration|conjuration]]]; **CL** 3rd (gray), 5th (rust), 9th (tan) 
 **Slot** —; **Price** 3,400 gp (gray); 8,500 gp (rust); 16,000 gp (tan) 
-This small sack appears empty. However, anyone reaching into the bag feels a small, fuzzy ball. If the ball is removed and tossed up to 20 feet away, it turns into an animal. The animal serves the character who drew it from the bag for 10 minutes (or until slain or ordered back into the bag), at which point it disappears. It can follow any of the commands described in the Handle Animal skill. Each of the three kinds of a bag of tricks produces a different set of animals. Use the following tables to determine what animals can be drawn out of each. 
-
-The heavy warhorse appears with harness and tack and accepts the character who drew it from the bag as a rider. 
-
-Animals produced are always random, and only one may exist at a time. Up to ten animals can be drawn from the bag each week, but no more than two per day. 
-
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], summon nature’s ally II (gray), summon nature’s ally III (rust), or summon nature’s ally V (tan); **Cost** 1,700 gp (gray); 4,250 gp (rust); 8,000 gp (tan) 
-
+[[div style="float:right; padding: 0 2%"]]
 ||||~ Gray Bag||||~ Rust Bag||||~ Tan Bag||
 ||~ d%||~  Animal||~ d%||~ Animal||~ d%||~ Animal||
 ||01–30|| Bat|| 01–30|| Wolverine|| 01–30|| Brown bear||
@@ -396,6 +389,14 @@ Animals produced are always random, and only one may exist at a time. Up to ten 
 ||61–75|| Cat|| 61–85|| Boar|| 61–80|| Heavy warhorse||
 ||76–90|| Weasel|| 86–100|| Black bear|| 81–90|| Tiger||
 ||91–100|| Badger|| || || 91–100|| Rhinoceros||
+[[/div]]
+This small sack appears empty. However, anyone reaching into the bag feels a small, fuzzy ball. If the ball is removed and tossed up to 20 feet away, it turns into an animal. The animal serves the character who drew it from the bag for 10 minutes (or until slain or ordered back into the bag), at which point it disappears. It can follow any of the commands described in the Handle Animal skill. Each of the three kinds of a bag of tricks produces a different set of animals. Use the table to determine what animals can be drawn out of each. 
+
+The heavy warhorse appears with harness and tack and accepts the character who drew it from the bag as a rider. 
+
+Animals produced are always random, and only one may exist at a time. Up to ten animals can be drawn from the bag each week, but no more than two per day. 
+
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#summon-natures-ally-ii|summon nature’s ally II]]]// (gray), //[[[spells#summon-natures-ally-iii|summon nature’s ally III]]]// (rust), or //[[[spells#summon-natures-ally-v|summon nature’s ally V]]]// (tan); **Cost** 1,700 gp (gray); 4,250 gp (rust); 8,000 gp (tan) 
 
 ----
 ++++ [[# bead-of-force]]Bead of Force 
@@ -407,7 +408,7 @@ It functions like a resilient sphere spell (Reflex DC 16 negates) with a radius 
 
 The explosion completely consumes the bead, making this a oneuse item. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], resilient sphere; **Cost** 1,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#resilient-sphere-resilient sphere]]]//; **Cost** 1,500 gp 
 
 ----
 ++++ [[# belt-of-dwarvenkind]]Belt of Dwarvenkind 
@@ -417,7 +418,7 @@ This belt gives the wearer a +4 competence bonus on Charisma checks and Charisma
 
 If the wearer is not a dwarf, he gains 60-foot darkvision, dwarven stonecunning, a +2 enhancement bonus to Constitution, and a +2 resistance bonus on saves against poison, spells, and spell-like effects. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], tongues, creator must be a dwarf; **Cost** 7,450 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#tongues|tongues]]]//, creator must be a dwarf; **Cost** 7,450 gp 
 
 ----
 ++++ [[# belt-of-giant-strength]]Belt of Giant Strength 
@@ -425,7 +426,7 @@ If the wearer is not a dwarf, he gains 60-foot darkvision, dwarven stonecunning,
 **Slot** belt; **Weight** 1 lb.; **Price** 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6) 
 This belt has a large iron buckle, usually depicting the image of a bull. The belt grants the wearer an enhancement bonus to Strength of +2, +4, or +6. This bonus is a temporary ability bonus until the belt has been worn for 24 hours. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], bull’s strength; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#bulls-strength|bull’s strength]]]//; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
 
 ----
 ++++ [[# belt-of-incredible-dexterity]]Belt of Incredible Dexterity 
@@ -435,7 +436,7 @@ This belt has a large silver buckle, usually depicting the image of a tiger.
 
 The belt grants the wearer an enhancement bonus to Dexterity of +2, +4, or +6. This bonus is a temporary ability bonus until the belt has been worn for 24 hours. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], cat’s grace; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#cats-grace|cat’s grace]]]//; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
 
 ----
 ++++ [[# belt-of-mighty-constitution]]Belt of Mighty Constitution 
@@ -445,7 +446,7 @@ This belt has a large golden buckle, usually depicting the image of a bear.
 
 The belt grants the wearer an enhancement bonus to Constitution of +2, +4, or +6. This bonus is a temporary ability bonus until the belt has been worn for 24 hours. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], bear’s endurance; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#bears-endurance|bear’s endurance]]]//; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
 
 ----
 ++++ [[# belt-of-physical-might]]Belt of Physical Might 
@@ -455,7 +456,7 @@ This belt has a large steel buckle, usually depicting the image of a giant.
 
 The belt grants the wearer an enhancement bonus to two physical ability scores (Strength, Dexterity, or Constitution) of +2, +4, or +6. This bonus is a temporary ability bonus until the belt has been worn for 24 hours. These bonuses are chosen when the belt is created and cannot be changed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], bear’s endurance, bull’s strength, and/or cat’s grace; **Cost** 5,000 gp (+2), 20,000 gp (+4), 45,000 gp (+6) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#bears-endurance|bear’s endurance]]]//, //[[[spells#bulls-strength|bull’s strength]]]//, and/or //[[[spells#cats-grace|cat’s grace]]]//; **Cost** 5,000 gp (+2), 20,000 gp (+4), 45,000 gp (+6) 
 
 ----
 ++++ [[# belt-of-physical-perfection]]Belt of Physical Perfection 
@@ -463,7 +464,7 @@ The belt grants the wearer an enhancement bonus to two physical ability scores (
 **Slot** belt; **Weight** 1 lb.; **Price** 16,000 gp (+2), 64,000 gp (+4), 144,000 gp (+6) 
 This belt has a large platinum buckle, usually depicting the image of a titan. The belt grants the wearer an enhancement bonus to all physical ability scores (Strength, Dexterity, and Constitution) of +2, +4, or +6. This bonus is a temporary ability bonus until the belt has been worn for 24 hours. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], bear’s endurance, bull’s strength, cat’s grace; **Cost** 8,000 gp (+2), 32,000 gp (+4), 77,000 gp (+6) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#bears-endurance|bear’s endurance]]]//, //[[[spells#bulls-strength|bull’s strength]]]//, //[[[spells#cats-grace|cat’s grace]]]//; **Cost** 8,000 gp (+2), 32,000 gp (+4), 77,000 gp (+6) 
 
 ----
 ++++ [[# blessed-book]]Blessed Book 
@@ -474,7 +475,7 @@ This well-made tome is always of small size, typically no more than 12 inches ta
 
 A wizard can fill the 1,000 pages of a blessed book with spells without paying the 100 gp per page material cost. This book is never found as randomly generated treasure with spells already inscribed in it. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], secret page; **Cost** 6,250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#secret-page|secret page]]]//; **Cost** 6,250 gp 
 
 ----
 ++++ [[# boat-folding]]Boat, Folding 
@@ -487,7 +488,7 @@ In its smaller form, the boat has one pair of oars, an anchor, a mast, and a lat
 
 A third word of command causes the boat or ship to fold itself into a box once again. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], fabricate, creator must have 2 ranks in the Craft (shipmaking) skill; **Cost** 3,600 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#fabricate|fabricate]]]//, creator must have 2 ranks in the Craft (shipmaking) skill; **Cost** 3,600 gp 
 
 ----
 ++++ [[# boots-of-elvenkind]]Boots of Elvenkind 
@@ -505,7 +506,7 @@ These soft boots enable the wearer to move nimbly about in virtually any surroun
 
 On command, these leather boots allow the wearer to levitate as if she had cast levitate on herself. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], levitate; **Cost** 3,750 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#levitate|levitate]]]//; **Cost** 3,750 gp 
 
 ----
 ++++ [[# boots-of-speed]]Boots of Speed 
@@ -514,7 +515,7 @@ On command, these leather boots allow the wearer to levitate as if she had cast 
 
 As a free action, the wearer can click her boot heels together, enabling her to act as though affected by a haste spell for up to 10 rounds each day. The duration of the haste effect need not be consecutive rounds. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], haste; **Cost** 6,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#haste|haste]]]//; **Cost** 6,000 gp 
 
 ----
 ++++ [[# boots-of-striding-and-springing]]Boots of Striding and Springing 
@@ -523,7 +524,7 @@ As a free action, the wearer can click her boot heels together, enabling her to 
 
 These boots increase the wearer’s base land speed by 10 feet. In addition to this striding ability (considered an enhancement bonus), these boots allow the wearer to make great leaps. She can jump with a +5 competence bonus on Acrobatics checks. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], longstrider, creator must have 5 ranks in the Acrobatics skill; **Cost** 2,250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#longstrider|longstrider]]]//, creator must have 5 ranks in the [[[skills#acrobatics|Acrobatics]]] skill; **Cost** 2,250 gp 
 
 ----
 ++++ [[# boots-of-teleportation]]Boots of Teleportation 
@@ -532,7 +533,7 @@ These boots increase the wearer’s base land speed by 10 feet. In addition to t
 
 Any character wearing this footwear may teleport three times per day, exactly as if he had cast the spell of the same name. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], teleport; **Cost** 24,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#teleport|teleport]]]//; **Cost** 24,500 gp 
 
 ----
 ++++ [[# boots-of-the-winterlands]]Boots of the Winterlands 
@@ -541,7 +542,7 @@ Any character wearing this footwear may teleport three times per day, exactly as
 
 This footgear bestows many powers upon the wearer. First, he is able to travel across snow at his normal speed, leaving no tracks. The boots also enable him to travel at normal speed across the most slippery ice (horizontal surfaces only, not vertical or sharply slanted ones) without falling or slipping. Finally, boots of the winterlands warm the wearer, as if he were affected by an endure elements spell. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], cat’s grace, endure elements, pass without trace; **Cost** 1,250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#cats-grace|cat’s grace]]]//, //[[[spells#endure-elements|endure elements]]]//, //[[[spells#pass-without-trace|pass without trace]]]//; **Cost** 1,250 gp 
 
 ----
 ++++ [[# boots-winged]]Boots, Winged 
