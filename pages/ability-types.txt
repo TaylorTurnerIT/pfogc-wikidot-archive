@@ -1,4 +1,5 @@
 title:Ability Types
+parent:special-abilities
 The following special abilities include rules commonly used by a number of creatures, spells, and traps. 
 [[# extraordinary-abilities]]
 ++++ Extraordinary Abilities (Ex)
