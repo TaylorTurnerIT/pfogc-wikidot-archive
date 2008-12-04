@@ -1,4 +1,5 @@
 title:Sources
+parent:main
 Pathfinder Companion Second Darkness
 Pathfinder Roleplaying Game Beta Playtest Editions
 Pathfinder Roleplaying Game Beta Playtest Web Enhancement 
