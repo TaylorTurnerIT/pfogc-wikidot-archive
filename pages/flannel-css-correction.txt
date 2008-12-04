@@ -1,4 +1,5 @@
 title:Flannel Css Correction
+[[code]]
 /* LAYOUT */
 
 #container {
@@ -221,3 +222,4 @@ div.buttons input:hover, input.button:hover, button:hover,  a.button:hover, .o
 .thread-container .post  .short  .options{
     color: #A77;
 }
+[[/code]]
