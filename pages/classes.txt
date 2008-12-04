@@ -15,7 +15,7 @@ parent:main
 [[[Sorcerer]]]
 [[[Wizard]]]
 
-++++ NPC Classes
+++++ [[[NPC Classes]]]
 [[[nonplayer-characters#adept|ADEPT]]]
 [[[nonplayer-characters#aristocrat|ARISTOCRAT]]] 
 [[[nonplayer-characters#commoner|COMMONER]]]
