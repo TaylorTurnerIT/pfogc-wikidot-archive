@@ -1,4 +1,5 @@
 title:Ability Descriptions
+parent:special-abilities
 [[include ability-score-bonuses-and-damage]]
 [[include Afflictions]]
 [[include blindsight-and-blindsense]]
