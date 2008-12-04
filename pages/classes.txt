@@ -16,11 +16,11 @@ parent:main
 [[[Wizard]]]
 
 ++++ [[[NPC Classes]]]
-[[[nonplayer-characters#adept|ADEPT]]]
-[[[nonplayer-characters#aristocrat|ARISTOCRAT]]] 
-[[[nonplayer-characters#commoner|COMMONER]]]
-[[[nonplayer-characters#expert|EXPERT]]]
-[[[nonplayer-characters#warrior|WARRIOR]]]
+[[[npc-classes#adept|ADEPT]]]
+[[[npc-classes#aristocrat|ARISTOCRAT]]] 
+[[[npc-classes#commoner|COMMONER]]]
+[[[npc-classes#expert|EXPERT]]]
+[[[npc-classes#warrior|WARRIOR]]]
 
 ++++ [[[prestige-classes|Prestige Classes]]]
 [[[prestige-classes#arcane-archer|ARCANE ARCHER]]]
