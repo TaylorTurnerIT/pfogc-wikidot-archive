@@ -107,7 +107,7 @@ Wondrous items with charges can never be intelligent.
 ||91||[#gloves-of-swimming-and-climbing Gloves of swimming and climbing]||6,250 gp||
 ||92||[#bag-of-tricks Bag of tricks, tan]||6,300 gp||
 ||93||[#circlet-of-blasting-minor Circlet of blasting, minor]||6,480 gp||
-||94||[#horn-of-goodness/evil Horn of goodness/evil]||6,500 gp||
+||94||[#horn-of-goodness-evil Horn of goodness/evil]||6,500 gp||
 ||95||[#robe-of-useful-items Robe of useful items]||7,000 gp||
 ||96||[#boat-folding Boat, folding]||7,200 gp||
 ||97||[#cloak-of-the-manta-ray Cloak of the manta ray]||7,200 gp||
@@ -159,7 +159,7 @@ Wondrous items with charges can never be intelligent.
 ||38||[#blessed-book Blessed book]|| 12,500 gp||
 ||39||[#gem-of-brightness Gem of brightness]|| 13,000 gp||
 ||40||[#lyre-of-building Lyre of building]|| 13,000 gp||
-||41||[#robe-monk’s Robe, monk’s]|| 13,000 gp||
+||41||[#robe-monks Robe, monk’s]|| 13,000 gp||
 ||42||[#cloak-of-arachnida Cloak of arachnida]|| 14,000 gp||
 ||43||[#belt-of-dwarvenkind Belt of dwarvenkind]|| 14,900 gp||
 ||44||[#periapt-of-wound-closure Periapt of wound closure]|| 15,000 gp||
@@ -191,7 +191,7 @@ Wondrous items with charges can never be intelligent.
 ||70||[#ioun-stone Ioun stone, pale lavender ellipsoid]|| 20,000 gp||
 ||71||[#ioun-stone Ioun stone, pearly white spindle]|| 20,000 gp||
 ||72||[#portable-hole Portable hole]|| 20,000 gp||
-||73||[#stone-of-good-luck-(luckstone) Stone of good luck (luckstone)]|| 20,000 gp||
+||73||[#stone-of-good-luck Stone of good luck (luckstone)]|| 20,000 gp||
 ||74||[#figurine-of-wondrous-power Figurine of wondrous power, ivory goats]|| 21,000 gp||
 ||75||[#rope-of-entanglement Rope of entanglement]|| 21,000 gp||
 ||76||[#golem-manual Golem manual, stone]|| 22,000 gp||
