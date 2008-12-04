@@ -1,4 +1,5 @@
 title:Magic Items
+parent:main
 [[div style="float:left; width: 21%; padding: 0 2%"]]
 [[[specialmagic#magic-item-creation|MAGIC ITEM CREATION]]]
 * [[[specialmagic#magic-item-gold-piece-values|Magic Item Gold Piece Values]]]
