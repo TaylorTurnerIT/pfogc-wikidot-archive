@@ -1,4 +1,5 @@
 title:Wondrous Items
+parent:magic-items
 This is a catch-all category for anything that doesn’t fall into the other groups. Anyone can use a wondrous item (unless specified otherwise in the description). 
 
 **Physical Description:** Varies. 
