@@ -57,6 +57,7 @@ title:Spells Index
 [[[spells#blink|Blink]]]
 [[[spells#blur|Blur]]]
 [[[spells#break-enchantment|Break Enchantment]]]
+[[[spells#breath-of-life|Breath of Life]]]
 [[[spells#bulls-strength|Bull’s Strength]]]
 [[[spells#bulls-strength-mass|Bull’s Strength, Mass]]]
 [[[spells#burning-hands|Burning Hands]]]
