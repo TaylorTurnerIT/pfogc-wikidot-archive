@@ -1,4 +1,5 @@
 title:Open Game Content
+parent:main
 Paizo identifies Open Game Content by the following:
 
 > Product Identity: The following items are hereby identified as Product Identity, as defined in the Open Game License version 1.0a, Section 1(e), and are not Open Content: All trademarks, registered trademarks, proper names (characters, deities, artifacts, places, etc.), dialogue, plots, storylines, language, incidents, locations, characters, artwork, and trade dress. 
