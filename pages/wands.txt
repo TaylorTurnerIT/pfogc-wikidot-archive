@@ -9,9 +9,7 @@ A wand is a thin baton that contains a single spell of 4th level or lower. Each 
 
 ++ [[# table-15-15-wand-costs]]Table 15–15: Wand Costs 
 
-||~ ||~ Cleric||~ ||~ ||~ ||
-||~ ||~ Druid||~ ||~ ||~ Paladin||
-||~ Spell Level||~ Wizard||~ Sorcerer||~ Bard||~ Ranger||
+||~ Spell Level||~  Cleric Druid Wizard||~ Sorcerer||~ Bard||~ Paladin Ranger||
 ||0||375 gp||375 gp||375 gp||—||
 ||1st||750 gp||750 gp||750 gp||1,500 gp||
 ||2nd||4,500 gp||6,000 gp||6,000 gp||4,500 gp||
