@@ -10,7 +10,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 
 Wondrous items with charges can never be intelligent. 
 
-[[div style="float:left; width: 45%; padding: 0 2%"]]
+[[div style="float:right; padding: 0 2%"]]
 ++ [[# table-15-16-minor-wondrous-items]]Table 15–16: Minor Wondrous Items 
 
 ||~ d%||~ Item||~ Market Price||
@@ -114,8 +114,7 @@ Wondrous items with charges can never be intelligent.
 ||98||Bottle of air||7,250 gp||
 ||99||Bag of holding type III||7,400 gp||
 ||100||Periapt of health||7,400 gp||
-[[/div]]
-[[div style="float:left; width: 45%; padding: 0 2%"]]
+
 ++ [[# table-15-17-medium-wondrous-items]]Table 15–17: Medium Wondrous Items
 
 ||~ d% ||~ Item ||~ Market Price||
@@ -219,8 +218,7 @@ Wondrous items with charges can never be intelligent.
 ||98 ||Tome of clear thought +1|| 27,500 gp||
 ||99 ||Tome of leadership and influence +1|| 27,500 gp||
 ||100 ||Tome of understanding +1|| 27,500 gp||
-[[/div]]
-[[div style="float:left; width: 45%; padding: 0 2%"]]
+
 ++ [[# table-15-18-major-wondrous-items]]Table 15–18: Major Wondrous Items
 ||~ d% ||~ Item||~ Market Price||
 ||01 ||Dimensional shackles|| 28,000 gp||
@@ -324,7 +322,6 @@ Wondrous items with charges can never be intelligent.
 ||99 ||Iron flask|| 170,000 gp||
 ||100 ||Mirror of life trapping|| 200,000 gp||
 [[/div]]
-~~~~
 
 ----
 ++++ [[# amulet-of-mighty-fists]]Amulet of Mighty Fists 
@@ -653,24 +650,26 @@ On command, this bright red and gold cape allows the wearer to use the magic of 
 **Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], dimension door; **Cost** 5,400 gp 
 
 ----
+
+
 ++++ [[# carpet-of-flying]]Carpet of Flying 
 **Aura** moderate [[[magic#transmutation|transmutation]]]; **CL** 10th 
 **Slot** —; **Price** varies; **Weight** — 
-
-This rug is able to fly through the air as if affected by an overland flight spell of unlimited duration. The size, carrying capacity, and speed of the different carpets of flying are shown on the table below. Beautifully and intricately made, each carpet has its own command word to activate it—if the device is within voice range, the command word activates it, whether the speaker is on the rug or not. The carpet is then controlled by spoken directions. 
-
+[[div style="float:right; padding: 0 2%"]]
 ||~ ||~ ||~ ||~ ||~ Market||
 ||~ Size||~ Capacity||~ Speed||~ Weight||~ Price||
 ||5 ft. by 5 ft.|| 200 lb.|| 40 ft.|| 8 lb.|| 20,000 gp||
 ||5 ft. by 10 ft.|| 400 lb.|| 40 ft.|| 10 lb.|| 35,000 gp||
 ||10 ft. by 10 ft.|| 800 lb.|| 40 ft.|| 15 lb.|| 60,000 gp||
+[[/div]]
+This rug is able to fly through the air as if affected by an overland flight spell of unlimited duration. The size, carrying capacity, and speed of the different carpets of flying are shown on the table below. Beautifully and intricately made, each carpet has its own command word to activate it—if the device is within voice range, the command word activates it, whether the speaker is on the rug or not. The carpet is then controlled by spoken directions. 
 
 A carpet of flying can carry up to double its capacity, but doing so reduces its speed to 30 feet. A carpet of flying can hover without making a 
 
 Fly skill check and gives a +5 bonus to other Fly checks. 
 
 **Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], overland flight, permanency; **Cost** 10,000 gp (5 ft. by 5 ft.), 17,500 gp (5 ft. by 10 ft.), 30,000 gp (10 ft. by 10 ft.) 
-
+~~~~
 ----
 ++++ [[# chime-of-interruption]]Chime of Interruption 
 **Aura** moderate [[[magic#evocation|evocation]]]; **CL** 7th 
@@ -799,6 +798,16 @@ On command, this eleborate golden crown projects a blast of searing light (5d8 m
 **Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], Maximize Spell, searing light; **Cost** 11,880 gp 
 
 ----
+[[div style="float:right;width: 40%; padding: 0 2%"]]
+||~ Crystal Ball Type||~ Market Price||
+||Crystal ball|| 42,000 gp||
+||Crystal ball with see invisibility|| 50,000 gp||
+||Crystal ball with detect thoughts (Will DC 13 negates)|| 51,000 gp||
+||Crystal ball with telepathy^^*^^|| 70,000 gp||
+||Crystal ball with true seeing|| 80,000 gp||
+||||* The viewer is able to send and receive silent mental messages with the person appearing in the crystal ball. Once per day, the character may attempt to implant a suggestion (as the spell, Will DC 14 negates) as well.||
+[[/div]]
+
 ++++ [[# crystal-ball]]Crystal Ball 
 **Aura** moderate [[[magic#divination|divination]]]; **CL** 10th 
 **Slot** —; **Price** varies; **Weight** 7 lb. 
@@ -807,27 +816,10 @@ This is the most common form of scrying device, a crystal sphere about 6 inches 
 
 Certain crystal balls have additional powers that can be used through the crystal ball on the target viewed. 
 
-||~ Crystal Ball Type||~ Market Price||
-||Crystal ball|| 42,000 gp||
-||Crystal ball with see invisibility|| 50,000 gp||
-||Crystal ball with detect thoughts (Will DC 13 negates)|| 51,000 gp||
-||Crystal ball with telepathy^^*^^|| 70,000 gp||
-||Crystal ball with true seeing|| 80,000 gp||
-||||* The viewer is able to send and receive silent mental messages with the person appearing in the crystal ball. Once per day, the character may attempt to implant a suggestion (as the spell, Will DC 14 negates) as well.||
-
-
 **Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], scrying (plus any additional spells put into item); **Cost** 21,000 gp (standard), 25,000 (with see invisibility), 25,500 gp (with detect thoughts), 35,000 gp (with telepathy), 40,000 gp (with true seeing) 
-
+~~~~
 ----
-++++ [[# cube-of-force]]Cube of Force 
-**Aura** moderate [[[magic#evocation|evocation]]]; **CL** 10th 
-**Slot** —; **Price** 62,000 gp; **Weight** 1/2 lb. 
-This device is about 3/4 inch across and can be made of ivory, bone, or any hard mineral. It enables its possessor to put up a special wall of force 10 feet on a side around her person. This cubic screen moves with the character and is impervious to the attack forms mentioned on the table below. The cube has 
-
-36 charges which are renewed each day. The possessor presses one face of the cube to activate a particular type of screen or to deactivate the device. Each effect costs a certain number of charges to maintain for every minute (or portion of a minute) it is in operation. Also, when an effect is active, the possessor’s speed is limited to the maximum value given on the table. 
-
-When the cube of force is active, attacks dealing more than 30 points of damage drain 1 charge for every 10 points of damage beyond 30 that they deal. Spells that affect the integrity of the screen also drain extra charges. These spells (given in the list below) cannot be cast into or out of the cube: 
-
+[[div style="float:right; padding: 0 2%"]]
 ||~ Cube Face||~ Cost||~ Maximum ||~ ||
 ||~ Charge||~ per Minute||~ Speed||~ Effect ||
 ||1|| 1|| 30 ft.|| Keeps out gases, wind, etc. ||
@@ -844,9 +836,19 @@ When the cube of force is active, attacks dealing more than 30 points of damage 
 ||Disintegrate|| 6 ||
 ||Phase door|| 5 ||
 ||Prismatic spray|| 7 ||
+[[/div]]
+++++ [[# cube-of-force]]Cube of Force 
+**Aura** moderate [[[magic#evocation|evocation]]]; **CL** 10th 
+**Slot** —; **Price** 62,000 gp; **Weight** 1/2 lb. 
+
+This device is about 3/4 inch across and can be made of ivory, bone, or any hard mineral. It enables its possessor to put up a special wall of force 10 feet on a side around her person. This cubic screen moves with the character and is impervious to the attack forms mentioned on the table below. The cube has 
+
+36 charges which are renewed each day. The possessor presses one face of the cube to activate a particular type of screen or to deactivate the device. Each effect costs a certain number of charges to maintain for every minute (or portion of a minute) it is in operation. Also, when an effect is active, the possessor’s speed is limited to the maximum value given on the table. 
+
+When the cube of force is active, attacks dealing more than 30 points of damage drain 1 charge for every 10 points of damage beyond 30 that they deal. Spells that affect the integrity of the screen also drain extra charges. These spells (given in the list below) cannot be cast into or out of the cube: 
 
 **Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], wall of force; **Cost** 31,000 gp 
-
+~~~~
 ----
 ++++ [[# cube-of-frost-resistance]]Cube of Frost Resistance 
 **Aura** faint [[[magic#abjuration|abjuration]]]; **CL** 5th 
