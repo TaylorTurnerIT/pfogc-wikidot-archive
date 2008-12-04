@@ -1,4 +1,5 @@
 title:Rods
+parent:magic-items
 Rods are scepterlike devices that have unique magical powers and do not usually have charges. Anyone can use a rod. 
 
 **Physical Description:** Rods weigh approximately 5 pounds. 
