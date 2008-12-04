@@ -1,4 +1,5 @@
 title:Rings
+parent:magic-items
 Rings bestow magical powers upon their wearers. Only a rare few have charges. Anyone can use a ring. 
 
 A character can only effectively wear two magic rings. A third magic ring doesn’t work if the wearer is already wearing two magic rings. 
