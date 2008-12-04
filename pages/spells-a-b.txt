@@ -1009,7 +1009,7 @@ If the spell is one that cannot be dispelled by dispel magic, break enchantment 
 If the effect comes from some permanent magic item, break enchantment does not remove the curse from the item, but it does frees the victim from the item’s effects.
 
 ----
-++ [[# beath-of-life]]Breath of Life
+++ [[# breath-of-life]]Breath of Life
 
 **School:** conjuration (healing)
 **Level:** cleric 5 
