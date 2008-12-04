@@ -551,7 +551,7 @@ This footgear bestows many powers upon the wearer. First, he is able to travel a
 
 These boots appear to be ordinary footgear. On command, the boots sprout wings at the heel and let the wearer fly, without having to maintain concentration, as if affected by a fly spell (including a +4 bonus on Fly skill checks). He can fly three times day for up to 5 minutes per flight. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], fly; **Cost** 8,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#fly|fly]]]//; **Cost** 8,000 gp 
 
 ----
 ++++ [[# bottle-of-air]]Bottle of Air 
@@ -560,7 +560,7 @@ These boots appear to be ordinary footgear. On command, the boots sprout wings a
 
 This item appears to be a normal glass bottle with a cork. When taken to any airless environment, it retains air within it at all times, continually renewing its contents. This means that a character can draw air out of the bottle to breathe. The bottle can even be shared by multiple characters who pass it around. Breathing out of the bottle is a standard action, but a character so doing can then act for as long as she can hold her breath. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], water breathing; **Cost** 3,625 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#water-breathing|water breathing]]]//; **Cost** 3,625 gp 
 
 ----
 ++++ [[# bracelet-of-friends]]Bracelet of Friends 
@@ -569,7 +569,7 @@ This item appears to be a normal glass bottle with a cork. When taken to any air
 
 This silver charm bracelet has four charms upon it when created. The owner may designate one person known to him to be keyed to one charm. (This designation takes a standard action, but once done it lasts forever or until changed.) When a charm is grasped and the name of the keyed individual is spoken, that person is called to the spot (a standard action) along with his gear, as long as the owner and the called person are on the same plane. The keyed individual knows who is calling, and the bracelet of friends only functions on willing travelers. Once a charm is activated, it disappears. Charms separated from the bracelet are worthless. A bracelet found with fewer than four charms is worth 25% less for each missing charm. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], refuge; **Cost** 9,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#refuge|refuge]]]//; **Cost** 9,500 gp 
 
 ----
 ++++ [[# bracers-of-archery-greater]]Bracers of Archery, Greater 
@@ -578,7 +578,7 @@ This silver charm bracelet has four charms upon it when created. The owner may d
 
 These wristbands look like normal protective wear. The bracers empower the wearer to use any bow (not including crossbows) as if she were proficient in its use. If she already has proficiency with any type of bow, she gains a +2 competence bonus on attack rolls and a +1 competence bonus on damage rolls whenever using that type of bow. Both bracers must be worn for the magic to be effective. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], Craft Magic Arms and Armor; **Cost** 12,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]]; **Cost** 12,500 gp 
 
 ----
 ++++ [[# bracers-of-archery-lesser]]Bracers of Archery, Lesser 
@@ -587,7 +587,7 @@ These wristbands look like normal protective wear. The bracers empower the weare
 
 These wristbands function as greater bracers of archery, except that they grant a +1 competence bonus on attack rolls and no bonus on damage rolls. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], Craft Magic Arms and Armor; **Cost** 2,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]]; **Cost** 2,500 gp 
 
 ----
 ++++ [[# bracers-of-armor]]Bracers of Armor 
@@ -600,7 +600,7 @@ Alternatively, bracers of armor can be enchanted with armor special abilities. S
 
 Bracers of armor must have a +1 enhancement bonus to grant an armor special ability. Bracers of armor cannot have any armor special abilities that add a flat gp amount to their cost. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], mage armor, creator’s caster level must be at least two times that of the bonus placed in the bracers; **Cost** 500 gp (+1), 2,000 gp (+2), 4,500 gp (+3), 8,000 gp (+4), 12,500 gp (+5), 18,000 gp (+6), 24,500 gp (+7), 32,000 gp (+8) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#mage-armor|mage armor]]]//, creator’s caster level must be at least two times that of the bonus placed in the bracers; **Cost** 500 gp (+1), 2,000 gp (+2), 4,500 gp (+3), 8,000 gp (+4), 12,500 gp (+5), 18,000 gp (+6), 24,500 gp (+7), 32,000 gp (+8) 
 
 ----
 ++++ [[# brooch-of-shielding]]Brooch of Shielding 
@@ -609,16 +609,16 @@ Bracers of armor must have a +1 enhancement bonus to grant an armor special abil
 
 This appears to be a piece of silver or gold jewelry used to fasten a cloak or cape. In addition to this mundane task, it can absorb magic missiles of the sort generated by spell or spell-like ability. A brooch can absorb up to 101 points of damage from magic missiles before it melts and becomes useless. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], shield; **Cost** 1,250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#shield|shield]]]//; **Cost** 1,250 gp 
 
 ----
 ++++ [[# broom-of-flying]]Broom of Flying 
 **Aura** moderate [[[magic#transmutation|transmutation]]]; **CL** 9th 
 **Slot** —; **Price** 17,000 gp; **Weight** 3 lb. 
 
-This broom is able to fly through the air as if affected by an overland flight spell (+4 on Fly skill checks) for up to 9 hours per day (split up as its owner desires). The broom can carry 200 pounds and fly at a speed of 40 feet, or up to 400 pounds at a speed at 30 feet. In addition, the broom can travel alone to any destination named by the owner as long as she has a good idea of the location and layout of that destination. It comes to its owner from as far away as 300 yards when she speaks the command word. The broom of flying has a speed of 40 feet when it has no rider. 
+This broom is able to fly through the air as if affected by an //[[[spells#overland-flight|overland flight]]]// spell (+4 on Fly skill checks) for up to 9 hours per day (split up as its owner desires). The broom can carry 200 pounds and fly at a speed of 40 feet, or up to 400 pounds at a speed at 30 feet. In addition, the broom can travel alone to any destination named by the owner as long as she has a good idea of the location and layout of that destination. It comes to its owner from as far away as 300 yards when she speaks the command word. The broom of flying has a speed of 40 feet when it has no rider. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], overland flight, permanency; **Cost** 8,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#overland-flight|overland flight]]]//, //[[[spells#permanency|permanency]]]//; **Cost** 8,500 gp 
 
 ----
 ++++ [[# candle-of-invocation]]Candle of Invocation 
@@ -632,7 +632,7 @@ In addition, burning a candle also allows the owner to cast a gate spell, the re
 
 It is possible to extinguish the candle simply by blowing it out, so users often place it in a lantern to protect it from drafts and the like. Doing this doesn’t interfere with its magical properties. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], gate, creator must be same alignment as candle created; **Cost** 4,200 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#gate|gate]]]//, creator must be same alignment as candle created; **Cost** 4,200 gp 
 
 ----
 ++++ [[# candle-of-truth]]Candle of Truth 
@@ -641,7 +641,7 @@ It is possible to extinguish the candle simply by blowing it out, so users often
 
 This white tallow candle, when burned, calls into place a zone of truth spell (Will DC 13 negates) in a 5-foot radius centered on the candle. The zone lasts for 1 hour, as the candle burns. If the candle is snuffed before that time, the effect is canceled and the candle ruined. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], zone of truth; **Cost** 1,250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#zone-of-truth|zone of truth]]]//; **Cost** 1,250 gp 
 
 ----
 ++++ [[# cape-of-the-mountebank]]Cape of the Mountebank 
@@ -650,7 +650,7 @@ This white tallow candle, when burned, calls into place a zone of truth spell (W
 
 On command, this bright red and gold cape allows the wearer to use the magic of the dimension door spell once per day. When he disappears, he leaves behind a cloud of smoke, appearing in a similar fashion at his destination. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], dimension door; **Cost** 5,400 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#dimension-door|dimension door]]]//; **Cost** 5,400 gp 
 
 ----
 
@@ -671,7 +671,7 @@ A carpet of flying can carry up to double its capacity, but doing so reduces its
 
 Fly skill check and gives a +5 bonus to other Fly checks. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], overland flight, permanency; **Cost** 10,000 gp (5 ft. by 5 ft.), 17,500 gp (5 ft. by 10 ft.), 30,000 gp (10 ft. by 10 ft.) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#overland-flight|overland flight]]]//, //[[[spells#permanency|permanency]]]//; **Cost** 10,000 gp (5 ft. by 5 ft.), 17,500 gp (5 ft. by 10 ft.), 30,000 gp (10 ft. by 10 ft.) 
 ~~~~
 ----
 ++++ [[# chime-of-interruption]]Chime of Interruption 
@@ -682,7 +682,7 @@ This instrument can be struck once every 10 minutes, and its resonant tone lasts
 
 While the chime is resonating, no spell requiring a verbal component can be cast within a 30-foot radius of it unless the caster can make a Spellcraft check (DC 15 + the spell’s level). 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], shout; **Cost** 8,400 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#shout|shout]]]//; **Cost** 8,400 gp 
 
 ----
 ++++ [[# chime-of-opening]]Chime of Opening 
@@ -693,7 +693,7 @@ A chime of opening is a hollow mithral tube about 1 foot long. When struck, it s
 
 The chime must be pointed at the item or gate to be loosed or opened (which must be visible and known to the user). The chime is then struck, a clear tone rings forth, and in 1 round the target lock is unlocked, the shackle is loosed, the secret door is opened, or the lid of the chest is lifted. Each sounding only opens one form of locking, so if a chest is chained, padlocked, locked, and arcane locked, it takes four uses of a chime of opening to get it open. A silence spell negates the power of the device. A brand-new chime can be used a total of ten times before it cracks and becomes useless. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], knock; **Cost** 1,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#knock|knock]]]//; **Cost** 1,500 gp 
 
 ----
 ++++ [[# circlet-of-persuasion]]Circlet of Persuasion 
@@ -702,7 +702,7 @@ The chime must be pointed at the item or gate to be loosed or opened (which must
 
 This silver headband grants a +3 competence bonus on the wearer’s Charisma-based checks. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], eagle’s splendor; **Cost** 2,250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#eagles-splendor|eagle’s splendor]]]//; **Cost** 2,250 gp 
 
 ----
 ++++ [[# cloak-of-arachnida]]Cloak of Arachnida 
@@ -711,7 +711,7 @@ This silver headband grants a +3 competence bonus on the wearer’s Charisma-bas
 
 This black garment, embroidered with a weblike pattern in silk, gives the wearer the ability to climb as if a spider climb spell had been placed upon her. In addition, the cloak grants her immunity to entrapment by web spells or webs of any sort; she can actually move in webs at half her normal speed. Once per day, the wearer of this cloak can cast web. She also gains a +2 luck bonus on all Fortitude saves against poison from spiders. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], spider climb, web; **Cost** 7,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#spider-climb|spider climb]]]//, //[[[spells#web|web]]]//; **Cost** 7,000 gp 
 
 ----
 ++++ [[# cloak-of-the-bat]]Cloak of the Bat 
@@ -722,7 +722,7 @@ Fashioned of dark brown or black cloth, this cloak bestows a +5 competence bonus
 
 By holding the edges of the garment, the wearer is able to fly as per the spell (including a +3 bonus on Fly skill checks). If he desires, the wearer can actually polymorph himself into an ordinary bat and fly accordingly (as beast shape III). All possessions worn or carried are part of the transformation. Flying, either with the cloak or in bat form, can be accomplished only in darkness (either under the night sky or in a lightless or near-lightless environment underground). Either of the flying powers is usable for up to 7 minutes at a time, but after a flight of any duration the cloak cannot bestow any flying power for a like period of time. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], beast shape III, fly; **Cost** 13,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#beast-shape-iii|beast shape III]]]//, //[[[spells#fly|fly]]]//; **Cost** 13,000 gp 
 
 ----
 ++++ [[# cloak-of-displacement-major]]Cloak of Displacement, Major 
