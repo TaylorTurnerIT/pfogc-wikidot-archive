@@ -1,5 +1,5 @@
 title:Wands
-parent:paladin
+parent:magic-items
 A wand is a thin baton that contains a single spell of 4th level or lower. Each wand has 50 charges when created, and each charge expended allows the user to use the wand’s spell one time. A wand that runs out of charges is just a stick. The cost of a wand is equal to the level of the spell x the creator’s caster level x 750 gp. If the wand has a material component cost, it is added to the base cost once for each charge (50 x material component cost). Table 15–15 gives sample prices for wands created at lowest possible caster level for each spellcasting class. Note that some spells appear at different levels for different casters. The level of such spells depends on the caster crafting the wand. 
 
 **Physical Description:** A typical wand is 6 inches to 12 inches long, about 1/4 inch thick, and often weighs no more than 1 ounce. Most wands are wood, but some are bone. A rare few are metal, glass, or even ceramic, but these are quite exotic. Occasionally, a wand has a gem or some device at its tip, and most are decorated with carvings or runes. A typical wand has AC 7, 5 hit points, hardness 5, and a break DC of 16. 
