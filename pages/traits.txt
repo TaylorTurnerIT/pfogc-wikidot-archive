@@ -1,4 +1,5 @@
 title:Traits
+parent:traits-index
 ++ [[# gaining-traits]]Gaining Traits 
 
  In most cases, a new PC should gain two traits, effectively gaining a bonus feat at character creation. Some GMs may wish to limit this somewhat, depending upon their style of play; you may only be able to pick one trait, or your GM might allow three or more. Even if your GM doesn’t allow bonus traits, you should still be able to pick up some with the Additional Traits feat. 
