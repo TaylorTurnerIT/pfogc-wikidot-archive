@@ -98,9 +98,3 @@ At 10th level, and every two levels thereafter, a rogue can choose one of the fo
 : //Feat// : A rogue may gain any feat that she qualifies for in place of a rogue talent.
 +++ Master Strike (Ex)
 Upon reaching 20th level, a rogue becomes incredibly deadly when dealing sneak attack damage. This can have one of three effects. The target can be put to sleep for 1d4 hours, paralyzed for 2d6 rounds, or slain. Regardless of the effect chosen, the target receives a Fortitude save to resist with a DC equal to 20 plus the rogue’s Intelligence modifier. This attack deals damage normally. Once a creature has been the target of a master strike, regardless of whether or not the save is made, that creature is immune to that rogue’s master strike for 24 hours. Creatures that are immune to sneak attack damage are also immune to this ability.
-
-> ++ Designer Notes: Sneak Attack
->
-> Sneak attack now works against nearly every creature you might face. While some might have specific immunity, the change was made so that rogues might be more effective in combat regardless of the adventure. Now it represents being able to find a weak spot more than striking at vital organs. Generally speaking, only creatures that do not have a weak spot at all, either due to a homogenous nature or near-indestructible build, are immune to sneak attack. Examples might include air, earth, fire, and water elementals, most oozes and some undead.
-
-[[[start |pfogc]]]:[[[classes]]]:rogue
