@@ -1,27 +1,23 @@
 title:To-do
 parent:main
---* Spells need web enhancement material added in coherent way (1)--
---* Prestige classes (1)--
---* Magic items from web enhancement need to be added (1)--
---* correctly link new magic material into magic items page. (1)--
-* add links in magic items pages to spell names, feat names, and other reference material (1)
-* reformat magic items for easier updating, and to include web enhancement material organically. (1)
-* add links of feats page to other reference feats
-* add links on equipment page from table to descriptions
-* add links on magic-items page from equipment to items
+Add new to-do items to bottom of list. Assign priority. Cross out finished items.
 
---* NPC's need formatting (1)--
---* Magic Items need formatting.  (1)--
---* Magic overview (1)--
---* Need links from item tables to items. (2)--
-
-* Classes need links built (2)
-* --Playtesting section needs to have content or to be removed.--
-* Need to add content from supplemental material (need to list out supplemental material) (2)
-* Add links from npc spells to spell descriptions. (2)
-
-* Main page should be different than side window navigation.  (What?) (3)
-* --Non-player characters needs content-- 
-* Set parent pages to aid in navigation (1)
+# add links in magic items pages to spell names, feat names, and other reference material (1)
+# reformat magic items for easier updating, and to include web enhancement material organically. (1)
+# add links of feats page to other reference feats (2)
+# add links on equipment page from table to descriptions (2)
+# add links on magic-items page from equipment to items (2)
+# --* NPC's need formatting (1)--
+# --* Magic Items need formatting.  (1)--
+# --* Magic overview (1)--
+# --* Need links from item tables to items. (2)--
+# * Classes need links built (2)
+# * --Playtesting section needs to have content or to be removed.--
+# * Need to add content from supplemental material (need to list out supplemental material) (2)
+# * Add links from npc spells to spell descriptions. (2)
+# * Main page should be different than side window navigation.  (What?) (3)
+# * --Non-player characters needs content-- 
+# * Set parent pages to aid in navigation (1)
+# 
 Priority
 1 - Highest to 3 - Lowest
