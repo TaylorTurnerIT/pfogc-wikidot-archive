@@ -111,8 +111,3 @@ The following skill descriptions are either entirely new or altered from recent 
 ||Swim||C||—||—||C||C||C||—||C||C||—||—||Yes||Str^^1^^||
 ||Use Magic Device||—||C||—||—||—||—||—||—||C||C||—||No||Cha||
 ||||||||||||||||||||||||||||C = Class Skill; ^^1^^Armor check penalty applies||
-
-
-[[# designer-notes-prestige-skills]]
-> +++ Designer Notes: Prestige Skills
-> With the changes to the skill system, the requirements to enter various prestige classes must change as well. Whenever a prestige class calls for a number of skill ranks, you can qualify for the prestige class if you meet that number of ranks –3 if you also have the skill as a class skill. If you do not have the skill as a class skill, you must possess double that number of ranks. For example, a 3.5 prestige class might require eight ranks in Move Silently. In the Pathfinder RPG, it instead requires five ranks of the Stealth skill if Stealth is one of your class skills and ten ranks if it is not.
