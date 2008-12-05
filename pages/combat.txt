@@ -181,9 +181,6 @@ An attack of opportunity “interrupts” the normal flow of actions in the roun
 //Combat Reflexes and Additional Attacks of Opportunity:// If you have the Combat Reflexes feat, you can add your Dexterity modifier to the number of attacks of opportunity you can make in a round. This feat does not let you make more than one attack for a given opportunity, but if the same opponent provokes two attacks of opportunity from you, you could make two separate attacks of opportunity
 (since each one represents a different opportunity). Moving out of more than one square threatened by the same opponent in the same round doesn’t count as more than one opportunity for that opponent. All these attacks are at your full normal attack bonus.
 
-> ++ Designer Notes: CMB
-> A number of the special actions that you can perform in combat all function off the same basic formula. This change was made to simplify these maneuvers and speed up combat. Generally speaking, these rules also make performing these maneuvers a bit more difficult than they were under the 3.5 rules set. We also removed the opposed roll for these maneuvers, much for the same reasons.
-
 ++ ACTIONS IN COMBAT
 ++ The Combat Round
 Each round represents 6 seconds in the game world. A round presents an opportunity for each character involved in a combat situation to take an action.
