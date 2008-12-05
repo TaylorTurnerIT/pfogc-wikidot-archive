@@ -1,5 +1,8 @@
 title:Changelog
 parent:main
+++ December 5
+* Removed designer notes per clarification by James Jacobs
+
 ++ December 3
 * Finished formatting new magic item material, and incorporating into magic items page.
 * Added tip jar to sidebar.
