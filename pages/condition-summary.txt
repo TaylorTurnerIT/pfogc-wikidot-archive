@@ -36,9 +36,3 @@ title:Condition Summary
 * [[[conditions#unconscious|Unconscious]]]
 
 ~~~~
-
-> ++++ Designer Notes
-> ++ Lose a Level 
-> Few things are more disruptive to a game session than losing a level, be it from a monster or being raised from the dead. 
-> 
-> In the 3.5 rules set, this means “un-building” your character, trying to undo all of the choices you made the last time you gained a level. There is no simple way to do this and you often end up permanently behind the curve of the rest of the party. To address this problem, we have taken the mechanics for a negative level, streamlined them a bit, and made them permanent in some cases. So, when you suffer an effect that would have caused you to lose a level, you instead take a permanent negative level. No more “un-building” your character and losing a bunch of abilities that allow you to keep up with the rest of the group. Now you just take some penalties until you get a restoration or similar spell cast on you. While this does take some of the bite out oflosing a level, it speeds up play and lets you continue playing your character without a bunch of messy calculations.
