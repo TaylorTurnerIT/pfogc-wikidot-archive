@@ -21,7 +21,6 @@ title:Main
 
 
 [[[Tables]]]
-[[[Designer Notes]]]
 [[[Open Game Content]]]
 ----
 [[[ToDo]]]
