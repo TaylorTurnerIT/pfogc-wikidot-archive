@@ -116,3 +116,7 @@ cities dot the landscape and their kingdoms rule much of the world. Yet for all 
 **Weapon Training:** Humans are proficient with any one martial weapon of their choice, in addition to those granted by class proficiencies. This weapon must be chosen at 1st level and cannot be changed.
 **Languages:** Humans begin play speaking Common. Humans with high Intelligence scores can choose any languages they want (except secret languages, such as Druidic).
 **Favored Class:** Humans can choose any one class as their favored class at 1st level. Once made, this choice cannot be changed.
+
++ [[# Favored-Class]]Favored Class
+Whenever a character takes a level in the favored class of their race, they receive either +1 skill
+point or +1 hit point. Characters never receive a favored class bonus for levels taken in prestige classes.
