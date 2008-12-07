@@ -1,5 +1,8 @@
 title:Changelog
 parent:main
+++ December 7th
+* Inserted paraphrased description of [[[races#favoured-class|Favored Class]]] benefits
+
 ++ December 5
 * Removed designer notes per clarification by James Jacobs
 
