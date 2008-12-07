@@ -1798,7 +1798,7 @@ If the mirror’s capacity is exceeded, one victim (determined randomly) is set 
 
 If the mirror is broken, all victims currently trapped in it are freed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], imprisonment; **Cost** 100,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#imprisonment|imprisonment]]]//; **Cost** 100,000 gp 
 
 ----
 ++++ [[# mirror-of-opposition]]Mirror of Opposition 
@@ -1807,7 +1807,7 @@ If the mirror is broken, all victims currently trapped in it are freed.
 
 This item resembles a normal mirror about 4 feet long and 3 feet wide. It can be hung or placed on a surface and then activated by speaking a command word. The same command word deactivates the mirror. If a creature sees its reflection in the mirror’s surface, an exact duplicate of that creature comes into being. This opposite immediately attacks the original. The duplicate has all the possessions and powers of its original (including magic). Upon the defeat or destruction of either the duplicate or the original, the duplicate and her items disappear completely. The mirror functions up to four times per day. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], clone; **Cost** 46,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#clone|clone]]]//; **Cost** 46,000 gp 
 
 ----
 ++++ [[# necklace-of-adaptation]]Necklace of Adaptation 
