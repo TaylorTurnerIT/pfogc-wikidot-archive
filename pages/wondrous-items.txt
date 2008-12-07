@@ -731,7 +731,7 @@ By holding the edges of the garment, the wearer is able to fly as per the spell 
 
 This item appears to be a normal cloak, but on command its magical properties distort and warp light waves. This displacement works just like the displacement spell and lasts for a total of 15 rounds per day, which the wearer can divide up as she sees fit. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], [[[feats#extend-spell|Extend Spell]]], //[[[spells#displacement|displacement]]]; **Cost** 25,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], [[[feats#extend-spell|Extend Spell]]], //[[[spells#displacement|displacement]]]//; **Cost** 25,000 gp 
 
 ----
 ++++ [[# cloak-of-displacement-minor]]Cloak of Displacement, Min or 
@@ -740,7 +740,7 @@ This item appears to be a normal cloak, but on command its magical properties di
 
 This item appears to be a normal cloak, but when worn by a character, its magical properties distort and warp light waves. This displacement works similar to the displacement spell except that it only grants a 20% miss chance on attacks against the wearer. It functions continually. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#displacement|displacement]]]; **Cost** 12,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#displacement|displacement]]]//; **Cost** 12,000 gp 
 
 ----
 ++++ [[# cloak-of-elvenkind]]Cloak of Elvenkind 
@@ -749,7 +749,7 @@ This item appears to be a normal cloak, but when worn by a character, its magica
 
 This cloak of neutral gray cloth is indistinguishable from an ordinary cloak of the same color. However, when worn with the hood drawn up around the head, it gives the wearer a +5 competence bonus on Stealth checks. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#invisibility|invisibility]]], creator must be an elf; **Cost** 1,250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#invisibility|invisibility]]]//, creator must be an elf; **Cost** 1,250 gp 
 
 ----
 ++++ [[# cloak-of-etherealness]]Cloak of Etherealness 
@@ -758,7 +758,7 @@ This cloak of neutral gray cloth is indistinguishable from an ordinary cloak of 
 
 This silvery-gray cloak seems to absorb light rather than be illuminated by it. On command, the cloak makes its wearer ethereal (as the ethereal jaunt spell). The effect is dismissible. The cloak works for a total of up to 10 minutes per day. This duration need not be continuous. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#ethereal-jaunt|ethereal jaunt]]]; **Cost** 27,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#ethereal-jaunt|ethereal jaunt]]]//; **Cost** 27,500 gp 
 
 ----
 ++++ [[# cloak-of-the-manta-ray]]Cloak of the Manta Ray 
@@ -771,7 +771,7 @@ At that time, the cloak of the manta ray adheres to the individual, and he appea
 
 Although the cloak does not enable the wearer to bite opponents as a manta ray does, it does have a tail spine that can be used to strike at opponents behind the wearer, dealing 1d6 points of damage. This attack can be used in addition to any other attack the character has, using his highest melee attack bonus. The wearer can release his arms from the cloak without sacrificing underwater movement if so desired. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#beast-shape-ii|beast shape II]]], //[[[spells#water-breathing|water breathing]]]; **Cost** 3,600 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#beast-shape-ii|beast shape II]]]//, //[[[spells#water-breathing|water breathing]]]//; **Cost** 3,600 gp 
 
 ----
 ++++ [[# cloak-of-resistance]]Cloak of Resistance 
@@ -780,25 +780,25 @@ Although the cloak does not enable the wearer to bite opponents as a manta ray d
 
 These garments offer magic protection in the form of a +1 to +5 resistance bonus on all saving throws (Fortitude, Reflex, and Will). 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#resistance|resistance]]], creator’s caster level must be at least three times the cloak’s bonus; **Cost** 500 gp (+1), 2,000 gp (+2), 4,500 gp (+3), 8,000 gp (+4), 12,500 gp (+5) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#resistance|resistance]]]//, creator’s caster level must be at least three times the cloak’s bonus; **Cost** 500 gp (+1), 2,000 gp (+2), 4,500 gp (+3), 8,000 gp (+4), 12,500 gp (+5) 
 
 ----
 ++++ [[# crown-of-blasting-minor]]Crown of Blasting, Minor 
 **Aura** Faint [[[magic#evocation|evocation]]]; **CL** 6th 
 **Slot** crown; **Weight** 1 lb.; **Price** 6,480 gp 
 
-On command, this simple golden crown projects a blast of //[[[spells#searing-light|searing light]]] (3d8 points of damage) once per day. 
+On command, this simple golden crown projects a blast of //[[[spells#searing-light|searing light]]]// (3d8 points of damage) once per day. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#searing-light|searing light]]]; **Cost** 3,240 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#searing-light|searing light]]]//; **Cost** 3,240 gp 
 
 ----
 ++++ [[# crown-of-blasting-major]]Crown of Blasting, Major 
 **Aura** Strong [[[magic#evocation|evocation]]]; **CL** 17th 
 **Slot** crown; **Weight** 1 lb.; **Price** 23,760 gp 
 
-On command, this eleborate golden crown projects a blast of //[[[spells#searing-light|searing light]]] (5d8 maximized for 40 points of damage) once per day. 
+On command, this eleborate golden crown projects a blast of //[[[spells#searing-light|searing light]]]// (5d8 maximized for 40 points of damage) once per day. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#maximize-spell|Maximize Spell]]], //[[[spells#searing-light|searing light]]]; **Cost** 11,880 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[feats#maximize-spell|Maximize Spell]]], //[[[spells#searing-light|searing light]]]//; **Cost** 11,880 gp 
 
 ----
 [[div style="float:right;width: 40%; padding: 0 2%"]]
@@ -808,7 +808,7 @@ On command, this eleborate golden crown projects a blast of //[[[spells#searing-
 ||Crystal ball with detect thoughts (Will DC 13 negates)|| 51,000 gp||
 ||Crystal ball with telepathy^^*^^|| 70,000 gp||
 ||Crystal ball with true seeing|| 80,000 gp||
-||||* The viewer is able to send and receive silent mental messages with the person appearing in the crystal ball. Once per day, the character may attempt to implant a //[[[spells#suggestion|suggestion]]] (as the spell, Will DC 14 negates) as well.||
+||||* The viewer is able to send and receive silent mental messages with the person appearing in the crystal ball. Once per day, the character may attempt to implant a //[[[spells#suggestion|suggestion]]]// (as the spell, Will DC 14 negates) as well.||
 [[/div]]
 
 ++++ [[# crystal-ball]]Crystal Ball 
@@ -819,7 +819,7 @@ This is the most common form of scrying device, a crystal sphere about 6 inches 
 
 Certain crystal balls have additional powers that can be used through the crystal ball on the target viewed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#scrying|scrying]]] (plus any additional spells put into item); **Cost** 21,000 gp (standard), 25,000 (with see invisibility), 25,500 gp (with detect thoughts), 35,000 gp (with telepathy), 40,000 gp (with true seeing) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#scrying|scrying]]]// (plus any additional spells put into item); **Cost** 21,000 gp (standard), 25,000 (with see invisibility), 25,500 gp (with detect thoughts), 35,000 gp (with telepathy), 40,000 gp (with true seeing) 
 ~~~~
 ----
 [[div style="float:right; padding: 0 2%"]]
@@ -834,11 +834,11 @@ Certain crystal balls have additional powers that can be used through the crysta
 
 ||~ Attack Form||~ Extra Charges ||
 ||Horn of blasting|| 6 ||
-||//[[[spells#wall-of-fire|Wall of fire]]]|| 2 ||
-||//[[[spells#passwall|Passwall]]]|| 3 ||
-||//[[[spells#disintegrate|Disintegrate]]]|| 6 ||
-||//[[[spells#phase-door|Phase door]]]|| 5 ||
-||//[[[spells#prismatic-spray|Prismatic spray]]]|| 7 ||
+||//[[[spells#wall-of-fire|Wall of fire]]]//|| 2 ||
+||//[[[spells#passwall|Passwall]]]//|| 3 ||
+||//[[[spells#disintegrate|Disintegrate]]]//|| 6 ||
+||//[[[spells#phase-door|Phase door]]]//|| 5 ||
+||//[[[spells#prismatic-spray|Prismatic spray]]]//|| 7 ||
 [[/div]]
 ++++ [[# cube-of-force]]Cube of Force 
 **Aura** moderate [[[magic#evocation|evocation]]]; **CL** 10th 
@@ -850,7 +850,7 @@ This device is about 3/4 inch across and can be made of ivory, bone, or any hard
 
 When the cube of force is active, attacks dealing more than 30 points of damage drain 1 charge for every 10 points of damage beyond 30 that they deal. Spells that affect the integrity of the screen also drain extra charges. These spells (given in the list below) cannot be cast into or out of the cube: 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#wall-of-force|wall of force]]]; **Cost** 31,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#wall-of-force|wall of force]]]//; **Cost** 31,000 gp 
 ~~~~
 ----
 ++++ [[# cube-of-frost-resistance]]Cube of Frost Resistance 
@@ -861,7 +861,7 @@ This cube is activated or deactivated by pressing one side. When activated, it c
 
 The temperature within this area is always at least 65°F. The field absorbs all cold-based attacks. However, if the field is subjected to more than 50 points of cold damage in 1 round (from one or multiple attacks), it collapses into its portable form and cannot be reactivated for 1 hour. If the field absorbs more than 100 points of cold damage in a 10-round period, the cube is destroyed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#protection-from-energy|protection from energy]]]; **Cost** 13,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#protection-from-energy|protection from energy]]]//; **Cost** 13,500 gp 
 
 ----
 ++++ [[# cubic-gate]]Cubic Gate 
@@ -874,7 +874,7 @@ If a side of the cubic gate is pressed once, it opens a gate to a random point o
 
 If a side is pressed twice in quick succession, the character so doing is transported to a random point on the other plane, along with all creatures in adjacent squares. The other creatures may avoid this fate by succeeding on DC 23 Will saves. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#plane-shift|plane shift]]]; **Cost** 82,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#plane-shift|plane shift]]]//; **Cost** 82,000 gp 
 
 ----
 ++++ [[# darkskull]]Darkskull 
@@ -882,7 +882,7 @@ If a side is pressed twice in quick succession, the character so doing is transp
 **Slot** —; **Price** 60,000 gp; **Weight** 5 lb. 
 This skull, carved from ebony, is wholly evil. Wherever the skull goes, the area around it is treated as though an unhallow spell had been cast with the skull as the touched point of origin. Each darkskull has a single spell effect tied to it. This spell is from the standard list and cannot be changed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#unhallow|unhallow]]], creator must be evil; **Cost** 30,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#unhallow|unhallow]]]//, creator must be evil; **Cost** 30,000 gp 
 
 ----
 ++++ [[# decanter-of-endless-water]]Decanter of Endless Water 
@@ -893,7 +893,7 @@ If the stopper is removed from this ordinary-looking flask and a command word sp
 
 The geyser effect causes considerable back pressure, requiring the holder to make a DC 12 Strength check to avoid being knocked down. The force of the geyser deals 1d4 points of damage but can only affect one target per round. The command word must be spoken to stop it. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#control-water|control water]]]; **Cost** 4,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#control-water|control water]]]//; **Cost** 4,500 gp 
 
 ----
 ++++ [[# deck-of-illusions]]Deck of Illusions 
@@ -947,7 +947,7 @@ When the illusion is dispelled, the card becomes blank and cannot be used again.
 
 A randomly generated deck is usually complete (11–100 on d%), but may be discovered (01–10) with 1d20 of its cards missing. If cards are missing, reduce the price by a corresponding amount. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#major-image|major image]]]; **Cost** 4,050 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#major-image|major image]]]//; **Cost** 4,050 gp 
 
 ----
 ++++ [[# dimensional-shackles]]Dimensional Shackles 
@@ -958,7 +958,7 @@ These shackles have golden runes traced across their cold iron surface.
 
 Any creature bound within them is affected as if a dimensional anchor spell were cast upon her (no save). They fit any Small to Large creature. The DC to break or slip out of the shackles is 30. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#dimensional-anchor|dimensional anchor]]]; **Cost** 14,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#dimensional-anchor|dimensional anchor]]]//; **Cost** 14,000 gp 
 
 ----
 ++++ [[# drums-of-panic]]Drums of Panic 
@@ -967,31 +967,31 @@ Any creature bound within them is affected as if a dimensional anchor spell were
 
 These drums are kettle drums (hemispheres about 1-1/2 feet in diameter on stands). They come in pairs and are unremarkable in appearance. 
 
-If both of the pair are sounded, all creatures within 120 feet (with the exception of those within a 20-foot-radius safe zone around the drums) are affected as by a //[[[spells#fear|fear]]] spell (Will DC 16 partial). Drums of panic can be used once per day. 
+If both of the pair are sounded, all creatures within 120 feet (with the exception of those within a 20-foot-radius safe zone around the drums) are affected as by a //[[[spells#fear|fear]]]// spell (Will DC 16 partial). Drums of panic can be used once per day. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#fear|fear]]]; **Cost** 15,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#fear|fear]]]//; **Cost** 15,000 gp 
 
 ----
 ++++ [[# dust-of-appearance]]Dust of Appearance 
 **Aura** faint [[[magic#conjuration|conjuration]]]; **CL** 5th 
 **Slot** —; **Price** 1,800 gp; **Weight** — 
 
-This fine powder appears to be a very fine, very liht metallic dust. A single handful of this substance flung into the air coats objects within a 10-foot radius, making them visible even if they are invisible. It likewise negates the effects of //[[[spells#blur|blur]]] and //[[[spells#displacement|displacement]]]. In this, it works just like the //[[[spells#faerie-fire|faerie fire]]] spell. The dust also reveals figments, mirror images, and projected images for what they are. A creature coated with the dust takes a –30 penalty on its Stealth checks. The dust’s effect lasts for 5 minutes. 
+This fine powder appears to be a very fine, very liht metallic dust. A single handful of this substance flung into the air coats objects within a 10-foot radius, making them visible even if they are invisible. It likewise negates the effects of //[[[spells#blur|blur]]]// and //[[[spells#displacement|displacement]]]//. In this, it works just like the //[[[spells#faerie-fire|faerie fire]]]// spell. The dust also reveals figments, mirror images, and projected images for what they are. A creature coated with the dust takes a –30 penalty on its Stealth checks. The dust’s effect lasts for 5 minutes. 
 
 Dust of appearance is typically stored in small silk packets or hollow bone tubes. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#glitterdust|glitterdust]]]; **Cost** 900 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#glitterdust|glitterdust]]]//; **Cost** 900 gp 
 
 ----
 ++++ [[# dust-of-disappearance]]Dust of Disappearance 
 **Aura** moderate [[[magic#illusion|illusion]]]; **CL** 7th 
 **Slot** —; **Price** 3,500 gp; **Weight** — 
 
-This dust looks just like dust of appearance and is typically stored in the same manner. A creature or object touched by it becomes invisible (as //[[[spells#greater-invisibility|greater invisibility]]]). Normal vision can’t see dusted creatures or objects, nor can they be detected by magical means, including //[[[spells#see-invisibility|see invisibility]]] or //[[[spells#invisibility-purge|invisibility purge]]]. [#dust-of-appearance Dust of appearance], however, does reveal people and objects made invisible by dust of disappearance. Other factors, such as sound and smell, also allow possible detection. 
+This dust looks just like dust of appearance and is typically stored in the same manner. A creature or object touched by it becomes invisible (as //[[[spells#greater-invisibility|greater invisibility]]]//). Normal vision can’t see dusted creatures or objects, nor can they be detected by magical means, including //[[[spells#see-invisibility|see invisibility]]]// or //[[[spells#invisibility-purge|invisibility purge]]]//. [#dust-of-appearance Dust of appearance], however, does reveal people and objects made invisible by dust of disappearance. Other factors, such as sound and smell, also allow possible detection. 
 
 The greater invisibility bestowed by the dust lasts for 2d6 rounds. The invisible creature doesn’t know when the duration will end. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#greater-invisibility|greater invisibility]]]; **Cost** 1,750 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#greater-invisibility|greater invisibility]]]//; **Cost** 1,750 gp 
 
 ----
 ++++ [[# dust-of-dryness]]Dust of Dryness 
@@ -1004,7 +1004,7 @@ The dust affects only water (fresh, salt, alkaline), not other liquids.
 
 If the dust is employed against an elemental with the water subtype, the creature must make a DC 18 Fortitude save or be destroyed. The dust deals 5d6 points of damage to the creature even if its saving throw succeeds. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#control-water|control water]]]; **Cost** 425 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#control-water|control water]]]//; **Cost** 425 gp 
 
 ----
 ++++ [[# dust-of-illusion]]Dust of Illusion 
@@ -1015,7 +1015,7 @@ This unremarkable powder resembles chalk dust or powdered graphite.
 
 Stare at it, however, and the dust changes color and form. Put dust of illusion on a creature, and that creature is affected as if by a disguise self glamer, with the individual who sprinkles the dust envisioning the illusion desired. An unwilling target is allowed a DC 11 Reflex save to avoid the dust. The glamer lasts for 2 hours. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#disguise-self|disguise self]]]; **Cost** 600 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#disguise-self|disguise self]]]//; **Cost** 600 gp 
 
 ----
 ++++ [[# dust-of-tracelessness]]Dust of Tracelessness 
@@ -1028,7 +1028,7 @@ Tossing a handful of this dust into the air causes a chamber of up to 100 square
 
 A handful of dust sprinkled along a trail causes evidence of the passage of as many as a dozen men and horses to be obliterated for 250 feet back into the distance. The results of the dust are instantaneous, and no magical aura lingers afterward from this use of the dust. Survival checks made to track a quarry across an area affected by this dust have a DC 20 higher than normal. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#pass-without-trace|pass without trace]]]; **Cost** 125 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#pass-without-trace|pass without trace]]]//; **Cost** 125 gp 
 
 ----
 ++++ [[# efficient-quiver]]Efficient Quiver 
@@ -1037,7 +1037,7 @@ A handful of dust sprinkled along a trail causes evidence of the passage of as m
 
 This appears to be a typical arrow container capable of holding about 20 arrows. It has three distinct portions, each with a nondimensional space allowing it to store far more than would normally be possible. The first and smallest one can contain up to 60 objects of the same general size and shape as an arrow. The second slightly longer compartment holds up to 18 objects of the same general size and shape as a javelin. The third and longest portion of the case contains as many as 6 objects of the same general size and shape as a bow (spears, staffs, or the like). Once the owner has filled it, the quiver can quickly produce any item she wishes that is within the quiver, as if from a regular quiver or scabbard. The efficient quiver weighs the same no matter what’s placed inside it. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#secret-chest|secret chest]]]; **Cost** 900 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#secret-chest|secret chest]]]//; **Cost** 900 gp 
 
 ----
 ++++ [[# efreeti-bottle]]Efreeti Bottle 
@@ -1046,7 +1046,7 @@ This appears to be a typical arrow container capable of holding about 20 arrows.
 
 This item is typically fashioned of brass or bronze, with a lead stopper bearing special seals. A thin stream of smoke is often seen issuing from it. The bottle can be opened once per day. When opened, the efreeti imprisoned within issues from the bottle instantly. There is a 10% chance (01–10 on d%) that the efreeti is insane and attacks immediately upon being released. There is also a 10% chance (91–100) that the efreeti of the bottle grants three wishes. In either case, the efreeti afterward disappears forever. The other 80% of the time (11–90), the inhabitant of the bottle loyally serves the character for up to 10 minutes per day (or until the efreeti’s death), doing as she commands. Roll each day the bottle is opened for that day’s effect. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#summon-monster-vii|summon monster VII]]]; **Cost** 72,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#summon-monster-vii|summon monster VII]]]//; **Cost** 72,500 gp 
 
 ----
 ++++ [[# elemental-gem]]Elemental Gem 
@@ -1061,7 +1061,7 @@ When the gem is crushed, smashed, or broken (a standard action), a Large element
 
 The coloration of the gem varies with the type of elemental it summons. Air elemental gems are transparent, earth elemental gems are light brown, fire elemental gems are reddish orange, and water elemental gems are blue-green. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#summon-natures-ally-v|summon nature’s ally V]]]; **Cost** 1,125 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#summon-natures-ally-v|summon nature’s ally V]]]//; **Cost** 1,125 gp 
 
 ----
 ++++ [[# elixir-of-fire-breath]]Elixir of Fire Breath 
@@ -1070,7 +1070,7 @@ The coloration of the gem varies with the type of elemental it summons. Air elem
 
 This strange elixir bestows upon the drinker the ability to spit gouts of flame. He can breathe fire up to three times, each time dealing 4d6 points of fire damage to a single target up to 25 feet away. The victim can attempt a DC 13 Reflex save for half damage. Unused blasts dissipate 1 hour after the liquid is consumed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#scorching-ray|scorching ray]]]; **Cost** 550 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#scorching-ray|scorching ray]]]//; **Cost** 550 gp 
 
 ----
 ++++ [[# elixir-of-hiding]]Elixir of Hiding 
@@ -1080,7 +1080,7 @@ This strange elixir bestows upon the drinker the ability to spit gouts of flame.
 A character drinking this liquid gains an intuitive ability to [[[skills#stealth|Stealth]]] (+10 competence bonus on Stealth checks for 1 hour). 
 
 **Requirements** [[
-'[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#invisibility|invisibility]]]; **Cost** 125 gp 
+'[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#invisibility|invisibility]]]//; **Cost** 125 gp 
 
 ----
 ++++ [[# elixir-of-love]]Elixir of Love 
@@ -1089,7 +1089,7 @@ A character drinking this liquid gains an intuitive ability to [[[skills#stealth
 
 This sweet-tasting liquid causes the character drinking it to become charmed with the first creature she sees after consuming the draft (as charm person—the drinker must be a humanoid of Medium or smaller size, Will DC 14 negates). The charm effect wears off in 1d3 hours. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#charm-person|charm person]]]; **Cost** 75 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#charm-person|charm person]]]//; **Cost** 75 gp 
 
 ----
 ++++ [[# elixir-of-swimming]]Elixir of Swimming 
@@ -1109,7 +1109,7 @@ This elixir forces the individual drinking it to say nothing but the truth for 1
 
 She is compelled to answer any questions put to her in that time, but with each question she is free to make a separate DC 13 Will save. If one of these secondary saves is successful, she doesn’t break free of the truthcompelling [[[magic#enchantment|enchantment]]] but also doesn’t have to answer that particular question (if she does answer, she must tell the truth). No more than one question can be asked each round. This is a mind-affecting compulsion [[[magic#enchantment|enchantment]]]. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#zone-of-truth|zone of truth]]]; **Cost** 250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#zone-of-truth|zone of truth]]]//; **Cost** 250 gp 
 
 ----
 ++++ [[# elixir-of-tumbling]]Elixir of Tumbling 
@@ -1118,7 +1118,7 @@ She is compelled to answer any questions put to her in that time, but with each 
 
 This draught of liquid grants the drinker the ability to tumble about, avoiding attacks and moving carefully across nearly any surface, granting a +10 competence bonus on Acrobatics checks for 1 hour. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#cats-grace|cat’s grace]]]; **Cost** 125 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#cats-grace|cat’s grace]]]//; **Cost** 125 gp 
 
 ----
 ++++ [[# elixir-of-vision]]Elixir of Vision 
@@ -1127,7 +1127,7 @@ This draught of liquid grants the drinker the ability to tumble about, avoiding 
 
 Drinking this elixir grants the imbiber the ability to notice acute details with great accuracy (+10 competence bonus on Perception checks for 1 hour). 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#true-seeing|true seeing]]]; **Cost** 125 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#true-seeing|true seeing]]]//; **Cost** 125 gp 
 
 ----
 ++++ [[# eversmoking-bottle]]Eversmoking Bottle 
@@ -1138,7 +1138,7 @@ This metal urn is identical in appearance to an efreeti bottle, except that it d
 
 The bottle must be resealed by a command word, after which the smoke dissipates normally. A moderate wind (11+ mph) disperses the smoke in 4 rounds; a strong wind (21+ mph) disperses the smoke in 1 round. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#pyrotechnics|pyrotechnics]]]; **Cost** 2,700 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#pyrotechnics|pyrotechnics]]]//; **Cost** 2,700 gp 
 
 ----
 ++++ [[# eyes-of-charming]]Eyes of Charming 
@@ -1149,7 +1149,7 @@ These two crystal lenses fit over the user’s eyes. The wearer is able to use c
 
 Those failing a DC 16 Will save are charmed as per the spell. If the wearer has only one lens, the DC of the saving throw is reduced to 10. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], [[[feats#heighten-spell|Heighten Spell]]], //[[[spells#charm-person|charm person]]]; **Cost** 28,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], [[[feats#heighten-spell|Heighten Spell]]], //[[[spells#charm-person|charm person]]]//; **Cost** 28,000 gp 
 
 ----
 ++++ [[# eyes-of-doom]]Eyes of Doom 
@@ -1158,7 +1158,7 @@ Those failing a DC 16 Will save are charmed as per the spell. If the wearer has 
 
 These crystal lenses fit over the user’s eyes, enabling him to cast doom upon those around him (one target per round) as a gaze attack, except that the wearer must take a standard action, and those merely looking at the wearer are not affected. Those failing a DC 11 Will save are affected as by the doom spell. If the wearer has only one lens, the DC of the saving throw is reduced to 10. However, if the wearer has both lenses, he gains the additional power of a continual deathwatch effect and can use fear (Will DC 16 partial) as a normal gaze attack once per week. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#doom|doom]]], //[[[spells#deathwatch|deathwatch]]], //[[[spells#fear|fear]]]; **Cost** 12,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#doom|doom]]]//, //[[[spells#deathwatch|deathwatch]]]//, //[[[spells#fear|fear]]]//; **Cost** 12,500 gp 
 
 ----
 ++++ [[# eyes-of-the-eagle]]Eyes of the Eagle 
@@ -1167,7 +1167,7 @@ These crystal lenses fit over the user’s eyes, enabling him to cast doom upon 
 
 These items are made of special crystal and fit over the eyes of the wearer. These lenses grant a +5 competence bonus on Perception checks. Wearing only one of the pair causes a character to become dizzy and, in effect, stunned for 1 round. Thereafter, the wearer can use the single lens without being stunned so long as she covers her other eye. Of course, she can remove the single lens and see normally at any time, or wear both lenses to end or avoid the dizziness. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], clairaudience/clairvoyance; **Cost** 1,250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#clairaudience-clairvoyance|clairaudience/clairvoyance]]]//; **Cost** 1,250 gp 
 
 ----
 ++++ [[# figurines-of-wondrous-power]]Figurines of Wondrous Power 
@@ -1177,26 +1177,26 @@ Each of the several kinds of figurines of wondrous power appears to be a miniatu
 
 If a figurine of wondrous power is broken or destroyed in its statuette form, it is forever ruined. All magic is lost, its power departed. If slain in animal form, the figurine simply reverts to a statuette that can be used again at a later time. 
 
-**Bronze Griffon:** When animated, a bronze griffon acts in all ways like a normal griffon under the command of its possessor. The item can be used twice per week for up to 6 hours per use. When 6 hours have passed or when the command word is spoken, the bronze griffon once again becomes a tiny statuette. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects. 
+**Bronze Griffon:** When animated, a bronze griffon acts in all ways like a normal griffon under the command of its possessor. The item can be used twice per week for up to 6 hours per use. When 6 hours have passed or when the command word is spoken, the bronze griffon once again becomes a tiny statuette. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-objects|animate objects]]]//. 
 
-**Ebony Fly:** When animated, an ebony fly is the size of a pony and has all the statistics of a hippogriff but can make no attacks. The item can be used three times per week for up to 12 hours per use. When 12 hours have passed or when the command word is spoken, the ebony fly again becomes a tiny statuette. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects. 
+**Ebony Fly:** When animated, an ebony fly is the size of a pony and has all the statistics of a hippogriff but can make no attacks. The item can be used three times per week for up to 12 hours per use. When 12 hours have passed or when the command word is spoken, the ebony fly again becomes a tiny statuette. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-objects|animate objects]]]//. 
 
-**Golden Lions:** These figurines come in pairs. They become normal adult male lions. If slain in combat, the lions cannot be brought back from statuette form for one full week. Otherwise, they can be used once per day for up to 1 hour. They enlarge and shrink upon speaking the command word. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects. 
+**Golden Lions:** These figurines come in pairs. They become normal adult male lions. If slain in combat, the lions cannot be brought back from statuette form for one full week. Otherwise, they can be used once per day for up to 1 hour. They enlarge and shrink upon speaking the command word. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-objects|animate objects]]]//. 
 
 **Ivory Goats:** These figurines come in threes. Each goat of this trio looks slightly different from the others, and each has a different function: 
 * The Goat of Traveling: This statuette provides a speedy and enduring mount equal to that of a heavy horse in every way except appearance. The goat can travel for a maximum of one day each week—continuously or in any combination of periods totaling 24 hours. At this point, or when the command word is uttered, it returns to its statuette form for no less than one day before it can again be used. 
 * The Goat of Travail: This statuette becomes an enormous creature, larger than a bull, with the statistics of a nightmare except for the addition of a pair of wicked horns of exceptional size (damage 1d8+4 for each horn). If it is charging to attack, it may only use its horns (but add 6 points of damage to each successful attack in that round). It can be called to life just once per month for up to 12 hours at a time. 
-* The Goat of Terror: When called upon with the proper command word, this statuette becomes a destrier-like mount with the statistics of a light warhorse. However, its rider can employ the goat’s horns as weapons (one horn as a +3 heavy lance, the other as a +5 longsword). When ridden in an attack against an opponent, the goat of terror radiates fear as the spell in a 30-foot radius (Will DC 16 partial). It can be used once every two weeks for up to 3 hours per use. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects. 
+* The Goat of Terror: When called upon with the proper command word, this statuette becomes a destrier-like mount with the statistics of a light warhorse. However, its rider can employ the goat’s horns as weapons (one horn as a +3 heavy lance, the other as a +5 longsword). When ridden in an attack against an opponent, the goat of terror radiates fear as the spell in a 30-foot radius (Will DC 16 partial). It can be used once every two weeks for up to 3 hours per use. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-objects|animate objects]]]//. 
 
-**Marble Elephant:** This is the largest of the figurines, the statuette being about the size of a human hand. Upon utterance of the command word, a marble elephant grows to the size and specifications of a true elephant. The animal created from the statuette is fully obedient to the figurine’s owner, serving as a beast of burden, a mount, or a combatant. The statuette can be used four times per month for up to 24 hours at a time. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects. 
+**Marble Elephant:** This is the largest of the figurines, the statuette being about the size of a human hand. Upon utterance of the command word, a marble elephant grows to the size and specifications of a true elephant. The animal created from the statuette is fully obedient to the figurine’s owner, serving as a beast of burden, a mount, or a combatant. The statuette can be used four times per month for up to 24 hours at a time. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-objects|animate objects]]]//. 
 
-**Obsidian Steed:** This figurine appears to be a small, shapeless lump of black stone. Only careful inspection reveals that it vaguely resembles some form of quadruped. On command, the near-formless piece of obsidian becomes a fantastic mount. Treat it as a heavy warhorse with the following additional powers usable once per round at will: overland flight, plane shift, and ethereal jaunt. The steed allows itself to be ridden, but if the rider is of good alignment, the steed is 10% likely per use to carry him to the lower planes and then return to its statuette form. The statuette can be used once per week for one continuous period of up to 24 hours. Note that when an obsidian steed becomes ethereal or plane shifts, its rider and his gear follow suit. Thus, the user can travel to other planes via this means. Strong [[[magic#conjuration|conjuration]]] and [[[magic#transmutation|transmutation]]]; **CL** 15th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects, etherealness, fly, plane shift. 
+**Obsidian Steed:** This figurine appears to be a small, shapeless lump of black stone. Only careful inspection reveals that it vaguely resembles some form of quadruped. On command, the near-formless piece of obsidian becomes a fantastic mount. Treat it as a heavy warhorse with the following additional powers usable once per round at will: overland flight, plane shift, and ethereal jaunt. The steed allows itself to be ridden, but if the rider is of good alignment, the steed is 10% likely per use to carry him to the lower planes and then return to its statuette form. The statuette can be used once per week for one continuous period of up to 24 hours. Note that when an obsidian steed becomes ethereal or plane shifts, its rider and his gear follow suit. Thus, the user can travel to other planes via this means. Strong [[[magic#conjuration|conjuration]]] and [[[magic#transmutation|transmutation]]]; **CL** 15th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-objects|animate objects]]]//, //[[[spells#etherealness|etherealness]]]//, //[[[spells#fly|fly]]]//, //[[[spells#plane-shift|plane shift]]]//. 
 
-**Onyx Dog:** When commanded, this statuette changes into a creature with the same properties as a riding dog except that it is endowed with an Intelligence of 8, can communicate in Common, and has exceptional olfactory and visual abilities. It has the scent ability and adds +4 on its Perception checks. It has 60-foot darkvision, and it can see invisibility. An onyx dog can be used once per week for up to 6 hours. It obeys only its owner. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects. 
+**Onyx Dog:** When commanded, this statuette changes into a creature with the same properties as a riding dog except that it is endowed with an Intelligence of 8, can communicate in Common, and has exceptional olfactory and visual abilities. It has the scent ability and adds +4 on its Perception checks. It has 60-foot darkvision, and it can see invisibility. An onyx dog can be used once per week for up to 6 hours. It obeys only its owner. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-objects|animate objects]]]//. 
 
-**Serpentine Owl:** This figurine becomes either a normal sized horned owl or a giant owl according to the command word used. The transformation can take place once per day, with a maximum duration of 8 continuous hours. However, after three transformations into giant owl form, the statuette loses all its magical properties. The owl communicates with its owner by telepathic means, informing her of all it sees and hears. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects. 
+**Serpentine Owl:** This figurine becomes either a normal sized horned owl or a giant owl according to the command word used. The transformation can take place once per day, with a maximum duration of 8 continuous hours. However, after three transformations into giant owl form, the statuette loses all its magical properties. The owl communicates with its owner by telepathic means, informing her of all it sees and hears. Moderate [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-objects|animate objects]]]//. 
 
-**Silver Raven:** This silver figurine turns into a raven on command (but it retains its metallic consistency, which gives it hardness 10). Another command sends it off into the air, bearing a message just like a creature affected by an animal messenger spell. If not commanded to carry a message, the raven obeys the commands of its owner, although it has no special powers or telepathic abilities. It can maintain its nonfigurine status for only 24 hours per week, but the duration need not be continuous. Faint [[[magic#enchantment|enchantment]]] and [[[magic#transmutation|transmutation]]]; **CL** 6th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animal messenger, animate objects. 
+**Silver Raven:** This silver figurine turns into a raven on command (but it retains its metallic consistency, which gives it hardness 10). Another command sends it off into the air, bearing a message just like a creature affected by an animal messenger spell. If not commanded to carry a message, the raven obeys the commands of its owner, although it has no special powers or telepathic abilities. It can maintain its nonfigurine status for only 24 hours per week, but the duration need not be continuous. Faint [[[magic#enchantment|enchantment]]] and [[[magic#transmutation|transmutation]]]; **CL** 6th; [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animal messenger, //[[[spells#animate-objects|animate objects]]]//. 
 
 
 **Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects, additional spells, see text; **Cost** 5,000 gp (bronze griffon), 5,000 gp (ebony fly), 8,250 gp (golden lions), 10,500 gp (ivory goats), 8,500 gp (marble elephant), 14,250 gp (obsidian steed), 7,750 gp (onyx dog), 4,550 gp (serpentine owl), 1,900 gp (silver raven) 
@@ -1220,16 +1220,16 @@ Each of these items is a small feather that has a power to suit a special need. 
 **Whip:** A token that forms into a huge leather whip and wields itself against any opponent desired just like a dancing weapon. The weapon has a +10 base attack bonus, does 1d6+1 points of damage, has a +1 enhancement bonus on attack and damage rolls, and a makes a free grapple attack (with a +15 bonus on its combat maneuver checks) if it hits. The whip lasts no longer than 1 hour. 
 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], major creation; **Cost** 25 gp (anchor), 150 gp (bird), 100 gp (fan), 225 gp (swan boat), 200 gp (tree), 250 gp (whip) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#major-creation|major creation]]]//; **Cost** 25 gp (anchor), 150 gp (bird), 100 gp (fan), 225 gp (swan boat), 200 gp (tree), 250 gp (whip) 
 
 ----
 ++++ [[# gauntlet-of-rust]]Gauntlet of Rust 
 **Aura** moderate [[[magic#transmutation|transmutation]]]; **CL** 7th 
 **Slot** hands; **Price** 11,500 gp; **Weight** 2 lb. 
 
-This single metal gauntlet looks rusted and pitted but is actually quite powerful. Once per day, it can affect an object as with the rusting grasp spell. It also completely protects the wearer and her gear from rust (magical or otherwise), including the attack of a rust monster. 
+This single metal gauntlet looks rusted and pitted but is actually quite powerful. Once per day, it can affect an object as with the //[[[spells#rusting-graps|rusting grasp spell]]]//. It also completely protects the wearer and her gear from rust (magical or otherwise), including the attack of a rust monster. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], rusting grasp; **Cost** 5,750 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#rusting-grasp|rusting grasp]]]//; **Cost** 5,750 gp 
 
 ----
 ++++ [[# gem-of-brightness]]Gem of Brightness 
@@ -1242,7 +1242,7 @@ This crystal appears to be a long, rough prism. Upon utterance of a command word
 
 A newly created gem of brightness has 50 charges. When all its charges are expended, the gem becomes nonmagical. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], daylight; **Cost** 6,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#daylight|daylight]]]//; **Cost** 6,500 gp 
 
 ----
 ++++ [[# gem-of-seeing]]Gem of Seeing 
@@ -1251,7 +1251,7 @@ A newly created gem of brightness has 50 charges. When all its charges are expen
 
 This finely cut and polished stone is indistinguishable from an ordinary jewel in appearance. When it is gazed through, a gem of seeing enables the user to see as though she were affected by the true seeing spell. A gem of seeing can be used for as much as 30 minutes a day, divided up into periods of minutes or rounds as the user sees fit. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], true seeing; **Cost** 37,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#true-seeing|true seeing]]]//; **Cost** 37,500 gp 
 
 ----
 ++++ [[# gloves-of-arrow-snaring]]Gloves of Arrow Snaring 
@@ -1262,7 +1262,7 @@ Once snugly worn, these gloves seem to meld with the hands, becoming almost invi
 
 Arrows feat, even if he does not meet the prerequisites for it. Both gloves must be worn for the magic to be effective. At least one hand must be free to take advantage of the magic. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], shield; **Cost** 2,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#shield|shield]]]//; **Cost** 2,000 gp 
 
 ----
 ++++ [[# glove-of-storing]]Glove of Storing 
@@ -1271,7 +1271,7 @@ Arrows feat, even if he does not meet the prerequisites for it. Both gloves must
 
 This device is a simple leather glove. On command, one item held in the hand wearing the glove disappears. The item can weigh no more than 20 pounds and must be able to be held in one hand. While stored, the item has negligible weight. With a snap of the fingers wearing the glove, the item reappears. A glove can only store one item at a time. Storing or retrieving the item is a free action. The item is shrunk down so small within the palm of the glove that it cannot be seen. Spell durations are not suppressed, but continue to expire. If an effect is suppressed or dispelled, the stored item appears instantly. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], shrink item; **Cost** 5,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#shrink-item|shrink item]]]//; **Cost** 5,000 gp 
 
 ----
 ++++ [[# gloves-of-swimming-and-climbing]]Gloves of Swimming and Climbing 
@@ -1280,7 +1280,7 @@ This device is a simple leather glove. On command, one item held in the hand wea
 
 These apparently normal lightweight gloves grant a +5 competence bonus on Swim checks and Climb checks. Both gloves must be worn for the magic to be effective. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], bull’s strength, cat’s grace; **Cost** 3,125 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#bulls-strength|bull’s strength]]]//, //[[[spells#cats-grace|cat’s grace]]]//; **Cost** 3,125 gp 
 
 ----
 ++++ [[# goggles-of-minute-seeing]]Goggles of Minute Seeing 
@@ -1289,7 +1289,7 @@ These apparently normal lightweight gloves grant a +5 competence bonus on Swim c
 
 The lenses of this item are made of special crystal. When placed over the eyes of the wearer, the lenses enable her to see much better than normal at distances of 1 foot or less, granting her a +5 competence bonus on Disable Device checks. Both lenses must be worn for the magic to be effective. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], true seeing; **Cost** 625 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#true-seeing|true seeing]]]//; **Cost** 625 gp 
 
 ----
 ++++ [[# goggles-of-night]]Goggles of Night 
@@ -1298,7 +1298,7 @@ The lenses of this item are made of special crystal. When placed over the eyes o
 
 The lenses of this item are made of dark crystal. Even though the lenses are opaque, when placed over the eyes of the wearer, they enable him to see normally and also grant him 60-foot darkvision. Both lenses must be worn for the magic to be effective. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], darkvision; **Cost** 6,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#darkvision|darkvision]]]//; **Cost** 6,000 gp 
 
 ----
 ++++ [[# golem-manual]]Golem Manual 
@@ -1308,18 +1308,18 @@ A golem manual contains information, incantations, and magical power that help a
 
 The spells included in a golem manual require a spell trigger activation and can be activated only to assist in the construction of a golem. The cost of the book does not include the cost of constructing the golem’s body. Once the golem is finished, the writing in the manual fades and the book is consumed in flames. When the book’s ashes are sprinkled upon the golem, it becomes fully animated. 
 
-//Clay Golem Manual:// The book contains animate objects, bless, commune, prayer, and resurrection. The reader may treat her caster level as two levels higher than normal for the purpose of crafting a clay golem. Moderate [[[magic#conjuration|conjuration]]], [[[magic#divination|divination]]], [[[magic#enchantment|enchantment]]], and [[[magic#transmutation|transmutation]]]; **CL** 11th; Craft Construct, creator must be caster level 11th, animate objects, commune, prayer, resurrection. 
+//Clay Golem Manual:// The book contains //[[[spells#animate-objects|animate objects]]]//, //[[[spells#bless|bless]]]//, //[[[spells#commune|commune]]]//, //[[[spells#prayer|prayer]]]//, and //[[[spells#ressurection|resurrection]]]//. The reader may treat her caster level as two levels higher than normal for the purpose of crafting a clay golem. Moderate [[[magic#conjuration|conjuration]]], [[[magic#divination|divination]]], [[[magic#enchantment|enchantment]]], and [[[magic#transmutation|transmutation]]]; **CL** 11th; [[[feats#craft-construct|Craft Construct]]], creator must be caster level 11th, //[[[spells#animate-objects|animate objects]]]//, //[[[spells#commune|commune]]]//, //[[[spells#prayer|prayer]]]//, //[[[spells#ressurection|resurrection]]]//. 
 
-//Flesh Golem Manual:// The book contains animate dead, bull’s strength, geas/quest, and limited wish. The reader may treat her caster level as one level higher than normal for the purpose of crafting a flesh golem. Moderate [[[magic#enchantment|enchantment]]], [[[magic#necromancy|necromancy]]] [evil], and [[[magic#transmutation|transmutation]]]; **CL** 8th; Craft Construct, creator must be caster level 8th, animate dead, bull’s strength, geas/quest, limited wish. 
+//Flesh Golem Manual:// The book contains //[[[spells#animate-dead|animate dead]]]//, //[[[spells#bulls-strength|bull’s strength]]]//, //[[[spells#geas-quest|geas/quest]]]//, and //[[[spells#limited-wish|limited wish]]]//. The reader may treat her caster level as one level higher than normal for the purpose of crafting a flesh golem. Moderate [[[magic#enchantment|enchantment]]], [[[magic#necromancy|necromancy]]] [evil], and [[[magic#transmutation|transmutation]]]; **CL** 8th; [[[feats#craft-construct|Craft Construct]]], creator must be caster level 8th, //[[[spells#animate-dead|animate dead]]]//, //[[[spells#bulls-strength|bull’s strength]]]//, //[[[spells#geas-quest|geas/quest]]]//, //[[[spells#limited-wish|limited wish]]]//. 
 
-//Iron Golem Manual:// The book contains cloudkill, geas/ quest, limited wish, and polymorph any object. The reader may treat her caster level as four levels higher than normal for the purpose of crafting a iron golem. Strong [[[magic#conjuration|conjuration]]], [[[magic#enchantment|enchantment]]] and [[[magic#transmutation|transmutation]]]; **CL** 16th; Craft Construct, creator must be caster level 16th, cloudkill, geas/quest, limited wish, polymorph any object. 
+//Iron Golem Manual:// The book contains //[[[spells#cloudkill|cloudkill]]]//, //[[[spells#geas-quest|geas/ quest]]]//, //[[[spells#limited-wish|limited wish]]]//, and //[[[spells#polymorph-any-object|polymorph any object]]]//. The reader may treat her caster level as four levels higher than normal for the purpose of crafting a iron golem. Strong [[[magic#conjuration|conjuration]]], [[[magic#enchantment|enchantment]]] and [[[magic#transmutation|transmutation]]]; **CL** 16th; [[[feats#craft-construct|Craft Construct]]], creator must be caster level 16th, //[[[spells#cloudkill|cloudkill]]]//, //[[[spells#geas-quest|geas/quest]]]//, //[[[spells#limited-wish|limited wish]]]//, //[[[spells#polymorph-any-object|polymorph any object]]]//. 
 
-//Stone Golem Manual:// The book contains geas/quest, limited wish, polymorph any object, and slow. The reader may treat her caster level as three levels higher than normal for the purpose of crafting a stone golem. Strong [[[magic#abjuration|abjuration]]] and [[[magic#enchantment|enchantment]]]; **CL** 14th; Craft Construct, creator must be caster level 14th, antimagic field, geas/quest, symbol of stunning. 
+//Stone Golem Manual:// The book contains //[[[spells#geas-quest|geas/quest]]]//, //[[[spells#limited-wish|limited wish]]]//, //[[[spells#polymorph-any-object|polymorph any object]]]//, and //[[[spells#slow|slow]]]//. The reader may treat her caster level as three levels higher than normal for the purpose of crafting a stone golem. Strong [[[magic#abjuration|abjuration]]] and [[[magic#enchantment|enchantment]]]; **CL** 14th; [[[feats#craft-construct|Craft Construct]]], creator must be caster level 14th, //[[[spells#antimagic-field|antimagic field]]]//, //[[[spells#geas-quest|geas/quest]]]//, //[[[spells#symbol-of-stunning|symbol of stunning]]]//. 
 
-//Stone Golem Manual, Greater:// The book contains geas/ quest, limited wish, polymorph any object, and slow. The reader may treat her caster level as three levels higher than normal for the purpose of crafting a stone golem. Strong [[[magic#abjuration|abjuration]]] and [[[magic#enchantment|enchantment]]]; **CL** 14th; Craft Construct, creator must be caster level 14th, antimagic field, geas/quest, symbol of stunning. 
+//Stone Golem Manual, Greater:// The book contains //[[[spells#geas-quest|geas/quest]]]//, //[[[spells#limited-wish|limited wish]]]//, //[[[spells#polymorph-any-object|polymorph any object]]]//, and //[[[spells#slow|slow]]]//. The reader may treat her caster level as three levels higher than normal for the purpose of crafting a stone golem. Strong [[[magic#abjuration|abjuration]]] and [[[magic#enchantment|enchantment]]]; **CL** 14th; [[[feats#craft-construct|Craft Construct]]], creator must be caster level 14th, //[[[spells#antimagic-field|antimagic field]]]//, //[[[spells#geas-quest|geas/quest]]]//, //[[[spells#symbol-of-stunning|symbol of stunning]]]//. 
 
 
-**Requirements** Craft Construct, creator must be caster level 16th, additional spells; **Cost** 6,000 gp (clay), 4,000 gp (flesh), 17,500 gp (iron), 11,000 gp (stone), 22,000 gp (stone, greater) 
+**Requirements** [[[feats#craft-constuct|Craft Construct]]], creator must be caster level 16th, additional spells; **Cost** 6,000 gp (clay), 4,000 gp (flesh), 17,500 gp (iron), 11,000 gp (stone), 22,000 gp (stone, greater) 
 
 ----
 ++++ [[# hand-of-glory]]Hand of Glory 
