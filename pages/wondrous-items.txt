@@ -1814,7 +1814,7 @@ This item resembles a normal mirror about 4 feet long and 3 feet wide. It can be
 **Aura** moderate [[[magic#transmutation|transmutation]]]; **CL** 7th 
 **Slot** necklace; **Price** 40,000 gp; **Weight** 1 lb. 
 
-This necklace is a heavy chain with a platinum medallion. The magic of the necklace wraps the wearer in a shell of fresh air, making him immune to all harmful vapors and gases (such as cloudkill and stinking cloud effects, as well as inhaled poisons) and allowing him to breathe, even underwater or in a vacuum. 
+This necklace is a heavy chain with a platinum medallion. The magic of the necklace wraps the wearer in a shell of fresh air, making him immune to all harmful vapors and gases (such as //[[[spells#cloudkill|cloudkill]]]// and //[[[spells#stinking-cloud|stinking]]]// cloud effects, as well as inhaled poisons) and allowing him to breathe, even underwater or in a vacuum. 
 
 **Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], spell; **Cost** 20,000 gp 
 
@@ -1841,7 +1841,7 @@ If the necklace is being worn or carried by a character who fails her saving thr
 ||Type VII||1||2||—||2||—||2||—||2||—||8,700 gp||
  
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], fireball; **Cost** 825 gp (type I), 1,350 gp (type II), 2,175 gp (type III), 2,700 gp (type IV), 2,925 gp (type V), 4,050 gp (type VI), 4,350 gp (type VII) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#fireball|fireball]]]//; **Cost** 825 gp (type I), 1,350 gp (type II), 2,175 gp (type III), 2,700 gp (type IV), 2,925 gp (type V), 4,050 gp (type VI), 4,350 gp (type VII) 
 
 ----
 ++++ [[# orb-of-storms]]Orb of Storms 
@@ -1850,7 +1850,7 @@ If the necklace is being worn or carried by a character who fails her saving thr
 
 This glass sphere is 8 inches in diameter. The possessor can call forth all manner of weather, even supernaturally destructive storms. Once per day, she can call upon the orb to use a control weather spell. Once per month, she can conjure a storm of vengeance. The possessor of the orb is continually protected by an endure elements effect. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], control weather, endure elements, storm of vengeance; **Cost** 24,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#control-weather|control weather]]]//, //[[[spells#endure-elements|endure elements]]]//, //[[[spells#storm-of-vengeance|storm of vengeance]]]//; **Cost** 24,000 gp 
 
 ----
 ++++ [[# pearl-of-power]]Pearl of Power 
@@ -1870,7 +1870,7 @@ This normal-seeming pearl is beautiful and worth at least 1,000 gp on that basis
 
 The pearl enables its possessor to breathe in water as if she were in clean, fresh air. Her swim speed is 60 feet, and she can cast spells and act underwater without hindrance. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], freedom of movement, water breathing; **Cost** 8,150 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#freedom-of-movement|freedom of movement]]]//, //[[[spells#water-breathing|water breathing]]]//; **Cost** 8,150 gp 
 
 ----
 ++++ [[# periapt-of-health]]Periapt of Health 
@@ -1879,7 +1879,7 @@ The pearl enables its possessor to breathe in water as if she were in clean, fre
 
 The wearer of this blue gem on a silver chain is immune to disease, including supernatural diseases. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], remove disease; **Cost** 3,750 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#remove-disease|remove disease]]]//; **Cost** 3,750 gp 
 
 ----
 ++++ [[# periapt-of-proof-against-poison]]Periapt of Proof against Poison 
@@ -1888,7 +1888,7 @@ The wearer of this blue gem on a silver chain is immune to disease, including su
 
 This item is a brilliant-cut black gem on a delicate silver chain. The wearer is immune to poison, although poisons still active when the periapt is first donned still run their course. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], neutralize poison; **Cost** 13,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#neutralize-poison|neutralize poison]]]//; **Cost** 13,500 gp 
 
 ----
 ++++ [[# periapt-of-wound-closure]]Periapt of Wound Closure 
@@ -1897,7 +1897,7 @@ This item is a brilliant-cut black gem on a delicate silver chain. The wearer is
 
 This stone is bright red and dangles on a gold chain. The wearer of this periapt automatically becomes stable if his hit points drop below 0 (but not if the damage is enough to kill the wearer). The periapt doubles the wearer’s normal rate of healing or allows normal healing of wounds that would not do so normally. Hit point damage that involves bleeding is negated for the wearer of the periapt, but he is still susceptible to damage from bleeding that causes Constitution loss, such as that dealt by a wounding weapon. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], heal; **Cost** 7,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#heal|heal]]]//; **Cost** 7,500 gp 
 
 ----
 ++++ [[# phylactery-of-faithfulness]]Phylactery of Faithfulness 
@@ -1906,7 +1906,7 @@ This stone is bright red and dangles on a gold chain. The wearer of this periapt
 
 This item is a small box containing religious scripture affixed to a leather cord and tied around the forehead. There is no mundane way to determine what function this religious item performs until it is worn. The wearer of a phylactery of faithfulness is aware of any action or item that could adversely affect his alignment and his standing with his deity, including magical effects. He acquires this information prior to performing such an action or becoming associated with such an item if he takes a moment to contemplate the act. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], detect chaos, detect evil, detect good, detect law; **Cost** 500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#detect-chaos|detect chaos]]]//, //[[[spells#detect-evil|detect evil]]]//, //[[[spells#detect-good|detect good]]]//, //[[[spells#detect-law|detect law]]]//; **Cost** 500 gp 
 
 ----
 ++++ [[# phylactery-of-negative-channeling]]Phylactery of Negative Channeling 
@@ -1933,7 +1933,7 @@ This item is a boon to any character able to channel positive energy, increasing
 
 This magic item appears to be a small set of pan pipes. When played by a person who succeeds on a DC 15 Perform (wind instruments) check, the pipes create an eerie, spellbinding tune. Those within 30 feet who hear the tune must succeed on a DC 13 Will save or become frightened for 4 rounds. Creatures with 6 or more Hit Dice are unaffected. Pipes of haunting can be sounded twice a day. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], scare; **Cost** 3,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#scare|scare]]]//; **Cost** 3,000 gp 
 
 ----
 ++++ [[# pipes-of-the-sewers]]Pipes of the Sewers 
@@ -1950,16 +1950,16 @@ Success means that they obey the piper’s telepathic commands so long as he con
 
 If the rats are under the control of another creature, add the HD of the controller to the Perform check DC. Once control is assumed, another check is required each round to maintain it if the other creature is actively seeking to reassert its control. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], charm animal, summon nature’s ally I, wild empathy ability; **Cost** 575 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#charm-animal|charm animal]]]//, //[[[spells#summon-natures-ally-i|summon nature’s ally I]]]//, wild empathy ability; **Cost** 575 gp 
 
 ----
 ++++ [[# pipes-of-sounding]]Pipes of Sounding 
 **Aura** faint [[[magic#illusion|illusion]]]; **CL** 2nd 
 **Slot** —; **Price** 1,800 gp; **Weight** 3 lb. 
 
-When played by a character who has the Perform (wind instruments) skill, these pipes create a variety of sounds. The figment sounds are the equivalent of ghost sound (caster level 2nd). 
+When played by a character who has the Perform (wind instruments) skill, these pipes create a variety of sounds. The figment sounds are the equivalent of //[[[spells#ghost-sound|ghost sound]]]// (caster level 2nd). 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], ghost sound; **Cost** 900 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#ghost-sound|ghost sound]]]//; **Cost** 900 gp 
 
 ----
 ++++ [[# portable-hole]]Portable Hole 
@@ -1969,7 +1969,7 @@ A portable hole is a circle of cloth spun from the webs of a phase spider interw
 
 The only air in the hole is that which enters when the hole is opened. It contains enough air to supply one Medium creature or two Small creatures for 10 minutes. The cloth does not accumulate weight even if its hole is filled. Each portable hole opens on its own particular nondimensional space. If a bag of holding is placed within a portable hole, a rift to the Astral Plane is torn in that place. Both the bag and the cloth are sucked into the void and forever lost. If a portable hole is placed within a bag of holding, it opens a gate to the Astral Plane. The hole, the bag, and any creatures within a 10-foot radius are drawn there, the portable hole and bag of holding being destroyed in the process. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], plane shift; **Cost** 10,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#plane-shift|plane shift]]]//; **Cost** 10,000 gp 
 
 ----
 ++++ [[# restorative-ointment]]Restorative Ointment 
@@ -1978,7 +1978,7 @@ The only air in the hole is that which enters when the hole is opened. It contai
 
 A jar of this unguent is 3 inches in diameter, 1 inch deep, and contains five applications. Placed upon a poisoned wound or swallowed, the ointment detoxifies any poison (as neutralize poison). Applied to a diseased area, it removes disease (as remove disease). Rubbed on a wound, the ointment cures 1d8+5 points of damage (as cure light wounds). 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], cure light wounds, neutralize poison, remove disease; **Cost** 2,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#cure-light-wounds|cure light wounds]]]//, //[[[spells#neutralize-poison|neutralize poison]]]//, //[[[spells#remove-disease|remove disease]]]//; **Cost** 2,000 gp 
 
 ----
 ++++ [[# ring-gates]]Ring Gates 
@@ -1990,7 +1990,7 @@ Whatever is put through one ring comes out the other, and up to 100 pounds of ma
 
 Creatures of Tiny, Diminutive, or Fine size can pass through easily. Each ring has a “entry side” and an “exit side,” both marked with appropriate symbols. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], gate; **Cost** 20,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#gate|gate]]]//; **Cost** 20,000 gp 
 
 ----
 ++++ [[# robe-of-the-archmagi]]Robe of the Archmagi 
@@ -2005,7 +2005,7 @@ This normal-appearing garment can be white (01–45 on d%, good alignment), gray
 
 If a white robe is donned by an evil character, she immediately gains three permanent negative levels. The reverse is true with respect to a black robe donned by a good character. An evil or good character who puts on a gray robe, or a neutral character who dons either a white or black robe, gains two permanent negative levels. While these negative levels remain as long as the garment is worn and cannot be overcome in any way (including restoration spells), they are immediately removed if the robe is removed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], antimagic field, mage armor or shield of faith, creator must be of same alignment as robe; **Cost** 37,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#antimagic-field|antimagic field]]]//, //[[[spells#mage-armor|mage armor]]]// or //[[[spells#shield-of-faith|shield of faith]]]//, creator must be of same alignment as robe; **Cost** 37,500 gp 
 
 ----
 ++++ [[# robe-of-bones]]Robe of Bones 
@@ -2024,16 +2024,16 @@ The skeleton or zombie is not under the control of the wearer of the robe, but m
 * Medium wolf zombie 
 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate dead; **Cost** 1,200 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-dead|animate dead]]]//; **Cost** 1,200 gp 
 
 ----
 ++++ [[# robe-of-blending]]Robe of Blending 
 **Aura** moderate [[[magic#illusion|illusion]]]; **CL** 10th 
 **Slot** body; **Price** 30,000 gp; **Weight** 1 lb. 
 
-When this robe is put on, the wearer intuitively knows that the garment has very special properties. A robe of blending enables its wearer to appear to be part of his surroundings. This allows him a +10 competence bonus on Stealth checks. The wearer can also adopt the appearance of another creature, as with the disguise self spell, at will. All creatures acquainted with and friendly to the wearer see him normally. 
+When this robe is put on, the wearer intuitively knows that the garment has very special properties. A robe of blending enables its wearer to appear to be part of his surroundings. This allows him a +10 competence bonus on [[[skills#stealth|Stealth]]] checks. The wearer can also adopt the appearance of another creature, as with the disguise self spell, at will. All creatures acquainted with and friendly to the wearer see him normally. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], disguise self; **Cost** 15,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#disguise-self|disguise self]]]//; **Cost** 15,000 gp 
 
 ----
 ++++ [[# robe-of-eyes]]Robe of Eyes 
@@ -2044,13 +2044,11 @@ This valuable garment appears to be a normal robe until it is put on. Its wearer
 
 The robe of eyes sees all forms of invisible or ethereal things within 120 feet. 
 
-The wearer of a robe of eyes gains a +10 competence bonus on 
-
-Perception checks. She retains her Dexterity bonus to AC even when flatfooted, and she can’t be flanked. She is not able to avert or close her eyes when confronted by a creature with a gaze attack. 
+The wearer of a robe of eyes gains a +10 competence bonus on [[[skills#perception|Perception]]] checks. She retains her Dexterity bonus to AC even when flatfooted, and she can’t be flanked. She is not able to avert or close her eyes when confronted by a creature with a gaze attack. 
 
 A light or continual flame spell cast directly on a robe of eyes causes it to be blinded for 1d3 minutes. A daylight spell blinds it for 2d4 minutes. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], true seeing; **Cost** 60,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#true-seeing|true seeing]]]//; **Cost** 60,000 gp 
 
 ----
 ++++ [[# robe-monks]]Robe, Monk’s 
@@ -2059,7 +2057,7 @@ A light or continual flame spell cast directly on a robe of eyes causes it to be
 
 This simple brown robe, when worn, confers great ability in unarmed combat. If the wearer has levels in monk, her AC and unarmed damage is treated as a monk of five levels higher. If donned by a character with the Stunning Fist feat, the robe lets her make one additional stunning attack per day. If the character is not a monk, she gains the AC and unarmed damage of a 5th-level monk (although she does not add her Wisdom bonus to her AC). This AC bonus functions just like the monk’s AC bonus. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], righteous might or transformation; **Cost** 6,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#righteous-might|righteous might]]]// or //[[[spells#transformation|transformation]]]//; **Cost** 6,500 gp 
 
 ----
 ++++ [[# robe-of-scintillating-colors]]Robe of Scintillating Colors 
@@ -2074,7 +2072,7 @@ The robe illuminates a 30-foot radius continuously.
 
 The effect can be used no more than a total of 10 rounds per day. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], blur, rainbow pattern; **Cost** 13,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#blur|blur]]]//, //[[[spells#rainbow-pattern|rainbow pattern]]]//; **Cost** 13,500 gp 
 
 ----
 ++++ [[# robe-of-stars]]Robe of Stars 
@@ -2083,7 +2081,7 @@ The effect can be used no more than a total of 10 rounds per day.
 
 This garment is typically black or dark blue and embroidered with small white or silver stars. The robe has three magical powers. * It enables its wearer to travel physically to the Astral Plane, along with all that she is wearing or carrying. * It gives its wearer a +1 luck bonus on all saving throws. * Its wearer can use up to six of the embroidered stars on the chest portion of the robe as +5 shuriken. The robe grants its wearer proficiency with such weapons. Each shuriken disappears after it is used. The stars are replenished once per month. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], magic missile, astral projection or plane shift; **Cost** 29,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#magic-missile|magic missile]]]//, //[[[spells#astral-projection|astral projection]]]// or //[[[spells#plane-shift|plane shift]]]//; **Cost** 29,000 gp 
 
 ----
 ++++ [[# robe-of-useful-items]]Robe of Useful Items 
@@ -2091,7 +2089,13 @@ This garment is typically black or dark blue and embroidered with small white or
 **Slot** body; **Price** 7,000 gp; **Weight** 1 lb. 
 This appears to be an unremarkable robe, but a character who dons it notes that it is adorned with small cloth patches of various shapes. Only the wearer of the robe can see these patches, recognize them for what items they become, and detach them. One patch can be detached each round. 
 
-Detaching a patch causes it to become an actual item, as indicated below. A newly created robe of useful items always has two each of the following patches: * Dagger * Bullseye lantern (filled and lit) * Mirror (a highly polished 2-foot-by-4-foot steel mirror) * Pole (10-foot length) * Hempen rope (50-foot coil) * Sack 
+Detaching a patch causes it to become an actual item, as indicated below. A newly created robe of useful items always has two each of the following patches: 
+* Dagger 
+* Bullseye lantern (filled and lit) 
+* Mirror (a highly polished 2-foot-by-4-foot steel mirror) 
+* Pole (10-foot length) 
+* Hempen rope (50-foot coil) 
+* Sack 
 
 In addition, the robe has several other patches. Roll 4d4 for the number of other patches and then roll for each patch on the table below to determine its nature. 
 
@@ -2112,7 +2116,7 @@ In addition, the robe has several other patches. Roll 4d4 for the number of othe
 
 Multiple items of the same kind are permissible. Once removed, a patch cannot be replaced. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], fabricate; **Cost** 3,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#fabricate|fabricate]]]//; **Cost** 3,500 gp 
 
 ----
 ++++ [[# rope-of-climbing]]Rope of Climbing 
@@ -2127,7 +2131,7 @@ This causes large knots to appear at 1-foot intervals along the rope.
 
 Knotting shortens the rope to a 50-foot length until the knots are untied, but lowers the DC of Climb checks while using it by 10. A creature must hold one end of the rope when its magic is invoked. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate rope; **Cost** 1,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-rope|animate rope]]]//; **Cost** 1,500 gp 
 
 ----
 ++++ [[# rope-of-entanglement]]Rope of Entanglement 
@@ -2138,7 +2142,7 @@ A rope of entanglement looks just like any other hempen rope about 30 feet long.
 
 The rope has AC 22, 12 hit points, and hardness 10, and it has damage reduction 5/slashing as well. The rope repairs damage to itself at a rate of 1 point per 5 minutes, but if a rope of entanglement is severed (all 12 hit points lost to damage), it is destroyed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects, animate rope, entangle; **Cost** 10,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-objects|animate objects]]]//, //[[[spells#animate-rope|animate rope]]]//, //[[[spells#entangle|entangle]]]//; **Cost** 10,500 gp 
 
 ----
 ++++ [[# salve-of-slipperiness]]Salve of Slipperiness 
@@ -2149,7 +2153,7 @@ This substance provides a +20 competence bonus on all Escape Artist checks and a
 
 Salve of slipperiness is needed to coat the inside of a container that is meant to hold sovereign glue. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], grease; **Cost** 500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#grease|grease]]]//; **Cost** 500 gp 
 
 ----
 ++++ [[# scabbard-of-keen-edges]]Scabbard of Keen Edges 
@@ -2158,7 +2162,7 @@ Salve of slipperiness is needed to coat the inside of a container that is meant 
 
 This scabbard is fashioned from cured leather and fine silver. It can shrink or enlarge to accommodate any knife, dagger, sword, or similar weapon up to and including a greatsword. Up to three times per day on command, the scabbard casts keen edge on any blade placed within it. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], keen edge; **Cost** 8,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#keen-edge|keen edge]]]//; **Cost** 8,000 gp 
 
 ----
 ++++ [[# scarab-of-protection]]Scarab of Protection 
@@ -2169,7 +2173,7 @@ This device appears to be a silver medallion in the shape of a beetle. If it is 
 
 The scarab’s possessor gains spell resistance 20. The scarab can also absorb energy-draining attacks, death effects, and negative energy effects. Upon absorbing 12 such attacks, the scarab turns to powder and is destroyed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], death ward, spell resistance; **Cost** 19,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#death-ward|death ward]]]//, //[[[spells#spell-resistance|spell resistance]]]//; **Cost** 19,000 gp 
 
 ----
 ++++ [[# scarab-golembane]]Scarab, Golembane 
@@ -2178,7 +2182,7 @@ The scarab’s possessor gains spell resistance 20. The scarab can also absorb e
 
 This beetle-shaped pin enables its wearer to detect any golem within 60 feet, although he must concentrate (a standard action) in order for the detection to take place. A scarab enables its possessor to combat golems with weapons, unarmed attacks, or natural weapons as if those golems had no damage reduction. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], detect magic, creator must be at least 10th level; **Cost** 1,250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#detect-magic|detect magic]]]//, creator must be at least 10th level; **Cost** 1,250 gp 
 
 ----
 ++++ [[# silversheen]]Silversheen 
@@ -2196,7 +2200,7 @@ This substance can be applied to a weapon as a standard action. It will give the
 
 When worn, a pair of these slippers enables movement on vertical surfaces or even upside down along ceilings, leaving the wearer’s hands free. Her speed is 20 feet. Severely slippery surfaces—icy, oiled, or greased surfaces—make these slippers useless. The slippers can be used for 10 minutes per day, split up as the wearer chooses. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], spider climb; **Cost** 2,400 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#spider-climb|spider climb]]]//; **Cost** 2,400 gp 
 
 ----
 ++++ [[# sovereign-glue]]Sovereign Glue 
@@ -2205,7 +2209,7 @@ When worn, a pair of these slippers enables movement on vertical surfaces or eve
 
 This pale amber substance is thick and viscous. Because of its particular powers, it can be contained only in a flask whose inside has been coated with 1 ounce of salve of slipperiness, and each time any of the bonding agent is poured from the flask, a new application of the salve of slipperiness must be put in the flask within 1 round to prevent the remaining glue from adhering to the side of the container. A flask of sovereign glue, when found, holds anywhere from 1 to 7 ounces of the stuff (1d8–1, minimum 1), with the other ounce of the flask’s capacity taken up by the salve of slipperiness. One ounce of this adhesive covers 1 square foot of surface, bonding virtually any two substances together in a permanent union. The glue takes 1 round to set. If the objects are pulled apart (a move action) before that time has elapsed, that application of the glue loses its stickiness and is worthless. If the glue is allowed to set, then attempting to separate the two bonded objects has no effect, except when universal solvent is applied to the bond. Sovereign glue is dissolved by universal solvent. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], make whole; **Cost** 1,200 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#make-whole|make whole]]]//; **Cost** 1,200 gp 
 
 ----
 ++++ [[# stone-of-alarm]]Stone of Alarm 
@@ -2214,7 +2218,7 @@ This pale amber substance is thick and viscous. Because of its particular powers
 
 This stone cube, when given the command word, affixes itself to any object. If that object is touched thereafter by anyone who does not first speak that same command word, the stone emits a piercing screech for 1 hour that can be heard up to a quarter-mile away (assuming no intervening barriers). 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], alarm; **Cost** 1,350 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#alarm|alarm]]]//; **Cost** 1,350 gp 
 
 ----
 ++++ [[# stone-of-good-luck]]Stone of Good Luck (Luckstone) 
@@ -2223,7 +2227,7 @@ This stone cube, when given the command word, affixes itself to any object. If t
 
 This stone is typically a bit of rough polished agate or some similar mineral. Its possessor gains a +1 luck bonus on saving throws, ability checks, and skill checks. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], divine favor; **Cost** 10,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#divine-favor|divine favor]]]//; **Cost** 10,000 gp 
 
 ----
 ++++ [[# stone-salve]]Stone Salve 
@@ -2232,7 +2236,7 @@ This stone is typically a bit of rough polished agate or some similar mineral. I
 
 This ointment has two uses. If an ounce of it is applied to the flesh of a petrified creature, it returns the creature to flesh as the stone to flesh spell. If an ounce of it is applied to the flesh of a nonpetrified creature, it protects the creature as a stoneskin spell. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], stone to flesh, stoneskin; **Cost** 2,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#stone-to-flesh|stone to flesh]]]//, //[[[spells#stoneskin|stoneskin]]]//; **Cost** 2,000 gp 
 
 ----
 ++++ [[# strand-of-prayer-beads]]Strand of Prayer Beads 
@@ -2241,12 +2245,12 @@ This ointment has two uses. If an ounce of it is applied to the flesh of a petri
 This item appears to be a normal string of prayer beads until the owner casts a divine spell. Once that occurs, the owner instantly knows the powers of the prayer beads and how to activate them. Each strand includes two or more special beads, each with a different magic power. 
 
 ||~ Special Bead Type||~ Special Bead Ability||
-||Bead of blessing|| Wearer can cast bless.||
-||Bead of healing|| Wearer can cast his choice of cure serious wounds, remove blindness/deafness, or remove disease.||
+||Bead of blessing|| Wearer can cast //[[[spells#bless#bless]]]//.||
+||Bead of healing|| Wearer can cast his choice of //[[[spells#cure-serious-wounds|cure serious wounds]]]//, //[[[spells#remove-blindness-deafness|remove blindness/deafness]]]//, or //[[[spells#remove-disease|remove disease]]]//.||
 ||Bead of karma|| Wearer casts his spells at +4 caster level. Effect lasts 10 minutes.||
-||Bead of smiting|| Wearer can cast chaos hammer, holy smite, order’s wrath, or unholy blight (Will DC 17 partial).||
+||Bead of smiting|| Wearer can cast //[[[spells#chaos-hammer|chaos hammer]]]//, //[[[spells#holy-smite|holy smite]]]//, //[[[spells#orders-wrath|order’s wrath]]]//, or //[[[spells#unholy-blight|unholy blight]]]// (Will DC 17 partial).||
 ||Bead of summons|| Summons a powerful creature of appropriate alignment from the Outer Planes (an angel, devil, etc.) to aid the wearer for 1 day. (If the wearer uses the bead of summons to summon a deity’s emissary frivolously, the deity takes that character’s items and places a geas upon him as punishment at the very least.)||
-||Bead of wind walking|| Wearer can cast wind walk.||
+||Bead of wind walking|| Wearer can cast //[[[spells#wind-walk|wind walk]]]//.||
 
 A lesser strand of prayer beads has a bead of blessing and a bead of healing. A strand of prayer beads has a bead of healing, a bead of karma, and a bead of smiting. A greater strand of prayer beads has a bead of healing, a bead of karma, a bead of summons, and a bead of wind walking. 
 
@@ -2254,7 +2258,7 @@ Each special bead can be used once per day, except for the bead of summons, whic
 
 The power of a special bead is lost if it is removed from the strand. Reduce the price of a strand of prayer beads that is missing one or more beads by the following amounts: bead of blessing –600 gp, bead of healing –9,000 gp, bead of karma –20,000 gp, bead of smiting –16,800 gp, bead of summons –20,000 gp, bead of wind walking –46,800 gp. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]]s and one of the following spells per bead, as appropriate: bless (blessing); cure serious wounds, remove blindness/ deafness, or remove disease (healing); righteous might (karma); gate (summons); chaos hammer, holy smite, order’s wrath, or unholy blight (smiting), wind walk (wind walking); **Cost** 4,800 gp (lesser), 12,900 gp (standard), 47,900 gp (greater) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]]s and one of the following spells per bead, as appropriate: //[[[spells#bless|bless]]]// (blessing); //[[[spells#cure-serious-wounds|cure serious wounds]]]//, //[[[spells#remove-blindness-deafness|remove blindness/ deafness]]]//, or //[[[spells#remove-disease|remove disease]]]// (healing); //[[[spells#righteous-might|righteous might]]]// (karma); //[[[spells#gate|gate]]]// (summons); //[[[spells#chaos-hammer|chaos hammer]]]//, //[[[spells#holy-smite|holy smite]]]//, //[[[spells#orders-wrath|order’s wrath]]]//, or //[[[spells#unholy-blight|unholy blight]]]// (smiting), //[[[spells#wind-walk|wind walk]]]// (wind walking); **Cost** 4,800 gp (lesser), 12,900 gp (standard), 47,900 gp (greater) 
 
 ----
 ++++ [[# sustaining-spoon]]Sustaining Spoon 
@@ -2263,7 +2267,7 @@ The power of a special bead is lost if it is removed from the strand. Reduce the
 
 This unremarkable eating utensil is typically fashioned from horn. If the spoon is placed in an empty container, the vessel fills with a thick, pasty gruel. Although this substance has a flavor similar to that of warm, wet cardboard, it is highly nourishing and contains everything necessary to sustain any herbivorous, omnivorous, or carnivorous creature. The spoon can produce sufficient gruel each day to feed up to four humans. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], create food and water; **Cost** 2,700 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#create-food-and-water|create food and water]]]//; **Cost** 2,700 gp 
 
 ----
 ++++ [[# tome-of-clear-thought]]Tome of Clear Thought 
@@ -2271,7 +2275,7 @@ This unremarkable eating utensil is typically fashioned from horn. If the spoon 
 **Slot** —; **Price** 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); **Weight** 5 lb. 
 This heavy book contains instruction on improving memory and logic, but entwined within the words is a powerful magical effect. If anyone reads this book, which takes a total of 48 hours over a minimum of 6 days, she gains an inherent bonus from +1 to +5 (depending on the type of tome) to her Intelligence score. Once the book is read, the magic disappears from the pages and it becomes a normal book. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], miracle or wish; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#miracle|miracle]]]// or //[[[spells#wish|wish]]]//; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5) 
 
 ----
 ++++ [[# tome-of-leadership-and-influence]]Tome of Leadership and Influence 
@@ -2279,7 +2283,7 @@ This heavy book contains instruction on improving memory and logic, but entwined
 **Slot** —; **Price** 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); **Weight** 5 lb. 
 This ponderous book details suggestions for persuading and inspiring others, but entwined within the words is a powerful magical effect. If anyone reads this book, which takes a total of 48 hours over a minimum of 6 days, he gains an inherent bonus from +1 to +5 (depending on the type of tome) to his Charisma score. Once the book is read, the magic disappears from the pages and it becomes a normal book. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], miracle or wish; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#miracle|miracle]]]// or //[[[spells#wish|wish]]]//; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5) 
 
 ----
 ++++ [[# tome-of-understanding]]Tome of Understanding 
@@ -2287,7 +2291,7 @@ This ponderous book details suggestions for persuading and inspiring others, but
 **Slot** —; **Price** 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); **Weight** 5 lb. 
 This thick book contains tips for improving instinct and perception, but entwined within the words is a powerful magical effect. If anyone reads this book, which takes a total of 48 hours over a minimum of 6 days, she gains an inherent bonus from +1 to +5 (depending on the type of tome) to her Wisdom score. Once the book is read, the magic disappears from the pages and it becomes a normal book. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], miracle or wish; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5)
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#miracle|miracle]]]// or //[[[spells#wish|wish]]]//; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5)
 
 ----
 ++++ [[# unguent-of-timelessness]]Unguent of Timelessness
@@ -2307,18 +2311,16 @@ Huge object counts as two Large objects.
 
 This substance has the unique property of being able to dissolve sovereign glue, tanglefoot bags, and all other adhesives. Applying the solvent is a standard action. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], acid arrow; **Cost** 25 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#acid-arrow|acid arrow]]]//; **Cost** 25 gp 
 
 ----
 ++++ [[# vest-of-escape]]Vest of Escape 
 **Aura** faint [[[magic#conjuration|conjuration]]] and [[[magic#transmutation|transmutation]]]; **CL** 4th 
 **Slot** chest; **Price** 5,200 gp; **Weight** — 
 
-Hidden within secret pockets of this simple silk vest are lockpicks that provide a +4 competence bonus on 
+Hidden within secret pockets of this simple silk vest are lockpicks that provide a +4 competence bonus on [[[skills#disable-device|Disable Device]]] checks. The vest also grants its wearer a +6 competence bonus on [[[skills#escape-artist|Escape Artist]]] checks. 
 
-Disable Device checks. The vest also grants its wearer a +6 competence bonus on Escape Artist checks. 
-
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], knock, grease; **Cost** 2,600 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#knock|knock]]]//, //[[[spells#grease|grease]]]//; **Cost** 2,600 gp 
 
 ----
 ++++ [[# vestment-druids]]Vestment, Druid’s 
@@ -2327,7 +2329,7 @@ Disable Device checks. The vest also grants its wearer a +6 competence bonus on 
 
 This light garment is worn over normal clothing or armor. Most such vestments are green, embroidered with plant or animal motifs. When this item is worn by a character with the wild shape ability, the character can use that ability one additional time each day. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], polymorph or wild shape ability; **Cost** 5,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#polymorph|polymorph]]]// or wild shape ability; **Cost** 5,000 gp 
 
 ----
 ++++ [[# well-of-many-worlds]]Well of Many Worlds 
@@ -2338,7 +2340,7 @@ This strange, interdimensional device looks just like a portable hole.
 
 Anything placed within it is immediately cast to another world—a parallel world, another planet, or a different plane (chosen randomly). If the well is moved, the random factor again comes into play. It can be picked up, folded, or rolled, just as a portable hole can be. Objects from the world the well touches can come through the opening just as easily as from the initiating place. (It is a two-way portal.) 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], gate; **Cost** 41,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#gate|gate]]]//; **Cost** 41,000 gp 
 
 ----
 ++++ [[# wind-fan]]Wind Fan 
@@ -2347,7 +2349,7 @@ Anything placed within it is immediately cast to another world—a parallel worl
 
 A wind fan appears to be nothing more than a wood and papyrus or cloth instrument with which to create a cooling breeze. By uttering the command word, its possessor causes the fan to generate air movement duplicating a gust of wind spell. The fan can be used once per day with no risk. If it is used more frequently, there is a 20% cumulative chance per usage during that day that the device tears into useless, nonmagical tatters. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], gust of wind; **Cost** 2,750 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#gust-of-wind|gust of wind]]]//; **Cost** 2,750 gp 
 
 ----
 ++++ [[# wings-of-flying]]Wings of Flying 
@@ -2356,4 +2358,4 @@ A wind fan appears to be nothing more than a wood and papyrus or cloth instrumen
 
 A pair of these wings might appear to be nothing more than a plain cloak of old, black cloth, or they could be as elegant as a long cape of blue feathers. When the wearer speaks the command word, the cloak turns into a pair of bat or bird wings that empower her to fly with a speed of 60 feet, also granting a +5 competence bonus on Fly skill checks. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], fly; **Cost** 27,000 gp
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#fly|fly]]]//; **Cost** 27,000 gp
