@@ -1326,18 +1326,18 @@ The spells included in a golem manual require a spell trigger activation and can
 **Aura** faint varied; **CL** 5th 
 **Slot** neck; **Price** 8,000 gp; **Weight** 2 lb. 
 
-This mummified human hand hangs by a leather cord around a character’s neck (taking up space as a magic necklace would). If a magic ring is placed on one of the fingers of the hand, the wearer benefits from the ring as if wearing it herself, and it does not count against her two-ring limit. The hand can wear only one ring at a time. Even without a ring, the hand itself allows its wearer to use daylight and see invisibility each once per day. 
+This mummified human hand hangs by a leather cord around a character’s neck (taking up space as a magic necklace would). If a magic ring is placed on one of the fingers of the hand, the wearer benefits from the ring as if wearing it herself, and it does not count against her two-ring limit. The hand can wear only one ring at a time. Even without a ring, the hand itself allows its wearer to use //[[[spells#daylight|daylight]]]// and //[[[spells#see-invisibility|see invisibility]]]// each once per day. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate dead, daylight, detect invisibility; **Cost** 4,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-dead|animate dead]]]//, //[[[spells#daylight|daylight]]]//, //[[[spells#detect-invisibility|detect invisibility]]]//; **Cost** 4,000 gp 
 
 ----
 ++++ [[# hand-of-the-mage]]Hand of the Mage 
 **Aura** faint [[[magic#transmutation|transmutation]]]; **CL** 2nd 
 **Slot** neck; **Price** 900 gp; **Weight** 2 lb. 
 
-This mummified elf hand hangs by a golden chain around a character’s neck (taking up space as a magic necklace would). It allows the wearer to utilize the spell mage hand at will. 
+This mummified elf hand hangs by a golden chain around a character’s neck (taking up space as a magic necklace would). It allows the wearer to utilize the spell //[[[spells#mage-hand|mage hand]]]// at will. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], mage hand; **Cost** 450 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#mage-hand|mage hand]]]//; **Cost** 450 gp 
 
 ----
 ++++ [[# handy-haversack]]Handy Haversack 
@@ -1350,25 +1350,25 @@ In fact, each is like a bag of holding and can actually hold material of as much
 
 While such storage is useful enough, the pack has an even greater power in addition. When the wearer reaches into it for a specific item, that item is always on top. Thus, no digging around and fumbling is ever necessary to find what a haversack contains. Retrieving any specific item from a haversack is a move action, but it does not provoke the attacks of opportunity that retrieving a stored item usually does. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], secret chest; **Cost** 1,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#secret-chest|secret chest]]]//; **Cost** 1,000 gp 
 
 ----
 ++++ [[# harp-of-charming]]Harp of Charming 
 **Aura** faint [[[magic#enchantment|enchantment]]]; **CL** 5th 
 **Slot** —; **Price** 7,500 gp; **Weight** 5 lb. 
 
-This instrument is a golden, intricately carved harp. When played, it enables the performer to work one suggestion (as the spell, Will DC 14 negates) into the music for each 10 minutes of playing if he can succeed on a DC 14 Perform (string instruments) check. If the check fails, the audience cannot be affected by any further performances from the harpist for 24 hours. 
+This instrument is a golden, intricately carved harp. When played, it enables the performer to work one //[[[spells#suggestion|suggestion]]]// (as the spell, Will DC 14 negates) into the music for each 10 minutes of playing if he can succeed on a DC 14 Perform (string instruments) check. If the check fails, the audience cannot be affected by any further performances from the harpist for 24 hours. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], suggestion; **Cost** 3,750 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#suggestion|suggestion]]]//; **Cost** 3,750 gp 
 
 ----
 ++++ [[# hat-of-disguise]]Hat of Disguise 
 **Aura** faint [[[magic#illusion|illusion]]]; **CL** 1st 
 **Slot** head; **Price** 1,800 gp; **Weight** — 
 
-This apparently normal hat allows its wearer to alter her appearance as with a disguise self spell. As part of the disguise, the hat can be changed to appear as a comb, ribbon, headband, cap, coif, hood, helmet, and so on. 
+This apparently normal hat allows its wearer to alter her appearance as with a //[[[spells#disguise-self|disguise self]]]// spell. As part of the disguise, the hat can be changed to appear as a comb, ribbon, headband, cap, coif, hood, helmet, and so on. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], disguise self; **Cost** 900 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#disguise-self|disguise self]]]//; **Cost** 900 gp 
 
 ----
 ++++ [[# headband-of-alluring-charisma]]Headband of Alluring Charisma 
@@ -1379,7 +1379,7 @@ This attractive silver headband has a small red gem set so that it rests upon th
 
 The headband grants the wearer an enhancement bonus to Charisma of +2, +4, or +6. This bonus is a temporary ability bonus until the headband has been worn for 24 hours. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], eagle’s splendor; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#eagles-splendor|eagle’s splendor]]]//; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
 
 ----
 ++++ [[# headband-of-inspired-wisdom]]Headband of Inspired Wisdom 
@@ -1388,7 +1388,7 @@ The headband grants the wearer an enhancement bonus to Charisma of +2, +4, or +6
 
 This simple bronze headband has a small green gem set so that it rests upon the forehead of the wearer. The headband grants the wearer an enhancement bonus to Wisdom of +2, +4, or +6. This bonus is a temporary ability bonus until the headband has been worn for 24 hours. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], owl’s wisdom; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#owls-wisdom|owl’s wisdom]]]//; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
 
 ----
 ++++ [[# headband-of-mental-prowess]]Headband of Mental Prowess 
@@ -1397,7 +1397,7 @@ This simple bronze headband has a small green gem set so that it rests upon the 
 
 This simple copper headband has a small yellow gem set so that it rests upon the forehead of the wearer. The headband grants the wearer an enhancement bonus to two mental ability scores (Intelligence, Wisdom, or Charisma) of +2, +4, or +6. This bonus is a temporary ability bonus until the headband has been worn for 24 hours. These bonuses are chosen when the headband is created and cannot be changed. If the headband grants a bonus to Intelligence, it also grants skill ranks as a headband of vast intelligence. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], eagle’s splendor, fox’s cunning, and/or owl’s wisdom; **Cost** 5,000 gp (+2), 20,000 gp (+4), 45,000 gp (+6) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#eagles-splendor|eagle’s splendor]]]//, //[[[spells#foxs-cunning|fox’s cunning]]]//, and/or //[[[spells#owls-wisdom|owl’s wisdom]]]//; **Cost** 5,000 gp (+2), 20,000 gp (+4), 45,000 gp (+6) 
 
 ----
 ++++ [[# headband-of-mental-superiority]]Headband of Mental Superiority 
@@ -1406,7 +1406,7 @@ This simple copper headband has a small yellow gem set so that it rests upon the
 
 This ornate platinum headband has a small white gem set so that it rests upon the forehead of the wearer. The headband grants the wearer an enhancement bonus to all mental ability scores (Intelligence, Wisdom, and Charisma) of +2, +4, or +6. This bonus is a temporary ability bonus until the headband has been worn for 24 hours. The headband also grants skill ranks as a headband of vast intelligence. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], eagle’s splendor, fox’s cunning, owl’s wisdom; **Cost** 8,000 gp (+2), 32,000 gp (+4), 77,000 gp (+6) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#eagles-splendor|eagle’s splendor]]]//, //[[[spells#foxs-cunning|fox’s cunning]]]//, //[[[spells#owls-wisdom|owl’s wisdom]]]//; **Cost** 8,000 gp (+2), 32,000 gp (+4), 77,000 gp (+6) 
 
 ----
 ++++ [[# headband-of-vast-intelligence]]Headband of Vast Intelligence 
@@ -1417,17 +1417,17 @@ This intricate gold headband has a small blue gem set so that it rests upon the 
 
 A headband of vast intelligence has one skill associated with it per +2 bonus it grants. After being worn for 24 hours, the headband grants a number of skill ranks in those skills equal to the wearer’s total Hit Dice. These ranks do not stack with the ranks a creature already possesses. These skills are chosen when the headband is created. If no skill is listed, the headband is assumed to grant skill ranks in randomly determined Knowledge skills. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], fox’s cunning; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#foxs-cunning|fox’s cunning]]]//; **Cost** 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6) 
 
 ----
 ++++ [[# helm-of-brilliance]]Helm of Brilliance 
 **Aura** strong varied; **CL** 13th 
 **Slot** head; **Price** 125,000 gp; **Weight** 3 lb. 
 This normal-looking helm takes its true form and manifests its powers when the user dons it and speaks the command word. Made of brilliant silver and polished steel, a newly created helm is set with large magic gems: 10 diamonds, 20 rubies, 30 fire opals, and 40 opals. When struck by bright light, the helm scintillates and sends forth reflective rays in all directions from its crownlike, gem-tipped spikes. The jewels’ functions are as follows: 
-* Diamond: Prismatic spray (save DC 20) 
-* Ruby: Wall of fire 
-* Fire opal: Fireball (10d6, Reflex DC 20 half ) 
-* Opal: Daylight 
+* Diamond: //[[[spells#prismatic-spray|Prismatic spray]]]// (save DC 20) 
+* Ruby: //[[[spells#wall-of-fire|Wall of fire]]]// 
+* Fire opal: //[[[spells#fireball|Fireball]]]// (10d6, Reflex DC 20 half ) 
+* Opal: //[[[spells#daylight|Daylight]]]// 
 
 The helm may be used once per round, but each gem can perform its spell-like power just once. Until all its jewels are depleted, a helm of brilliance also has the following magical properties when activated. 
 * It emanates a bluish light when undead are within 30 feet. This light causes 1d6 points of damage per round to all such creatures within that range. 
@@ -1438,7 +1438,7 @@ Once all its jewels have lost their magic, the helm loses its powers and the gem
 
 If a creature wearing the helm is damaged by magical fire (after the fire protection is taken into account) and fails an additional DC 15 Will save, the remaining gems on the helm overload and detonate. Remaining diamonds become prismatic sprays that each randomly target a creature within range (possibly the wearer), rubies become straight-line walls of fire extending outward in a random direction from the helm wearer, and fire opals become fireballs centered on the helm wearer. The opals and the helm itself are destroyed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], detect undead, fireball, flame blade, light, prismatic spray, protection from energy, wall of fire; **Cost** 62,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#detect-undead|detect undead]]]//, //[[[spells#fireball|fireball]]]//, //[[[spells#flame-blade|flame blade]]]//, //[[[spells#light|light]]]//, //[[[spells#prismatic-spray|prismatic spray]]]//, //[[[spells#protection-from-energy|protection from energy]]]//, //[[[spells#wall-of-fire|wall of fire]]]//; **Cost** 62,500 gp 
 
 ----
 ++++ [[# helm-of-comprehend-languages-and-read-magic]]Helm of Comprehend Languages and Read Magic 
@@ -1447,25 +1447,25 @@ If a creature wearing the helm is damaged by magical fire (after the fire protec
 
 Appearing as a normal helmet, a helm of comprehend languages and read magic grants its wearer the ability to understand the spoken words of any creature and to read text in any language and any magical writing. The wearer gains a +5 competence bonus on Linguistics checks to understand messages written in incomplete, archaic, or exotic forms. Note that understanding a magical text does not necessarily imply spell use. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], comprehend languages, read magic; **Cost** 2,600 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#comprehend-languages|comprehend languages]]]//, //[[[spells#read-magic|read magic]]]//; **Cost** 2,600 gp 
 
 ----
 ++++ [[# helm-of-telepathy]]Helm of Telepathy 
 **Aura** faint [[[magic#divination|divination]]] and [[[magic#enchantment|enchantment]]]; **CL** 5th 
 **Slot** head; **Price** 27,000 gp; **Weight** 3 lb. 
 
-The wearer can use detect thoughts at will. Furthermore, he can send a telepathic message to anyone whose surface thoughts he is reading (allowing two-way communication). Once per day, the wearer of the helm can implant a suggestion (as the spell, Will DC 14 negates) along with his telepathic message. 
+The wearer can use detect thoughts at will. Furthermore, he can send a telepathic message to anyone whose surface thoughts he is reading (allowing two-way communication). Once per day, the wearer of the helm can implant a //[[[spells#suggestion|suggestion]]]// (as the spell, Will DC 14 negates) along with his telepathic message. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], detect thoughts, suggestion; **Cost** 13,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#detect-thoughts|detect thoughts]]]//, //[[[spells#suggestion|suggestion]]]//; **Cost** 13,500 gp 
 
 ----
 ++++ [[# helm-of-teleportation]]Helm of Teleportation 
 **Aura** moderate [[[magic#conjuration|conjuration]]]; **CL** 9th 
 **Slot** —; **Price** 73,500 gp; **Weight** 3 lb. 
 
-A character wearing this device may teleport three times per day, exactly as if he had cast the spell of the same name. 
+A character wearing this device may //[[[spells#teleport|teleport]]]// three times per day, exactly as if he had cast the spell of the same name. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], teleport; **Cost** 36,750 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#teleport|teleport]]]//; **Cost** 36,750 gp 
 
 ----
 ++++ [[# helm-of-underwater-action]]Helm of Underwater Action 
@@ -1474,7 +1474,7 @@ A character wearing this device may teleport three times per day, exactly as if 
 
 The wearer of this helmet can see underwater. Drawing the small lenses in compartments on either side into position before the wearer’s eyes activates the visual properties of the helm, allowing her to see five times farther than water and light conditions would allow for normal human vision. (Weeds, obstructions, and the like block vision in the usual manner.) If the command word is spoken, the helm of underwater action gives the wearer a 30 foot swim speed and creates a globe of air around the wearer’s head and maintains it until the command word is spoken again, enabling her to breathe freely. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], water breathing; **Cost** 17,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#water-breathing|water breathing]]]//; **Cost** 17,500 gp 
 
 ----
 ++++ [[# horn-of-blasting]]Horn of Blasting 
@@ -1485,7 +1485,7 @@ This horn appears to be a normal trumpet. It can be sounded as a normal horn, bu
 
 If a horn of blasting is used magically more than once in a given day, there is a 20% cumulative chance with each extra use that it explodes and deals 10d6 points of damage to the person sounding it. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], shout; **Cost** 10,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#shout|shout]]]//; **Cost** 10,000 gp 
 
 ----
 ++++ [[# horn-of-blasting-greater]]Horn of Blasting, Greater 
@@ -1494,25 +1494,25 @@ If a horn of blasting is used magically more than once in a given day, there is 
 
 This horn functions as a horn of blasting, except that it deals 10d6 points of sonic damage, stuns creatures for 1 round, and deafens them for 4d6 rounds (a DC 19 Fortitude reduces the damage by half and negates the stunning and deafening). Crystalline objects take 16d6 points of sonic damage as described for the horn of blasting. A greater horn of blasting also has a 20% cumulative chance of exploding. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], greater shout; **Cost** 35,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#greater-shout|greater shout]]]//; **Cost** 35,000 gp 
 
 ----
 ++++ [[# horn-of-fog]]Horn of Fog 
 **Aura** faint [[[magic#conjuration|conjuration]]]; **CL** 3rd 
 **Slot** —; **Price** 2,000 gp; **Weight** 1 lb. 
 
-This small bugle allows its possessor to blow forth a thick cloud of heavy fog similar to that of an obscuring mist spell. The fog covers a 10-foot square next to the horn blower each round that the user continues to blow the horn; fog clouds travel 10 feet each round in a straight line from the emanation point unless blocked by something substantial such as a wall. The device makes a deep, foghorn-like noise, with the note dropping abruptly to a lower register at the end of each blast. The fog dissipates after 3 minutes. A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind (21+ mph) disperses the fog in 1 round. 
+This small bugle allows its possessor to blow forth a thick cloud of heavy fog similar to that of an //[[[spells#obscuring-mist|obscuring mist]]]// spell. The fog covers a 10-foot square next to the horn blower each round that the user continues to blow the horn; fog clouds travel 10 feet each round in a straight line from the emanation point unless blocked by something substantial such as a wall. The device makes a deep, foghorn-like noise, with the note dropping abruptly to a lower register at the end of each blast. The fog dissipates after 3 minutes. A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind (21+ mph) disperses the fog in 1 round. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], obscuring mist; **Cost** 1,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#obscuring-mist|obscuring mist]]]//; **Cost** 1,000 gp 
 
 ----
 ++++ [[# horn-of-goodness-evil]]Horn of Goodness/Evil 
 **Aura** faint [[[magic#abjuration|abjuration]]]; **CL** 6th 
 **Slot** —; **Price** 6,500 gp; **Weight** 1 lb. 
 
-This trumpet adapts itself to its owner, so it produces either a good or an evil effect depending on the owner’s alignment. If the owner is neither good nor evil, the horn has no power whatsoever. If he is good, then blowing the horn has the effect of a magic circle against evil. If he is evil, then blowing the horn has the effect of a magic circle against good. In either case, this ward lasts for 1 hour. The horn can be blown once per day. 
+This trumpet adapts itself to its owner, so it produces either a good or an evil effect depending on the owner’s alignment. If the owner is neither good nor evil, the horn has no power whatsoever. If he is good, then blowing the horn has the effect of a //[[[spells#magic-circle-against-evil|magic circle against evil]]]//. If he is evil, then blowing the horn has the effect of a //[[[spells#magic-circle-against-good|magic circle against good]]]//. In either case, this ward lasts for 1 hour. The horn can be blown once per day. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], magic circle against good, magic circle against evil; **Cost** 3,250 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#magic-circle-against-good|magic circle against good]]]//, //[[[spells#magic-circle-against-evil|magic circle against evil]]]//; **Cost** 3,250 gp 
 
 ----
 ++++ [[# horn-of-valhalla]]Horn of Valhalla 
@@ -1530,7 +1530,7 @@ Each horn can be blown just once every 7 days. Roll d% and refer to the table be
 
 Summoned barbarians are constructs, not actual people (though they seem to be); they arrive with the starting equipment for barbarians. They attack anyone the possessor of the horn commands them to fight until they or their opponents are slain or until 1 hour has elapsed, whichever comes first. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], summon monster VI; **Cost** 25,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#summon-monster-vi|summon monster VI]]]//; **Cost** 25,000 gp 
 
 ----
 ++++ [[# horseshoes-of-speed]]Horseshoes of Speed 
@@ -1539,7 +1539,7 @@ Summoned barbarians are constructs, not actual people (though they seem to be); 
 
 These iron shoes come in sets of four like ordinary horseshoes. When affixed to an animal’s hooves, they increase the animal’s base land speed by 30 feet; this counts as an enhancement bonus. As with other effects that increase speed, jumping distances increase proportionally. All four shoes must be worn by the same animal for the magic to be effective. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], haste; **Cost** 1,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#haste|haste]]]//; **Cost** 1,500 gp 
 
 ----
 ++++ [[# horseshoes-of-a-zephyr]]Horseshoes of a Zephyr 
@@ -1550,7 +1550,7 @@ These four iron shoes are affixed like normal horseshoes. They allow a horse to 
 
 This means that nonsolid or unstable surfaces can be crossed, and that movement is possible without leaving tracks on any sort of ground. The horse moves at its normal base land speed. All four shoes must be worn by the same animal for the magic to be effective. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], levitate; **Cost** 3,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#levitate|levitate]]]//; **Cost** 3,000 gp 
 
 ----
 ++++ [[# incense-of-meditation]]Incense of Meditation 
@@ -1559,13 +1559,11 @@ This means that nonsolid or unstable surfaces can be crossed, and that movement 
 
 This small rectangular block of sweet smelling incense is visually indistinguishable from nonmagical incense until lit. When it is burning, the special fragrance and pearly-hued smoke of this special incense are recognizable by anyone making a DC 15 Spellcraft check. 
 
-When a divine spellcaster lights a block of incense of meditation and then spends 8 hours praying and meditating nearby, the incense enables him to prepare all his spells as though affected by the Maximize 
-
-Spell feat. However, all the spells prepared in this way are at their normal level, not at three levels higher (as with the regular metamagic feat). 
+When a divine spellcaster lights a block of incense of meditation and then spends 8 hours praying and meditating nearby, the incense enables him to prepare all his spells as though affected by the [[[feats#maximize-spell|Maximize Spell]]] feat. However, all the spells prepared in this way are at their normal level, not at three levels higher (as with the regular metamagic feat). 
 
 Each block of incense burns for 8 hours, and the effects persist for 24 hours. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], Maximize Spell, bless; **Cost** 2,450 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], [[[feats#maximize-spell|Maximize Spell]]], //[[[spells#bless|bless]]]//; **Cost** 2,450 gp 
 
 ----
 ++++ [[# instant-fortress]]Instant Fortress 
@@ -1581,7 +1579,7 @@ The fortress springs up in just 1 round, with the door facing the device’s own
 
 The fortress is deactivated by speaking a command word (different from the one used to activate it). It cannot be deactivated unless it is empty. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], mage’s magnificent mansion; **Cost** 27,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#mages-magnificent-mansion|mage’s magnificent mansion]]]//; **Cost** 27,500 gp 
 
 ----
 ++++ [[# ioun-stones]]Ioun Stones 
@@ -1601,7 +1599,7 @@ Regeneration from the pearly white ioun stone works like a ring of regeneration.
 ||Pink|| Rhomboid|| +2 enhancement bonus to Constitution|| 8,000 gp||
 ||Pink and green|| Sphere|| +2 enhancement bonus to Charisma|| 8,000 gp||
 ||Scarlet and blue|| Sphere|| +2 enhancement bonus to Intelligence|| 8,000 gp||
-||Dark blue|| Rhomboid|| Alertness (as the feat)|| 10,000 gp||
+||Dark blue|| Rhomboid|| [[[feats#alertness|Alertness]]] (as the feat)|| 10,000 gp||
 ||Iridescent|| Spindle|| Sustains creature without air|| 18,000 gp||
 ||Pale lavender|| Ellipsoid|| Absorbs spells of 4th level or lower^^1^^|| 20,000 gp||
 ||Pearly white|| Spindle|| Regenerate 1 point of damage per hour|| 20,000 gp||
@@ -1626,7 +1624,7 @@ When the proper command word is spoken and the spherical iron device is hurled a
 
 Strength check or escape them with a DC 30 Escape Artist check. Iron bands of binding are usable once per day. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], grasping hand; **Cost** 13,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#grasping-hand|grasping hand]]]//; **Cost** 13,000 gp 
 
 ----
 ++++ [[# iron-flask]]Iron Flask 
@@ -1654,39 +1652,37 @@ If the individual freeing the captured creature speaks the command word, the cre
 ||88|| Demon (hezrou) || || ||
 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], trap the soul; **Cost** 85,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#trap-the-soul|trap the soul]]]//; **Cost** 85,000 gp 
 
 ----
 ++++ [[# lantern-of-revealing]]Lantern of Revealing 
 **Aura** faint [[[magic#evocation|evocation]]]; **CL** 5th 
 **Slot** —; **Price** 30,000 gp; **Weight** 2 lb. 
 
-This lantern operates as a normal hooded lantern. While it is lit, it also reveals all invisible creatures and objects within 25 feet of it, just like the spell invisibility purge. 
+This lantern operates as a normal hooded lantern. While it is lit, it also reveals all invisible creatures and objects within 25 feet of it, just like the spell //[[[spells#invisibility-purge|invisibility purge]]]//. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], invisibility purge; **Cost** 15,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#invisibility-purge|invisibility purge]]]//; **Cost** 15,000 gp 
 
 ----
 ++++ [[# lens-of-detection]]Lens of Detection 
 **Aura** moderate [[[magic#divination|divination]]]; **CL** 9th 
 **Slot** —; **Price** 3,500 gp; **Weight** 1 lb. 
 
-This circular prism enables its user to detect minute details, granting a +5 competence bonus on Perception checks. 
+This circular prism enables its user to detect minute details, granting a +5 competence bonus on [[[skills#perception|Perception]]] checks. 
 
-It also aids in following tracks, adding a +5 competence bonus on 
+It also aids in following tracks, adding a +5 competence bonus on [[[skills#sufvival|Survival]]] checks when tracking. The lens is about 6 inches in diameter and set in a frame with a handle. 
 
-Survival checks when tracking. The lens is about 6 inches in diameter and set in a frame with a handle. 
-
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], true seeing; **Cost** 1,750 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#true-seeing|true seeing]]]//; **Cost** 1,750 gp 
 
 ----
 ++++ [[# lyre-of-building]]Lyre of Building 
 **Aura** faint [[[magic#transmutation|transmutation]]]; **CL** 6th 
 **Slot** —; **Price** 13,000 gp; **Weight** 5 lb. 
-If the proper chords are struck, a single use of this lyre negates any attacks made against all inanimate construction (walls, roof, floor, and so on) within 300 feet. This includes the effects of a horn of blasting, a disintegrate spell, or an attack from a ram or similar siege weapon. The lyre can be used in this way once per day, with the protection lasting for 30 minutes. 
+If the proper chords are struck, a single use of this lyre negates any attacks made against all inanimate construction (walls, roof, floor, and so on) within 300 feet. This includes the effects of a [#horn-of-blasting horn of blasting], a //[[[spells#disintegrate|disintegrate]]]// spell, or an attack from a ram or similar siege weapon. The lyre can be used in this way once per day, with the protection lasting for 30 minutes. 
 
 The lyre is also useful with respect to building. Once a week, its strings can be strummed so as to produce chords that magically construct buildings, mines, tunnels, ditches, or whatever. The effect produced in but 30 minutes of playing is equal to the work of 100 humans laboring for 3 days. Each hour after the first, a character playing the lyre must make a DC 18 Perform (string instruments) check. If it fails, she must stop and cannot play the lyre again for this purpose until a week has passed. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], fabricate; **Cost** 6,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#fabricate|fabricate]]]//; **Cost** 6,500 gp 
 
 ----
 ++++ [[# mantle-of-faith]]Mantle of Faith 
@@ -1695,7 +1691,7 @@ The lyre is also useful with respect to building. Once a week, its strings can b
 
 This holy garment, worn over normal clothing, grants damage reduction 5/evil to the character wearing it. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], stoneskin; **Cost** 38,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#stoneskin|stoneskin]]]//; **Cost** 38,000 gp 
 
 ----
 ++++ [[# mantle-of-spell-resistance]]Mantle of Spell Resistance 
@@ -1704,7 +1700,7 @@ This holy garment, worn over normal clothing, grants damage reduction 5/evil to 
 
 This garment, worn over normal clothing or armor, grants the wearer spell resistance 21. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], spell resistance; **Cost** 45,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#spell-resistance|spell resistance]]]//; **Cost** 45,000 gp 
 
 ----
 ++++ [[# manual-of-bodily-health]]Manual of Bodily Health 
@@ -1714,7 +1710,7 @@ This thick tome contains tips on health and fitness, but entwined within the wor
 
 Once the book is read, the magic disappears from the pages and it becomes a normal book. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], wish or miracle; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#wish|wish]]]// or //[[[spells#miracle|miracle]]]//; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5) 
 
 ----
 ++++ [[# manual-of-gainful-exercise]]Manual of Gainful Exercise 
@@ -1722,7 +1718,7 @@ Once the book is read, the magic disappears from the pages and it becomes a norm
 **Slot** —; **Price** 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); **Weight** 5 lb. 
 This thick tome contains exercise descriptions and diet suggestions, but entwined within the words is a powerful magical effect. If anyone reads this book, which takes a total of 48 hours over a minimum of 6 days, she gains an inherent bonus from +1 to +5 (depending on the type of manual) to her Strength score. Once the book is read, the magic disappears from the pages and it becomes a normal book. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], wish or miracle; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#wish|wish]]]// or //[[[spells#miracle|miracle]]]//; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5) 
 
 ----
 ++++ [[# manual-of-quickness-of-action]]Manual of Quickness of Action 
@@ -1730,7 +1726,7 @@ This thick tome contains exercise descriptions and diet suggestions, but entwine
 **Slot** —; **Price** 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); **Weight** 5 lb. 
 This thick tome contains tips on coordination exercises and balance, but entwined within the words is a powerful magical effect. If anyone reads this book, which takes a total of 48 hours over a minimum of 6 days, he gains an inherent bonus from +1 to +5 (depending on the type of manual) to his Dexterity score. Once the book is read, the magic disappears from the pages and it becomes a normal book. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], wish or miracle; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5) 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#wish|wish]]]// or //[[[spells#miracle|miracle]]]//; **Cost** 13,750 gp (+1), 27,500 gp (+2), 41,250 gp (+3), 55,000 gp (+4), 68,750 gp (+5) 
 
 ----
 ++++ [[# marvelous-pigments]]Marvelous Pigments 
@@ -1742,7 +1738,7 @@ Only normal, inanimate objects can be created. Creatures can’t be created. The
 
 Items created are not magical; the effect is instantaneous. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], major creation; **Cost** 2,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#major-creation|major creation]]]//; **Cost** 2,000 gp 
 
 ----
 ++++ [[# mask-of-the-skull]]Mask of the Skull 
@@ -1755,7 +1751,7 @@ Once per day, after it has been worn for at least 1 hour, the mask can be loosed
 
 If the attack succeeds, the target must make a DC 20 Fortitude save or take 130 points of damage, as if affected by a finger of death spell. If the target succeeds on his saving throw, he nevertheless takes 3d6+13 points of damage. After attacking (whether successful or not), the mask flies back to its user. The mask has AC 16, 10 hit points, and hardness 6. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], animate objects, finger of death, fly; **Cost** 11,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#animate-objects|animate objects]]]//, //[[[spells#finger-of-death|finger of death]]]//, //[[[spells#fly|fly]]]//; **Cost** 11,000 gp 
 
 ----
 ++++ [[# mattock-of-the-titans]]Mattock of the Titans 
@@ -1764,7 +1760,7 @@ If the attack succeeds, the target must make a DC 20 Fortitude save or take 130 
 
 This digging tool is 10 feet long. Any creature of at least Huge size can use it to loosen or tumble earth or earthen ramparts (a 10-foot cube every 10 minutes). It also smashes rock (a 10-foot cube per hour). If used as a weapon, it is the equivalent of a Gargantuan +3 adamantine warhammer, dealing 4d6 points of base damage. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], Craft Magic Arms and Armor, move earth; **Cost** 13,348 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]], //[[[spells#move-earth|move earth]]]//; **Cost** 13,348 gp 
 
 ----
 ++++ [[# maul-of-the-titans]]Maul of the Titans 
@@ -1773,7 +1769,7 @@ This digging tool is 10 feet long. Any creature of at least Huge size can use it
 
 This mallet is 8 feet long. If used as a weapon, it is the equivalent of a +3 greatclub and deals triple damage against inanimate objects. The wielder must have a Strength of at least 18 to wield it properly. Otherwise, she takes a –4 penalty on attack rolls. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], Craft Magic Arms and Armor, clenched fist; **Cost** 12,305 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], [[[feats#craft-magic-arms-and-armor|Craft Magic Arms and Armor]]]//, //[[[spells#clenched-fist|clenched fist]]]//; **Cost** 12,305 gp 
 
 ----
 ++++ [[# medallion-of-thoughts]]Medallion of Thoughts 
@@ -1784,7 +1780,7 @@ This appears to be a normal pendant disk hung from a neck chain.
 
 Usually fashioned from bronze, copper, or nickel-silver, the medallion allows the wearer to read the thoughts of others, as with the spell detect thoughts. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], detect thoughts; **Cost** 6,000 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#detect-thoughts|detect thoughts]]]//; **Cost** 6,000 gp 
 
 ----
 ++++ [[# mirror-of-life-trapping]]Mirror of Life Trapping 
