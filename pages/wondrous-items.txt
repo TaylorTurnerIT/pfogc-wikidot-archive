@@ -2245,7 +2245,7 @@ This ointment has two uses. If an ounce of it is applied to the flesh of a petri
 This item appears to be a normal string of prayer beads until the owner casts a divine spell. Once that occurs, the owner instantly knows the powers of the prayer beads and how to activate them. Each strand includes two or more special beads, each with a different magic power. 
 
 ||~ Special Bead Type||~ Special Bead Ability||
-||Bead of blessing|| Wearer can cast //[[[spells#bless#bless]]]//.||
+||Bead of blessing|| Wearer can cast //[[[spells#bless|bless]]]//.||
 ||Bead of healing|| Wearer can cast his choice of //[[[spells#cure-serious-wounds|cure serious wounds]]]//, //[[[spells#remove-blindness-deafness|remove blindness/deafness]]]//, or //[[[spells#remove-disease|remove disease]]]//.||
 ||Bead of karma|| Wearer casts his spells at +4 caster level. Effect lasts 10 minutes.||
 ||Bead of smiting|| Wearer can cast //[[[spells#chaos-hammer|chaos hammer]]]//, //[[[spells#holy-smite|holy smite]]]//, //[[[spells#orders-wrath|order’s wrath]]]//, or //[[[spells#unholy-blight|unholy blight]]]// (Will DC 17 partial).||
