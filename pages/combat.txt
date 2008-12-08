@@ -824,7 +824,7 @@ Tiny, Diminutive, and Fine Creatures: Very small creatures take up less than 1 s
 ||||||Some exceptions exist.||
 
 ++ [[# Table-Attack-Roll-Modifiers]] Table 9–5: Attack Roll Modifiers
-||~Attacker is …||~ Melee||~ Ranged||
+||~ Attacker is …||~ Melee||~ Ranged||
 ||Dazzled|| –1|| –1||
 ||Entangled|| –2^^1^^|| –2^^1^^||
 ||Flanking defender|| +2|| —||
@@ -926,7 +926,7 @@ Concealment isn’t always effective. A shadowy area or darkness doesn’t provi
 ++++ Varying Degrees of Concealment
 Certain situations may provide more or less than typical concealment, and modify the miss chance accordingly.
 
-++ Flanking
+++ [[# Flanking]] Flanking
 When making a melee attack, you get a +2 flanking bonus if your opponent is threatened by a character or creature friendly to you on the opponent’s opposite border or opposite corner.
 
 When in doubt about whether two friendly characters flank an opponent in the middle, trace an imaginary line between the two friendly characters’ centers. If the line passes through opposite borders of the opponent’s space (including corners of those borders), then the opponent is flanked.
@@ -937,7 +937,7 @@ Only a creature or character that threatens the defender can help an attacker ge
 
 Creatures with a reach of 0 feet can’t flank an opponent. 
 
-++ Helpless Defenders
+++ [[# Helpless-Defenders]] Helpless Defenders
 A helpless opponent is someone who is bound, sleeping, paralyzed, unconscious, or otherwise at your mercy. 
 ++++ Regular Attack
 A helpless character takes a –4 penalty to AC against melee attacks, but no penalty to AC against ranged attacks.
@@ -953,32 +953,32 @@ Delivering a coup de grace provokes attacks of opportunity from threatening oppo
 
 You can’t deliver a coup de grace against a creature that is immune to critical hits. You can deliver a coup de grace against a creature with total concealment, but doing this requires two consecutive full-round actions (one to “find” the creature once you’ve determined what square it’s in, and one to deliver the coup de grace).
 
-++ SPECIAL ATTACKS
+++ [[# SPECIAL-ATTACKS]] SPECIAL ATTACKS
 This section discusses all of the various standard maneuvers you can perform during combat other than normal attacks, casting spells, or using other class abilities. 
 
-++ Aid Another
++++ [[# Aid-Another]] Aid Another
 In melee combat, you can help a friend attack or defend by distracting or interfering with an opponent. If you’re in position to make a melee attack on an opponent that is engaging a friend in melee combat, you can attempt to aid your friend as a standard action. You make an attack roll against AC 10. If you succeed, your friend gains either a +2 bonus on his next attack roll against that opponent or a +2 bonus to AC against that opponent’s next attack (your choice), as long as that attack comes before the beginning of your next turn. Multiple characters can aid the same friend, and similar bonuses stack.
 
 You can also use this standard action to help a friend in other ways, such as when he is affected by a spell, or to assist another character’s skill check.
 
-++ Channel Energy
++++ [[# Channel-Energy]] Channel Energy
 Drawing upon the power of your deity, you can cause a wave of energy to emanate from you, dealing damage to undead creatures or causing them to become immobilized for a number of rounds. With sufficient power, you can even cause them to be destroyed outright or bend them to your will.
 
 Channeling energy is a supernatural ability you can perform as a standard action. It does not provoke attacks of opportunity, but you must be able to present your holy symbol to use this ability. Good characters, or those who worship good deities, use this ability to channel positive energy, which harms undead creatures and causes them to flee. Evil characters, or those who worship evil deities, channel negative energy instead, which heals undead and can cause them to obey the will of the character. Neutral characters that worship neutral deities must choose whether to channel positive or negative energy when they gain this ability. 
 
 Some feats allow channeled energy to be used on other creatures. Regardless of the character’s alignment, such attempts only deal damage and do not cause such creatures to flee or allow the character to gain control of creatures other than undead. 
 
-++ Channel Positive Energy
+++++ [[# Channel-Positive-Energy]] Channel Positive Energy
 When you channel positive energy, you unleash a wave of positive energy in a 30-foot burst. All undead in this radius take 1d6 points of positive energy damage plus 1d6 points of positive energy damage for every two cleric levels you have attained beyond 1st (1d6 at 1st level, 2d6 at 3rd, 3d6 at 5th, and so on) and must flee from you (as if frightened) for 1d4 rounds + your Charisma modifier. Undead in this radius are allowed a Will save that negates the frightened condition and results in half damage. The DC of this save is equal to 10 + 1/2 your cleric level + your Charisma modifier. Undead who take damage greater than their hit points crumble to dust and are destroyed by the power of your deity. If a fleeing undead is subject to channeled negative energy, it is not controlled, but does receive a new saving throw to dispel the flee effect. 
 
 Living creatures within the area are healed a like amount by this wave of positive energy. You can choose whether or not to include yourselfin this effect. Hit points gained above a living creature’s total are lost. 
 
-++ Channel Negative Energy
+++++ [[# Channel-Negative-Energy]]  Channel Negative Energy
 When you channel negative energy, you unleash a wave of negative energy in a 30-foot burst. All living creatures in this radius take 1d6 points of negative energy damage plus 1d6 points of negative energy damage for every two cleric levels you have attained beyond 1st (1d6 at 1st level, 2d6 at 3rd, 3d6 at 5th, and so on). Living creatures in this radius are allowed a Will save that results in half damage. The DC of this save is equal to 10 + 1/2 your cleric level + your Charisma modifier. You can choose whether or not to include yourselfin this effect. 
 
 Undead creatures within the area are healed a like amount by this wave of negative energy. Hit points above the undead’s total are lost. Undead who are within the area of this effect must make a Will save or fall under your command. A cleric can command any number of undead whose total Hit Dice do not exceed his level. Clerics can relinquish control of undead to gain control of new undead. Commanding undead is a standard action that requires line of effect. Intelligent undead receive a new saving throw each day to break free of from your command. If a commanded undead is subject to channeled positive energy, it might flee, but it also receives a new saving throw to dispel the command effect. 
 
-Charge
++++ [[# Charge]] Charge
 Charging is a special full-round action that allows you to move up to twice your speed and attack during the action. Charging, however, carries tight restrictions on how you can move. 
 
 ++++ Movement During a Charge
@@ -997,16 +997,13 @@ A charging character gets a +2 bonus on combat maneuver attack rolls made to bul
 
 Even if you have extra attacks, such as from having a high enough base attack bonus or from using multiple weapons, you only get to make one attack during a charge.
 
->++ Designer Notes: Channeled Healing
-> In an attempt to give adventuring groups a ready supply of healing without dramatically boosting the spells for clerics, we unified the rules for positive and negative energy. This means that channeled positive energy harms undead, but also heals the living who are in the radius (both friend and foe). This allows it to work much like the cure and inflict spells. This is a significant change, though, as it dramatically increases the amount of healing available in a group. We hope this means that the clerics of the world can actually cast their spells instead of just converting them to healing. We are also hoping that this eliminates the need for low-level parties to rest after only a handful of encounters. As with all of the rules in the Pathfinder RPG, give these a try and let us know what you think.
-
 ++++ Lances and Charge Attacks
 A lance deals double damage if employed by a mounted character in a charge. 
 
 ++++ Weapons Readied against a Charge
 Spears, tridents,and certain other piercing weapons deal double damagewhen readied (set) and used against a charging character. 
 
-++ Combat Maneuvers
+++ [[# Combat-Maneuvers]] Combat Maneuvers
 During combat, you can attempt to perform a number of maneuvers that can hinder or even cripple your foe, including bull rush, disarm, grapple, overrun, sunder, and trip. Although these maneuvers have vastly different results, they all use a similar mechanic to determine the degree of success.
 
 ++++ Combat Maneuver Bonus
@@ -1027,17 +1024,17 @@ When you perform a combat maneuver, make an attack roll and add your CMB to the 
 ++++ Determine Success
 If your attack roll equals or exceeds the DC of the target, your maneuver is a success and has the listed effect. Some maneuvers, such as bull rush, have varying levels of success depending on how much your result exceeds the DC. Rolling a natural 20 while attempting a combat maneuver is always a success, while rolling a natural 1 is always a failure. 
 
-+++ Bull Rush
++++ [[# Bull-Rush]] Bull Rush
 You can make a bull rush as a standard action or as part of a charge. You can only bull rush an opponent who is one size category larger than you or smaller. A bull rush attempts to push an opponent straight back without doing any harm. If you do not have the Improved Bull Rush feat, or a similar ability, initiating a bull rush provokes an attack of opportunity from the target of your maneuver.
 
 If your attack is successful, your target is pushed back 5 feet. For every 5 by which your attack exceeds the DC you can push the target back an additional 5 feet. You can move with the target if you wish but you must have the available movement to do so. If your attack fails, your movement ends in front of the target. 
 
-+++ Disarm
++++ [[# Disarm]] Disarm
 You can attempt to disarm your opponent as part of an attack action in place of a melee attack. If you do not have the Improved Disarm feat, or a similar ability, attempting to disarm a foe provokes an attack of opportunity from the target of your maneuver. Attempting to disarm a foe while unarmed imposes a –4 penalty on the attack. If your attack is successful, your target drops one item it is carrying (of your choice). 
 
 If your attack exceeds the DC of the target by 10 or more, the target drops the items it is carrying in both hands (maximum two items if the target has more than two hands). If your attack fails by 10 or more, you drop the weapon that you were using to attempt the disarm. If you successfully disarm your opponent without using a weapon, you automatically pick up the item dropped.
 
-+++ Grapple
++++ [[# Grapple]] Grapple
 As a standard action, you can attempt to grapple a foe, hindering his combat options. If you do not have Improved Grapple, improved grab, or a similar ability, attempting to grapple a foe provokes an attack of opportunity from the target of your maneuver. Humanoid creatures without two free hands attempting to grapple a foe take a –4 penalty on the combat maneuver roll. If successful, both you and the target gain the grappled condition (see the Glossary chapter). If you successfully grapple a creature that is not adjacent to you, move that creature to an adjacent open space (if no space is available, your grapple fails). If you successfully grapple an opponent, you must continue to make a check each round, as a standard action, to maintain the hold. If your target does not break the grapple, you get a +5 circumstance bonus on grapple checks made against the same target in subsequent rounds. Once you are grappling an opponent, a successful check allows you to continue grappling the foe, and also allows you to perform one of the following actions.
 
 //Move:// You can move both you and your target up to half your speed. At the end of your movement, you can place your target in any square adjacent to you. If you attempt to place your foe in a hazardous location, such as in a wall of fire or over a pit, the target receives a free attempt to break your grapple with a +4 bonus. 
@@ -1051,22 +1048,22 @@ an attack of opportunity) or Escape Artist check (DC 10 + opponent’s CMB). If 
 
 If you have your target pinned or otherwise restrained, or unconscious, you can use rope to tie them up. This works like a pin effect, but with a + 5 circumstance bonus to determine the DC to escape the bonds (making the DC equal to 20 your CMB). The ropes do not need to make a check every round to maintain the pin. If you are grappling the target, you can attempt to tie him up in ropes, but doing so requires a combat maneuver check at a –10 penalty. 
 
-+++ Overrun
++++ [[# Overrun]] Overrun
 As a standard action taken during your move, or as part of a charge, you can attempt to overrun your target, moving through its square. You can only overrun an opponent who is one size category larger than you or smaller. If you do not have the Improved Overrun feat, or a similar ability, initiating an overrun provokes an attack of opportunity from the target of your maneuver. 
 
 When you attempt to overrun a target, it can choose to avoid you, allowing you to pass through its square without requiring an attack. If your target does not avoid you, make a combat maneuver attack roll as normal. If your attack is successful, you move through the target’s space. If your attack exceeds the DC by 5 or more, you move through the target’s space and the target is knocked prone. If the target has more than two legs, add +2 to the DC of the combat maneuver attack roll for each additional leg it has. 
 
-+++ Sunder
++++ [[# Sunder]] Sunder
 You can attempt to sunder an item held or worn by your opponent as part of an attack action in place of a melee attack. If you do not have the Improved Sunder feat, or a similar ability, attempting to sunder an item provokes an attack of opportunity from the target of your maneuver. You must be wielding a weapon to attempt a sunder. 
 
 If your attack is successful, you deal damage to the item normally. If the damage you deal exceeds the object’s hardness, the object gains the broken condition (see the Glossary chapter). If the damage you deal exceeds the object’s hardness and hit points, you can choose to destroy it. If you do not choose to destroy it, the object is left with only 1 hit point. 
 
-+++ Trip
++++ [[# Trip]] Trip
 You can attempt to trip an opponent as a melee attack. You can only trip an opponent who is one size category larger than you or smaller. If you do not have the Improved Trip feat, or a similar ability, initiating a trip provokes an attack of opportunity from the target of your maneuver.
 
 If your attack is successful, the target is knocked prone. If your attack fails by 10 or more, you are knocked prone instead. If the target has more than two legs, add +2 to the DC of the combat maneuver attack roll for each additional leg it has. Some creatures, such as oozes without legs and flying creatures, cannot be tripped.
 
-++ Feint
++++ [[# Feint]] Feint
 Feinting is a standard action. To feint, make a Bluff skill check. The DC of this check is equal to 10 + your opponent’s base attack bonus + your opponent’s Wisdom modifier. If your opponent is trained in Sense Motive, the DC is instead equal to 10 + your opponent’s Sense Motive bonus, if higher. If successful, the next melee attack you make against the target does not allow him to use his Dexterity bonus to AC (if any). This attack must be made on or before your next turn. 
 
 When feinting in this way against a nonhumanoid you take a –4 penalty. Against a creature of animal Intelligence (1 or 2), you take a –8 penalty. Against a creature lacking an Intelligence score, it’s impossible. Feinting in combat does not provoke attacks of opportunity. 
@@ -1075,7 +1072,7 @@ When feinting in this way against a nonhumanoid you take a –4 penalty. Against
 
 With the  Improved Feint feat, you can attempt a feint as a move action instead of as a standard action. 
 
-++ Mounted Combat
+++ [[# Mounted-Combat]] Mounted Combat
 These rules cover being mounted on a horse in combat, but can also be applied to more unusual steeds, such as a griffon or dragon.
 
 ++++ Horses in Combat
@@ -1103,7 +1100,7 @@ If your mount falls, you have to succeed on a DC 15 Ride check to make a soft fa
 ++++ If You Are Dropped
 If you are knocked unconscious, you  have a 50% chance to stay in the saddle (or 75% if you’re in a military saddle). Otherwise you fall and take 1d6 points of  damage. Without you to guide it, your mount avoids combat.
 
-++ Throw Splash Weapon
+++ [[# Throw-Splash-Weapon]] Throw Splash Weapon
 A splash weapon is a ranged weapon that breaks on impact, splashing or scattering its contents over its target and nearby creatures or objects. To attack with a splash weapon, make a ranged touch attack against the target. Thrown weapons require no weapon proficiency, so you don’t take the –4 nonproficiency penalty. A hit deals direct hit damage to the target, and splash damage to all creatures within 5 feet of the target. Splash weapons do not deal precision based damage (such as sneak attack). 
 
 You can instead target a specific grid intersection. Treat this as a ranged attack against AC 5. However, if you target a grid intersection, creatures in all adjacent squares are dealt the splash damage, and the direct hit damage is not dealt to any creature. You can’t target a grid intersection occupied by a creature, such as a Large or larger creature; in this case, you’re aiming at the creature. \
@@ -1112,12 +1109,12 @@ If you miss the target (whether aiming at a creature or a grid intersection), ro
 
 After you determine where the weapon landed, it deals splash damage to all creatures in adjacent squares.
 
-++ Two-Weapon Fighting
+++ [[# Two-Weapon-Fighting]] Two-Weapon Fighting
 If you wield a second weapon in your off hand, you can get one extra attack per round with that weapon. You suffer a –6 penalty with your regular attack or attacks with your primary hand and a –10 penalty to the attack with your off hand when you fight this way. You can reduce these penalties in two ways. First, if your off-hand weapon is light, the penalties are reduced by 2 each. An unarmed strike is always considered light. Second, the Two-Weapon Fighting feat lessens the primary hand penalty by 2, and the off-hand penalty by 6.
 
 Table 9–7 summarizes the interaction of all these factors.
 
-++ Table 9–7: Two-Weapon Fighting Penalties
+++ [[# Table-9–7-Two-Weapon-Fighting-Penalties]] Table 9–7: Two-Weapon Fighting Penalties
 ||~ Circumstances||~ Primary Hand||~ Off Hand||
 ||Normal penalties|| –6|| –10 ||
 ||Off-hand weapon is light|| –4|| –8||
@@ -1130,10 +1127,10 @@ You can use a double weapon to make an extra attack with the off-hand end of the
 ++++ Thrown Weapons
 The same rules apply when you  throw a weapon from each hand. Treat a dart or shuriken as a light weapon when used in this manner, and treat a bolas, javelin, net, or sling as a one-handed weapon. 
 
-++ SPECIAL INITIATIVE ACTIONS
+++ [[# SPECIAL-INITIATIVE-ACTIONS]] SPECIAL INITIATIVE ACTIONS
 Here are ways to change when you act during combat by altering your place in the initiative order. 
 
-++ Delay
++++ [[# Delay]] Delay
 By choosing to delay, you take no action and then act normally on whatever initiative count you decide to act. When you delay, you voluntarily reduce your own initiative result for the rest of the combat. When your new, lower initiative count comes up later in the same round, you can act normally. You can specify this new initiative result or just wait until some time later in the round and act then, thus fixing your new initiative count at that point.
 
 You never get back the time you spend waiting to see what’s going to happen. You also can’t interrupt anyone else’s action (as you can with a readied action).
@@ -1143,7 +1140,7 @@ Your initiative result becomes the count on which you took the delayed action. I
 
 If you take a delayed action in the next round, before your regular turn comes up, your initiative count rises to that new point in the order of battle, and you do not get your regular action that round. 
 
-++ Ready
++++ [[# Ready]] Ready
 The ready action lets you prepare to take an action later, after your turn is over but before your next one has begun. Readying is a standard action. It does not provoke an attack of opportunity (though the action that you ready might do so).
 
 ++++ Readying an Action
