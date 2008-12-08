@@ -60,7 +60,7 @@ title:Combat Index
 * [[[combat#Temporary-Hit-Points|Temporary Hit Points]]]
 * [[[combat#Nonlethal-Damage|Nonlethal Damage]]]
 
-[[div style="float:left; width: 40%; padding: 0 2%"]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 [[[combat#MOVEMENT-POSITION-AND-DISTANCE|MOVEMENT, POSITION, AND DISTANCE]]]
 * [[[combat#Tactical-Movment|Tactical Movment]]]
 * [[[combat#Measuring-Distance|Measuring Distance]]]
