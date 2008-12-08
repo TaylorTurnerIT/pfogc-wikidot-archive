@@ -59,6 +59,8 @@ title:Combat Index
 * [[[combat#Healing|Healing]]]
 * [[[combat#Temporary-Hit-Points|Temporary Hit Points]]]
 * [[[combat#Nonlethal-Damage|Nonlethal Damage]]]
+
+[[div]]
 [[[combat#MOVEMENT-POSITION-AND-DISTANCE|MOVEMENT, POSITION, AND DISTANCE]]]
 * [[[combat#Tactical-Movment|Tactical Movment]]]
 * [[[combat#Measuring-Distance|Measuring Distance]]]
@@ -94,3 +96,4 @@ title:Combat Index
 [[[combat#SPECIAL-INITIATIVE-ACTIONS|SPECIAL INITIATIVE ACTIONS]]]
 * [[[combat#Delay|Delay]]]
 * [[[combat#Ready|Ready]]]
+[[/div]]
