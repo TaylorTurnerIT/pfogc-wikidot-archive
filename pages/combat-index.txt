@@ -4,7 +4,7 @@ title:Combat Index
 [[[combat#COMBAT-STATISTICS|COMBAT STATISTICS]]]
 * [[[combat#Attack-Roll|Attack Roll]]]
 * [[[combat#Attack-Bonus|Attack Bonus]]]
-* [[[combat#Base-Attack-Bonus|Base Attack Bonus]]]
+* [[[combat#base-attack-bonus|Base Attack Bonus]]]
 * [[[combat#Damage|Damage]]]
 * [[[combat#Armor-Class|Armor Class]]]
 * [[[combat#Table-Size-Modifiers-to-Attack-Rolls|Table 9–1: Size Modifiers to Attack Rolls]]]
