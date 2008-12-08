@@ -2,6 +2,9 @@ title:Changelog
 parent:main
 ++ December 7th
 * Inserted paraphrased description of [[[races#Favored-Class|Favored Class]]] benefits
+* internal links for wondrous items completed
+* internal links for equipment completed
+* Changed equipment table to reference lowercase anchors in equipment file
 
 ++ December 5
 * Removed designer notes per clarification by James Jacobs
