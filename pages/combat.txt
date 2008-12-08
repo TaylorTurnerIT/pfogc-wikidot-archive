@@ -1,4 +1,5 @@
 title:Combat
+parent:combat-index
 In the wild parts of the world, where monsters hold dominion, a sharp sword and sturdy shield are a far more effective means of communication than words. Combat
 is a common part of the Pathfinder RPG and the following rules are here to help explain this crucial process.
 
