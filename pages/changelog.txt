@@ -1,5 +1,10 @@
 title:Changelog
 parent:main
+++ December 8th
+* Created [[Combat Index]] for easy navigation
+* Performed some editing on Combat section, added anchors, corrected formatting.
+* Removed large quantity of duplicated info from combat section.
+
 ++ December 7th
 * Inserted paraphrased description of [[[races#Favored-Class|Favored Class]]] benefits
 * internal links for wondrous items completed
