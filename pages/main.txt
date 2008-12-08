@@ -8,7 +8,7 @@ title:Main
 [[[Magic Items]]]
 [[[Equipment]]]
 ----
-[[[Combat]]]
+[[[Combat-Index|Combat]]]
 [[[Condition Summary]]]
 [[[Special Abilities]]]
 ----
