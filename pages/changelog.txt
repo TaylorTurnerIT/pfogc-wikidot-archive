@@ -1,7 +1,7 @@
 title:Changelog
 parent:main
 ++ December 8th
-* Created [[Combat Index]] for easy navigation
+* Created [[[Combat Index]]] for easy navigation
 * Performed some editing on Combat section, added anchors, corrected formatting.
 * Removed large quantity of duplicated info from combat section.
 
