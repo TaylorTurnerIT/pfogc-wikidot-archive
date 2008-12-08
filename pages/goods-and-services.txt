@@ -198,8 +198,7 @@ Beyond armor and weapons, there is a wide variety of gear  a character can car
 
 Some of the pieces of adventuring gear found on Table 7–9  are described below, along with any special benefits they  confer on the user (“you”).  
 
-
-++++ ++++ [[# caltrops]]Caltrops 
+++++ [[# caltrops]]Caltrops 
 
 A caltrop is a four-pronged iron spike crafted  so that one prong faces up no matter how the caltrop  comes to rest. You scatter caltrops on the ground in the  hope that your enemies step on them or are at least forced  to slow down to avoid them. One 2-pound bag of caltrops  covers an area 5 feet square.  
 
