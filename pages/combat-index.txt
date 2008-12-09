@@ -72,7 +72,7 @@ title:Combat Index
 [[[combat#BIG-AND-LITTLE-CREATURES-IN-COMBAT|BIG AND LITTLE CREATURES IN COMBAT]]]
 * [[[combat#Table-creature-size-and-scale|Table 9–4: Creature Size and Scale]]]
 * [[[combat#Table-Attack-Roll-Modifiers|Table 9–5: Attack Roll Modifiers]]]
-* [[[combat#COMBAT-MODIFIERS|COMBAT MODIFIERS]]]
+[[[combat#COMBAT-MODIFIERS|COMBAT MODIFIERS]]]
 * [[[combat#Cover|Cover]]]
 * [[[combat#Concealment|Concealment]]]
 * [[[combat#Table-Armor-Class-Modifiers|Table 9–6: Armor Class Modifiers]]]
