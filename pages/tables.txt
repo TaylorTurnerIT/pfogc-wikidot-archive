@@ -1,5 +1,6 @@
 title:Tables
 parent:main
+[[div style="float:left; width: 40%; padding: 0 2%"]]
 [[[ability-scores#table-2-1|Table 2-1: Ability Score Costs]]]
 [[[ability-scores#table-2-2|Table 2–2: Total Points]]]
 [[[ability-scores#table-2-3|Table 2–3: Ability Modifiers and Bonus Spells]]]
@@ -46,6 +47,8 @@ parent:main
 [[[combat#Table-Two-Weapon-Fighting-Penalties|Table 9–7: Two-Weapon Fighting Penalties]]]
 
 [[[magic#table-10-1-items-affected-by-magical-attacks|Table 10–1: Items Affected byMagical Attacks]]]
+[[/div]]
+[[div style="float:left; width: 40%; padding: 0 2%"]]
 
 [[[prestige-classes#table-12-1-arcane-archer|Table 12–1: Arcane Archer]]]
 [[[prestige-classes#table-12-2-arcane-trickster|Table 12–2: Arcane Trickster]]]
@@ -106,3 +109,5 @@ parent:main
 [[[specialmagic#table-15-25-common-item-curses|Table 15–25: Common Item Curses]]]
 [[[specialmagic#table-15-26-specific-cursed-items|Table 15–26: Specific Cursed Items]]]
 [[[specialmagic#table-15-27-estimating-magic-item-gold-piece-values|Table 15–27: Estimating Magic Item Gold Piece Values]]]
+[[/div]]
+~~~~
