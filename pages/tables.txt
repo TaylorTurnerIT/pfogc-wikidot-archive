@@ -38,6 +38,7 @@ parent:main
 [[[description#table-8-15-dcs-to-break-or-burst-items|Table 8–15: DCs to Break or Burst Items]]]
 
 [[[combat#Table-Size-Modifiers-to-Attack-Rolls|Table 9–1: Size Modifiers to Attack Rolls]]]
+[[[combat#Table-Actions-in-Combat|Table 9–2: Actions in Combat]]]
 [[[combat#Table-Tactical-Speed|Table 9–3: Tactical Speed]]]
 [[[combat#Table-creature-size-and-scale|Table 9–4: Creature Size and Scale]]]
 [[[combat#Table-Attack-Roll-Modifiers|Table 9–5: Attack Roll Modifiers]]]
