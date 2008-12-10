@@ -2,6 +2,7 @@ title:Changelog
 parent:main
 ++ December 10th
 * Formatting of [[[Wondrous Items]]] to float tables to the right
+* Changed license notice to correctly state that it is distributed under the Open Game License 
 
 ++ December 8th
 * Created [[[Combat Index]]] for easy navigation
