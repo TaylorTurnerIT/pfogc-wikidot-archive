@@ -134,7 +134,7 @@ You get a +2 bonus on all Acrobatics and Fly skill checks. If you have 10 or mor
 ++ [[# acrobatic-steps]]Acrobatic Steps
 You can easily move over and through obstacles.
 ++++ Prerequisites
-Dex 15, Nimble Moves.
+Dex 15, [#nimble-moves Nimble Moves].
 ++++ Benefit
 Whenever you move, you may ignore up to 15 feet of difficult terrain each round. The effects of this feat stack with those provided by Nimble Moves (allowing you to ignore a total of 20 feet of difficult terrain each round).
 
@@ -150,7 +150,7 @@ You gain two Character Traits of your choice. These traits must be chosen from d
 ++ [[# advance]]Advance (Combat)
 You can move up to a foe with reach without provoking an attack.
 ++++ Prerequisites
-Dex 15, Dodge, Mobility.
+Dex 15, [#dodge Dodge], [#mobility Mobility].
 ++++ Benefit
 You do not provoke attacks of opportunity by moving through a creature’s threatened area, so long as you end your movement adjacent to that creature. This benefit only applies to one creature. If your move takes you through the threatened area of two or more creatures, you still provoke an attack of opportunity from the other creatures (even if you end your turn adjacent to more than one).
 
@@ -184,7 +184,7 @@ You get a +2 bonus on all Handle Animal and Ride skill checks. If you have 10 or
 ++ [[# arcane-armor-mastery]]Arcane Armor Mastery (Combat) 
 You have mastered the ability to cast spells while wearing armor. 
 ++++ Prerequisites 
-Arcane Armor Training, Armor Proficiency (Medium), caster level 7th. 
+[#arcane-armor-training Arcane Armor Training], [#armor-proficiency-medium]Armor Proficiency (Medium), caster level 7th. 
 ++++ Benefit 
 As a swift action, reduce the arcane spell failure chance due to the armor you are wearing by 20% for any spells you cast this round. This bonus replaces, and does not stack with, the bonus granted by Arcane Armor Training. 
 
@@ -194,7 +194,7 @@ As a swift action, reduce the arcane spell failure chance due to the armor you a
 ++ [[# arcane-armor-training]]Arcane Armor Training (Combat) 
 You have learned how to cast spells while wearing armor. 
 ++++ Prerequisites 
-Armor Proficiency (Light), caster level 3rd. 
+[#armor-proficiency-light Armor Proficiency (Light)], caster level 3rd. 
 ++++ Benefit 
 As a swift action, reduce the arcane spell failure chance due to the armor you are wearing by 10% for any spells you cast this round. 
 
@@ -214,7 +214,7 @@ As a swift action, you can imbue your weapons with a fraction of your power. For
 ++ [[# armor-proficiency-heavy]]Armor Proficiency, Heavy 
 You are skilled at wearing heavy armor. 
 ++++ Prerequisites 
-Light Armor Proficiency, Medium Armor Proficiency. 
+[#armor-proficiency-light Light Armor Proficiency], [#armor-proficiency-medium Medium Armor Proficiency]. 
 ++++ Benefit 
 See Armor Proficiency, Light. 
 ++++ Normal 
@@ -240,7 +240,7 @@ All characters except monks, sorcerers, and wizards automatically have Armor Pro
 ++ [[# armor-proficiency-medium]]Armor Proficiency, Medium 
 You are skilled at wearing medium armor. 
 ++++ Prerequisite
-Light Armor Proficiency. 
+[#armor-proficiency-light Light Armor Proficiency]. 
 ++++ Benefit 
 See Armor Proficiency, Light. 
 ++++ Normal 
@@ -262,7 +262,7 @@ You get a +2 bonus on Climb and Swim skill checks. If you have 10 or more ranks 
 ++ [[# augment-summoning]]Augment Summoning 
 Your summoned creatures are more powerful and robust than most. 
 ++++ Prerequisite
-Spell Focus (conjuration). 
+[#spell-focus Spell Focus (conjuration)]. 
 ++++ Benefit 
 Each creature you conjure with any summon spell gains a +4 enhancement bonus to Strength and Constitution for the duration of the spell that summoned it. 
 
@@ -272,7 +272,7 @@ Each creature you conjure with any summon spell gains a +4 enhancement bonus to 
 ++ [[# backswing]]Backswing (Combat) 
 You are skilled at using your return swing to deal additional damage your foes. 
 ++++ Prerequisites 
-Overhand Chop, base attack bonus +6. 
+[#overhand-chop Overhand Chop], base attack bonus +6. 
 ++++ Benefit 
 When making a full-attack action with a two-handed melee weapon, add double your Strength bonus to the damage roll of your first attack. If your base attack bonus is +11 or higher, add triple your Strength bonus to the damage roll of your first attack. 
 ++++ Normal 
@@ -284,7 +284,7 @@ You normally add 1-1/2 times your Strength modifier to damage rolls with a two-h
 ++ [[# bleeding-critical]]Bleeding Critical (Combat, Critical)
 Your critical hits cause opponents to bleed profusely.
 ++++ Prerequisites
-Critical Focus, base attack bonus +11.
+[#critical-focus Critical Focus], base attack bonus +11.
 ++++ Benefit
 Whenever you score a critical hit with a slashing or piercing weapon, your opponent takes 2d6 points of bleed damage each round on their turn, in addition to the damage dealt by the critical hit. Bleed damage can be stopped by a DC 15 Heal skill check or through any magical healing. The effects of this feat stack.
 ++++ Special
@@ -310,7 +310,7 @@ The Blind-Fight feat is of no use against a character who is the subject of a bl
 ++ [[# blinding-critical]]Blinding Critical (Combat, Critical)
 Your critical hits blind your opponents.
 ++++ Prerequisites
-Critical Focus, base attack bonus +15.
+[#critical-focus Critical Focus], base attack bonus +15.
 ++++ Benefit
 Whenever you score a critical hit, your opponent is permanently blinded. A successful Fortitude save reduces the blindness to 1 round. The DC of this Fortitude save is equal to 10 + your base attack bonus. This feat has no effect on creatures that do not rely on eyes for sight or creatures with more than two eyes (although multiple critical hits might cause blindness, depending on GM discretion). This blindness can be cured by heal, regeneration, remove blindness, or a similar ability.
 ++++ Special
@@ -348,7 +348,7 @@ You take a –4 penalty on attack rolls made with an improvised weapon.
 ++ [[# cleave]]Cleave (Combat) 
 You can strike two adjacent foes with a single swing. 
 ++++ Prerequisites 
-Str 13, Power Attack, base attack bonus +1. 
+Str 13, [#power-attack Power Attack], base attack bonus +1. 
 ++++ Benefit 
 As a full-round action, make a single melee attack against a foe within reach. If you hit, you deal damage normally and can make an additional attack (at the same bonus) against a foe that is adjacent to the first and also within reach. Both of these attacks are made at your highest attack bonus. You can only make one additional attack per round with this feat. 
 
@@ -462,7 +462,7 @@ You receive a +4 circumstance bonus on attack rolls made to confirm critical hit
 ++ [[# critical-mastery]]Critical Mastery (Combat)
 Your critical hits cause two additional effects.
 ++++ Prerequisites
-Critical Focus, any two critical feats, 14th-level fighter.
+[#critical-focus Critical Focus], any two critical feats, 14th-level fighter.
 ++++ Benefit
 Whenever you score a critical hit, you can apply the effects of two critical feats in addition to the damage dealt.
 ++++ Normal
@@ -472,7 +472,7 @@ You can only apply the effects of one critical feat to a given critical hit in a
 ++ [[# dazzling-display]]Dazzling Display (Combat) 
 Your skill with your favored weapon can frighten enemies. 
 ++++ Prerequisite
-Weapon Focus. 
+[#weapon-focus Weapon Focus]. 
 ++++ Benefit 
 While wielding the weapon in which you have Weapon Focus, you can perform a Dazzling Display as a full-round action. Make an Intimidate check against all foes within 30 feet who can see you. You can substitute an attack roll in place of your Intimidate check if your attack bonus is higher. 
 
@@ -494,20 +494,15 @@ Subtract the same amount from your ranged attack rolls for 1 round.
 ++ [[# deadly-stroke]]Deadly Stroke (Combat) 
 With one well-placed strike, you can bring an end to most foes. 
 ++++ Prerequisites 
-Dazzling Display, Greater Weapon Focus, Stunned Defense, Weapon Focus, base attack bonus +11. 
+[#dazzling-display Dazzling Display], [#weapon-focus-greater Greater Weapon Focus], [#stunned-defense Stunned Defense], [#weapon-focus Weapon Focus], base attack bonus +11. 
 ++++ Benefit 
-As a standard action, make a single attack with the weapon for which you have Greater Weapon 
-
-Focus against a stunned or f lat-footed opponent. If you hit, you deal double the normal damage and the target takes 1 point of Constitution bleed. 
-
-
-
+As a standard action, make a single attack with the weapon for which you have Greater Weapon Focus against a stunned or f lat-footed opponent. If you hit, you deal double the normal damage and the target takes 1 point of Constitution bleed. 
 
 ----
 ++ [[# deafening-critical]]Deafening Critical (Combat, Critical)
 Your critical hits cause enemies to lose their hearing.
 ++++ Prerequisites
-Critical Focus, base attack bonus +13.
+[#critical-focus Critical Focus], base attack bonus +13.
 ++++ Benefit
 Whenever you score a critical hit, your opponent is permanently deafened. A successful Fortitude save reduces the deafness to 1 round. The DC of this Fortitude save is equal to 10 + your base attack bonus. This feat has no effect on deaf creatures. This deafness can be cured by heal, regeneration, remove deafness, or a similar ability.
 ++++ Special
@@ -519,21 +514,17 @@ You are skilled at deceiving others.
 ++++ Benefit 
 You get a +2 bonus on all Bluff and Disguise skill checks. If you have 10 or more ranks in one of these skills the bonus increase to +4 for that skill. 
 
-
-
 ----
 ++ [[# defensive-combat-training]]Defensive Combat Training (Combat) 
 You have been trained to defend yourself from a variety of combat maneuvers. 
 ++++ Benefit 
 Add +4 to the DC of performing combat maneuvers against you, such as bull rush, grapple, and trip (see the Chapter 9). 
 
-
-
 ----
 ++ [[# deflect-arrows]]Deflect Arrows (Combat) 
 You can knock arrows and other projectiles off course, preventing them from hitting you. 
 ++++ Prerequisites 
-Dex 13, Improved Unarmed Strike. 
+Dex 13, [#improved-unarmed-strike Improved Unarmed Strike]. 
 ++++ Benefit 
 You must have at least one hand free (holding nothing) to use this feat. Once per round when you would normally be hit with a ranged weapon, you may def lect it so that you take no damage from it. You must be aware of the attack and not f lat-footed. 
 
@@ -553,7 +544,7 @@ You get a +2 bonus on Disable Device and Sleight of Hand skill checks. If you ha
 ++ [[# devastating-blow]]Devastating Blow (Combat) 
 Your strike hits with devastating accuracy. 
 ++++ Prerequisites 
-Backswing, Overhand Chop, base attack bonus +11. 
+[#backswing Backswing], [#overhand-chop Overhand Chop], base attack bonus +11. 
 ++++ Benefit 
 As a standard action, make a single melee attack with a two-handed melee weapon at a –5 penalty. If you hit, you score a critical hit. Special weapon abilities that activate only on a critical hit, such as vorpal and f laming burst, do not activate. 
 
@@ -563,7 +554,7 @@ As a standard action, make a single melee attack with a two-handed melee weapon 
 ++ [[# diehard]]Diehard 
 You are especially hard to kill and remain conscious with even the most grievous wounds. 
 ++++ Prerequisite
-Endurance. 
+[#endurance Endurance]. 
 ++++ Benefit 
 When reduced to between –1 and –9 hit points, you automatically become stable. You don’t have to roll d% to see if you lose 1 hit point each round. 
 
@@ -597,7 +588,7 @@ As a swift action, you gain a +1 dodge bonus to your AC until your next turn. If
 ++ [[# double-slice]]Double Slice (Combat) 
 When wielding two weapons, your off-hand weapon can be used with great effectiveness 
 ++++ Prerequisite
-Dex 15, Two-Weapon Fighting. 
+Dex 15, [#two-weapon-fighting Two-Weapon Fighting]. 
 ++++ Benefit 
 Add your Strength bonus to damage rolls made with your off-hand weapon. 
 ++++ Normal 
@@ -649,7 +640,7 @@ The casting of the spell still provokes attacks of opportunity as normal. If the
 ++ [[# exhausting-critical]]Exhausting Critical (Combat, Critical)
 Your critical hits cause opponents to become exhausted.
 ++++ Prerequisites
-Critical Focus, Tiring Critical, base attack bonus +15.
+[#critical-focus Critical Focus], [#tiring-critical Tiring Critical], base attack bonus +15.
 ++++ Benefit
 Whenever you score a critical hit, your opponent becomes exhausted. This feat has no effect on exhausted creatures.
 ++++ Special
@@ -729,7 +720,7 @@ You can channel energy two additional times per day.
 ++ [[# far-shot]]Far Shot (Combat) 
 You are more accurate at longer ranges. 
 ++++ Prerequisites 
-Point Blank Shot. 
+[#point-blank-shot Point Blank Shot]. 
 ++++ Benefit 
 You only suffer a –1 penalty per full range increment between you and your target when using a ranged weapon. 
 ++++ Normal 
@@ -763,7 +754,7 @@ Some magic rings incur extra costs in material components as noted in their desc
 ++ [[# gorgons-fist]]Gorgon’s Fist (Combat) 
 With one well-placed blow, you can leave your target reeling. 
 ++++ Prerequisites 
-Improved Unarmed Strike, Scorpion Style, base attack bonus +6. 
+[#improved-unarmed-strike Improved Unarmed Strike], [#scorpion-style Scorpion Style], base attack bonus +6. 
 ++++ Benefit 
 As a standard action, make a single unarmed melee attack. If the attack hits, you deal damage normally and the target is staggered until the end of your next turn unless it makes a Fortitude saving throw (DC 10 + 1/2 your character level + your Wis modifier). This feat has no effect on targets that are staggered. 
 
@@ -773,7 +764,7 @@ As a standard action, make a single unarmed melee attack. If the attack hits, yo
 ++ [[# great-cleave]]Great Cleave (Combat) 
 You can strike a number of adjacent foes with a single mighty swing. 
 ++++ Prerequisites 
-Str 13, Cleave, Power Attack, base attack bonus +4. 
+Str 13, [#cleave Cleave], [#power-attack Power Attack], base attack bonus +4. 
 ++++ Benefit 
 As a full-round action, make a single melee attack against a foe within reach. If you hit, you deal damage normally and can make an additional attack (at the same bonus) against a foe that is adjacent to the previous foe and within reach. If you hit, you can continue to make attacks against foes adjacent to the previous foe, so long as they are within your reach. You cannot attack an individual foe more than once in a round with this feat. 
 
@@ -783,7 +774,7 @@ As a full-round action, make a single melee attack against a foe within reach. I
 ++ [[# greater-bull-rush]]Greater Bull Rush (Combat)
 Your bull rush attacks throw enemies off balance.
 ++++ Prerequisites
-Improved Bull Rush, base attack bonus +6.
+[#improved-bull-rush Improved Bull Rush], base attack bonus +6.
 ++++ Benefit
 Whenever you bull rush an opponent, their movement provokes attacks of opportunity from all of your allies (but not you).
 ++++ Normal
@@ -793,7 +784,7 @@ Creatures moved by bull rush do not provoke attacks of opportunity.
 ++ [[# greater-disarm]]Greater Disarm (Combat)
 You can knock weapons far from an enemy’s grasp.
 ++++ Prerequisites
-Improved Disarm, base attack bonus +6.
+[#improved-disarm Improved Disarm], base attack bonus +6.
 ++++ Benefit
 Whenever you successfully disarm an opponent, the weapon lands 15 feet away, in a random direction.
 ++++ Normal
@@ -803,7 +794,7 @@ Disarmed weapons and gear land at the feet of the disarmed creature.
 ++ [[# greater-feint]]Greater Feint (Combat)
 You are skilled at making enemies overreact to your maneuvers.
 ++++ Prerequisites
-Improved Feint, base attack bonus +6.
+[#improved-feint Improved Feint], base attack bonus +6.
 ++++ Benefit
 Whenever you use feint to cause an opponent to lose his Dexterity bonus, he loses that bonus until the beginning of your next turn, in addition to losing his Dexterity bonus against your next attack, if that attack does not come before your next turn.
 ++++ Normal
@@ -813,7 +804,7 @@ Creatures you feint lose their Dexterity bonus against your next attack.
 ++ [[# greater-grapple]]Greater Grapple (Combat)
 Maintaining a grapple is second nature to you.
 ++++ Prerequisites
-Improved Grapple, base attack bonus +6.
+[#improved-grapple Improved Grapple], base attack bonus +6.
 ++++ Benefit
 Once you have grappled a creature, maintaining the grapple is a move action. This feat allows you to make two grapple checks each round (to move, harm, or pin your opponent), but you are not required to make two checks. You only need to succeed at one of these checks to maintain the grapple.
 ++++ Normal
@@ -823,7 +814,7 @@ Maintaining a grapple is a standard action.
 ++ [[# greater-overrun]]Greater Overrun (Combat)
 Enemies must dive to avoid your dangerous move.
 ++++ Prerequisites
-Improved Overrun, base attack bonus +6.
+[#improved-overrun Improved Overrun], base attack bonus +6.
 ++++ Benefit
 Whenever you overrun opponents, they provoke attacks of opportunity if they attempt to avoid you or are knocked prone by your overrun.
 ++++ Normal
@@ -833,7 +824,7 @@ Creatures that avoid your overrun or are knocked prone do not provoke an attack 
 ++ [[# greater-penetrating-strike]]Greater Penetrating Strike (Combat)
 Your attacks penetrate the defenses of most creatures. Choose one type of weapon that you have already selected for Penetrating Strike.
 ++++ Prerequisites
-Penetrating Strike, Weapon Focus, 16th-level fighter.
+[#penetrating-strike Penetrating Strike], [#weapon-focus Weapon Focus], 16th-level fighter.
 ++++ Benefit
 Your attacks with the selected weapon ignore up to 10 points of damage reduction. This amount is reduced to 5 points for damage reduction without a type (such as DR 10/—).
 
@@ -841,7 +832,7 @@ Your attacks with the selected weapon ignore up to 10 points of damage reduction
 ++ [[# greater-shield-focus]]Greater Shield Focus (Combat)
 You are incredibly skilled at deflecting blows with your shield.
 ++++ Prerequisites
-Shield Focus, Shield Proficiency, 8th-level fighter.
+[#shield-focus Shield Focus], [#shield-proficiency Shield Proficiency], 8th-level fighter.
 ++++ Benefit
 Increase the AC bonus granted by any shield you are using by 1. This bonus stacks with the bonus granted by Shield Focus.
 
@@ -849,7 +840,7 @@ Increase the AC bonus granted by any shield you are using by 1. This bonus stack
 ++ [[# greater-shield-mastery]]Greater Shield Mastery (Combat)
 You can use a shield to deflect a great deal of harm.
 ++++ Prerequisites
-Shield Focus, Shield Mastery, Shield Proficiency, 12th-level fighter.
+[#shield-focus Shield Focus], [#shield-mastery Shield Mastery], [#shield-proficiency Shield Proficiency], 12th-level fighter.
 ++++ Benefit
 Whenever you are using a shield, you gain DR 2/—. You must be aware of the attack to gain this bonus. Any effect that causes you to lose your Dexterity or shield bonus causes you to lose this bonus. This bonus stacks with all other forms of damage reduction without a type, including that gained from Shield Mastery.
 
@@ -869,7 +860,7 @@ You can gain this feat multiple times. Its effects do not stack. Each time you t
 ++ [[# greater-spell-penetration]]Greater Spell Penetration 
 Your spells break through spell resistance much more easily than most. 
 ++++ Prerequisite
-Spell Penetration. 
+[#spell-penetration Spell Penetration]. 
 ++++ Benefit 
 You get a +2 bonus on caster level checks (1d20 + caster level) made to overcome a creature’s spell resistance. 
 
