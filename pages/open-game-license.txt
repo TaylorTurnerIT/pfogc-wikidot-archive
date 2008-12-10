@@ -1,7 +1,5 @@
-title:Open Game Content
+title:Open Game License Version 1.0a
 parent:main
-OPEN GAME LICENSE Version 1.0a 
-
 The following text is the property of Wizards of the Coast, Inc. and is Copyright 2000 Wizards of the Coast, Inc (“Wizards”). All Rights 
 
 Reserved. 
