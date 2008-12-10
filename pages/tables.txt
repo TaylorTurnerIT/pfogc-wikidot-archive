@@ -37,6 +37,13 @@ parent:main
 [[[description#table-8-14-object-hardness-and-hit-points|Table 8–14: Object Hardness and Hit Points]]]
 [[[description#table-8-15-dcs-to-break-or-burst-items|Table 8–15: DCs to Break or Burst Items]]]
 
+[[[combat#Table-Size-Modifiers-to-Attack-Rolls|Table 9–1: Size Modifiers to Attack Rolls]]]
+[[[combat#Table-Tactical-Speed|Table 9–3: Tactical Speed]]]
+[[[combat#Table-creature-size-and-scale|Table 9–4: Creature Size and Scale]]]
+[[[combat#Table-Attack-Roll-Modifiers|Table 9–5: Attack Roll Modifiers]]]
+[[[combat#Table-Armor-Class-Modifiers|Table 9–6: Armor Class Modifiers]]]
+[[[combat#Table-Two-Weapon-Fighting-Penalties|Table 9–7: Two-Weapon Fighting Penalties]]]
+
 [[[magic#table-10-1-items-affected-by-magical-attacks|Table 10–1: Items Affected byMagical Attacks]]]
 
 [[[prestige-classes#table-12-1-arcane-archer|Table 12–1: Arcane Archer]]]
