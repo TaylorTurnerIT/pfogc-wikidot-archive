@@ -184,7 +184,7 @@ You get a +2 bonus on all Handle Animal and Ride skill checks. If you have 10 or
 ++ [[# arcane-armor-mastery]]Arcane Armor Mastery (Combat) 
 You have mastered the ability to cast spells while wearing armor. 
 ++++ Prerequisites 
-[#arcane-armor-training Arcane Armor Training], [#armor-proficiency-medium]Armor Proficiency (Medium), caster level 7th. 
+[#arcane-armor-training Arcane Armor Training], [#armor-proficiency-medium Armor Proficiency (Medium)], caster level 7th. 
 ++++ Benefit 
 As a swift action, reduce the arcane spell failure chance due to the armor you are wearing by 20% for any spells you cast this round. This bonus replaces, and does not stack with, the bonus granted by Arcane Armor Training. 
 
@@ -872,7 +872,7 @@ This bonus stacks with the one from Spell Penetration.
 ++ [[# greater-sunder]]Greater Sunder (Combat)
 Your devastating strikes cleave through weapons and into their wielders.
 ++++ Prerequisites
-Improved Sunder, base attack bonus +6.
+[#improved-sunder Improved Sunder], base attack bonus +6.
 ++++ Benefit
 Whenever you sunder to destroy a weapon, any excess damage is applied to the weapon’s wielder. No damage is transferred if you decide to leave the weapon with 1 hit point.
 
@@ -880,7 +880,7 @@ Whenever you sunder to destroy a weapon, any excess damage is applied to the wea
 ++ [[# greater-trip]]Greater Trip (Combat)
 You can make follow-up attacks on foes that you knock prone.
 ++++ Prerequisites
-Improved Trip, base attack bonus +6.
+[#improved-trip Improved Trip], base attack bonus +6.
 ++++ Benefit
 Whenever you successfully trip an opponent, that opponent provokes an attack of opportunity.
 ++++ Normal
@@ -890,7 +890,7 @@ Creatures that are knocked prone do not provoke attacks of opportunity.
 ++ [[# greater-two-weapon-fighting]]Greater Two-Weapon Fighting (Combat) 
 You are incredibly skilled at fighting with two weapons. 
 ++++ Prerequisites 
-Dex 19, Improved Two-Weapon Fighting, Two-Weapon Fighting, base attack bonus +11. 
+Dex 19, [#improved-two-weapon-fighting Improved Two-Weapon Fighting], [#two-weapon-fighting Two-Weapon Fighting], base attack bonus +11. 
 ++++ Benefit 
 You get a third attack with your off-hand weapon, albeit at a –10 penalty. 
 
@@ -900,7 +900,7 @@ You get a third attack with your off-hand weapon, albeit at a –10 penalty.
 ++ [[# greater-weapon-focus]]Greater Weapon Focus (Combat) 
 Choose one type of weapon for which you have already selected Weapon Focus. You can also choose unarmed strike or grapple as your weapon for purposes of this feat. You are a master at your chosen weapon. 
 ++++ Prerequisites 
-Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 8th. 
+Proficiency with selected weapon, [#weapon-focus Weapon Focus] with selected weapon, fighter level 8th. 
 ++++ Benefit 
 You gain a +1 bonus on all attack rolls you make using the selected weapon. This bonus stacks with other bonuses on attack rolls, including the one from Weapon Focus. 
 ++++ Special
@@ -912,7 +912,7 @@ You can gain Greater Weapon Focus multiple times. Its effects do not stack. Each
 ++ [[# greater-weapon-specialization]]Greater Weapon Specialization (Combat) 
 Choose one type of weapon for which you have already selected Weapon Specialization. You can also choose unarmed strike or grapple as your weapon for purposes of this feat. 
 ++++ Prerequisites 
-Proficiency with selected weapon, Greater Weapon Focus with selected weapon, Weapon Focus with selected weapon, Weapon Specialization with selected weapon, fighter level 12th. 
+Proficiency with selected weapon, [#greater-weapon-focus Greater Weapon Focus] with selected weapon, [#weapon-focus Weapon Focus] with selected weapon, [#weapon-specialization Weapon Specialization] with selected weapon, fighter level 12th. 
 ++++ Benefit 
 You gain a +2 bonus on all damage rolls you make using the selected weapon. This bonus stacks with other bonuses on damage rolls, including the one from Weapon Specialization. 
 ++++ Special
@@ -940,7 +940,7 @@ A heightened spell has a higher spell level than normal (up to a maximum of 9th 
 ++ [[# improved-bull-rush]]Improved Bull Rush (Combat) 
 You are skilled at pushing your foes around. 
 ++++ Prerequisite
-Str 13, Power Attack. 
+Str 13, [#power-attack Power Attack]. 
 ++++ Benefit 
 You do not provoke an attack of opportunity when performing a bull rush combat maneuver. In addition, you receive a +2 bonus on checks made to bull rush a foe. In addition, increase the DC of performing a bull rush combat maneuver against you by +2. 
 ++++ Normal 
@@ -978,7 +978,7 @@ This effect doesn’t stack with any other effect that expands the threat range 
 ++ [[# improved-disarm]]Improved Disarm (Combat) 
 You are skilled at knocking weapons from a foe’s grasp. 
 ++++ Prerequisite
-Int 13, Combat Expertise. 
+Int 13, [#combat-expertise Combat Expertise]. 
 ++++ Benefit 
 You do not provoke an attack of opportunity when performing a disarm combat maneuver. In addition, you receive a +2 bonus on checks made to disarm a foe. In addition, increase the DC of performing a disarm combat maneuver against you by +2. 
 ++++ Normal 
@@ -1019,7 +1019,7 @@ Improved familiars otherwise use the rules for regular familiars, with two excep
 ++ [[# improved-feint]]Improved Feint (Combat) 
 You are skilled at fooling your opponents in combat. 
 ++++ Prerequisites 
-Int 13, Combat Expertise. 
+Int 13, [#combat-expertise Combat Expertise]. 
 ++++ Benefit 
 You can make a Bluff check to feint in combat as a move action. 
 ++++ Normal 
@@ -1031,7 +1031,7 @@ Feinting in combat is a standard action.
 ++ [[# improved-grapple]]Improved Grapple (Combat) 
 You are skilled at grappling opponents. 
 ++++ Prerequisite
-Dex 13, Improved Unarmed Strike. 
+Dex 13, [#improved-unarmed-strike Improved Unarmed Strike]. 
 ++++ Benefit 
 You do not provoke an attack of opportunity when performing a grapple combat maneuver. In addition, you receive a +2 bonus on checks made to grapple a foe. In addition, increase the DC of performing a grapple combat maneuver against you by +2. 
 ++++ Normal 
@@ -1043,13 +1043,13 @@ You provoke an attack of opportunity when performing a grapple combat maneuver.
 ++ [[# improved-greater-fortitude]]Improved Greater Fortitude
 You can draw upon an inner reserve to resist diseases, poisons, and other grievous harm.
 ++++ Prerequisites
-Great Fortitude.
+[#great-fortitude Great Fortitude].
 ++++ Benefit
 Once per day, you may reroll a Fortitude save. You must decide to use this ability before the results are revealed. You must take the second roll, even if it is worse.
 
 ----
 ++ [[# improved-initiative]]Improved Initiative (Combat) 
-Your quick ref lexes allow you to react quickly to danger. 
+Your quick reflexes allow you to react quickly to danger. 
 ++++ Benefit 
 You get a +4 bonus on initiative checks. 
 
@@ -1059,7 +1059,7 @@ You get a +4 bonus on initiative checks.
 ++ [[# improved-iron-will]]Improved Iron Will
 You have a clarity of thought that allows you to fight off mental attacks.
 ++++ Prerequisites
-Iron Fortitude.
+[#iron-fortitude Iron Fortitude].
 ++++ Benefit
 Once per day, you may reroll a Will save. You must decide to use this ability before the results are revealed. You must take the second roll, even if it is worse.
 
@@ -1067,7 +1067,7 @@ Once per day, you may reroll a Will save. You must decide to use this ability be
 ++ [[# improved-lightning-reflexes]]Improved Lightning Reflexes
 You have a knack for avoiding danger, even when it is all around you.
 ++++ Prerequisites
-Lightning Reflexes.
+[#lightning-reflexes Lightning Reflexes].
 ++++ Benefit
 Once per day, you may reroll a Reflex save. You must decide to use this ability before the results are revealed. You must take the second roll, even if it is worse.
 
@@ -1075,7 +1075,7 @@ Once per day, you may reroll a Reflex save. You must decide to use this ability 
 ++ [[# improved-overrun]]Improved Overrun (Combat) 
 You are skilled at running down your foes. 
 ++++ Prerequisite
-Str 13, Power Attack. 
+Str 13, [#power-attack Power Attack]. 
 ++++ Benefit 
 You do not provoke an attack of opportunity when performing an overrun combat maneuver. In addition, you receive a +2 bonus on checks made to overrrun a foe. In addition, increase the DC of performing an overrun combat maneuver against you by +2. Targets of your overrun attempt may not chose to avoid you. 
 ++++ Normal 
@@ -1087,7 +1087,7 @@ You provoke an attack of opportunity when performing an overrun combat maneuver.
 ++ [[# improved-precise-shot]]Improved Precise Shot (Combat) 
 Your ranged attacks ignore anything but total concealment and cover. 
 ++++ Prerequisites 
-Dex 19, Point Blank Shot, Precise Shot, base attack bonus +11. 
+Dex 19, [#point-blank-shot Point Blank Shot], [#precise-shot Precise Shot], base attack bonus +11. 
 ++++ Benefit
 Your ranged attacks ignore the AC bonus granted to targets by anything less than total cover, and the miss chance granted to targets by anything less than total concealment. Total cover and total concealment provide their normal benef its against your ranged attacks. 
 ++++ Normal 
@@ -1099,7 +1099,7 @@ See the normal rules on the effects of cover and concealment.
 ++ [[# improved-shield-bash]]Improved Shield Bash (Combat) 
 You can protect yourself with your shield, even if you use it to attack. 
 ++++ Prerequisite
-Shield Proficiency. 
+[#shield-proficiency Shield Proficiency]. 
 ++++ Benefit 
 When you perform a shield bash, you may still apply the shield’s shield bonus to your AC. 
 ++++ Normal 
