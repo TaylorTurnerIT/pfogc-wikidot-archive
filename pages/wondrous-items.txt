@@ -408,7 +408,7 @@ It functions like a resilient sphere spell (Reflex DC 16 negates) with a radius 
 
 The explosion completely consumes the bead, making this a oneuse item. 
 
-**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#resilient-sphere-resilient sphere]]]//; **Cost** 1,500 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#resilient-sphere|resilient sphere]]]//; **Cost** 1,500 gp 
 
 ----
 ++++ [[# belt-of-dwarvenkind]]Belt of Dwarvenkind 
@@ -897,14 +897,7 @@ The geyser effect causes considerable back pressure, requiring the holder to mak
 
 ----
 ++++ [[# deck-of-illusions]]Deck of Illusions 
-**Aura** faint [[[magic#illusion|illusion]]]; **CL** 6th 
-**Slot** —; **Price** 8,100 gp; **Weight** 1/2 lb. 
-This set of parchment cards is usually found in an ivory, leather, or wooden box. A full deck consists of 34 cards. 
-
-When a card is drawn at random and thrown to the ground, a major image of a creature is formed. The figment lasts until dispelled. The illusory creature cannot move more than 30 feet away from where the card landed, but otherwise moves and acts as if it were real. At all times it obeys the desires of the character who drew the card. 
-
-When the illusion is dispelled, the card becomes blank and cannot be used again. If the card is picked up, the illusion is automatically and instantly dispelled. The cards in a deck and the illusions they bring forth are summarized on the following table. (Use one of the first two columns to simulate the contents of a full deck using either ordinary playing cards or tarot cards.) 
-
+[[div style="float:right; padding: 0 2%"]]
 ||~ Playing Card||~ Tarot Card||~ Creature||
 ||Ace of hearts|| IV. The Emperor|| Red dragon||
 ||King of hearts|| Knight of swords|| Male human fighter and four guards||
@@ -944,11 +937,19 @@ When the illusion is dispelled, the card becomes blank and cannot be used again.
 ||~ Playing Card||~ Tarot Card||~ Creature||
 ||Joker|| Two of pentacles|| Illusion of deck’s owner||
 ||Joker|| Two of staves|| Illusion of deck’s owner (sex reversed)||
+[[/div]]
+**Aura** faint [[[magic#illusion|illusion]]]; **CL** 6th 
+**Slot** —; **Price** 8,100 gp; **Weight** 1/2 lb. 
+This set of parchment cards is usually found in an ivory, leather, or wooden box. A full deck consists of 34 cards. 
+
+When a card is drawn at random and thrown to the ground, a major image of a creature is formed. The figment lasts until dispelled. The illusory creature cannot move more than 30 feet away from where the card landed, but otherwise moves and acts as if it were real. At all times it obeys the desires of the character who drew the card. 
+
+When the illusion is dispelled, the card becomes blank and cannot be used again. If the card is picked up, the illusion is automatically and instantly dispelled. The cards in a deck and the illusions they bring forth are summarized on the following table. (Use one of the first two columns to simulate the contents of a full deck using either ordinary playing cards or tarot cards.) 
 
 A randomly generated deck is usually complete (11–100 on d%), but may be discovered (01–10) with 1d20 of its cards missing. If cards are missing, reduce the price by a corresponding amount. 
 
 **Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#major-image|major image]]]//; **Cost** 4,050 gp 
-
+~~~~
 ----
 ++++ [[# dimensional-shackles]]Dimensional Shackles 
 **Aura** moderate [[[magic#abjuration|abjuration]]]; **CL** 11th 
@@ -1079,8 +1080,7 @@ This strange elixir bestows upon the drinker the ability to spit gouts of flame.
 
 A character drinking this liquid gains an intuitive ability to [[[skills#stealth|Stealth]]] (+10 competence bonus on Stealth checks for 1 hour). 
 
-**Requirements** [[
-'[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#invisibility|invisibility]]]//; **Cost** 125 gp 
+**Requirements** [[[feats#craft-wondrous-item|Craft Wondrous Item]]], //[[[spells#invisibility|invisibility]]]//; **Cost** 125 gp 
 
 ----
 ++++ [[# elixir-of-love]]Elixir of Love 
