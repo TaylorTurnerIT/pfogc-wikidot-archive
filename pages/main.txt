@@ -21,7 +21,7 @@ title:Main
 
 
 [[[Tables]]]
-[[[Open Game Content]]]
+[[[open-game-license|Open Game License]]]
 ----
 [[[ToDo]]]
 [[[Changelog]]]
