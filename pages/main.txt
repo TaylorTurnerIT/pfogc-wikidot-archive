@@ -22,5 +22,6 @@ title:Main
 ----
 [[[open-game-license|Open Game License]]]
 ----
+[[[system:join|Join this Site!]]]
 [[[forum:start|Forum]]]
 [[[forum:recent-posts|Recent Posts]]]
