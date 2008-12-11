@@ -1147,7 +1147,7 @@ Add +2 to the DC of your channel energy ability.
 ++ [[# improved-two-weapon-fighting]]Improved Two-Weapon Fighting (Combat) 
 You are skilled at fighting with two weapons. 
 ++++ Prerequisites 
-Dex 17, Two-Weapon Fighting, base attack bonus +6. 
+Dex 17, [#two-weapon-fighting Two-Weapon Fighting], base attack bonus +6. 
 ++++ Benefit 
 In addition to the standard single extra attack you get with an off-hand weapon, you get a second attack with it, albeit at a –5 penalty. 
 ++++ Normal 
@@ -1171,7 +1171,7 @@ Without this feat, you are considered unarmed when attacking with an unarmed str
 ++ [[# improved-vital-strike]]Improved Vital Strike (Combat) 
 By taking two less attacks, you can deal a great deal of additional damage. 
 ++++ Prerequisites 
-Vital Strike, base attack bonus +16. 
+[#vital-strike Vital Strike], base attack bonus +16. 
 ++++ Benefit 
 When performing a full-attack action, you get two fewer attacks (usually the two at your lowest bonus). 
 
@@ -1294,7 +1294,7 @@ You get a +2 bonus on all Ref lex saving throws.
 ++ [[# lightning-stance]]Lightning Stance (Combat) 
 The speed at which you move makes it nearly impossible for opponents to strike you. 
 ++++ Prerequisites 
-Dex 17, Dodge, Wind Stance, base attack bonus +11. 
+Dex 17, [#dodge Dodge], [#wind-stance Wind Stance], base attack bonus +11. 
 ++++ Benefit 
 If you take two actions to move or a withdraw action this turn, you gain 50% concealment for 1 round. 
 
@@ -1320,7 +1320,7 @@ You get a +2 bonus on all Spellcraft checks and Use Magic Device checks. If you 
 ++ [[# manyshot]]Manyshot (Combat) 
 You can fire multiple arrows against a single target. 
 ++++ Prerequisites 
-Dex 17, Point Blank Shot, Rapid Shot, base attack bonus +6. 
+Dex 17, [#point-blank-shot Point Blank Shot], [#rapid-shot Rapid Shot], base attack bonus +6. 
 ++++ Benefit 
 When making a full-attack action with a bow, your first attack fires two arrows. If the attack hits, both arrows hit. Apply precision-based damage (such as sneak attack) and critical hit damage only once for this attack. 
 
@@ -1346,7 +1346,7 @@ You can gain Martial Weapon Proficiency multiple times. Each time you take the f
 ++ [[# master-craftsman]]Master Craftsman
 Your superior crafting skills allow you to create simple magic items. Choose one Craft or Profession skill in which you possess at least 5 ranks.
 ++++ Prerequisites
-5 ranks in any Craft or Profession skill.
+5 ranks in any [[[skills#craft|Craft]]] or [[[skills#profession|Profession]]] skill.
 ++++ Benefit
 Ranks in your chosen skill count as your caster level for the purposes of qualifying for the Craft Arms and Armor and Craft Wondrous Item feats. You can create magic items using these feats, substituting your ranks in the chosen skill for your total caster level. You must use the chosen skill for the check to create the item. The DC to create the item still increases for any necessary spell requirements (see the magic item creation rules in Chapter 15). You cannot use this feat to create any spell-trigger or spell-activation item.
 ++++ Normal
@@ -1368,7 +1368,7 @@ An empowered, maximized spell gains the separate benefits of each feat: the maxi
 ++ [[# medusas-wrath]]Medusa’s Wrath (Combat) 
 You can take advantage of your opponent’s confusion, delivering multiple blows. 
 ++++ Prerequisites 
-Improved Unarmed Strike, Gorgon’s Fist, Scorpion Style, base attack bonus +11. 
+[#improved-unarmed-strike Improved Unarmed Strike], [#gorgons-fist Gorgon’s Fist], [#scorpion-style Scorpion Style], base attack bonus +11. 
 ++++ Benefit 
 As a full-attack action, make two additional unarmed strikes at your highest base attack bonus. All of your unarmed strikes must be made against a dazed, flatfooted, paralyzed, staggered, stunned, or unconscious foe. 
 
@@ -1378,7 +1378,7 @@ As a full-attack action, make two additional unarmed strikes at your highest bas
 ++ [[# mobility]]Mobility (Combat) 
 You can easily move through a dangerous melee. 
 ++++ Prerequisites 
-Dex 13, Dodge. 
+Dex 13, [#dodge Dodge]. 
 ++++ Benefit 
 You get a +4 dodge bonus to Armor Class against attacks of opportunity caused when you move out of or within a threatened area. A condition that makes you lose your Dexterity bonus to Armor Class (if any) also makes you lose dodge bonuses. 
 
@@ -1390,7 +1390,7 @@ Dodge bonuses stack with each other, unlike most types of bonuses.
 ++ [[# mounted-archery]]Mounted Archery (Combat) 
 You are skilled at making ranged attacks while mounted. 
 ++++ Prerequisites 
-Ride 1 rank, Mounted Combat. 
+[[[skills#ride|Ride]]] 1 rank, [#mounted-combat Mounted Combat]. 
 ++++ Benefit 
 The penalty you take when using a ranged weapon while mounted is halved: –2 instead of –4 if your mount is taking a double move, and –4 instead of –8 if your mount is running. 
 
@@ -1440,7 +1440,7 @@ You normally add 1-1/2 times your Strength modifier to damage rolls with a two-h
 ++ [[# penetrating-strike]]Penetrating Strike (Combat)
 Your attacks are capable of penetrating the defenses of some creatures. Choose one type of weapon that you have already selected for Weapon Focus.
 ++++ Prerequisites
-Weapon Focus, 12th-level fighter.
+[#weapon-focus Weapon Focus], 12th-level fighter.
 ++++ Benefit
 Your attacks with the selected weapon ignore up to 5 points of damage reduction. This feat does not apply to damage reduction without a type (such as DR 10/—).
 
@@ -1456,7 +1456,7 @@ You get a +2 bonus on Diplomacy and Intimidate skill checks. If you have 10 or m
 ++ [[# pinpoint-targeting]]Pinpoint Targeting (Combat) 
 You can target the weak points in your opponent’s armor. 
 ++++ Prerequisites 
-Dex 19, Improved Precise Shot, Point Blank Shot, Precise Shot, base attack bonus +16. 
+Dex 19, [#improved-precise-shot Improved Precise Shot], [#point-blank-shot Point Blank Shot], [#precise-shot Precise Shot], base attack bonus +16. 
 ++++ Benefit 
 As a standard action, make a single ranged attack. 
 
@@ -1488,7 +1488,7 @@ Subtract the same amount from your melee attack rolls for 1 round. If your attac
 ++ [[# powerful-critical]]Powerful Critical (Combat, Critical)
 Your critical hits cause an amazing amount of damage. Choose one type of weapon that you have already selected for Improved Critical.
 ++++ Prerequisites
-Critical Focus, Improved Critical, base attack bonus +13.
+[#critical-focus Critical Focus], [#improved-critical Improved Critical], base attack bonus +13.
 ++++ Benefit
 Whenever you score a critical hit with the selected weapon, the damage multiplier increases by 1, to a maximum of x4.
 ++++ Special
@@ -1550,7 +1550,7 @@ You can gain Rapid Reload multiple times. Each time you take the feat, it applie
 ++ [[# rapid-shot]]Rapid Shot (Combat) 
 You can make an additional ranged attack. 
 ++++ Prerequisites 
-Dex 13, Point Blank Shot. 
+Dex 13, [#point-blank-shot Point Blank Shot]. 
 ++++ Benefit 
 When making a full-attack action with a ranged weapon, you can fire one additional time this round. All of your attack rolls take a –2 penalty when using Rapid Shot. 
 
@@ -1560,7 +1560,7 @@ When making a full-attack action with a ranged weapon, you can fire one addition
 ++ [[# razor-sharp-chair-leg]]Razor Sharp Chair Leg (Combat) 
 You can turn practically any object into a deadly weapon. 
 ++++ Prerequisites 
-Caught Off Guard or Throw Anything, base attack bonus +8. 
+[#caught-off-guard Caught Off Guard] or [#throw-anything Throw Anything], base attack bonus +8. 
 ++++ Benefit 
 You do not suffer any penalties for using an improvised weapon. Increase the amount of damage dealt by the improvised weapon by one step (for example, 1d4 becomes 1d6) to a maximum of 1d8 (2d6 if the improvised weapon is two-handed). The improvised weapon has a critical threat range of 19–20, with a critical multiplier of ×2. 
 
@@ -1570,7 +1570,7 @@ You do not suffer any penalties for using an improvised weapon. Increase the amo
 ++ [[# ride-by-attack]]Ride-By Attack (Combat) 
 While mounted, you can move, strike a foe, and continue moving. 
 ++++ Prerequisites 
-Ride 1 rank, Mounted Combat. 
+[[[skills#ride|Ride]]] 1 rank, [#mounted-combat Mounted Combat]. 
 ++++ Benefit 
 When you are mounted and use the charge action, you may move and attack as if with a standard charge and then move again (continuing the straight line of the charge). Your total movement for the round can’t exceed double your mounted speed. You and your mount do not provoke an attack of opportunity from the opponent that you attack. 
 
@@ -1640,7 +1640,7 @@ You get a +2 bonus on all Heal checks and Survival checks. If you have 10 or mor
 ++ [[# shall-not-pass]]Shall Not Pass (Combat)
 You can stop foes that try to move past you.
 ++++ Prerequisites
-Combat Reflexes.
+[#combat-reflexes Combat Reflexes].
 ++++ Benefit
 Whenever an enemy provokes an attack of opportunity due to moving through your adjacent squares, a successful hit causes them to stop moving for the rest of their turn. Enemies can still take the rest of their action, but cannot move.
 
@@ -1648,7 +1648,7 @@ Whenever an enemy provokes an attack of opportunity due to moving through your a
 ++ [[# shield-focus]]Shield Focus (Combat)
 You are skilled at deflecting blows with your shield.
 ++++ Prerequisites
-Shield Proficiency, base attack bonus +1.
+[#shield-proficiency Shield Proficiency], base attack bonus +1.
 ++++ Benefit
 Increase the AC bonus granted by any shield you are using by 1.
 
@@ -1656,7 +1656,7 @@ Increase the AC bonus granted by any shield you are using by 1.
 ++ [[# shield-master]]Shield Master (Combat) 
 Your mastery of the shield allows you to fight with it without hindrance. 
 ++++ Prerequisites 
-Improved Shield Bash, Shield Proficiency, Shield Slam, Two-Weapon Fighting, base attack bonus +11. 
+[#improved-shield-bash Improved Shield Bash], [#shield-proficiency Shield Proficiency], [#shield-slam Shield Slam], [#two-weapon-fighting Two-Weapon Fighting], base attack bonus +11. 
 ++++ Benefit 
 You do not suffer any penalties on attack rolls made with a shield while you are wielding another weapon. Add your shield’s shield bonus to attacks and damage rolls made with the shield as if it was an enhancement bonus. 
 
@@ -1666,7 +1666,7 @@ You do not suffer any penalties on attack rolls made with a shield while you are
 ++ [[# shield-mastery]]Shield Mastery (Combat)
 You can use a shield to deflect harm.
 ++++ Prerequisites
-Shield Focus, Shield Proficiency, 4th-level fighter.
+[#shield-focus Shield Focus], [#shield-proficiency Shield Proficiency], 4th-level fighter.
 ++++ Benefit
 Whenever you are using a shield, you gain DR 2/—. You must be aware of the attack to gain this bonus. Any effect that causes you to lose your Dexterity or shield bonus causes you to lose this bonus. This bonus stacks with all other forms of damage reduction without a type (such as the damage reduction gained by barbarians).
 
@@ -1686,7 +1686,7 @@ Barbarians, bards, clerics, druids, fighters, paladins, and rangers automaticall
 ++ [[# shield-slam]]Shield Slam (Combat) 
 In the right position, your shield can be used to send opponents f lying. 
 ++++ Prerequisites 
-Improved Shield Bash, Shield Proficiency, Two-Weapon Fighting, base attack bonus +6. 
+[#improved-shield-bash Improved Shield Bash], [#shield-proficiency Shield Proficiency], [#two-weapon-fighting Two-Weapon Fighting], base attack bonus +6. 
 ++++ Benefit 
 Any opponents hit by your shield bash are also hit with a free bull rush attack, substituting your attack roll for the combat maneuver check (see the Combat chapter). 
 
@@ -1700,7 +1700,7 @@ Opponents who cannot move back due to a wall or other surface are knocked prone 
 ++ [[# shot-on-the-run]]Shot on the Run (Combat) 
 You can move, fire a ranged weapon, and move again before your foes can react. 
 ++++ Prerequisites 
-Dex 13, Dodge, Mobility, Point Blank Shot, base attack bonus +4. 
+Dex 13, [#dodge Dodge], [#mobility Mobility], [#point-blank-shot Point Blank Shot], base attack bonus +4. 
 ++++ Benefit 
 As a full-round action, you can move up to your speed and make a single ranged attack at any point during your movement. 
 ++++ Normal 
@@ -1712,7 +1712,7 @@ You cannot move both before and after an attack.
 ++ [[# sickening-critical]]Sickening Critical (Combat, Critical)
 Your critical hits cause opponents to become sickened.
 ++++ Prerequisites
-Critical Focus, base attack bonus +11.
+[#critical-focus Critical Focus], base attack bonus +11.
 ++++ Benefit
 Whenever you score a critical hit, your opponent becomes sickened for 1 minute. The effects of this feat do not stack. Additional hits instead add to the duration.
 ++++ Special
@@ -1758,7 +1758,7 @@ You can gain this feat multiple times. Its effects do not stack. Each time you t
 ++ [[# snatch-arrows]]Snatch Arrows (Combat) 
 Instead of knocking an arrow or ranged attack aside, you can catch it in mid-f light. 
 ++++ Prerequisites 
-Dex 15, Def lect Arrows, Improved Unarmed Strike. 
+Dex 15, [#deflect-arrows Def lect Arrows], [#improved-unarmed-strike Improved Unarmed Strike]. 
 ++++ Benefit 
 When using the Def lect Arrows feat you may catch the weapon instead of just def lecting it. 
 
@@ -1772,7 +1772,7 @@ You must have at least one hand free (holding nothing) to use this feat.
 ++ [[# spellbreaker]]Spellbreaker (Combat)
 You can strike enemies that fail to cast defensively.
 ++++ Prerequisites
-Disruptive, 10th-level fighter.
+[#disruptive Disruptive], 10th-level fighter.
 ++++ Benefit
 Enemies in your threatened area that fail their checks to cast spells defensively provoke attacks of opportunity from you.
 ++++ Normal
@@ -1812,7 +1812,7 @@ You get a +2 bonus on caster level checks (1d20 + caster level) made to overcome
 ++ [[# spirited-charge]]Spirited Charge (Combat) 
 Your mounted charge attacks deal a tremendous amount of damage. 
 ++++ Prerequisites 
-Ride 1 rank, Mounted Combat, Ride-By Attack. 
+[[[skills#ride|Ride]]] 1 rank, [#mounted-combat Mounted Combat], [#ride-by-attack Ride-By Attack]. 
 ++++ Benefit 
 When mounted and using the charge action, you deal double damage with a melee weapon (or triple damage with a lance). 
 
@@ -1822,7 +1822,7 @@ When mounted and using the charge action, you deal double damage with a melee we
 ++ [[# spring-attack]]Spring Attack (Combat) 
 You can deftly move up to a foe, strike, and withdraw before he can react. 
 ++++ Prerequisites 
-Dex 13, Dodge, Mobility, base attack bonus +4. 
+Dex 13, [#dodge Dodge], [#mobility Mobility], base attack bonus +4. 
 ++++ Benefit 
 You can move up to your speed and make a single melee attack without provoking any attacks of opportunity from the target of your attack. You can move both before and after the attack, but you must move at least 10 feet before the attack and the total distance that you move cannot be greater than your speed. You cannot use this ability to attack a foe that is adjacent to you at the start of your turn. 
 ++++ Normal 
@@ -1834,7 +1834,7 @@ You cannot move both before and after an attack.
 ++ [[# staggering-critical]]Staggering Critical (Combat, Critical)
 Your critical hits cause opponents to slow down.
 ++++ Prerequisites
-Critical Focus, base attack bonus +13.
+[#critical-focus Critical Focus], base attack bonus +13.
 ++++ Benefit
 Whenever you score a critical hit, your opponent becomes staggered for 1d4+1 rounds. A successful Fortitude save reduces the duration to 1 round. The DC of this Fortitude save is equal to 10 + your base attack bonus. The effects of this feat do not stack. Additional hits instead add to the duration.
 ++++ Special
@@ -1876,7 +1876,7 @@ You can ready an action to make a melee attack against any foe that attacks you 
 ++ [[# Stunning-Critical]]Stunning Critical (Combat, Critical)
 Your critical hits cause opponents to become stunned.
 ++++ Prerequisites
-Critical Focus, base attack bonus +17.
+[#critical-focus Critical Focus], base attack bonus +17.
 ++++ Benefit
 Whenever you score a critical hit, your opponent becomes stunned for 1d4+1 rounds. A successful Fortitude save reduces the duration to 1 round. The DC of this Fortitude save is equal to 10 + your base attack bonus. The effects of this feat do not stack. Additional hits instead add to the duration.
 ++++ Special
@@ -1886,7 +1886,7 @@ You can only apply the effects of one critical feat to a given critical hit unle
 ++ [[# stunning-defense]]Stunning Defense (Combat) 
 Your skill with your chosen weapon leaves opponents unable to defend themselves. 
 ++++ Prerequisites 
-Weapon Focus, Dazzling Display, base attack bonus +6. 
+[#weapon-focus Weapon Focus], [#dazzling-display Dazzling Display], base attack bonus +6. 
 ++++ Benefit 
 Any shaken, frightened, or panicked opponent hit by you this round is f lat-footed to your attacks until the end of your next turn. This includes any additional attacks you make this round. 
 
@@ -1896,7 +1896,7 @@ Any shaken, frightened, or panicked opponent hit by you this round is f lat-foot
 ++ [[# stunning-fist]]Stunning Fist (Combat) 
 You know just where to strike a foe. 
 ++++ Prerequisites 
-Dex 13, Wis 13, Improved Unarmed Strike, base attack bonus +8. 
+Dex 13, Wis 13, [#improved-unarmed-strike Improved Unarmed Strike], base attack bonus +8. 
 ++++ Benefit 
 You must declare that you are using this feat before you make your attack roll (thus, a failed attack roll ruins the attempt). Stunning Fist forces a foe damaged by your unarmed attack to make a Fortitude saving throw (DC 10 + 1/2 your character level + your Wis modifier), in addition to dealing damage normally. A defender who fails this saving throw is stunned for 1 round (until just before your next action). A stunned character can’t act, loses any 
 
@@ -1920,7 +1920,7 @@ You take a –4 penalty on attack rolls made with an improvised weapon.
 ++ [[# tiring-critical]]Tiring Critical (Combat, Critical)
 Your critical hits cause opponents to become fatigued.
 ++++ Prerequisites
-Critical Focus, base attack bonus +13.
+[#critical-focus Critical Focus], base attack bonus +13.
 ++++ Benefit
 Whenever you score a critical hit, your opponent becomes fatigued. The effects of this feat do not stack.
 ++++ Special
@@ -1954,7 +1954,7 @@ Fighters automatically have Tower Shield Proficiency as a bonus feat. They need 
 ++ [[# trample]]Trample (Combat) 
 While mounted, you can ride down opponents. 
 ++++ Prerequisites 
-Ride 1 rank, Mounted Combat. 
+[[[skills#ride|Ride]]] 1 rank, [#mounted-combat Mounted Combat]. 
 ++++ Benefit 
 When you attempt to overrun an opponent while mounted, your target may not choose to avoid you. 
 
@@ -2002,7 +2002,7 @@ You can gain this feat multiple times. Its effects do not stack. Each time you t
 ++ [[# two-weapon-defense]]Two-Weapon Defense (Combat) 
 You are skilled at defending yourself while fighting with two weapons. 
 ++++ Prerequisites 
-Dex 15, Two-Weapon Fighting. 
+Dex 15, [#two-weapon-fighting Two-Weapon Fighting]. 
 ++++ Benefit 
 When wielding a double weapon or two weapons (not including natural weapons or unarmed strikes), you gain a +1 shield bonus to your AC. 
 
@@ -2030,7 +2030,7 @@ An unarmed strike is always considered light.
 ++ [[# two-weapon-rend]]Two-Weapon Rend (Combat) 
 Striking with both your weapons simultaneously, you can use them to deliver devastating wounds. 
 ++++ Prerequisites 
-Dex 17, Double Slice, Improved Two-Weapon Fighting, Two-Weapon Fighting, base attack bonus +11. 
+Dex 17, [#double-slice Double Slice], [#improved-two-weapon-fighting Improved Two-Weapon Fighting], [#two-weapon-fighting Two-Weapon Fighting], base attack bonus +11. 
 ++++ Benefit 
 If you hit an opponent with both your primary hand and your off-hand weapon, you deal an additional 1d10 points of damage plus 1-1/2 times your Strength modifier. 
 
@@ -2076,7 +2076,7 @@ You can gain this feat multiple times. Its effects do not stack. Each time you t
 ++ [[# weapon-specialization]]Weapon Specialization (Combat) 
 You are skilled at dealing damage with one weapon. Choose one type of weapon for which you have already selected the Weapon Focus feat. You can also choose unarmed strike or grapple as your weapon for purposes of this feat. You deal extra damage when using this weapon. 
 ++++ Prerequisites 
-Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 4th. 
+Proficiency with selected weapon, [#weapon-focus Weapon Focus] with selected weapon, fighter level 4th. 
 ++++ Benefit 
 You gain a +2 bonus on all damage rolls you make using the selected weapon. 
 ++++ Special
@@ -2088,7 +2088,7 @@ You can gain this feat multiple times. Its effects do not stack. Each time you t
 ++ [[# weapon-swap]]Weapon Swap (Combat) 
 With an acrobatic twist, you can swap your weapons from one hand to another. 
 ++++ Prerequisites 
-Dex 17, Improved Two-Weapon Fighting, Two-Weapon Fighting, base attack bonus +6. 
+Dex 17, [#improved-two-weapon-fighting Improved Two-Weapon Fighting], [#two-weapon-fighting Two-Weapon Fighting], base attack bonus +6. 
 ++++ Benefit 
 After making all of your attacks with your primary hand, you can swap your primary weapon to your off hand and make attacks using that weapon in your off hand. You take an additional –2 penalty on all attack rolls made with your off hand this round. 
 
@@ -2098,7 +2098,7 @@ After making all of your attacks with your primary hand, you can swap your prima
 ++ [[# whirlwind-attack]]Whirlwind Attack (Combat) 
 You can become a dervish, striking out at every foe within reach. 
 ++++ Prerequisites 
-Dex 13, Int 13, Combat Expertise, Dodge, Mobility, Spring Attack, base attack bonus +4. 
+Dex 13, Int 13, [#combat-expertise Combat Expertise], [#dodge Dodge], [#mobility Mobility], [#spring-attack Spring Attack], base attack bonus +4. 
 ++++ Benefit 
 When you use the full-attack action, you can give up your regular attacks and instead make one melee attack at your full base attack bonus against each opponent within reach. 
 
@@ -2120,6 +2120,6 @@ Spells that do not have an area of one of these four sorts are not affected by t
 ++ [[# wind-stance]]Wind Stance (Combat) 
 Your erratic movements make it difficult for enemies to pinpoint your location. 
 ++++ Prerequisites 
-Dex 15, Dodge, base attack bonus +6. 
+Dex 15, [#dodge Dodge], base attack bonus +6. 
 ++++ Benefit 
 If you move more than 5 feet this turn, you gain 20% concealment for 1 round against ranged attacks.
