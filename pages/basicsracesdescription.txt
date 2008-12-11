@@ -21,7 +21,7 @@ parent:main
 * [[[races#half-orcs|Half-orcs]]]
 * [[[races#halflings|Halflings]]]
 * [[[races#humans|Humans]]]
- * [[[races#Favored-Class|Favored Class]]]
+[[[races#Favored-Class|Favored Class]]]
 [[/div]]
 [[div style="float:left; width: 25%; padding: 0 2%"]]
 ++ [[[Description|Description]]]
