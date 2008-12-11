@@ -18,12 +18,12 @@ title:Main
 ----
 [[[adventuring-index|Adventuring]]]
 [[[Nonplayer Characters]]]
-[[[forum:start|Forum]]]
-[[[forum:recent-posts|Recent Posts]]]
-
-
 [[[Tables]]]
+----
 [[[open-game-license|Open Game License]]]
 ----
 [[[ToDo]]]
 [[[Changelog]]]
+----
+[[[forum:start|Forum]]]
+[[[forum:recent-posts|Recent Posts]]]
