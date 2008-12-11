@@ -4,7 +4,7 @@ Add new to-do items to bottom of list. Assign priority. Cross out finished items
 
 # --add links in magic items pages to spell names, feat names, and other reference material (1)--
 # --reformat magic items for easier updating, and to include web enhancement material organically. (1)--
-# add links of feats page to other reference feats (2)
+# --add links of feats page to other reference feats (2)--
 # --add links on equipment page from table to descriptions (2)--
 # add links on magic-items page from equipment to items (2)
 # --* NPC's need formatting (1)--
