@@ -22,8 +22,5 @@ title:Main
 ----
 [[[open-game-license|Open Game License]]]
 ----
-[[[ToDo]]]
-[[[Changelog]]]
-----
 [[[forum:start|Forum]]]
 [[[forum:recent-posts|Recent Posts]]]
