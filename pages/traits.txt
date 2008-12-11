@@ -182,18 +182,18 @@ Though your magical studies were decades ago, you still remember your favorite l
 ++++ [[# lapsed-faith]]Lapsed Faith
 You still remember a few prayers from your past experience serving in a temple.  Once per day you may cast //cure minor wounds// as a spell-like ability at caster level 1.  The save DC is Wisdom-based.  (Note: //cure minor wounds// is not a spell in Pathfinder.  The DM might wish to convert this to "you may heal one hit point once per day as a spell-like ability"")
 
-++++[[# seeker-of-brightness]]Seeker of Brightness
+++++ [[# seeker-of-brightness]]Seeker of Brightness
 Choose a [[[skills#knowledge|Knowledge]]] skill; you gain a +1 trait bonus on [[[skills#knowledge|Knowledge]]] checks of that type and on [[[skills#search
 |Search]]] checks.
 
-++++[[# warrior-of-old]]Warrior of Old
+++++ [[# warrior-of-old]]Warrior of Old
 As a child, you put in long hours in combat drills, and though time has made this training a dim memory, you still have a knack for quickly responding to trouble.  You gain a +2 trait bonus on Initiative checks.
 
-++++[[# youthful-mischief]]Youthful Mischief:  Though you gave up the life of a padfoot, scout, or minstrel decades before, you still know how to roll with the punches when things turn sour.  You gain a +1 trait bonus on Reflex saves.
+++++ [[# youthful-mischief]]Youthful Mischief:  Though you gave up the life of a padfoot, scout, or minstrel decades before, you still know how to roll with the punches when things turn sour.  You gain a +1 trait bonus on Reflex saves.
 
 ++ [[# religious-traits]]Religious Traits
 
-++++[[# temple-prostitute]]Temple Prostitute
+++++ [[# temple-prostitute]]Temple Prostitute
 You worked in a temple as a sacred prostitute, and you know how to flatter, please and (most of all) listen.  You gain a +1 trait bonus on [[[skills#diplomacy|Diplomacy]]] and [[[skills#sense-motive|Sense Motive]]] checks.
 
 ++++ [[# sacred-avenger]]Sacred Avenger
