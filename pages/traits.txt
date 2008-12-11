@@ -172,3 +172,38 @@ You were born into a rich family, perhaps even the nobility, and even though you
 
 ++++ [[# suspicious]]Suspicious
 You discovered at an early age that someone you trusted, perhaps an older sibling or a parent, had lied to you, and often, about something you had taken for granted, leaving you quick to question the claims of others. You gain a +1 trait bonus on Sense Motive checks, and Sense Motive is always a class skill for you.
+
+
+++ [[# elf-racial-traits]]Elf Racial Traits
+
+++++ [[# arcane-dabbler]]Arcane Dabbler
+Though your magical studies were decades ago, you still remember your favorite little trick.  Choose a 0-level arcane spell.  You may cast that spell once per day as a spell-like ability.  Your caster level is equal to your highest class level in a spellcasting class; if you have no caster level, it functions at CL 1st.  The spell-like ability's save DC is Intelligence- or Charisma- based (chosen when you select this trait).
+
+++++ [[# lapsed-faith]]Lapsed Faith
+You still remember a few prayers from your past experience serving in a temple.  Once per day you may cast //cure minor wounds// as a spell-like ability at caster level 1.  The save DC is Wisdom-based.  (Note: //cure minor wounds// is not a spell in Pathfinder.  The DM might wish to convert this to "you may heal one hit point once per day as a spell-like ability"")
+
+++++[[# seeker-of-brightness]]Seeker of Brightness
+Choose a [[[skills#knowledge|Knowledge]]] skill; you gain a +1 trait bonus on [[[skills#knowledge|Knowledge]]] checks of that type and on [[[skills#search
+|Search]]] checks.
+
+++++[[# warrior-of-old]]Warrior of Old
+As a child, you put in long hours in combat drills, and though time has made this training a dim memory, you still have a knack for quickly responding to trouble.  You gain a +2 trait bonus on Initiative checks.
+
+++++[[# youthful-mischief]]Youthful Mischief:  Though you gave up the life of a padfoot, scout, or minstrel decades before, you still know how to roll with the punches when things turn sour.  You gain a +1 trait bonus on Reflex saves.
+
+++ [[# religious-traits]]Religious Traits
+
+++++[[# temple-prostitute]]Temple Prostitute
+You worked in a temple as a sacred prostitute, and you know how to flatter, please and (most of all) listen.  You gain a +1 trait bonus on [[[skills#diplomacy|Diplomacy]]] and [[[skills#sense-motive|Sense Motive]]] checks.
+
+++++ [[# sacred-avenger]]Sacred Avenger
+You have a special connection between you and your diety that enhances your ability to achieve vengeance.  When a creature damages you with a weapon, on your next turn you gain a +1 trait bonus on weapon damage against that creature.  If this creature is your nemesis, this bonus increases to +2.
+
+++++ [[# panthiest]]Panthiest
+Strongly influenced by the elves' mysterious other realm, you embrace obscure elven dieties that have little influence in the world.  You gain a +1 trait bonus on [[[skills#knowledge|Knowledge(history)]]] checks to recognize or evaluate art, [[[skills#knowledge|Knowledge(architecture and engineering)]]] checks, [[[skills#survival|Survival]]] checks to hunt game, Constitution checks to run, and [[[skills#spellcraft|Spellcraft]]] checks involving crystals or gems.
+
+++++ [[# starchild]]Starchild
+You can automatically determine where true north is.  You gain a +4 trait bonus on [[[skills#survival|Survival]]] checks to avoid becoming lost.
+
+++++ [[# wasp-whisperer]]Wasp Whisperer
+Your association with your church has toughened your flesh against venom and blessed you with the ability to influence wasps and similar insectile vermin.  You gain a +1 trait bonus on Fortitude saving throws against poison.  You may make [[[skills#diplomacy|Diplomacy]]] checks (or wild empathy checks if you are a druid or ranger) to improve a Hostile or Unfriendly insectile vermin's attitude toward Indifferent.
