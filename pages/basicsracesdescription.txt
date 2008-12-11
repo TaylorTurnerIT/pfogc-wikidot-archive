@@ -1,7 +1,7 @@
 title:Basics, Races and Description
 parent:main
 [[div style="float:left; width: 25%; padding: 0 2%"]]
-++ [[[Ability Scores|Basics - Ability Scores]]]
+++++ [[[Ability Scores|Basics - Ability Scores]]]
 * [[[ability-scores#determine-bonuses|Determine Bonuses]]]
 * [[[ability-scores#abilities-and-spellcasters|Abilities and Spellcasters]]]
 * [[[ability-scores#the-abilities|The Abilities]]]
@@ -13,7 +13,7 @@ parent:main
  * [[[ability-scores#charisma|Charisma (CHA)]]]
 [[/div]]
 [[div style="float:left; width: 25%; padding: 0 2%"]]
-++ [[[Races|Races]]]
+++++ [[[Races|Races]]]
 * [[[races#dwarves|Dwarves]]]
 * [[[races#elves|Elves]]]
 * [[[races#gnomes|Gnomes]]]
@@ -24,7 +24,7 @@ parent:main
 [[[races#Favored-Class|Favored Class]]]
 [[/div]]
 [[div style="float:left; width: 25%; padding: 0 2%"]]
-++ [[[Description|Description]]]
+++++ [[[Description|Description]]]
 [[[description#alignment|ALIGNMENT]]]
 * [[[description#good-versus-evil|Good Versus Evil]]]
 * [[[description#law-versus-chaos|Law Versus Chaos]]]
