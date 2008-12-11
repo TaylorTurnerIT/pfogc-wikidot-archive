@@ -1,5 +1,8 @@
 title:Changelog
 parent:main
+++ December 11th
+* Feats internal linking completed
+
 ++ December 10th
 * Formatting of [[[Wondrous Items]]] to float tables to the right
 * Changed license notice to correctly state that it is distributed under the Open Game License 
