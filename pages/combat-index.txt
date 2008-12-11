@@ -17,7 +17,6 @@ title:Combat Index
 * [[[combat#Action-Types|Action Types]]]
 * [[[combat#Standard-Actions|Standard Actions]]]
 * [[[combat#Attack|Attack]]]
-* [[[combat#Table-Actions-in-Combat|Table 9–2: Actions in Combat]]]
 * [[[combat#Activate-Magic-Item|Activate Magic Item]]]
 * [[[combat#Cast-a-Spell|Cast a Spell]]]
 * [[[combat#Start-Complete-Full-Round-Action|Start/Complete Full-Round Action]]]
