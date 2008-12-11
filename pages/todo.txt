@@ -15,7 +15,7 @@ Add new to-do items to bottom of list. Assign priority. Cross out finished items
 # * --Playtesting section needs to have content or to be removed.--
 # * Need to add content from supplemental material (need to list out supplemental material) (2)
 # * Add links from npc spells to spell descriptions. (2)
-# * Main page should be different than side window navigation.  (What?) (3)
+# * Main page should be different than side window navigation.  (Ideas?) (3)
 # * --Non-player characters needs content-- 
 # * Set parent pages to aid in navigation (1)
 # 
