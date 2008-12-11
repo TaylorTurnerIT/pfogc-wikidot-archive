@@ -1,7 +1,7 @@
 title:Classes
 parent:main
 [[[Character Advancement]]]
-
+[[div style="float:left; width: 25%; padding: 0 2%"]]
 ++++ Character Classes
 [[[Barbarian]]]
 [[[Bard]]]
@@ -14,14 +14,16 @@ parent:main
 [[[Rogue]]]
 [[[Sorcerer]]]
 [[[Wizard]]]
-
+[[/div]]
+[[div style="float:left; width: 25%; padding: 0 2%"]]
 ++++ [[[NPC Classes]]]
 [[[npc-classes#adept|ADEPT]]]
 [[[npc-classes#aristocrat|ARISTOCRAT]]] 
 [[[npc-classes#commoner|COMMONER]]]
 [[[npc-classes#expert|EXPERT]]]
 [[[npc-classes#warrior|WARRIOR]]]
-
+[[/div]]
+[[div style="float:left; width: 25%; padding: 0 2%"]]
 ++++ [[[prestige-classes|Prestige Classes]]]
 [[[prestige-classes#arcane-archer|ARCANE ARCHER]]]
 [[[prestige-classes#arcane-trickster|ARCANE TRICKSTER]]]
@@ -34,3 +36,5 @@ parent:main
 [[[prestige-classes#mystic-theurge|MYSTIC THEURGE]]]
 [[[prestige-classes#pathfinder-chronicler|PATHFINDER CHRONICLER]]]
 [[[prestige-classes#shadowdancer|SHADOWDANCER]]]
+[[/div]]
+~~~~
