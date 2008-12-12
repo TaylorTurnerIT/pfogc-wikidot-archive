@@ -4,26 +4,26 @@ parent:classes
 [[size xx-small]]
 ||~         ||~         ||~ ||~ ||~ ||~ ||||||||||||||||||||~ Spells Per Day||
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ 0th||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||~ 7th||~ 8th||~ 9th||
-||1st||+0||+2||+0||+2||Nature bond, nature sense, orisons, wild empathy||3||1||—||—||—||—||—||—||—||—||
-||2nd||+1||+3||+0||+3||Woodland stride||4||2||—||—||—||—||—||—||—||—||
-||3rd||+2||+3||+1||+3||Trackless step||4||2||1||—||—||—||—||—||—||—||
-||4th||+3||+4||+1||+4||Resist nature's lure, wild shape (1/day)||4||3||2||—||—||—||—||—||—||—||
+||1st||+0||+2||+0||+2||[#nature-bond Nature bond], [#nature-sense nature sense], [#orisons orisons], [#wild-empathy wild empathy]||3||1||—||—||—||—||—||—||—||—||
+||2nd||+1||+3||+0||+3||[#woodland-stride Woodland stride]||4||2||—||—||—||—||—||—||—||—||
+||3rd||+2||+3||+1||+3||[#trackless-step Trackless step]||4||2||1||—||—||—||—||—||—||—||
+||4th||+3||+4||+1||+4||[#resist-natures-lure Resist nature's lure], [#wild-shape wild shape (1/day)]||4||3||2||—||—||—||—||—||—||—||
 ||5th||+3||+4||+1||+4|| ||4||3||2||1||—||—||—||—||—||—||
-||6th||+4||+5||+2||+5||Wild shape (2/day) ||4||3||3||2||—||—||—||—||—||—||
+||6th||+4||+5||+2||+5||[#wild-shape Wild shape (2/day)] ||4||3||3||2||—||—||—||—||—||—||
 ||7th||+5||+5||+2||+5|| ||4||4||3||2||1||—||—||—||—||—||
-||8th||+6/+1||+6||+2||+6||Wild shape (3/day)||4||4||3||3||2||—||—||—||—||—||
-||9th||+6/+1||+6||+3||+6||Venom immunity||4||4||4||3||2||1||—||—||—||—||
-||10th||+7/+2||+7||+3||+7||Wild shape (4/day) ||4||4||4||3||3||2||—||—||—||—||
+||8th||+6/+1||+6||+2||+6||[#wild-shape Wild shape (3/day)]||4||4||3||3||2||—||—||—||—||—||
+||9th||+6/+1||+6||+3||+6||[#venom-immunity Venom immunity]||4||4||4||3||2||1||—||—||—||—||
+||10th||+7/+2||+7||+3||+7||[#wild-shape Wild shape (4/day)] ||4||4||4||3||3||2||—||—||—||—||
 ||11th||+8/+3||+7||+3||+7|| ||4||4||4||4||3||2||1||—||—||—||
-||12th||+9/+4||+8||+4||+8||Wild shape (5/day)||4||4||4||4||3||3||2||—||—||—||
-||13th||+9/+4||+8||+4||+8||A thousand faces||4||4||4||4||4||3||2||1||—||—||
-||14th||+10/+5||+9||+4||+9||Wild shape (6/day)||4||4||4||4||4||3||3||2||—||—||
-||15th||+11/+6/+1||+9||+5||+9||Timeless body||4||4||4||4||4||4||3||2||1||—||
-||16th||+12/+7/+2||+10||+5||+10||Wild shape (7/day)||4||4||4||4||4||4||3||3||2||—||
+||12th||+9/+4||+8||+4||+8||[#wild-shape Wild shape (5/day)]||4||4||4||4||3||3||2||—||—||—||
+||13th||+9/+4||+8||+4||+8||[#a-thousand-faces A thousand faces]||4||4||4||4||4||3||2||1||—||—||
+||14th||+10/+5||+9||+4||+9||[#wild-shape Wild shape (6/day)]||4||4||4||4||4||3||3||2||—||—||
+||15th||+11/+6/+1||+9||+5||+9||[#timeless-body Timeless body]||4||4||4||4||4||4||3||2||1||—||
+||16th||+12/+7/+2||+10||+5||+10||[#wild-shape Wild shape (7/day)]||4||4||4||4||4||4||3||3||2||—||
 ||17th||+12/+7/+2||+10||+5||+10|| ||4||4||4||4||4||4||4||3||2||1||
-||18th||+13/+8/+3||+11||+6||+11||Wild shape (8/day)||4||4||4||4||4||4||4||3||3||2||
+||18th||+13/+8/+3||+11||+6||+11||[#wild-shape Wild shape (8/day)]||4||4||4||4||4||4||4||3||3||2||
 ||19th||+14/+9/+4||+11||+6||+11|| ||4||4||4||4||4||4||4||4||3||3||
-||20th||+15/+10/+5||+12||+6||+12||Wild shape (at will)||4||4||4||4||4||4||4||4||4||4||
+||20th||+15/+10/+5||+12||+6||+12||[#wild-shape Wild shape (at will)]||4||4||4||4||4||4||4||4||4||4||
 [[/size]]
 [[/div]]
 
@@ -32,7 +32,7 @@ Neutral good, lawful neutral, neutral, chaotic neutral, or neutral evil.
 ++++ Hit Die
 d8.
 ++++ Class Skills
-The druid’s class skills are Climb (Str), Craft (Int), Fly (Dex), Handle Animal (Cha), Heal (Wis), Knowledge (geography) (Int), Knowledge (nature) (Int), Perception (Wis), Profession (Wis), Ride (Dex), Spellcraft (Int), Survival (Wis), and Swim (Str).
+The druid’s class skills are [[[skills#climb|Climb (Str)]]], [[[skills#craft|Craft (Int)]]], [[[skills#fly|Fly (Dex)]]], [[[skills#handle-animal|Handle Animal (Cha)]]], [[[skills#heal|Heal (Wis)]]], [[[skills#knowledge|Knowledge (geography) (Int)]]], [[[skills#knowledge|Knowledge (nature) (Int)]]], [[[skills#perception|Perception (Wis)]]], [[[skills#profession|Profession (Wis)]]], [[[skills#ride|Ride (Dex)]]], [[[skills#spellcraft|Spellcraft (Int)]]], [[[skills#survival|Survival (Wis)]]], and [[[skills#swim|Swim (Str)]]].
 ++++ Skill Ranks Per Level
 4 + Int modifier.
 
@@ -50,19 +50,20 @@ A druid casts divine spells, which are drawn from the druid spell list. Her alig
 
 To prepare or cast a spell, the druid must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a druid’s spell is 10 + the spell level + the druid’s Wisdom modifier.
 
-Like other spellcasters, a druid can cast only a certain number of spells of each spell level per day. Her base daily spell allotment is given on Table 4–6. In addition, she receives bonus spells per day if she has a high Wisdom score. She does not have access to any domain spells or granted powers, as a cleric does. A druid prepares and casts spells the way a cleric does, though she cannot lose a prepared spell to cast a cure spell in its place (but see Spontaneous Casting). A druid may prepare and cast any spell on the druid spell list, provided that she can cast spells of that level, but she must choose which spells to prepare during her daily meditation.
-++++ Spontaneous Casting
+Like other spellcasters, a druid can cast only a certain number of spells of each spell level per day. Her base daily spell allotment is given on Table 4–6. In addition, she receives bonus spells per day if she has a high Wisdom score. She does not have access to any domain spells or granted powers, as a cleric does. A druid prepares and casts spells the way a cleric does, though she cannot lose a prepared spell to cast a cure spell in its place (but see [#spontaneous-casting Spontaneous Casting]). A druid may prepare and cast any spell on the druid spell list, provided that she can cast spells of that level, but she must choose which spells to prepare during her daily meditation.
+++++ [[# spontaneous-casting]]Spontaneous Casting
 A druid can channel stored spell energy into summoning spells that she hasn’t prepared ahead of time. She can “lose” a prepared spell in order to cast any summon nature’s ally spell of the same level or lower. 
 ++++ Chaotic, Evil, Good, and Lawful Spells
 A druid can’t cast spells of an alignment opposed to her own or her deity’s (if she has one). Spells associated with particular alignments are  indicated by the chaos, evil, good, and law descriptors in their spell descriptions.
-++++ Orisons (Sp)
+++++ [[# orisons]]Orisons [[[ability-types#spell-like-abilities|(Sp)]]]
 Druids can prepare a number of orisons, or 0-level spells, each day. They can cast these spells at will as a spell-like ability. The number of orisons a druid can prepare each day is noted in Table 4–6 under spells per day. Orisons are treated like any other spell cast by the druid in terms of duration and other variables based on level. Orisons cannot be channeled through spontaneous casting.
 ++++ Bonus Languages
 A druid’s bonus language options include Sylvan, the language of woodland creatures. This choice is in addition to the bonus languages available to the character because of her race.
+
 A druid also knows Druidic, a secret language known only to druids, which she learns upon becoming a 1st-level druid. Druidic is a free language for a druid; that is, she knows it in addition to her regular allotment of languages and it doesn’t take up a language slot. Druids are forbidden to teach this language to nondruids.
 
 Druidic has its own alphabet. 
-++++ Nature Bond (Ex)
+++++ [[# nature-bond]]Nature Bond [[[ability-types#extraordinary-abiities|(Ex)]]]
 At 1st level, a druid forms a bond with nature. This bond can take one of two forms. The first is a close tie to the natural world, granting the druid one of the following cleric domains: air, animal, earth, fire, plant, water, or weather. When determining the powers and bonus spells granted by this domain, the druid’s effective cleric level is equal to his druid level. 
 
 The second option is to form a close bond with an animal companion. A druid may begin play with an animal companion selected from the following list: badger, camel, dire rat, dog, riding dog, eagle, hawk, horse (light or heavy), owl, pony, snake (Small or Medium viper), or wolf. If the campaign takes place wholly or partly in an aquatic environment, the following creatures are also available: porpoise, Medium shark, and squid. This animal is a loyal companion that accompanies the druid on her adventures as appropriate for its kind.
@@ -71,9 +72,9 @@ A 1st-level druid’s companion is completely typical for its kind except as not
 
 A druid of 4th level or higher may select from alternative lists of animals (see below). Should she select an animal companion from one of these alternative lists, the creature gains abilities as if the character’s druid level were lower than it actually is. Subtract the value indicated in the appropriate list header from the character’s druid level and compare the result with the druid level entry on the table to determine the animal companion’s powers. If this adjustment would reduce the druid’s effective level to 0 or lower, she can’t have that animal as a companion. 
 
-++++ Nature Sense (Ex)
-A druid gains a +2 bonus on Knowledge (nature) and Survival checks.
-++++ Wild Empathy (Ex)
+++++ [[# nature-sense]]Nature Sense [[[ability-types#extraordinary-abiities|(Ex)]]]
+A druid gains a +2 bonus on [[[skills#knowledge|Knowledge (nature)]]] and [[[skills#survival|Survival]]] checks.
+++++ Wild Empathy [[[ability-types#extraordinary-abiities|(Ex)]]]
 A druid can improve the attitude of an animal. This ability functions just like a Diplomacy check made to improve the attitude of a person. The druid rolls 1d20 and adds her druid level and her Charisma modifier to determine the wild empathy check result. 
 
 The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly. 
@@ -81,12 +82,13 @@ The typical domestic animal has a starting attitude of indifferent, while wild a
 To use wild empathy, the druid and the animal must be able to study each other, which means that they must be within 30 feet of one another under normal conditions. Generally, influencing an animal in this way takes 1 minute but, as with influencing people, it might take more or less time.
 
 A druid can also use this ability to influence a magical beast with an Intelligence score of 1 or 2, but she takes a –4 penalty on the check. 
-++++ Woodland Stride (Ex)
+++++ [[# woodland-stride]]Woodland Stride [[[ability-types#extraordinary-abiities|(Ex)]]]
 Starting at 2nd level, a druid may move through any sort of undergrowth (such as natural thorns, briars, overgrown areas, and similar terrain) at her normal speed and without taking damage or suffering any other impairment. Thorns, briars, and overgrown areas that have been magically manipulated to impede motion, however, still affect her.
-Trackless Step (Ex): Starting at 3rd level, a druid leaves no trail in natural surroundings and cannot be tracked. She may choose to leave a trail if so desired. 
-++++ Resist Nature’s Lure (Ex)
+++++ [[# trackless-step]]Trackless Step [[[ability-types#extraordinary-abiities|(Ex)]]]
+Starting at 3rd level, a druid leaves no trail in natural surroundings and cannot be tracked. She may choose to leave a trail if so desired. 
+++++ [[# resist-natures-lure]]Resist Nature’s Lure [[[ability-types#extraordinary-abiities|(Ex)]]]
 Starting at 4th level, a druid gains a +4 bonus on saving throws against the spell-like and supernatural abilities of fey. This bonus also applies to spells and effects that target plants, such as blight, entangle, spike growth, and warp wood.
-++++ Wild Shape (Su)
+++++ [[# wild-shape]]Wild Shape [[[ability-types#supernatural-abilities|(Su)]]]
 At 4th level, a druid gains the ability to turn herself into any Small or Medium animal and back again once per day. Her options for new forms include all creatures with the animal type. This ability functions like the beast shape I spell, except as noted here. The effect lasts for 1 hour per druid level, or until she changes back. Changing form (to animal or back) is a standard action and doesn’t provoke an attack of opportunity. The form chosen must be that of an animal the druid is familiar with.
 
 A druid loses her ability to speak while in animal form because she is limited to the sounds that a normal, untrained animal can make, but she can communicate normally with other animals of the same general grouping as her new form. (The normal sound a wild parrot makes is a squawk, so changing to this form does not permit speech.) 
@@ -100,15 +102,33 @@ At 8th level, a druid can use wild shape to change into a Huge or Diminutive ani
 At 10th level, a druid can use wild shape to change into a Large elemental or a Large plant creature. When taking the form of an elemental, the druid’s wild shape now functions as elemental body III. When taking the form of a plant, the druid’s wild shape now functions as plant shape II. 
 
 At 12th level, a druid can use wild shape to change into a Huge elemental or a Huge plant creature. When taking the form of an elemental, the druid’s wild shape now functions as elemental body IV. When taking the form of a plant, the druid’s wild shape now functions as plant shape III. 
-Venom Immunity (Ex): At 9th level, a druid gains immunity to all poisons.
-A Thousand Faces (Su): At 13th level, a druid gains the ability to change her appearance at will, as if using the alter self spell, but only while in her normal form.
-Timeless Body (Ex): After attaining 15th level, a druid no longer takes ability score penalties for aging and cannot be magically aged. Any penalties she may have already incurred, however, remain in place. 
+++++ [[# venom-immunity]]Venom Immunity [[[ability-types#extraordinary-abilities|(Ex)]]]
+At 9th level, a druid gains immunity to all poisons.
+++++ [[# a-thousand-faces]]A Thousand Faces [[[ability-types#supernatural-abilities|(Su)]]]
+At 13th level, a druid gains the ability to change her appearance at will, as if using the alter self spell, but only while in her normal form.
+
+++++ [[# timeless-body]]Timeless Body [[[ability-types#extraordinary-abiities|(Ex)]]]
+After attaining 15th level, a druid no longer takes ability score penalties for aging and cannot be magically aged. Any penalties she may have already incurred, however, remain in place. 
 
 Bonuses still accrue, and the druid still dies of old age when her time is up.
-+++ Ex-Druids
++++ [[# ex-druids]]Ex-Druids
 A druid who ceases to revere nature, changes to a prohibited alignment, or teaches the Druidic language to a nondruid loses all spells and druid abilities (including her animal companion, but not including weapon, armor, and shield proficiencies). She cannot thereafter gain levels as a druid until she atones (see the atonement spell description). 
-+++ Animal Companions
+----
+++ [[# animal-companions]]Animal Companions
 A druid’s animal companion is superior to a normal animal of its kind and has several special powers, as described below.
+
+[[div style="float:right; padding: 0 2%"]]
+++ Table: Animal Companion Advancement
+||~ Class Level||~ Bonus HD||~ Natural Armor Adj.||~ Str/Dex Adj.||~ Bonus Tricks||~ Special||
+||1st–2nd|| +0|| +0|| +0|| 1|| Link, share spells||
+||3rd–5th|| +2|| +2|| +1|| 2 ||Evasion||
+||6th–8th|| +4|| +4|| +2|| 3 ||Devotion||
+||9th–11th|| +6|| +6|| +3|| 4|| Multiattack||
+||12th–14th|| +8|| +8|| +4|| 5|| ||
+||15th–17th|| +10|| +10|| +5|| 6|| Improved evasion||
+||18th–20th|| +12|| +12|| +6|| 7|| ||
+[[/div]]
+
 ++++ Animal Companion Basics
 Use the base statistics for a creature of the companion’s kind, but make the following changes, as noted under Animal Companion Advancement. 
 ++++ Class Level
@@ -122,27 +142,25 @@ The number noted here is an improvement to the animal companion’s existing nat
 Add this value to the animal companion’s Strength and Dexterity scores.
 ++++ Bonus Tricks
 The value given in this column is the total number of “bonus” tricks that the animal knows in addition to any that the druid might choose to teach it (see the Handle Animal skill). These bonus tricks don’t require any training time or Handle Animal checks, and they don’t count against the normal limit of tricks known by the animal. The druid selects these bonus tricks, and once selected, they can’t be changed.
-++++ Link (Ex)
+++++ Link [[[ability-types#extraordinary-abiities|(Ex)]]]
 A druid can handle her animal companion as a free action, or push it as a move action, even if she doesn’t have any ranks in the Handle Animal skill. The druid gains a +4 circumstance bonus on all wild empathy checks and Handle Animal checks made regarding an animal companion.
-++++ Share Spells (Ex)
+++++ Share Spells [[[ability-types#extraordinary-abiities|(Ex)]]]
 The druid may cast a spell with a target of “You” on her animal companion (as a touch range spell) instead of on herself. A druid may cast spells on her animal companion even if the spells normally do not affect creatures of the companion’s type (animal).
-++++ Evasion (Ex)
+++++ Evasion [[[ability-types#extraordinary-abiities|(Ex)]]]
 If an animal companion is subjected to an attack that normally allows a Ref lex saving throw for half damage, it takes no damage if it makes a successful saving throw.
-++++ Devotion (Ex)
+++++ Devotion [[[ability-types#extraordinary-abiities|(Ex)]]]
 An animal companion gains a +4 morale bonus on Will saves against enchantment spells and effects. 
 ++++ Multiattack
 An animal companion gains Multiattack as a bonus feat if it has three or more natural attacks and does not already have that feat. If it does not have the requisite
 three or more natural attacks, the animal companion instead gains a second attack with its primary natural weapon, albeit at a –5 penalty.
-++++ Improved Evasion (Ex)
+++++ Improved Evasion [[[ability-types#extraordinary-abiities|(Ex)]]]
 When subjected to an attack that normally allows a Ref lex saving throw for half damage, an animal companion takes no damage if it makes a successful saving throw and only half damage if the saving throw fails.
 +++ Alternative Animal Companions
 A druid of sufficiently high level can select her animal companion from the Alternative Animal Companion lists, applying the indicated adjustment to the druid’s level (in parentheses) for purposes of determining the companion’s characteristics and special abilities.
 
 ++ Table: Alternative Animal Companions
 
-
-
-[[div style="-moz-column-count: 4;-moz-column-gap: 20px;column-count: 4;column-gap: 20px;"]]
+[[div style="float:left; width: 20%; padding: 0 2%"]]
 **4th Level or Higher (Level –3)**
 Ape (animal)
 Bear, black (animal)
@@ -159,7 +177,8 @@ Shark, Large^^1^^ (animal)
 Snake, constrictor (animal)
 Snake, Large viper (animal)
 Wolverine (animal)
-
+[[/div]]
+[[div style="float:left; width: 20%; padding: 0 2%"]]
 **7th Level or Higher (Level –6)**
 Bear, brown (animal)
 Dire wolverine
@@ -173,15 +192,9 @@ Lion (animal)
 Rhinoceros (animal)
 Snake, Huge viper (animal)
 Tiger (animal)
- 
- 
- 
- 
- 
- 
- 
- 
-**10th Level or Higher (Level –9)**
+[[/div]]
+[[div style="float:left; width: 20%; padding: 0 2%"]]
+ **10th Level or Higher (Level –9)**
 Bear, polar (animal)
 Dire lion
 Megaraptor (dinosaur)
@@ -193,7 +206,8 @@ Whale, orca^^1^^ (animal)
 Dire bear
 Elephant (animal)
 Octopus, giant^^1^^ (animal)
-
+[[/div]]
+[[div style="float:left; width: 20%; padding: 0 2%"]]
 **16th Level or Higher (Level –15)**
 Dire shark^^1^^
 Dire tiger
@@ -203,15 +217,4 @@ Tyrannosaurus (dinosaur)
 
 ^^1^^ Available only in an aquatic environment.
 [[/div]]
-
-++ Table: Animal Companion Advancement
-||~ Class Level||~ Bonus HD||~ Natural Armor Adj.||~ Str/Dex Adj.||~ Bonus Tricks||~ Special||
-||1st–2nd|| +0|| +0|| +0|| 1|| Link, share spells||
-||3rd–5th|| +2|| +2|| +1|| 2 ||Evasion||
-||6th–8th|| +4|| +4|| +2|| 3 ||Devotion||
-||9th–11th|| +6|| +6|| +3|| 4|| Multiattack||
-||12th–14th|| +8|| +8|| +4|| 5|| ||
-||15th–17th|| +10|| +10|| +5|| 6|| Improved evasion||
-||18th–20th|| +12|| +12|| +6|| 7|| ||
-
-[[[start |pfogc]]]:[[[classes]]]:druid
+~~~~
