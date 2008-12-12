@@ -23,7 +23,7 @@ Spell effects that may be tied to a hallowed site include aid, bane, bless, caus
 
 An area can receive only one hallow spell (and its associated spell effect) at a time. Hallow counters but does not dispel unhallow. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -41,7 +41,7 @@ An area can receive only one hallow spell (and its associated spell effect) at a
 **Saving Throw:** Will disbelief (if interacted with); Spell Resistance no 
  
 You make natural terrain look, sound, and smell like some other sort of natural terrain. Structures, equipment, and creatures within the area are not hidden or changed in appearance.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# halt-undead]]Halt Undead 
@@ -56,7 +56,7 @@ You make natural terrain look, sound, and smell like some other sort of natural 
 **Spell Resistance:** yes 
 This spell renders as many as three undead creatures immobile. A nonintelligent undead creature gets no saving throw; an intelligent undead creature does. If the spell is successful, it renders the undead creature immobile for the duration of the spell (similar to the effect of hold person on a living creature). The effect is broken if the halted creatures are attacked or take damage. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -75,7 +75,7 @@ This spell renders as many as three undead creatures immobile. A nonintelligent 
  
 Harm charges a subject with negative energy that deals 10 points of damage per caster level (to a maximum of 150 points at 15th level). If the creature successfully saves, harm deals half this amount, but it cannot reduce the target’s hit points to less than 1.
 If used on an undead creature, harm acts like heal.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# haste]]Haste
@@ -96,7 +96,7 @@ When making a full attack action, a hasted creature may make one extra attack wi
 A hasted creature gains a +1 bonus on attack rolls and a +1 dodge bonus to AC and Reflex saves. Any condition that makes you lose your Dexterity bonus to Armor Class (if any) also makes you lose dodge bonuses.
 All of the hasted creature’s modes of movement (including land movement, burrow, climb, fly, and swim) increase by 30 feet, to a maximum of twice the subject’s normal speed using that form of movement. This increase counts as an enhancement bonus, and it affects the creature’s jumping distance as normal for increased speed.
 Multiple haste effects don’t stack. Haste dispels and counters slow.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# heal]]Heal
@@ -115,7 +115,7 @@ Multiple haste effects don’t stack. Haste dispels and counters slow.
 Heal enables you to channel positive energy into a creature to wipe away injury and afflictions. It immediately ends any and all of the following adverse conditions affecting the target: ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, feebleminded, insanity, nauseated, sickened, stunned, and poisoned. It also cures 10 hit points of damage per level of the caster, to a maximum of 150 points at 15th level.
 Heal does not remove negative levels or restore permanently drained ability score points.
 If used against an undead creature, heal instead acts like harm.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# heal-mass]]Heal , Mass
@@ -127,7 +127,7 @@ If used against an undead creature, heal instead acts like harm.
 Targets one or more creatures, no two of which can be more than 30 ft. apart 
  
 This spell functions like heal, except as noted above. The maximum number of hit points restored to each creature is 250.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# heal-mount]]Heal Mount
@@ -144,7 +144,7 @@ This spell functions like heal, except as noted above. The maximum number of hit
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
  
 This spell functions like heal, but it affects only the paladin’s special mount (typically a warhorse).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# heat-metal]]Heat Metal
@@ -166,7 +166,7 @@ On the first round of the spell, the metal becomes warm and uncomfortable to tou
 Round M etal Temperature D amage 1 Warm None 2 Hot 1d4 points 3–5 Searing 2d4 points 6 Hot 1d4 points 7 Warm None 
 Any cold intense enough to damage the creature negates fire damage from the spell (and vice versa) on a point-for-point basis. If cast underwater, heat metal deals half damage and boils the surrounding water.
 Heat metal counters and dispels chill metal.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# helping-hand]]Helping Hand 
@@ -202,7 +202,7 @@ If, at the end of 4 hours of searching, the hand has found no subject that match
 
 The ghostly hand has no physical form. It is invisible to anyone except you and a potential subject. It cannot engage in combat or execute any other task aside from locating a subject and leading it back to you. The hand can’t pass through solid objects but can ooze through small cracks and slits. The hand cannot travel more than 5 miles from the spot it appeared when you cast the spell. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -221,7 +221,7 @@ Casting
  
 You bring forth a great feast, including a magnificent table, chairs, service, and food and drink. The feast takes 1 hour to consume, and the beneficial effects do not set in until this hour is over. Every creature partaking of the feast is cured of all sickness and nausea, receives the benefits of both neutralize poison and remove disease, and gains 1d8 temporary hit points +1 point per two caster levels (maximum +10) after imbibing the nectar-like beverage that is part of the feast. The ambrosial food that is consumed grants each creature that partakes a +1 morale bonus on attack rolls and Will saves and a +4 morale bonus on saving throws against poison and fear effects for 12 hours.
 If the feast is interrupted for any reason, the spell is ruined and all effects of the spell are negated.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# heroism-greater]]Heroism, Greater
@@ -232,7 +232,7 @@ If the feast is interrupted for any reason, the spell is ruined and all effects 
 **Duration:** 1 min./level 
  
 This spell functions like heroism, except the creature gains a +4 morale bonus on attack rolls, saves, and skill checks, immunity to fear effects, and temporary hit points equal to your caster level (maximum 20).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# heroism]]Heroism
@@ -249,7 +249,7 @@ This spell functions like heroism, except the creature gains a +4 morale bonus o
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
  
 This spell imbues a single creature with great bravery and morale in battle. The target gains a +2 morale bonus on attack rolls, saves, and skill checks.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hide-from-animals]]Hide from Animals
@@ -266,7 +266,7 @@ Targets one creature touched/level
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
  
 Animals cannot see, hear, or smell the warded creatures. Even extraordinary or supernatural sensory capabilities, such as blindsense, blindsight, scent, and tremorsense, cannot detect or locate warded creatures. Animals simply act as though the warded creatures are not there. If a warded character touches an animal or attacks any creature, even with a spell, the spell ends for all recipients.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hide-from-undead]]Hide from Undead
@@ -284,7 +284,7 @@ Targets one touched creature/level
  
 Undead cannot see, hear, or smell the warded creatures. Even extraordinary or supernatural sensory capabilities, such as blindsense, blindsight, scent, and tremorsense, cannot detect or locate warded creatures. Nonintelligent undead creatures are automatically affected and act as though the warded creatures are not there. An intelligent undead creature gets a single Will saving throw. If it fails, the subject can’t see any of the warded creatures. If it has reason to believe unseen opponents are present, however, it can attempt to find or strike them.
 If a warded creature attempts to turn or command undead, touches an undead creature, or attacks any creature (even with a spell), the spell ends for all recipients.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hideous-laughter]]Hideous Laughter
@@ -302,7 +302,7 @@ If a warded creature attempts to turn or command undead, touches an undead creat
  
 This spell afflicts the subject with uncontrollable laughter. It collapses into gales of manic laughter, falling prone. The subject can take no actions while laughing, but is not considered helpless. After the spell ends, it can act normally.
 A creature with an Intelligence score of 2 or lower is not affected. A creature whose type is different from the caster’s receives a +4 bonus on its saving throw, because humor doesn’t “translate” well.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hold-animal]]Hold Animal
@@ -315,7 +315,7 @@ A creature with an Intelligence score of 2 or lower is not affected. A creature 
 **Target:** one animal 
  
 This spell functions like hold person, except that it affects an animal instead of a humanoid.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hold-monster]]Hold Monster
@@ -328,7 +328,7 @@ This spell functions like hold person, except that it affects an animal instead 
 **Target:** one living creature 
  
 This spell functions like hold person, except that it affects any living creature that fails its Will save.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hold-monster-mass]]Hold Monster, Mass
@@ -339,7 +339,7 @@ This spell functions like hold person, except that it affects any living creatur
 Targets one or more creatures, no two of which can be more than 30 ft. apart 
  
 This spell functions like hold person, except that it affects multiple creatures and holds any living creature that fails its Will save.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hold-person]]Hold Person
@@ -357,7 +357,7 @@ This spell functions like hold person, except that it affects multiple creatures
  
 The subject becomes paralyzed and freezes in place. It is aware and breathes normally but cannot take any actions, even speech. Each round on its turn, the subject may attempt a new saving throw to end the effect. This is a full-round action that does not provoke attacks of opportunity.
 A winged creature who is paralyzed cannot flap its wings and falls. A swimmer can’t swim and may drown.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hold-person-mass]]Hold Person, Mass
@@ -368,7 +368,7 @@ A winged creature who is paralyzed cannot flap its wings and falls. A swimmer ca
 Targets one or more humanoid creatures, no two of which can be more than 30 ft. apart 
  
 This spell functions like hold person, except as noted above.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hold-portal]]Hold Portal
@@ -386,7 +386,7 @@ Component V
  
 This spell magically holds shut a door, gate, window, or shutter of wood, metal, or stone. The magic affects the portal just as if it were securely closed and normally locked. A knock spell or a successful dispel magic spell can negate a hold portal spell.
 For a portal affected by this spell, add 5 to the normal DC for forcing open the portal.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# holy-aura]]Holy Aura
@@ -408,7 +408,7 @@ First, each warded creature gains a +4 deflection bonus to AC and a +4 resistanc
 Second, each warded creature gains spell resistance 25 against evil spells and spells cast by evil creatures.
 Third, the abjuration blocks possession and mental influence, just as protection from evil does.
 Finally, if an evil creature succeeds on a melee attack against a warded creature, the offending attacker is blinded (Fortitude save negates, as blindnes./deafness, but against holy aura’s save DC).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# holy-smite]]Holy Smite
@@ -428,7 +428,7 @@ You draw down holy power to smite your enemies. Only evil and neutral creatures 
 The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to each evil creature in the area (or 1d6 points of damage per caster level, maximum 10d6, to an evil outsider) and causes it to become blinded for 1 round. A successful Will saving throw reduces damage to half and negates the blinded effect.
 The spell deals only half damage to creatures who are neither good nor evil, and they are not blinded. Such a creature can reduce that damage by half (down to one-quarter of the roll) with a successful 
 Will save.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# holy-sword]]Holy Sword
@@ -446,7 +446,7 @@ Will save.
  
 This spell allows you to channel holy power into your sword, or any other melee weapon you choose. The weapon acts as a +5 holy weapon (+5 enhancement bonus on attack and damage rolls, extra 2d6 damage against evil opponents). It also emits a magic circle against evil effect (as the spell). If the magic circle ends, the sword creates a new one on your turn as a free action. The spell is automatically canceled 1 round after the weapon leaves your hand. You cannot have more than one holy sword at a time.
 If this spell is cast on a magic weapon, the powers of the spell supersede any that the weapon normally has, rendering the normal enhancement bonus and powers of the weapon inoperative for the duration of the spell. This spell is not cumulative with bless weapon or any other spell that might modify the weapon in any way. This spell does not work on artifacts. A masterwork weapon’s bonus to attack does not stack with an enhancement bonus to attack.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# holy-word]]Holy Word 
@@ -481,7 +481,7 @@ Furthermore, if you are on your home plane when you cast this spell, nongood ext
 
 Creatures whose Hit Dice exceed your caster level are unaffected by holy word. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -499,7 +499,7 @@ Targets living creatures, no two of which can be more than 60 ft. apart
 **Saving Throw:** Fortitude half; Spell Resistance yes 
  
 This spell evaporates moisture from the body of each subject living creature, dealing 1d6 points of damage per caster level (maximum 20d6). This spell is especially devastating to water elementals and plant creatures, which instead take 1d8 points of damage per caster level (maximum 20d8).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hypnotic-pattern]]Hypnotic Pattern
@@ -517,7 +517,7 @@ This spell evaporates moisture from the body of each subject living creature, de
  
 A twisting pattern of subtle, shifting colors weaves through the air, fascinating creatures within it. Roll 2d4 and add your caster level (maximum 10) to determine the total number of Hit Dice of creatures affected. Creatures with the fewest HD are affected first; and, among creatures with equal HD, those who are closest to the spell’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted. Affected creatures become fascinated by the pattern of colors. Sightless creatures are not affected.
 A wizard or sorcerer need not utter a sound to cast this spell, but a bard must perform as a verbal component.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# hypnotism]]Hypnotism
@@ -538,7 +538,7 @@ If you use this spell in combat, each target gains a +2 bonus on its saving thro
 While the subject is fascinated by this spell, it reacts as though it were two steps more friendly in attitude. This allows you to make a single request of the affected creature (provided you can communicate with it).
 The request must be brief and reasonable. Even after the spell ends, the creature retains its new attitude toward you, but only with respect to that particular request.
 A creature that fails its saving throw does not remember that you enspelled it.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# ice-storm]]Ice Storm
@@ -555,7 +555,7 @@ A creature that fails its saving throw does not remember that you enspelled it.
 **Saving Throw:** none; Spell Resistance yes 
  
 Great magical hailstones pound down for 1 full round, dealing 3d6 points of bludgeoning damage and 2d6 points of cold damage to every creature in the area. A –4 penalty applies to each Perception check made within the ice storm’s effect, and all land movement within its area is at half speed. At the end of the duration, the hail disappears, leaving no aftereffects (other than the damage dealt).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# identify]]Identify
@@ -572,7 +572,7 @@ Casting
 Saving Throw: none; Spell Resistance: no 
  
 This spell functions as detect magic, except that it gives you a +10 enhancement bonus on Appraise checks made to identify the properties and command words of magic items in your possession. This spell does not allow you to identify artifacts.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# illusory-script]]Illusory Script 
@@ -593,7 +593,7 @@ A successful saving throw means the creature can look away with only a mild sens
 
 The casting time depends on how long a message you wish to write, but it is always at least 1 minute. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -613,7 +613,7 @@ The casting time depends on how long a message you wish to write, but it is alwa
 This spell creates the illusion of a wall, floor, ceiling, or similar surface.
 It appears absolutely real when viewed, but physical objects can pass through it without difficulty. When the spell is used to hide pits, traps, or normal doors, any detection abilities that do not require sight work normally. touch or a probing search reveals the true nature of the surface, though such measures do not cause the illusion to disappear.
 Pathfinder RPG: Spells 11 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# imbue-with-spell-ability]]Imbue with Spell Ability
@@ -634,7 +634,7 @@ HD of Recipient Spells Imbued 2 or lower One 1st-level spell 3–4 One or two 1s
 The transferred spell’s variable characteristics (range, duration, area, and the like) function according to your level, not the level of the recipient.
 Once you cast imbue with spell ability, you cannot prepare a new 4thlevel spell to replace it until the recipient uses the imbued spells or is slain, or until you dismiss the imbue with spell ability spell. In the meantime, you remain responsible to your deity or your principles for the use to which the spell is put. If the number of 4th-level spells you can cast decreases, and that number drops below your current number of active imbue with spell ability spells, the more recently cast imbued spells are dispelled.
 To cast a spell with a verbal component, the subject must be able to speak. To cast a spell with a somatic component, it must have humanlike hands. To cast a spell with a material component or focus, it must have the materials or focus.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# implosion]]Implosion
@@ -652,7 +652,7 @@ To cast a spell with a verbal component, the subject must be able to speak. To c
  
 This spell causes a destructive resonance in a corporeal creature’s body. Each round you concentrate (including the first), you can cause one creature to collapse in on itself, inflicting 10 points of damage per caster level. If you break concentration the spell immediately ends, however, any implosions that have already happened remain in effect.
 You can target a particular creature only once with each casting of the spell. Implosion has no effect on creatures in gaseous form or on incorporeal creatures.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# imprisonment]]Imprisonment
@@ -669,7 +669,7 @@ You can target a particular creature only once with each casting of the spell. I
 **Saving Throw:** Will negates; see text; Spell Resistance yes 
  
 When you cast imprisonment and touch a creature, it is entombed in a state of suspended animation (see the temporal stasis spell) in a small sphere far beneath the surface of the earth. The subject remains there unless a freedom spell is cast at the locale where the imprisonment took place. Magical search by a crystal ball, a locate object spell, or some other similar divination does not reveal the fact that a creature is imprisoned, but discern location does. A wish or miracle spell will not free the recipient, but will reveal where it is entombed. If you know the target’s name and some facts about its life, the target takes a –4 penalty on its save.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# incendiary-cloud]]Incendiary Cloud
@@ -689,7 +689,7 @@ An incendiary cloud spell creates a cloud of roiling smoke shot through with whi
 In addition, the white-hot embers within the cloud deal 6d6 points of fire damage to everything within the cloud on your turn each round. All targets can make Reflex saves each round to take half damage.
 As with a cloudkill spell, the smoke moves away from you at 10 feet per round. Figure out the smoke’s new spread each round based on its new point of origin, which is 10 feet farther away from where you were when you cast the spell. By concentrating, you can make the cloud (actually its point of origin) move as much as 60 feet each round. Any portion of the cloud that would extend beyond your maximum range dissipates harmlessly, reducing the remainder’s spread thereafter.
 As with fog cloud, wind disperses the smoke, and the spell can’t be cast underwater.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# inflict-critical-wounds]]Inflict Critical Wounds
@@ -698,7 +698,7 @@ As with fog cloud, wind disperses the smoke, and the spell can’t be cast under
 **Level:** cleric 4 
  
 This spell functions like inflict light wounds, except that you deal 4d8 points of damage +1 point per caster level (maximum +20).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# inflict-critical-wounds-mass]]Inflict Critical Wounds, Mass
@@ -707,7 +707,7 @@ This spell functions like inflict light wounds, except that you deal 4d8 points 
 **Level:** cleric 8 
  
 This spell functions like mass inflict light wounds, except that it deals 4d8 points of damage +1 point per caster level (maximum +40).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# inflict-light-wounds]]Inflict Light Wounds
@@ -725,7 +725,7 @@ This spell functions like mass inflict light wounds, except that it deals 4d8 po
  
 When laying your hand upon a creature, you channel negative energy that deals 1d8 points of damage +1 point per caster level (maximum +5).
 Since undead are powered by negative energy, this spell cures such a creature of a like amount of damage, rather than harming it.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# inflict-light-wounds-mass]]Inflict Light Wounds, Mass
@@ -743,7 +743,7 @@ Since undead are powered by negative energy, this spell cures such a creature of
  
 Negative energy spreads out in all directions from the point of origin, dealing 1d8 points of damage +1 point per caster level (maximum +25) to nearby living enemies.
 Like other inflict spells, mass inflict light wounds cures undead in its area rather than damaging them. A cleric capable of spontaneously casting inflict spells can also spontaneously cast mass inflict spells.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# inflict-moderate-wounds]]Inflict Moderate Wounds
@@ -752,7 +752,7 @@ Like other inflict spells, mass inflict light wounds cures undead in its area ra
 **Level:** cleric 2 
  
 This spell functions like inflict light wounds, except that you deal 2d8 points of damage +1 point per caster level (maximum +10).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# inflict-moderate-wounds-mass]]Inflict Moderate Wounds, Mass
@@ -761,7 +761,7 @@ This spell functions like inflict light wounds, except that you deal 2d8 points 
 **Level:** cleric 6 
  
 This spell functions like mass inflict light wounds, except that it deals 2d8 points of damage +1 point per caster level (maximum +30).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# inflict-serious-wounds]]Inflict Serious Wounds
@@ -770,7 +770,7 @@ This spell functions like mass inflict light wounds, except that it deals 2d8 po
 **Level:** cleric 3 
  
 This spell functions like inflict light wounds, except that you deal 3d8 points of damage +1 point per caster level (maximum +15).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# inflict-serious-wounds-mass]]Inflict Serious Wounds, Mass
@@ -779,7 +779,7 @@ This spell functions like inflict light wounds, except that you deal 3d8 points 
 **Level:** cleric 7 
  
 This spell functions like mass inflict light wounds, except that it deals 3d8 points of damage +1 point per caster level (maximum +35).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# insanity]]Insanity
@@ -797,7 +797,7 @@ This spell functions like mass inflict light wounds, except that it deals 3d8 po
  
 The affected creature suffers from a continuous confusion effect, as the spell.
 Remove curse does not remove insanity. Greater restoration, heal, limited wish, miracle, or wish can restore the creature.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# insect-plague]]Insect Plague
@@ -814,7 +814,7 @@ Remove curse does not remove insanity. Greater restoration, heal, limited wish, 
 **Saving Throw:** none; Spell Resistance no 
  
 You summon a number of swarms of locusts (one per three levels, to a maximum of six swarms at 18th level). The swarms must be summoned so that each one is adjacent to at least one other swarm (that is, the swarms must fill one contiguous area). You may summon the locust swarms so that they share the area of other creatures. Each swarm attacks any creatures occupying its area. The swarms are stationary after being summoned, and won’t pursue creatures that flee.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# instant-summons]]Instant Summons 
@@ -837,7 +837,7 @@ The inscription on the gem is invisible. It is also unreadable, except by means 
 
 The item can be summoned from another plane, but only if no other creature has claimed ownership of it. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -863,7 +863,7 @@ Any creature weighing 2,000 pounds or less that tries to push past the hand is s
 
 Directing the spell to a new target is a move action. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -879,7 +879,7 @@ Directing the spell to a new target is a move action.
 **Saving Throw:** Will negates (harmless) 
  
 This spell functions like invisibility, except that it doesn’t end if the subject attacks.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# invisibility]]Invisibility
@@ -900,7 +900,7 @@ The creature or object touched becomes invisible, vanishing from sight. If the r
 Items dropped or put down by an invisible creature become visible; items picked up disappear if tucked into the clothing or pouches worn by the creature. Light, however, never becomes invisible, although a source of light can become so (thus, the effect is that of a light with no visible source). Any part of an item that the subject carries but that extends more than 10 feet from it becomes visible 
 Of course, the subject is not magically silenced, and certain other conditions can render the recipient detectable (such as stepping in a puddle). The spell ends if the subject attacks any creature. For purposes of this spell, an attack includes any spell targeting a foe or whose area or effect includes a foe. Exactly who is a foe depends on the invisible character’s perceptions. Actions directed at unattended objects do not break the spell. Causing harm indirectly is not an attack. Thus, an invisible being can open doors, talk, eat, climb stairs, summon monsters and have them attack, cut the ropes holding a rope bridge while enemies are on the bridge, remotely trigger traps, open a portcullis to release attack dogs, and so forth. If the subject attacks directly, however, it immediately becomes visible along with all its gear. Spells such as bless that specifically affect allies but not foes are not attacks for this purpose, even when they include foes in their area.
 Invisibility can be made permanent (on objects only) with a permanency spell.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# invisibility-mass]]Invisibility, Mass
@@ -913,7 +913,7 @@ Targets any number of creatures, no two of which can be more than 180 ft. apart
  
 This spell functions like invisibility, except that the effect is mobile with the group and is broken when anyone in the group attacks.
 Individuals in the group cannot see each other. The spell is broken for any individual who moves more than 180 feet from the nearest member of the group. If only two individuals are affected, the one moving away from the other one loses its invisibility. If both are moving away from each other, they both become visible when the distance between them exceeds 180 feet.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# invisibility-purge]]Invisibility Purge
@@ -930,7 +930,7 @@ Individuals in the group cannot see each other. The spell is broken for any indi
  
 You surround yourself with a sphere of power with a radius of 5 feet per caster level that negates all forms of invisibility.
 Anything invisible becomes visible while in the area.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# invisibility-sphere]]Invisibility Sphere
@@ -944,7 +944,7 @@ Anything invisible becomes visible while in the area.
  
 This spell functions like invisibility, except that this spell confers invisibility upon all creatures within 10 feet of the recipient. The center of the effect is mobile with the recipient.
 Those affected by this spell can see each other and themselves as if unaffected by the spell. Any affected creature moving out of the area becomes visible, but creatures moving into the area after the spell is cast do not become invisible. Affected creatures (other than the recipient) who attack negate the invisibility only for themselves. If the spell recipient attacks, the invisibility sphere ends.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# iron-body]]Iron Body 
@@ -965,7 +965,7 @@ Your unarmed attacks deal damage equal to a club sized for you (1d4 for Small ch
 
 Your weight increases by a factor of 10, causing you to sink in water like a stone. However, you could survive the crushing pressure and lack of air at the bottom of the ocean—at least until the spell duration expires. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -986,7 +986,7 @@ Ironwood is a magical substance created by druids from normal wood.
 While remaining natural wood in almost every way, ironwood is as strong, heavy, and resistant to fire as steel. Spells that affect metal or iron do not function on ironwood. Spells that affect wood do affect ironwood, although ironwood does not burn. Using this spell with wood shape or a wood-related Craft check, you can fashion wooden items that function as steel items. Thus, wooden plate armor and wooden swords can be created that are as durable as their normal steel counterparts.
 These items are freely usable by druids.
 Further, if you make only half as much ironwood as the spell would normally allow, any weapon, shield, or suit of armor so created is treated as a magic item with a +1 enhancement bonus.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# irresistible-dance]]Irresistible Dance
@@ -1004,7 +1004,7 @@ Further, if you make only half as much ironwood as the spell would normally allo
  
 The subject feels an undeniable urge to dance and begins doing so, complete with foot shuffling and tapping. The spell effect makes it impossible for the subject to do anything other than caper and prance in place. The effect imposes a –4 penalty to Armor Class and a –10 penalty on Reflex saves, and it negates any AC bonus granted by a shield the target holds. The dancing subject provokes attacks of opportunity each round on its turn. A successful 
 Will save reduces the duration of this effect to 1 round.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# jump]]Jump
@@ -1021,7 +1021,7 @@ Will save reduces the duration of this effect to 1 round.
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
  
 The subject gets a +10 enhancement bonus on Acrobatics checks made to attempt high jumps or long jumps. The enhancement bonus increases to +20 at caster level 5th, and to +30 (the maximum) at caster level 9th.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# keen-edge]]Keen Edge
@@ -1040,7 +1040,7 @@ Targets one weapon or fifty projectiles, all of which must be in contact with ea
 This spell makes a weapon magically keen, improving its ability to deal telling blows. This transmutation doubles the threat range of the weapon.
 A threat range of 20 becomes 19–20, a threat range of 19–20 becomes 17–20, and a threat range of 18–20 becomes 15–20. The spell can be cast only on piercing or slashing weapons. If cast on arrows or crossbow bolts, the keen edge on a particular projectile ends after one use, whether or not the missile strikes its intended target. Treat shuriken as arrows, rather than as thrown weapons, for the purpose of this spell.
 Multiple effects that increase a weapon’s threat range (such as the keen special weapon property and the Improved Critical feat) don’t stack. You can’t cast this spell on a natural weapon, such as a claw.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# knock]]Knock
@@ -1059,7 +1059,7 @@ Multiple effects that increase a weapon’s threat range (such as the keen speci
 The knock spell opens stuck, barred, locked, held, or arcane locked doors.
 When you complete the casting of this spell, make a caster level check against the DC of the lock with a +10 bonus. If successful, knock opens up to two means of closure. This spell opens secret doors, as well as locked or trick-opening boxes or chests. It also loosens welds, shackles, or chains (provided they serve to hold closures shut). If used to open a arcane locked door, the spell does not remove the arcane lock but simply suspends its functioning for 10 minutes. In all other cases, the door does not relock itself or become stuck again on its own. Knock does not raise barred gates or similar impediments (such as a portcullis), nor does it affect ropes, vines, and the like. The effect is limited by the area.
 Each spell can undo as many as two means of preventing egress.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# know-direction]]Know Direction
@@ -1076,7 +1076,7 @@ Each spell can undo as many as two means of preventing egress.
  
 You instantly know the direction of north from your current position.
 The spell is effective in any environment in which “north” exists, but it may not work in extraplanar settings. Your knowledge of north is correct at the moment of casting, but you can get lost again within moments if you don’t find some external reference point to help you keep track of direction.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# legend-lore]]Legend Lore
@@ -1095,7 +1095,7 @@ Legend lore brings to your mind legends about an important person, place, or thi
 During the casting, you cannot engage in other than routine activities: eating, sleeping, and so forth. When completed, the divination brings legends (if any) about the person, place, or things to your mind. These may be legends that are still current, legends that have been forgotten, or even information that has never been generally known. If the person, place, or thing is not of legendary importance, you gain no information. As a rule of thumb, characters who are 11th level and higher are “legendary,” as are the sorts of creatures they contend with, the major magic items they wield, and the places where they perform their key deeds.
 Lesse r (Spell Name) 
 Any spell whose name begins with lesser is alphabetized in this chapter according to the spell name. Thus, the description of a lesser spell appears near the description of the spell on which it is based. Spell chains that have lesser spells in them include those based on the spells confusion, geas, globe of invulnerability, planar ally, planar binding, and restoration.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# levitate]]Levitate
@@ -1113,7 +1113,7 @@ Any spell whose name begins with lesser is alphabetized in this chapter accordin
  
 Levitate allows you to move yourself, another creature, or an object up and down as you wish. A creature must be willing to be levitated, and an object must be unattended or possessed by a willing creature. You can mentally direct the recipient to move up or down as much as 20 feet each round; doing so is a move action. You cannot move the recipient horizontally, but the recipient could clamber along the face of a cliff, for example, or push against a ceiling to move laterally (generally at half its base land speed).
 A levitating creature that attacks with a melee or ranged weapon finds itself increasingly unstable; the first attack has a –1 penalty on attack rolls, the second –2, and so on, to a maximum penalty of –5. A full round spent stabilizing allows the creature to begin again at –1.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# light]]Light
@@ -1131,7 +1131,7 @@ Casting
  
 This spell causes an object to glow like a torch, shedding bright light in a 20-foot radius (and dim light for an additional 20 feet) from the point you touch. The effect is immobile, but it can be cast on a movable object.
 Light can be used to counter or dispel any darkness spell of equal or lower spell level.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# lightning-bolt]]Lightning Bolt
@@ -1149,7 +1149,7 @@ Light can be used to counter or dispel any darkness spell of equal or lower spel
  
 You release a powerful stroke of electrical energy that deals 1d6 points of electricity damage per caster level (maximum 10d6) to each creature within its area. The bolt begins at your fingertips.
 The lightning bolt sets fire to combustibles and damages objects in its path. It can melt metals with a low melting point, such as lead, gold, copper, silver, or bronze. If the damage caused to an interposing barrier shatters or breaks through it, the bolt may continue beyond the barrier if the spell’s range permits; otherwise, it stops at the barrier just as any other spell effect does.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# limited-wish]]Limited Wish
@@ -1167,7 +1167,7 @@ Casting
  
 A limited wish lets you create nearly any type of effect. For example, a limited wish can do any of the following things. - Duplicate any sorcerer/wizard spell of 6th level or lower, provided the spell is not of a school prohibited to you. - Duplicate any non-sorcerer/wizard of 5th level or lower, provided the spell is not of a school prohibited to you. - Duplicate any sorcerer/wizard spell of 5th level or lower, even if it’s of a prohibited school. - Duplicate any non-sorcerer/wizard spell of 4th level or lower, even if it’s of a prohibited school. - Undo the harmful effects of many spells, such as gea./quest or insanity. - Produce any other effect whose power level is in line with the above effects, such as a single creature automatically hitting on its next attack or taking a –7 penalty on its next saving throw.
 A duplicated spell allows saving throws and spell resistance as normal, but the save DC is for a 7th-level spell. When a limited wish spell duplicates a spell with a material component that costs more than 1,000 gp, you must provide that component (in addition to the 1,500 gp diamond component for this spell).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# liveoak]]Liveoak 
@@ -1186,7 +1186,7 @@ Liveoak must be cast on a healthy, Huge oak. A triggering phrase of up to one wo
 
 If liveoak is dispelled, the tree takes root immediately wherever it happens to be. If released by you, the tree tries to return to its original location before taking root. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -1203,7 +1203,7 @@ This spell functions like locate object, except this spell locates a known or fa
 You also know in which direction the creature is moving, if any.
 The spell can locate a creature of a specific kind or a specific creature known to you. It cannot find a creature of a certain type. To find a kind of creature, you must have seen such a creature up close (within 30 feet) at least once.
 Running water blocks the spell. It cannot detect objects. It can be fooled by mislead, nondetection, and polymorph spells.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# locate-object]]Locate Object
@@ -1221,7 +1221,7 @@ Running water blocks the spell. It cannot detect objects. It can be fooled by mi
  
 You sense the direction of a well-known or clearly visualized object. You can search for general items, in which case you locate the nearest one of its kind if more than one is within range. Attempting to find a certain item requires a specific and accurate mental image; if the image is not close enough to the actual object, the spell fails. You cannot specify a unique item unless you have observed that particular item firsthand (not through divination).
 The spell is blocked by even a thin sheet of lead. Creatures cannot be found by this spell. Polymorph any object fools it.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# longstrider]]Longstrider
@@ -1238,7 +1238,7 @@ The spell is blocked by even a thin sheet of lead. Creatures cannot be found by 
  
 This spell gives you a +10 foot enhancement bonus to your base speed.
 It has no effect on other modes of movement, such as burrow, climb, fly, or swim.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# lullaby]]Lullaby
@@ -1256,5 +1256,5 @@ It has no effect on other modes of movement, such as burrow, climb, fly, or swim
  
 Any creature within the area that fails a Will save becomes drowsy and inattentive, taking a –5 penalty on Perception checks and a –2 penalty on Will saves against sleep effects while the lullaby is in effect. Lullaby lasts for as long as the caster concentrates, plus up to 1 round per caster level thereafter.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
