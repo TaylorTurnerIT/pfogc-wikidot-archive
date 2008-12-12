@@ -1,4 +1,5 @@
 title:Spells
+parent:spells-index
 [[include spells-a-b]]
 [[include spells-c-d]]
 [[include spells-e-g]]
