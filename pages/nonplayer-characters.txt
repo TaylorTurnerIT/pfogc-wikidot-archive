@@ -59,7 +59,7 @@ Once the character’s basic concept has been determined, its ability scores mus
 ||[[[Cleric]]]||2 + Int Mod||Commoner||2 + Int Mod||
 ||[[[Druid]]]||4 + Int Mod||Expert||6 + Int Mod||
 ||[[[Fighter]]]||2 + Int Mod||Warrior||2 + Int Mod||
-||[[Monk]]]||4 + Int Mod|| || ||
+||[[[Monk]]]||4 + Int Mod|| || ||
 ||[[[Paladin]]]||2 + Int Mod|| || ||
 ||[[[Ranger]]]||6 + Int Mod|| || ||
 ||[[[Rogue]]]||8 + Int Mod|| || ||
