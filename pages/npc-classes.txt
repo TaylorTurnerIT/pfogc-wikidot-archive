@@ -55,7 +55,7 @@ Each adept has a particular holy symbol (as a divine focus) depending on the ade
 
 Adepts choose their spells from the following list. 
 
-**0 Level:** //[[[spells#create-water|Create Water]]]//, //[[[spells#detect-magic|Detect Magic]]]//, //[[[spells#ghost-sound|Ghost Sound]]]//, //[[[spells#guidance|Guidance]]]//, //[[[spells#light|Light]]]//, //[[[spells#mending|Mending]]]//, //[[[spells#purify-food-and-drink|Purify Food and Drink]]]//, //[[[spells#read-magic|Read Magic]]]//, //[[[spells#stabilize|Stabilize]]]//, //[[[spells#touch-of-fatigue|Touch of Fatigue]]]//. 
+**0 Level:** //[[[spells#create-water|create water]]]//, //[[[spells#detect-magic|detect magic]]]//, //[[[spells#ghost-sound|ghost sound]]]//, //[[[spells#guidance|guidance]]]//, //[[[spells#light|Light]]]//, //[[[spells#mending|mending]]]//, //[[[spells#purify-food-and-drink|purify food and drink]]]//, //[[[spells#read-magic|read magic]]]//, //[[[spells#stabilize|stabilize]]]//, //[[[spells#touch-of-fatigue|touch of fatigue]]]//. 
 
 **1st Level:** //[[[spells#bless|bless]]]//, //[[[spells#burning-hands|burning hands]]]//, //[[[spells#cause-fear|cause fear]]]//, //[[[spells#command|command]]]//, //[[[spells#comprehend-languages|comprehend languages]]]//, //[[[spells#cure-light-wounds|cure light wounds]]]//,//[[[spells#detect-chaos|detect chaos]]]//, //[[[spells#detect-evil|detect evil]]]//, //[[[spells#detect-good|detect good]]]//, //[[[spells#detect-law|detect law]]]//, //[[[spells#endure-elements|endure elements]]]//, //[[[spells#obscuring-mist|obscuring mist]]]//, //[[[spells#protection-from-chaos|protection from chaos]]]//, //[[[spells#protection-from-evil|protection from evil]]]//, //[[[spells#protection-from-good|protection from good]]]//, //[[[spells#protection-from-law|protection from law]]]//, //[[[spells#sleep|sleep]]]//. 
 
@@ -65,7 +65,7 @@ Adepts choose their spells from the following list.
 
 **4th Level:** //[[[spells#cure-critical-wounds|cure critical wounds]]]//, //[[[spells#minor-creation|minor creation]]]//, //[[[spells#polymorph|polymorph]]]//, //[[[spells#restoration|restoration]]]//, //[[[spells#stoneskin|rtoneskin]]]//, //[[[spells#wall-of-fire|wall of fire]]]//. 
 
-**5th Level:** //[[[spells#baleful-polymorph|baleful polymorph]]]//, //[[[spells#break-enchantment|break enchantment]]]//, //[[[spells#commune|commune]]]//, //[[[spells#heal|heal]]]//, //[[[spells#major-creation|major creation]]]//, //[[[spells#raise-dead|raise dead]]]//, //[[[spells#true-seeing|true reeing]]]//, //[[[spells#wall-of-stone|wall of stone]]]//.
+**5th Level:** //[[[spells#baleful-polymorph|baleful polymorph]]]//, //[[[spells#break-enchantment|break enchantment]]]//, //[[[spells#commune|commune]]]//, //[[[spells#heal|heal]]]//, //[[[spells#major-creation|major creation]]]//, //[[[spells#raise-dead|raise dead]]]//, //[[[spells#true-seeing|true seeing]]]//, //[[[spells#wall-of-stone|wall of stone]]]//.
 
 ~~~~
 ----
