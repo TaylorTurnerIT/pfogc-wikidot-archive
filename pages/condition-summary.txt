@@ -1,4 +1,5 @@
 title:Condition Summary
+parent:main
 [[[Conditions]]]
 * [[[conditions#bleed|Bleed]]]
 * [[[conditions#blinded|Blinded]]]
