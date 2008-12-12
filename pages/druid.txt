@@ -119,41 +119,39 @@ A druid’s animal companion is superior to a normal animal of its kind and has 
 
 [[div style="float:right; padding: 0 2%"]]
 ++ Table: Animal Companion Advancement
-||~ Class Level||~ Bonus HD||~ Natural Armor Adj.||~ Str/Dex Adj.||~ Bonus Tricks||~ Special||
-||1st–2nd|| +0|| +0|| +0|| 1|| Link, share spells||
-||3rd–5th|| +2|| +2|| +1|| 2 ||Evasion||
-||6th–8th|| +4|| +4|| +2|| 3 ||Devotion||
-||9th–11th|| +6|| +6|| +3|| 4|| Multiattack||
+||~ [#class-level Class Level]||~ [#bonus-hd Bonus HD]||~ [#natural-armor-adj Natural Armor Adj.]||~ [#str-dex-adj Str/Dex Adj.]||~ [#bonus-tricks Bonus Tricks]||~ Special||
+||1st–2nd|| +0|| +0|| +0|| 1|| [#link Link], [#share-spells share spells]||
+||3rd–5th|| +2|| +2|| +1|| 2 ||[#evasion Evasion]||
+||6th–8th|| +4|| +4|| +2|| 3 ||[#devotion Devotion]||
+||9th–11th|| +6|| +6|| +3|| 4|| [#multiattack Multiattack]||
 ||12th–14th|| +8|| +8|| +4|| 5|| ||
-||15th–17th|| +10|| +10|| +5|| 6|| Improved evasion||
+||15th–17th|| +10|| +10|| +5|| 6|| [#improved-evasion Improved evasion]||
 ||18th–20th|| +12|| +12|| +6|| 7|| ||
 [[/div]]
 
 ++++ Animal Companion Basics
 Use the base statistics for a creature of the companion’s kind, but make the following changes, as noted under Animal Companion Advancement. 
-++++ Class Level
+++++ [[# class-level]]Class Level
 The character’s druid level. The druid’s class levels stack with levels of any other classes that are entitled to an animal companion for the purpose of determining the companion’s abilities and the alternative lists available to the character. 
-++++ Bonus HD
-Extra eight-sided (d8) Hit Dice, each of which gains a Constitution modifier, as normal. Remember that extra Hit Dice improve the animal companion’s base attack and base
-save bonuses. An animal companion’s base attack bonus is the same as that of a druid of a level equal to the animal’s HD. An animal companion has good Fortitude and Reflex saves (treat it as a character whose level equals the animal’s HD). An animal companion gains additional skill points and feats for bonus HD as normal for advancing a monster’s Hit Dice.
-++++ Natural Armor Adj.
+++++ [[# bonus-hd]]Bonus HD
+Extra eight-sided (d8) Hit Dice, each of which gains a Constitution modifier, as normal. Remember that extra Hit Dice improve the animal companion’s base attack and base save bonuses. An animal companion’s base attack bonus is the same as that of a druid of a level equal to the animal’s HD. An animal companion has good Fortitude and Reflex saves (treat it as a character whose level equals the animal’s HD). An animal companion gains additional skill points and feats for bonus HD as normal for advancing a monster’s Hit Dice.
+++++ [[# natural-armor-adj]]Natural Armor Adj.
 The number noted here is an improvement to the animal companion’s existing natural armor bonus.
-++++ Str/Dex Adj.
+++++ [[# str-dex-adj]]Str/Dex Adj.
 Add this value to the animal companion’s Strength and Dexterity scores.
-++++ Bonus Tricks
+++++ [[# bonus-tricks]]Bonus Tricks
 The value given in this column is the total number of “bonus” tricks that the animal knows in addition to any that the druid might choose to teach it (see the Handle Animal skill). These bonus tricks don’t require any training time or Handle Animal checks, and they don’t count against the normal limit of tricks known by the animal. The druid selects these bonus tricks, and once selected, they can’t be changed.
-++++ Link [[[ability-types#extraordinary-abiities|(Ex)]]]
+++++ [[# link]]Link [[[ability-types#extraordinary-abiities|(Ex)]]]
 A druid can handle her animal companion as a free action, or push it as a move action, even if she doesn’t have any ranks in the Handle Animal skill. The druid gains a +4 circumstance bonus on all wild empathy checks and Handle Animal checks made regarding an animal companion.
-++++ Share Spells [[[ability-types#extraordinary-abiities|(Ex)]]]
+++++ [[# share-spells]]Share Spells [[[ability-types#extraordinary-abiities|(Ex)]]]
 The druid may cast a spell with a target of “You” on her animal companion (as a touch range spell) instead of on herself. A druid may cast spells on her animal companion even if the spells normally do not affect creatures of the companion’s type (animal).
-++++ Evasion [[[ability-types#extraordinary-abiities|(Ex)]]]
+++++ [[# evasion]]Evasion [[[ability-types#extraordinary-abiities|(Ex)]]]
 If an animal companion is subjected to an attack that normally allows a Ref lex saving throw for half damage, it takes no damage if it makes a successful saving throw.
-++++ Devotion [[[ability-types#extraordinary-abiities|(Ex)]]]
+++++ [[# devotion]]Devotion [[[ability-types#extraordinary-abiities|(Ex)]]]
 An animal companion gains a +4 morale bonus on Will saves against enchantment spells and effects. 
-++++ Multiattack
-An animal companion gains Multiattack as a bonus feat if it has three or more natural attacks and does not already have that feat. If it does not have the requisite
-three or more natural attacks, the animal companion instead gains a second attack with its primary natural weapon, albeit at a –5 penalty.
-++++ Improved Evasion [[[ability-types#extraordinary-abiities|(Ex)]]]
+++++ [[# multiattack]]Multiattack
+An animal companion gains Multiattack as a bonus feat if it has three or more natural attacks and does not already have that feat. If it does not have the requisite three or more natural attacks, the animal companion instead gains a second attack with its primary natural weapon, albeit at a –5 penalty.
+++++ [[# improved-evasion]]Improved Evasion [[[ability-types#extraordinary-abiities|(Ex)]]]
 When subjected to an attack that normally allows a Ref lex saving throw for half damage, an animal companion takes no damage if it makes a successful saving throw and only half damage if the saving throw fails.
 +++ Alternative Animal Companions
 A druid of sufficiently high level can select her animal companion from the Alternative Animal Companion lists, applying the indicated adjustment to the druid’s level (in parentheses) for purposes of determining the companion’s characteristics and special abilities.
