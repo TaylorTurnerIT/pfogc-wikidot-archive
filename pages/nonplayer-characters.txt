@@ -37,6 +37,7 @@ The first step in making an NPC is to determine its basic role in your campaign.
 ||Charisma||–2||—||+2||—||—||—||—||
 ||||||||||||||||^^1^^ Half-elves and humans receive a +2 bonus to one ability score of your choice.||
 [[/div]]
+
 Once the character’s basic concept has been determined, its ability scores must be assigned. Heroic NPCs receive better scores than basic NPCs. These scores can be assigned in any order. Apply the NPC’s racial modifiers after the scores have been assigned. For every four levels the NPC has attained, increase one of its scores by 1. 
 
 **Basic NPCs:** The ability scores for a basic NPC are: 13, 12, 11, 10, 9, and 8. 
