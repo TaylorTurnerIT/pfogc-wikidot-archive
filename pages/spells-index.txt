@@ -1,4 +1,5 @@
 title:Spells Index
+parent:main
 [[div style="float:left; width: 21%; padding: 0 2%"]]
 ++ Spells (A)
 [[[spells#acid-arrow|Acid Arrow]]]
