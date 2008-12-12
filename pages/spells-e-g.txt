@@ -13,7 +13,7 @@ title:Spells (E-G)
  
 The transmuted creature becomes more poised, articulate, and personally forceful. The spell grants a +4 enhancement bonus to 
 Charisma, adding the usual benefits to Charisma-based skill checks and other uses of the Charisma modifier. Bards, paladins, and sorcerers (and other spellcasters who rely on Charisma) affected by this spell do not gain any additional bonus spells for the increased Charisma, but the save DCs for spells they cast while under this spell’s effect do increase.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# eagles-splendor-mass]]Eagle’s Splendor, Mass
@@ -24,7 +24,7 @@ Charisma, adding the usual benefits to Charisma-based skill checks and other use
 **Target:** One creature/level, no two of which can be more than 30 ft. apart 
  
 This spell functions like eagle’s splendor, except that it affects multiple creatures.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# earthquake]]Earthquake 
@@ -53,7 +53,7 @@ The effect lasts for 1 round, during which time creatures on the ground can’t 
 
 //Pinned beneath Rubble:// Any creature pinned beneath rubble takes 1d6 points of nonlethal damage per minute while pinned. If a pinned character falls unconscious, he or she must make a DC 15 Constitution check or take 1d6 points of lethal damage each minute thereafter until freed or dead. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -73,7 +73,7 @@ Air elemental: If the form you take is that of a Small air elemental, you gain a
 Earth elemental: If the form you take is that of a Small earth elemental, you gain a +2 enhancement bonus to your Strength and a +4 natural armor bonus. You also gain darkvision 60 feet, the push ability, and the ability to earthglide.
 Fire elemental: If the form you take is that of a Small fire elemental, you gain a +2 enhancement bonus to your Dexterity and a +2 natural armor bonus. Your base land speed also increases by 10 feet. You gain darkvision 60 feet, resist fire 20, vulnerability to cold, and the burn ability.
 Water elemental: If the form you take is that of a Small water elemental, you gain a +2 enhancement bonus to your Constitution and a +4 natural armor bonus. You also gain swim 60 feet, darkvision 60 feet, and the ability to create a vortex.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# elemental-body-ii]]Elemental Body II
@@ -85,7 +85,7 @@ Air elemental: As elemental body I except that you gain a +4 enhancement bonus t
 Earth elemental: As elemental body I except that you gain a +4 enhancement bonus to your Strength and a +5 natural armor bonus.
 Fire elemental: As elemental body I except that you gain a +4 enhancement bonus to your Dexterity and a +3 natural armor bonus.
 Water elemental: As elemental body I except that you gain a +4 enhancement bonus to your Constitution and a +5 natural armor bonus.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# elemental-body-iii]]Elemental Body II
@@ -98,7 +98,7 @@ Air elemental: As elemental body I except that you gain a +2 enhancement bonus t
 Earth elemental: As elemental body I except that you gain a +6 enhancement bonus to your Strength, a –2 penalty on your Dexterity, a +2 enhancement bonus to your Constitution, and a +6 natural armor bonus.
 Fire elemental: As elemental body I except that you gain a +4 enhancement bonus to your Dexterity, a +2 enhancement bonus to your Constitution, and a +4 natural armor bonus.
 Water elemental: As elemental body I except that you gain a +2 enhancement bonus to your Strength, a –2 penalty on your Dexterity, a +6 enhancement bonus to your Constitution, and a +6 natural armor bonus.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# elemental-body-iv]]Elemental Body IV
@@ -112,7 +112,7 @@ Dexterity, and a +4 natural armor bonus. You also gain fly 120 feet (perfect).
 Earth elemental: As elemental body I except that you gain a +8 enhancement bonus to your Strength, a –2 penalty on your Dexterity, a +4 enhancement bonus to your Constitution, and a +6 natural armor bonus.
 Fire elemental: As elemental body I except that you gain a +6 enhancement bonus to your Dexterity, a +4 enhancement bonus to your Constitution, and a +4 natural armor bonus. Your base land speed also increases by 20 feet.
 Water elemental: As elemental body I except that you gain a +4 enhancement bonus to your Strength, a –2 penalty on your Dexterity, a +8 enhancement bonus to your Constitution, and a +6 natural armor bonus. You also gain swim 120 feet.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# elemental-swarm]]Elemental Swarm
@@ -132,7 +132,7 @@ When the spell is complete, 2d4 Large elementals appear. Ten minutes later, 1d4 
 HD. Once these creatures appear, they serve you for the duration of the spell.
 The elementals obey you explicitly and never attack you, even if someone else manages to gain control over them. You do not need to concentrate to maintain control over the elementals. You can dismiss them singly or in groups at any time.
 When you use a summoning spell to summon an air, earth, fire, or water creature, it is a spell of that type.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# endure-elements]]Endure Elements
@@ -150,7 +150,7 @@ When you use a summoning spell to summon an air, earth, fire, or water creature,
 A creature protected by endure elements suffers no harm from being in a hot or cold environment. It can exist comfortably in conditions between –50 and 140 degrees Fahrenheit without having to make 
 Fortitude saves. The creature’s equipment is likewise protected.
 Endure elements doesn’t provide any protection from fire or cold damage, nor does it protect against other environmental hazards such as smoke, lack of air, and so forth.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# energy-drain]]Energy Drain
@@ -162,7 +162,7 @@ Endure elements doesn’t provide any protection from fire or cold damage, nor d
 This spell functions like enervation, except that the creature struck gains 2d4 temporary negative levels, and the negative levels last longer.
 There is no saving throw to avoid gaining the negative levels, but 24 hours after gaining them, the subject must make a Fortitude saving throw (DC = energy drain spell’s save DC) for each negative level. If the save succeeds, that negative level is removed. If it fails, the negative level becomes permanent.
 An undead creature struck by the ray gains 2d4x5 temporary hit points for 1 hour.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# enervation]]Enervation
@@ -181,7 +181,7 @@ You point your finger and utter the incantation, releasing a black ray of crackl
 If the subject has at least as many negative levels as HD, it dies. Each negative level gives a creature a –1 penalty on attack rolls, saving throws, skill checks, ability checks, and effective level (for determining the power, duration, DC, and other details of spells or special abilities). Negative levels stack.
 Assuming the subject survives, it regains lost levels after a number of hours equal to your caster level (maximum 15 hours). Usually, negative levels have a chance of becoming permanent, but the negative levels from enervation don’t last long enough to do so.
 An undead creature struck by the ray gains 1d4x5 temporary hit points for 1 hour.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# enlarge-person]]Enlarge Person
@@ -203,7 +203,7 @@ All equipment worn or carried by a creature is similarly enlarged by the spell. 
 Multiple magical effects that increase size do not stack,.
 Enlarge person counters and dispels reduce person.
 Enlarge person can be made permanent with a permanency spell.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# enlarge-person-mass]]Enlarge Person, Mass
@@ -213,7 +213,7 @@ Enlarge person can be made permanent with a permanency spell.
 **Target:** One humanoid creature/level, no two of which can be more than 30 ft. apart 
  
 This spell functions like enlarge person, except that it affects multiple creatures.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# entangle]]Entangle
@@ -231,7 +231,7 @@ Description
 This spell causes plants to wrap around foes in the area of effect or those that enter the area. Creatures that fail their save gain the entangled condition. Creatures that make their save can move as normal, but those that remain in the area must save again at the end of your turn. Creatures that move into the area must save immediately.
 Those that fail must end their movement and gain the entangled condition. Entangled creatures can attempt to break free as a move action, making a Strength or Escape Artist check. The DC for this check is equal to the DC of the spell. The entire area of effect is considered difficult terrain while the effect lasts.
 If the plants in the area are covered in thorns, those in the area take 1 point of damage each time they fail a save versus the entangle or fail a check made to break free. Other effects, depending on the local plants, might be possible at GM discretion.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# enthrall]]Enthrall
@@ -255,7 +255,7 @@ If those not enthralled have unfriendly or hostile attitudes toward you, they ca
 Charisma checks to assist. The heckling ends the spell if this check result beats your Charisma check result. Only one such challenge is allowed per use of the spell.
 If any member of the audience is attacked or subjected to some other overtly hostile act, the spell ends and the previously enthralled members become immediately unfriendly toward you. Each creature with 4 or more 
 HD or with a Wisdom score of 16 or higher becomes hostile.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# entropic-shield]]Entropic Shield
@@ -270,7 +270,7 @@ HD or with a Wisdom score of 16 or higher becomes hostile.
 **Duration:** 1 min./level (D) 
  
 A magical field appears around you, glowing with a chaotic blast of multicolored hues. This field deflects incoming arrows, rays, and other ranged attacks. Each ranged attack directed at you for which the attacker must make an attack roll has a 20% miss chance (similar to the effects of concealment). Other attacks that simply work at a distance are not affected.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# erase]]Erase
@@ -288,7 +288,7 @@ A magical field appears around you, glowing with a chaotic blast of multicolored
 Erase removes writings of either magical or mundane nature from a scroll or from one or two pages of paper, parchment, or similar surfaces.
 With this spell, you can remove explosive runes, a glyph of warding, a sepia snake sigil, or an arcane mark, but not illusory script or a symbol spell. Nonmagical writing is automatically erased if you touch it and no one else is holding it. Otherwise, the chance of erasing nonmagical writing is 90%.
 Magic writing must be touched to be erased, and you also must succeed on a caster level check (1d20 + caster level) against DC 15. A natural 1 is always a failure on this check. If you fail to erase explosive runes, a glyph of warding, or a sepia snake sigil, you accidentally activate that writing instead.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# ethereal-jaunt]]Ethereal Jaunt 
@@ -309,7 +309,7 @@ Treat other ethereal creatures and ethereal objects as if they were material.
 
 If you end the spell and become material while inside a material object (such as a solid wall), you are shunted off to the nearest open space and take 1d6 points of damage per 5 feet that you so travel. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -326,7 +326,7 @@ Once ethereal, the subjects need not stay together.
 
 When the spell expires, all affected creatures on the Ethereal Plane return to material existence. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -342,7 +342,7 @@ When the spell expires, all affected creatures on the Ethereal Plane return to m
 **Duration:** 1 min./level (D) 
  
 This spell increases your base land speed by 30 feet. This adjustment is treated as an enhancement bonus. There is no effect on other modes of movement, such as burrow, climb, fly, or swim. As with any effect that increases your speed, this spell affects your jumping distance (see the Acrobatics skill).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# explosive-runes]]Explosive Runes
@@ -361,7 +361,7 @@ You trace these mystic runes upon a book, map, scroll, or similar object bearing
 You and any characters you specifically instruct can read the protected writing without triggering the explosive runes. Likewise, you can remove the explosive runes whenever desired. Another creature can remove them with a successful dispel magic or erase spell, but attempting to dispel or erase the explosive runes and failing to do so triggers the explosion.
 Magic traps such as explosive runes are hard to detect and disable. A rogue (only) can use the Perception skill to find the explosive runes and 
 Disable Device to thwart them. The DC in each case is 25 + spell level, or 28 for explosive runes.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# eyebite]]Eyebite
@@ -384,7 +384,7 @@ A creature affected by this spell remains sickened for 10 minutes per caster lev
 Panicked: The subject becomes panicked for 1d4 rounds. Even after the panic ends, the creature remains shaken for 10 minutes per caster level, and it automatically becomes panicked again if it comes within sight of you during that time. This is a fear effect.
 Comatose: The subject falls into a catatonic coma for 10 minutes per caster level. During this time, it cannot be awakened by any means short of dispelling the effect. This is not a sleep effect, and thus elves are not immune to it.
 You must spend a swift action each round after the first to target a foe.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# fabricate]]Fabricate 
@@ -403,7 +403,7 @@ You must make an appropriate Craft check to fabricate articles requiring a high 
 
 Casting requires 1 round per 10 cubic feet (or 1 cubic foot) of material to be affected by the spell. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -420,7 +420,7 @@ Casting requires 1 round per 10 cubic feet (or 1 cubic foot) of material to be a
 **Saving Throw:** none; Spell Resistance yes 
  
 A pale glow surrounds and outlines the subjects. Outlined subjects shed light as candles. Outlined creatures do not benefit from the concealment normally provided by darkness (though a 2nd-level or higher magical darkness effect functions normally), blur, displacement, invisibility, or similar effects. The light is too dim to have any special effect on undead or dark-dwelling creatures vulnerable to light. The faerie fire can be blue, green, or violet, according to your choice at the time of casting. The faerie fire does not cause any harm to the objects or creatures thus outlined.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# false-life]]False Life
@@ -435,7 +435,7 @@ A pale glow surrounds and outlines the subjects. Outlined subjects shed light as
 **Duration:** 1 hour/level or until discharged; see text 
  
 You harness the power of unlife to grant yourself a limited ability to avoid death. While this spell is in effect, you gain temporary hit points equal to 1d10 +1 per caster level (maximum +10).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# false-vision]]False Vision
@@ -451,7 +451,7 @@ You harness the power of unlife to grant yourself a limited ability to avoid dea
 **Saving Throw:** none; Spell Resistance no 
  
 Any divination (scrying) spell used to view anything within the area of this spell instead receives a false image (as the major image spell), as defined by you at the time of casting. As long as the duration lasts, you can concentrate to change the image as desired. While you aren’t concentrating, the image remains static.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# fear]]Fear
@@ -467,7 +467,7 @@ Any divination (scrying) spell used to view anything within the area of this spe
 **Saving Throw:** Will partial; Spell Resistance yes 
  
 An invisible cone of terror causes each living creature in the area to become panicked unless it succeeds on a Will save. If cornered, a panicked creature begins cowering. If the Will save succeeds, the creature is shaken for 1 round.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# feather-fall]]Feather Fall
@@ -487,7 +487,7 @@ The affected creatures or objects fall slowly. Feather fall instantly changes th
 The spell affects one or more Medium or smaller creatures (including gear and carried objects up to each creature’s maximum load) or objects, or the equivalent in larger creatures: A Large creature or object counts as two Medium creatures or objects, a Huge creature or object counts as two Large creatures or objects, and so forth.
 This spell has no special effect on ranged weapons unless they are falling quite a distance. If the spell is cast on a falling item, the object does half normal damage based on its weight, with no bonus for the height of the drop.
 Feather fall works only upon free-falling objects. It does not affect a sword blow or a charging or flying creature.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# feeblemind]]Feeblemind
@@ -504,7 +504,7 @@ Feather fall works only upon free-falling objects. It does not affect a sword bl
  
 If the target creature fails the Will saving throw, its Intelligence and 
 Charisma scores each drop to 1. The affected creature is unable to use Intelligence- or Charisma-based skills, cast spells, understand language, or communicate coherently. Still, it knows who its friends are and can follow them and even protect them. The subject remains in this state until a heal, limited wish, miracle, or wish spell is used to cancel the effect of the feeblemind. A creature that can cast arcane spells, such as a sorcerer or a wizard, takes a –4 penalty on its saving throw.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# find-the-path]]Find the Path
@@ -522,7 +522,7 @@ Description
 The recipient of this spell can find the shortest, most direct physical route to a large specified destination, such as a city, keep, lake, or dungeon. The locale can be outdoors or underground, as long as it is large. For example, a hunter’s cabin is not large enough, but a logging camp is. Find the path works with respect to locations, not objects or creatures at a locale. The location must be on the same plane as the subject at the time of casting.
 The spell enables the subject to sense the correct direction that will eventually lead it to its destination, indicating at appropriate times the exact path to follow or physical actions to take. For example, the spell enables the subject to sense what cavern corridor to take when a choice presents itself. The spell ends when the destination is reached or the duration expires, whichever comes first. Find the path can be used to remove the subject and its companions from the effect of a maze spell in a single round, specifying the destination as “outside the maze.” 
 This divination is keyed to the recipient, not its companions, and its effect does not predict or allow for the actions of creatures (including guardians).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# find-traps]]Find Traps
@@ -540,7 +540,7 @@ You gain intuitive insight into the workings of traps. You can use the
 Perception skill to detect traps just as a rogue can. In addition, you gain an insight bonus equal to one-half your caster level (maximum +10) on 
 Perception checks made to find traps while the spell is in effect.
 Note that find traps grants no ability to disable the traps that you may find.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# finger-of-death]]Finger of Death
@@ -556,7 +556,7 @@ Note that find traps grants no ability to disable the traps that you may find.
 **Saving Throw:** Fortitude partial; Spell Resistance yes 
  
 This spell instantly delivers 10 points of damage per caster level. If the target’s Fortitude saving throw succeeds, it instead takes 3d6 points of damage +1 point per caster level. The subject might die from damage even if it succeeds on its saving throw.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# fireball]]Fireball
@@ -574,7 +574,7 @@ This spell instantly delivers 10 points of damage per caster level. If the targe
 A fireball spell is an explosion of flame that detonates with a low roar and deals 1d6 points of fire damage per caster level (maximum 10d6) to every creature within the area. Unattended objects also take this damage. The explosion creates almost no pressure.
 You point your finger and determine the range (distance and height) at which the fireball is to burst. A glowing, pea-sized bead streaks from the pointing digit and, unless it impacts upon a material body or solid barrier prior to attaining the prescribed range, blossoms into the fireball at that point. An early impact results in an early detonation. If you attempt to send the bead through a narrow passage, such as through an arrow slit, you must “hit” the opening with a ranged touch attack, or else the bead strikes the barrier and detonates prematurely.
 The fireball sets fire to combustibles and damages objects in the area. It can melt metals with low melting points, such as lead, gold, copper, silver, and bronze. If the damage caused to an interposing barrier shatters or breaks through it, the fireball may continue beyond the barrier if the area permits; otherwise it stops at the barrier just as any other spell effect does.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# fire-seeds]]Fire Seeds 
@@ -595,7 +595,7 @@ Each acorn explodes upon striking any hard surface. In addition to its regular f
 
 //Holly Berry Bombs:// You turn as many as eight holly berries into special bombs. The holly berries are usually placed by hand, since they are too light to make effective thrown weapons (they can be tossed only 5 feet). If you are within 200 feet and speak a word of command, each berry instantly bursts into flame, causing 1d8 points of fire damage +1 point per caster level to every creature in a 5-foot radius burst and igniting any combustible materials within 5 feet. A creature in the area that makes a successful Reflex saving throw takes only half damage. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -615,7 +615,7 @@ Any creature striking you with its body or a handheld weapon deals normal damage
 When casting this spell, you appear to immolate yourself, but the flames are thin and wispy, giving off light equal to only half the illumination of a normal torch (10 feet). The color of the flames is blue or green if the chill shield is cast, violet or blue if the warm shield is employed. The special powers of each version are as follows.
 Warm Shield: The flames are warm to the touch. You take only half damage from cold-based attacks. If such an attack allows a Reflex save for half damage, you take no damage on a successful save.
 Chill Shield: The flames are cool to the touch. You take only half damage from fire-based attacks. If such an attack allows a Reflex save for half damage, you take no damage on a successful save.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# fire-storm]]Fire Storm
@@ -631,7 +631,7 @@ Effect
 **Saving Throw:** Reflex half; Spell Resistance yes 
 Description 
 When a fire storm spell is cast, the whole area is shot through with sheets of roaring flame. The raging flames do not harm natural vegetation, ground cover, and any plant creatures in the area that you wish to exclude from damage. Any other creature within the area takes 1d6 points of fire damage per caster level (maximum 20d6). Creatures that fail their Reflex save catch on fire, taking 4d6 points of fire damage each round until the flames are extinguished. Extinguishing the flames is a full-round action that requires a DC 20 Reflex save.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# fire-trap]]Fire Trap
@@ -653,7 +653,7 @@ A fire trapped item cannot have a second closure or warding spell placed on it. 
 You can use the fire trapped object without discharging it, as can any individual to whom the object was specifically attuned when cast.
 Attuning a fire trapped object to an individual usually involves setting a password that you can share with friends.
 Magic traps such as fire trap are hard to detect and disable. A rogue (only) can use the Perception skill to find a fire trap and Disable Device to thwart it. The DC in each case is 25 + spell level (DC 27 for a druid’s fire trap or DC 29 for the arcane version).
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# flame-arrow]]Flame Arrow
@@ -669,7 +669,7 @@ Magic traps such as fire trap are hard to detect and disable. A rogue (only) can
 **Saving Throw:** none; Spell Resistance no 
  
 You turn ammunition (such as arrows, bolts, shuriken, and stones) into fiery projectiles. Each piece of ammunition deals an extra 1d6 points of fire damage to any target it hits. A flaming projectile can easily ignite a flammable object or structure, but it won’t ignite a creature it strikes.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# flame-blade]]Flame Blade
@@ -687,7 +687,7 @@ You turn ammunition (such as arrows, bolts, shuriken, and stones) into fiery pro
 A 3-foot-long, blazing beam of red-hot fire springs forth from your hand. You wield this blade-like beam as if it were a scimitar. Attacks with the flame blade are melee touch attacks. The blade deals 1d8 points of fire damage +1 point per two caster levels (maximum +10).
 Since the blade is immaterial, your Strength modifier does not apply to the damage. A flame blade can ignite combustible materials such as parchment, straw, dry sticks, and cloth.
 The spell does not function underwater.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# flame-strike]]Flame Strike
@@ -705,7 +705,7 @@ The spell does not function underwater.
 A flame strike produces a vertical column of divine fire roaring downward.
 The spell deals 1d6 points of damage per caster level (maximum 15d6).
 Half the damage is fire damage, but the other half results directly from divine power and is therefore not subject to being reduced by resistance to fire-based attacks.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# flaming-sphere]]Flaming Sphere
@@ -722,7 +722,7 @@ Half the damage is fire damage, but the other half results directly from divine 
  
 A burning globe of fire rolls in whichever direction you point and burns those it strikes. It moves 30 feet per round. As part of this movement, it can ascend or jump up to 30 feet to strike a target. If it enters a space with a creature, it stops moving for the round and deals 3d6 points of fire damage to that creature, though a successful Reflex save negates that damage. A flaming sphere rolls over barriers less than 4 feet tall. It ignites flammable substances it touches and illuminates the same area as a torch would.
 The sphere moves as long as you actively direct it (a move action for you); otherwise, it merely stays at rest and burns. It can be extinguished by any means that would put out a normal fire of its size. The surface of the sphere has a spongy, yielding consistency and so does not cause damage except by its flame. It cannot push aside unwilling creatures or batter down large obstacles. A flaming sphere winks out if it exceeds the spell’s range.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# flare]]Flare
@@ -738,7 +738,7 @@ The sphere moves as long as you actively direct it (a move action for you); othe
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
  
 This cantrip creates a burst of light. If you cause the light to burst directly in front of a single creature, that creature is dazzled for 1 minute unless it makes a successful Fortitude save. Sightless creatures, as well as creatures already dazzled, are not affected by flare.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# flesh-to-stone]]Flesh to Stone
@@ -755,7 +755,7 @@ This cantrip creates a burst of light. If you cause the light to burst directly 
  
 The subject, along with all its carried gear, turns into a mindless, inert statue. If the statue resulting from this spell is broken or damaged, the subject (if ever returned to its original state) has similar damage or deformities. The creature is not dead, but it does not seem to be alive either when viewed with spells such as deathwatch.
 Only creatures made of flesh are affected by this spell.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# floating-disk]]Floating Disk
@@ -773,7 +773,7 @@ Only creatures made of flesh are affected by this spell.
 You create a slightly concave, circular plane of force that follows you about and carries loads for you. The disk is 3 feet in diameter and 1 inch deep at its center. It can hold 100 pounds of weight per caster level.
 If used to transport a liquid, its capacity is 2 gallons. The disk floats approximately 3 feet above the ground at all times and remains level. It floats along horizontally within spell range and will accompany you at a rate of no more than your normal speed each round. If not otherwise directed, it maintains a constant interval of 5 feet between itself and you. The disk winks out of existence when the spell duration expires.
 The disk also winks out if you move beyond its range or try to take the disk more than 3 feet away from the surface beneath it. When the disk winks out, whatever it was supporting falls to the surface beneath it.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# fly]]Fly
@@ -790,7 +790,7 @@ The disk also winks out if you move beyond its range or try to take the disk mor
  
 The subject can fly at a speed of 60 feet (or 40 feet if it wears medium or heavy armor, or if it carries a medium or heavy load). It can ascend at half speed and descend at double speed, and its maneuverability is good. Using a fly spell requires only as much concentration as walking, so the subject can attack or cast spells normally. The subject of a fly spell can charge but not run, and it cannot carry aloft more weight than its maximum load, plus any armor it wears. The subject gains a bonus on Fly skill checks equal to half your caster level.
 Should the spell duration expire while the subject is still aloft, the magic fails slowly. The subject floats downward 60 feet per round for 1d6 rounds. If it reaches the ground in that amount of time, it lands safely. If not, it falls the rest of the distance, taking 1d6 points of damage per 10 feet of fall. Since dispelling a spell effectively ends it, the subject also descends safely in this way if the fly spell is dispelled, but not if it is negated by an antimagic field.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# fog-cloud]]Fog Cloud
@@ -808,7 +808,7 @@ Should the spell duration expire while the subject is still aloft, the magic fai
 A bank of fog billows out from the point you designate. The fog obscures all sight, including darkvision, beyond 5 feet. A creature within 5 feet has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker can’t use sight to locate the target).
 A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind (21+ mph) disperses the fog in 1 round.
 The spell does not function underwater.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# forbiddance]]Forbiddance 
@@ -837,7 +837,7 @@ Dispel magic does not dispel a forbiddance effect unless the dispeller’s level
 
 You can’t have multiple overlapping forbiddance effects. In such a case, the more recent effect stops at the boundary of the older effect. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -858,7 +858,7 @@ Creatures within the area are caught and contained unless they are too big to fi
 Like a wall of force spell, a forcecage resists dispel magic, but is vulnerable to a disintegrate spell, and can be destroyed by a sphere of annihilation or a rod of cancellation.
 Barred Cage: This version of the spell produces a 20-foot cube made of bands of force (similar to a wall of force spell) for bars. The bands are a half-inch wide, with half-inch gaps between them. Any creature capable of passing through such a small space can escape; others are confined. You can’t attack a creature in a barred cage with a weapon unless the weapon can fit between the gaps. Even against such weapons (including arrows and similar ranged attacks), a creature in the barred cage has cover. All spells and breath weapons can pass through the gaps in the bars.
 Windowless Cell: This version of the spell produces a 10-foot cube with no way in and no way out. Solid walls of force form its six sides.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# forceful-hand]]Forceful Hand 
@@ -870,7 +870,7 @@ Its combat maneuver bonus for grapple checks uses your caster level in place of 
 
 Directing the spell to a new target is a move action. Forceful hand prevents the opponent from moving closer to you without first succeeding on a bull rush attack, moving both the forceful hand and the target closer to you. The forceful hand can instead be directed to interpose itself, as interposing hand does. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -888,7 +888,7 @@ Directing the spell to a new target is a move action. Forceful hand prevents the
  
 This spell grants you a powerful sixth sense in relation to yourself or another. Once foresight is cast, you receive instantaneous warnings of impending danger or harm to the subject of the spell. You are never surprised or flat-footed. In addition, the spell gives you a general idea of what action you might take to best protect yourself and gives you a +2 insight bonus to AC and Reflex saves. This insight bonus is lost whenever you would lose a Dexterity bonus to AC.
 When another creature is the subject of the spell, you receive warnings about that creature. You must communicate what you learn to the other creature for the warning to be useful, and the creature can be caught unprepared in the absence of such a warning. Shouting a warning, yanking a person back, and even telepathically communicating (via an appropriate spell) can all be accomplished before some danger befalls the subject, provided you act on the warning without delay. The subject, however, does not gain the insight bonus to AC and Reflex saves.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# form-of-the-dragon-i]]Form of the Dragon I
@@ -914,7 +914,7 @@ Bronze dragon: 60-foot line of electricity, resist electricity 20, swim 60 feet
 Copper dragon: 60-foot line of acid, resist acid 20, spider climb (always active) 
 Gold dragon: 30-foot cone of fire, resist fire 20, swim 60 feet 
 Silver dragon: 30-foot cone of cold, resist cold 30, vulnerability to fire 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# form-of-the-dragon-ii]]Form of the Dragon II
@@ -922,7 +922,7 @@ Silver dragon: 30-foot cone of cold, resist cold 30, vulnerability to fire
 **School:** transmutation (polymorph); Level sorcerer/wizard 7 
 Description 
 This spell functions as form of the dragon I except that it also allows you to assume the form of a Large chromatic or metallic dragon. You gain the following abilities: a +6 enhancement bonus to Strength, a +4 enhancement bonus to Constitution, a +6 natural armor bonus, fly 90 feet (poor), darkvision 60 feet, a breath weapon, DR ./magic, and resistance to one element. You also gain one bite (2d6), two claws (1d8), two wing attacks (1d6), and one tail slap attack (1d8). You can only use the breath weapon twice per casting of this spell, and you must wait 1d4 rounds between uses. All breath weapons deal 8d8 points of damage and allow a Reflex save for half damage. Line breath weapons increase to 80-foot lines and cones increase to 40-foot cones.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# form-of-the-dragon-iii]]Form of the Dragon III
@@ -931,7 +931,7 @@ This spell functions as form of the dragon I except that it also allows you to a
 Description 
 This spell functions as form of the dragon I except that it also allows you to assume the form of a Huge chromatic or metallic dragon. You gain the following abilities: a +10 enhancement bonus to Strength, a +8 enhancement bonus to Constitution, a +8 natural armor bonus, fly 120 feet (poor), blindsense 60 feet, darkvision 120 feet, a breath weapon, 
 DR 1./magic, frightful presence (DC equal to the DC for this spell), and immunity to one element (of the same type form of the dragon I grants resistance to). You also gain one bite (2d8), two claws (2d6), two wing attacks (1d8), and one tail slap attack (2d6). You can use the breath weapon as often as you like, but you must wait 1d4 rounds between uses. All breath weapons deal 12d8 points of damage and allow a Reflex save for half damage. Line breath weapons increase to 100-foot lines and cones increase to 50-foot cones.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# foxs-cunning]]Fox’s Cunning
@@ -948,7 +948,7 @@ DR 1./magic, frightful presence (DC equal to the DC for this spell), and immunit
  
 The transmuted creature becomes smarter. The spell grants a +4 enhancement bonus to Intelligence, adding the usual benefits to 
 Intelligence-based skill checks and other uses of the Intelligence modifier. Wizards (and other spellcasters who rely on Intelligence) affected by this spell do not gain any additional bonus spells for the increased Intelligence, but the save DCs for spells they cast while under this spell’s effect do increase. This spell doesn’t grant extra skill points.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# foxs-cunning-mass]]Fox’s Cunning , Mass
@@ -959,7 +959,7 @@ Intelligence-based skill checks and other uses of the Intelligence modifier. Wiz
 **Target:** one creature/level, no two of which can be more than 30 ft. apart 
  
 This spell functions like fox’s cunning, except that it affects multiple creatures.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# freedom]]Freedom
@@ -976,7 +976,7 @@ This spell functions like fox’s cunning, except that it affects multiple creat
  
 The subject is freed from spells and effects that restrict its movement, including binding, entangle, grappling, imprisonment, maze, paralysis, petrification, pinning, sleep, slow, stunning, temporal stasis, and web.
 To free a creature from imprisonment or maze, you must know its name and background, and you must cast this spell at the spot where it was entombed or banished into the maze.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# freedom-of-movement]]Freedom of Movement
@@ -993,7 +993,7 @@ To free a creature from imprisonment or maze, you must know its name and backgro
  
 This spell enables you or a creature you touch to move and attack normally for the duration of the spell, even under the influence of magic that usually impedes movement, such as paralysis, solid fog, slow, and web. All combat maneuver checks made to grapple the target automatically fail. The subject automatically succeeds on any combat maneuver checks and Escape Artist checks made to escape a grapple or a pin.
 The spell also allows the subject to move and attack normally while underwater, even with slashing weapons such as axes and swords or with bludgeoning weapons such as flails, hammers, and maces, provided that the weapon is wielded in the hand rather than hurled. The freedom of movement spell does not, however, allow water breathing.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# freezing-sphere]]Freezing Sphere 
@@ -1014,7 +1014,7 @@ Creatures that were swimming on the surface of targeted body of water become tra
 
 You can refrain from firing the globe after completing the spell, if you wish. Treat this as a touch spell for which you are holding the charge. You can hold the charge for as long as 1 round per level, at the end of which time the freezing sphere bursts centered on you (and you receive no saving throw to resist its effect). Firing the globe in a later round is a standard action. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -1033,7 +1033,7 @@ You can refrain from firing the globe after completing the spell, if you wish. T
 The subject and all its gear become insubstantial, misty, and translucent.
 Its material armor (including natural armor) becomes worthless, though its size, Dexterity, deflection bonuses, and armor bonuses from force effects still apply. The subject gains damage reduction 1./ magic and becomes immune to poison and critical hits. It can’t attack or cast spells with verbal, somatic, material, or focus components while in gaseous form. This does not rule out the use of certain spells that the subject may have prepared using the feats Silent Spell, Still Spell, and Eschew Materials. The subject also loses supernatural abilities while in gaseous form. If it has a touch spell ready to use, that spell is discharged harmlessly when the gaseous form spell takes effect.
 A gaseous creature can’t run, but it can fly at a speed of 10 feet and it automatically succeeds on all Fly skill checks. It can pass through small holes or narrow openings, even mere cracks, with all it was wearing or holding in its hands, as long as the spell persists. The creature is subject to the effects of wind, and it can’t enter water or other liquid. It also can’t manipulate objects or activate items, even those carried along with its gaseous form. Continuously active items remain active, though in some cases their effects may be moot.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# gate]]Gate 
@@ -1070,7 +1070,7 @@ Failure to fulfill the promise to the letter results in your being subjected to 
 
 Note: When you use a calling spell such as gate to call an air, chaotic, earth, evil, fire, good, lawful, or water creature, it becomes a spell of that type. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -1092,7 +1092,7 @@ The geased creature must follow the given instructions until the geas is complet
 If the instructions involve some open-ended task that the recipient cannot complete through his own actions, the spell remains in effect for a maximum of 1 day per caster level. A clever recipient can subvert some instructions.
 If the subject is prevented from obeying the lesser geas for 24 hours, it takes a –2 penalty to each of its ability scores. Each day, another –2 penalty accumulates, up to a total of –8. No ability score can be reduced to less than 1 by this effect. The ability score penalties are removed 24 hours after the subject resumes obeying the lesser geas.
 A lesser geas (and all ability score penalties) can be ended by break enchantment, limited wish, remove curse, miracle, or wish. Dispel magic does not affect a lesser geas.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# geas-quest]]Geas/Quest
@@ -1109,7 +1109,7 @@ This spell functions similarly to lesser geas, except that it affects a creature
 If the subject is prevented from obeying the gea./quest for 24 hours, it takes a –3 penalty to each of its ability scores. Each day, another –3 penalty accumulates, up to a total of –12. No ability score can be reduced to less than 1 by this effect. The ability score penalties are removed 24 hours after the subject resumes obeying the gea./quest.
 A remove curse spell ends a gea./quest spell only if its caster level is at least two higher than your caster level. Break enchantment does not end a gea./quest, but limited wish, miracle, and wish do.
 Bards, sorcerers, and wizards usually refer to this spell as geas, while clerics call the same spell quest.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# gentle-repose]]Gentle Repose
@@ -1127,7 +1127,7 @@ Bards, sorcerers, and wizards usually refer to this spell as geas, while clerics
 You preserve the remains of a dead creature so that they do not decay.
 Doing so effectively extends the time limit on raising that creature from the dead (see raise dead). Days spent under the influence of this spell don’t count against the time limit. Additionally, this spell makes transporting a fallen comrade more pleasant.
 The spell also works on severed body parts and the like.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# ghost-sound]]Ghost Sound
@@ -1145,7 +1145,7 @@ The spell also works on severed body parts and the like.
 Ghost sound allows you to create a volume of sound that rises, recedes, approaches, or remains at a fixed place. You choose what type of sound ghost sound creates when casting it and cannot thereafter change the sound’s basic character.
 The volume of sound created depends on your level. You can produce as much noise as four normal humans per caster level (maximum twenty humans). Thus, talking, singing, shouting, walking, marching, or running sounds can be created. The noise a ghost sound spell produces can be virtually any type of sound within the volume limit. A horde of rats running and squeaking is about the same volume as eight humans running and shouting. A roaring lion is equal to the noise from 16 humans, while a roaring dragon is equal to the noise from 32 humans. Anyone who hears a ghost sound receives a Will save to disbelieve.
 Ghost sound can enhance the effectiveness of a silent image spell.Ghost sound can be made permanent with a permanency spell.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# ghoultouch]]Ghoultouch
@@ -1162,7 +1162,7 @@ Ghost sound can enhance the effectiveness of a silent image spell.Ghost sound ca
  
 Imbuing you with negative energy, this spell allows you to paralyze a single living humanoid for the duration of the spell with a successful melee touch attack.
 Additionally, the paralyzed subject exudes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become sickened (Fortitude negates). A neutralize poison spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# giant-form-i]]Giant Form I
@@ -1177,7 +1177,7 @@ Effect
 **Duration:** 1 min/level (D) 
 Description 
 When you cast this spell you can assume the form of any Large creature of the giant type. You gain the following abilities: a +6 enhancement bonus to Strength, a –2 penalty to Dexterity, a +4 enhancement bonus to Constitution, a +4 natural armor bonus, low-light vision, and a +10 foot enhancement bonus to your speed. If the form you assume has any of the following abilities, you gain the listed ability: darkvision 60 feet, rend (2d6 damage), regeneration 5, rock catching, and rock throwing (range 60 feet, 2d6 damage). If the creature has immunity or resistance to any elements, you gain resistance 20 to those elements. If the creature has vulnerability to an element, you gain that vulnerability.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# giant-form-ii]]Giant Form II
@@ -1185,7 +1185,7 @@ When you cast this spell you can assume the form of any Large creature of the gi
 **School:** Transmutation (polymorph); Level sorcerer/wizard 8 
 Description 
 This spell functions as giant form I except that it also allows you to assume the form of any Huge creature of the giant type. You gain the following abilities: a +8 enhancement bonus to Strength, a –2 penalty to Dexterity, a +6 enhancement bonus to Constitution, a +6 natural armor bonus, low-light vision, and a +10 foot enhancement bonus to your speed. If the form you assume has any of the following abilities, you gain the listed ability: swim 60 feet, darkvision 60 feet, rend (2d8 damage), regeneration 5, rock catching, and rock throwing (range 120 feet, 2d10 damage). If the creature has immunity or resistance to one element, you gain that immunity or resistance. If the creature has vulnerability to an element, you gain that vulnerability.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# giant-vermin]]Giant Vermin 
@@ -1209,7 +1209,7 @@ Any giant vermin created by this spell do not attempt to harm you, but your cont
 ||18th–19th|| Gargantuan||
 ||20th or higher|| Colossal||
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -1227,7 +1227,7 @@ Any giant vermin created by this spell do not attempt to harm you, but your cont
 Your speech becomes fluent and more believable. You gain a +20 bonus on Bluff checks made to convince another of the truth of your words.
 This bonus doesn’t apply to other uses of the Bluff skill, such as feinting in combat, creating a diversion to hide, or communicating a hidden message via innuendo.
 If a magical effect is used against you that would detect your lies or force you to speak the truth, the user of the effect must succeed on a caster level check (1d20 + caster level) against a DC of 15 + your caster level to succeed. Failure means the effect does not detect your lies or force you to speak only the truth.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# glitterdust]]Glitterdust
@@ -1244,7 +1244,7 @@ Effect
 Description 
 A cloud of golden particles covers everyone and everything in the area, causing creatures to become blinded and visibly outlining invisible things for the duration of the spell. All within the area are covered by the dust, which cannot be removed and continues to sparkle until it fades. Each round at the end of their turn blinded creatures may attempt new saving throws to end the blindness effect.
 Any creature covered by the dust takes a –40 penalty on Stealth checks.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# globe-of-invulnerability]]Globe of Invulnerability
@@ -1252,7 +1252,7 @@ Any creature covered by the dust takes a –40 penalty on Stealth checks.
 **School:** abjuration; Level sorcerer/wizard 6 
  
 This spell functions like lesser globe of invulnerability, except that it also excludes 4th-level spells and spell-like effects.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# globe-of-invulnerability-lesser]]Globe of Invulnerability, Lesser
@@ -1270,7 +1270,7 @@ This spell functions like lesser globe of invulnerability, except that it also e
 An immobile, faintly shimmering magical sphere surrounds you and excludes all spell effects of 3rd level or lower. The area or effect of any such spells does not include the area of the lesser globe of invulnerability. Such spells fail to affect any target located within the globe. Excluded effects include spell-like abilities and spells or spell-like effects from items. Any type of spell, however, can be cast through or out of the magical globe. Spells of 4th level and higher are not affected by the globe, nor are spells already in effect when the globe is cast. The globe can be brought down by a targeted dispel magic spell, but not by an area dispel magic. You can leave and return to the globe without penalty.
 Note that spell effects are not disrupted unless their effects enter the globe, and even then they are merely suppressed, not dispelled.
 If a given spell has more than one level depending on which character class is casting it, use the level appropriate to the caster to determine whether lesser globe of invulnerability stops it.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# glyph-of-warding]]Glyph of Warding 
@@ -1301,7 +1301,7 @@ Depending on the version selected, a glyph either blasts the intruder or activat
 
 If the spell has a target, it targets the intruder. If the spell has an area or an amorphous effect, the area or effect is centered on the intruder. If the spell summons creatures, they appear as close as possible to the intruder and attack. Saving throws and spell resistance operate as normal, except that the DC is based on the level of the spell stored in the glyph. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -1312,7 +1312,7 @@ This spell functions like glyph of warding, except that a greater blast glyph de
 
 Material Component: You trace the glyph with incense, which must first be sprinkled with powdered diamond worth at least 400 gp. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -1329,7 +1329,7 @@ Targets 2d4 fresh berries touched
 **Saving Throw:** none; Spell Resistance yes 
  
 Casting goodberry upon a handful of freshly picked berries makes 2d4 of them magical. You (as well as any other druid of 3rd or higher level) can immediately discern which berries are affected. Each transmuted berry provides nourishment as if it were a normal meal for a Medium creature. The berry also cures 1 point of damage when eaten, subject to a maximum of 8 points of such curing in any 24-hour period.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# good-hope]]Good Hope
@@ -1346,7 +1346,7 @@ Targets one living creature/level, no two of which may be more than 30 ft. apart
  
 This spell instills powerful hope in the subjects. Each affected creature gains a +2 morale bonus on saving throws, attack rolls, ability checks, skill checks, and weapon damage rolls.
 Good hope counters and dispels crushing despair.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# grasping-hand]]Grasping Hand 
@@ -1356,7 +1356,7 @@ This spell functions as interposing hand, except that it can also grapple one op
 
 The grasping hand can instead be directed to bull rush a target, using the same bonuses outlined above, or it can be directed to interpose itself, as interposing hand does. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -1378,12 +1378,12 @@ The spell can also be used to create a greasy coating on an item.
 Material objects not in use are always affected by this spell, while an object wielded or employed by a creature requires its bearer to make a 
 Reflex saving throw to avoid the effect. If the initial saving throw fails, the creature immediately drops the item. A saving throw must be made in each round that the creature attempts to pick up or use the greased item.
 A creature wearing greased armor or clothing gains a +10 circumstance bonus on Escape Artist checks and on their combat maneuver bonus in regards to being grappled and checks made to escape a grapple.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# greater-spell-name]]Greater (Spell Name) 
 Any spell whose name begins with greater is alphabetized in this chapter according to the spell name. Thus, the description of a greater spell appears near the description of the spell on which it is based. Spell chains that have greater spells in them include those based on the spells arcane sight, command, dispel magic, glyph of warding, invisibility, magic fang, magic weapon, planar ally, planar binding, polymorph, prying eyes, restoration, scrying, shadow conjuration, shadow evocation, shout, and teleport.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# guards-and-wards]]Guards and Wards 
@@ -1418,7 +1418,7 @@ In addition, you can place your choice of one of the following five magical effe
 
 The whole warded area radiates strong magic of the abjuration school. A dispel magic cast on a specific effect, if successful, removes only that effect. A successful Mage’s disjunction destroys the entire guards and wards effect. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -1435,7 +1435,7 @@ The whole warded area radiates strong magic of the abjuration school. A dispel m
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
  
 This spell imbues the subject with a touch of divine guidance. The creature gets a +1 competence bonus on a single attack roll, saving throw, or skill check. It must choose to use the bonus before making the roll to which it applies.
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 
@@ -1469,5 +1469,5 @@ In addition to the effects noted, a gust of wind can do anything that a sudden b
 
 //Gust of wind// can be made permanent with a permanency spell. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
