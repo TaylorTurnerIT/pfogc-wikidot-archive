@@ -100,7 +100,7 @@ This light armor is typically made from the  hide, bones, and thick scales of 
 
 The suit includes gauntlets.  
 
-++++ [[#shield-heavy]]Shield, Heavy, Wooden or Steel 
+++++ [[# shield-heavy]]Shield, Heavy, Wooden or Steel 
 
 You strap a shield to your  forearm and grip it with your hand. A heavy shield is so heavy  that you can’t use your shield hand for anything else.  Wooden or Steel 
 
@@ -110,7 +110,7 @@ You strap a shield to your  forearm and grip it with your hand. A heavy shield
 
 For the purpose of penalties  on attack rolls, treat a heavy shield as a one-handed  weapon. If you use your shield as a weapon, you lose its AC  bonus until your next action (usually until the next round).  An enhancement bonus on a shield does not improve the  effectiveness  of a shield bash made with it, but the shield  can be made into a magic weapon in its own right.  
 
-++++ [[shield-light]]Shield, Light, Wooden or Steel 
+++++ [[# shield-light]]Shield, Light, Wooden or Steel 
 
 You strap a shield to  your forearm and grip it with your hand. A light shield’s  weight lets you carry other items in that hand, although  you cannot use weapons with it.  
 
