@@ -100,7 +100,7 @@ This light armor is typically made from the  hide, bones, and thick scales of 
 
 The suit includes gauntlets.  
 
-++++ [[shield-heavy]]Shield, Heavy, Wooden or Steel 
+++++ [[#shield-heavy]]Shield, Heavy, Wooden or Steel 
 
 You strap a shield to your  forearm and grip it with your hand. A heavy shield is so heavy  that you can’t use your shield hand for anything else.  Wooden or Steel 
 
