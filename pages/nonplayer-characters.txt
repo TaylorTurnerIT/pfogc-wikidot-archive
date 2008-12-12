@@ -16,8 +16,8 @@ The first step in making an NPC is to determine its basic role in your campaign.
 [[div style="float:right; padding: 0 2%"]]
 ++ [[# table-14-6-npc-ability-scores]]Table 14–6: NPC Ability Scores
 
-||~ Ability||||~ Melee NPC||||~ Ranged NPC||||~ Divine NPC||||~ Arcane NPC||||~ Skill NPC||
-||~ Score||~ Basic||~ Heroic||~ Basic||~ Heroic||~ Basic||~ Heroic||~ Basic||~ Heroic||~ Basic||~ Heroic||
+|| ||||~ Melee NPC||||~ Ranged NPC||||~ Divine NPC||||~ Arcane NPC||||~ Skill NPC||
+||~ AbilityScore||~ Basic||~ Heroic||~ Basic||~ Heroic||~ Basic||~ Heroic||~ Basic||~ Heroic||~ Basic||~ Heroic||
 ||Strength||13||15||11||13||10||12||8||8||10||12||
 ||Dexterity||11||13||13||15||8||8||12||14||12||14||
 ||Constitution||12||14||12||14||12||14||10||12||11||13||
@@ -28,8 +28,7 @@ The first step in making an NPC is to determine its basic role in your campaign.
 
 ++ [[# table-14-7-racial-ability-adjustments]]Table 14–7: Racial Ability Adjustments
 
-||~ Ability||~ ||~ ||~ ||~ ||~ ||~ ||~ ||
-||~ Score||~ Dwarf||~ Elf||~ Gnome||~ Half-Elf^^1^^||~ Half-Orc||~ Halfling||~ Human^^1^^||
+||~ Ability Score||~ Dwarf||~ Elf||~ Gnome||~ Half-Elf^^1^^||~ Half-Orc||~ Halfling||~ Human^^1^^||
 ||Strength||—||—||–2||—||+2||–2||—||
 ||Dexterity||—||+2||—||—||—||+2||—||
 ||Constitution||+2||–2||+2||—||—||—||—||
@@ -52,8 +51,7 @@ Once the character’s basic concept has been determined, its ability scores mus
 [[div style="float:right;  padding: 0 2%"]]
 ++  [[# table-14-8-npc-skill-selections]]Table 14–8: NPC Skill Selections
 
-||~ PC||~ Skill||~ NPC||~ Skill||
-||~ Class||~ Selections^^1^^||~ Class||~ Selections^^1^^||
+||~ PC|Class||~ Skill Selections^^1^^||~ NPC Class||~ Skill Selections^^1^^||
 ||[[[Barbarian]]]||4 + Int Mod||Adept||2 + Int Mod||
 ||[[[Bard]]]||6 + Int Mod||Aristocrat||4 + Int Mod||
 ||[[[Cleric]]]||2 + Int Mod||Commoner||2 + Int Mod||
