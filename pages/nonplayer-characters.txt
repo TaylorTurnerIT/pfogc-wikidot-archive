@@ -54,17 +54,17 @@ Once the character’s basic concept has been determined, its ability scores mus
 
 ||~ PC||~ Skill||~ NPC||~ Skill||
 ||~ Class||~ Selections^^1^^||~ Class||~ Selections^^1^^||
-||Barbarian||4 + Int Mod||Adept||2 + Int Mod||
-||Bard||6 + Int Mod||Aristocrat||4 + Int Mod||
-||Cleric||2 + Int Mod||Commoner||2 + Int Mod||
-||Druid||4 + Int Mod||Expert||6 + Int Mod||
-||Fighter||2 + Int Mod||Warrior||2 + Int Mod||
-||Monk||4 + Int Mod|| || ||
-||Paladin||2 + Int Mod|| || ||
-||Ranger||6 + Int Mod|| || ||
-||Rogue||8 + Int Mod|| || ||
-||Sorcerer||2 + Int Mod|| || ||
-||Wizard||2 + Int Mod|| || ||
+||[[[Barbarian]]]||4 + Int Mod||Adept||2 + Int Mod||
+||[[[Bard]]]||6 + Int Mod||Aristocrat||4 + Int Mod||
+||[[[Cleric]]]||2 + Int Mod||Commoner||2 + Int Mod||
+||[[[Druid]]]||4 + Int Mod||Expert||6 + Int Mod||
+||[[[Fighter]]]||2 + Int Mod||Warrior||2 + Int Mod||
+||[[Monk]]]||4 + Int Mod|| || ||
+||[[[Paladin]]]||2 + Int Mod|| || ||
+||[[[Ranger]]]||6 + Int Mod|| || ||
+||[[[Rogue]]]||8 + Int Mod|| || ||
+||[[[Sorcerer]]]||2 + Int Mod|| || ||
+||[[[Wizard]]]||2 + Int Mod|| || ||
 ||||||||^^1^^ Humans receive one additional skill selection.||
 [[/div]]
 Total up the number of skills ranks possessed by the character and assign them normally. For simple skill generation, refer to Table 14–8 to determine the total number of skill selections the NPC possesses. After selecting that number of skills, mostly from the class skills lists of the NPC’s class, the NPC receives a number of ranks in each skill equal to his level. 
