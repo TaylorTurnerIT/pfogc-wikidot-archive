@@ -1,4 +1,5 @@
 title:Spell Lists And Domains
+parent:main
 [[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[spell-lists#bard-spells|BARD SPELLS]]]
 * [[[spell-lists#bard-0|0-Level Bard Spells]]]
