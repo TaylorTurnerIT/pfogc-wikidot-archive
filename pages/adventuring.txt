@@ -245,6 +245,7 @@ A single 5-foot square of green slime deals 1d6 points of Constitution damage pe
 
 **Phosphorescent Fungus (No CR):** This strange underground fungus grows in clumps that look almost like stunted shrubbery. It gives off a soft violet glow that illuminates underground caverns and passages as well as a candle does. Rare patches of fungus illuminate as well as a torch does. 
 
+[[[Main]]] » [[[Adventuring Index]]] » Adventuring 
 ----
 + [[# traps]]TRAPS 
 
@@ -394,7 +395,7 @@ Some traps include optional features that can make them considerably more deadly
 
 **Touch Attack:** This feature applies to any trap that needs only a successful touch attack (melee or ranged) to hit. 
 
-+ [[# sample-traps]]SAMPLE TRAPS 
+++ [[# sample-traps]]SAMPLE TRAPS 
 
 The costs listed for mechanical traps are market prices; those for magic traps are raw material costs. 
 
@@ -834,6 +835,8 @@ Once you know the Challenge Rating of a trap, determine the Craft (trapmaking) D
 
 **Making the Checks:** To determine how much progress a character makes on building a trap each week, that character makes a Craft (trapmaking) check. See the Craft skill description for details on Craft checks and the circumstances that can affect them. 
 ~~~~
+
+[[[Main]]] » [[[Adventuring Index]]] » Adventuring 
 ----
 + [[# wilderness]]WILDERNESS 
 
