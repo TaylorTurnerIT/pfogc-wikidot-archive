@@ -1306,6 +1306,8 @@ If a city has main thoroughfares, they are lined with lanterns hanging at a heig
 
 Alleys can be dark places even in daylight, thanks to the shadows of the tall buildings that surround them. A dark alley in daylight is rarely dark enough to afford true concealment, but it can lend a +2 circumstance bonus on Stealth checks. 
 
+[[[Main]]] » [[[Adventuring Index]]] » Adventuring 
+----
 + [[# weather]]Weather 
 
 Weather can play an important role in an adventure. 
