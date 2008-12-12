@@ -98,7 +98,7 @@ parent:main
 [[[spells#confusion-lesser|Confusion, Lesser]]]
 [[[spells#consecrate|Consecrate]]]
 [[[spells#contact-other-plane|Contact Other Plane]]]
-[[[spells#contagion|contagion]]]
+[[[spells#contagion|Contagion]]]
 [[[spells#contingency|Contingency]]]
 [[[spells#continual-flame|Continual Flame]]]
 [[[spells#control-plants|Control Plants]]]
@@ -124,7 +124,7 @@ parent:main
 [[[spells#curse-water|Curse Water]]]
 ++ Spells (D)
 [[[spells#dancing-lights|Dancing Lights]]]
-[[[spells#darknes|Darknes]]]
+[[[spells#darknes|Darkness]]]
 [[[spells#darkvision|Darkvision]]]
 [[[spells#daylight|Daylight]]]
 [[[spells#daze|Daze]]]
