@@ -10,7 +10,7 @@ You can keep your balance while traversing narrow or treacherous surfaces. You c
 ||7–11 inches wide|| 10||
 ||2–6 inches wide|| 15||
 ||Less than 2 inches wide|| 20||
-||||1 No Acrobatics check is needed to move across these surfaces unless the modifiers increase the DC to 10 or higher.||
+||||^^1^^ No Acrobatics check is needed to move across these surfaces unless the modifiers increase the DC to 10 or higher.||
 
 This skill can also be used to move past or through opponents without provoking an attack of opportunity. You must make one check per opponent. If you fail your check when moving past an opponent, you continue to move but provoke an attack of opportunity as normal. If you fail your check when moving through an opponent’s square, your movement ends  before you enter the opponent’s space and you provoke an attack of opportunity as normal. 
 
