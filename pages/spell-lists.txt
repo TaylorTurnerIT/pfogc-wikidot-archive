@@ -33,7 +33,7 @@ Will saves against sleep.
 ++ [[# bard-1]]1st-Level Bard Spells 
 **Alarm:** Wards an area for 2 hours/level. 
 **Animate Rope^^S^^:** Makes a rope move at your command. 
-**Cause Fear:** One creature of 5 HD or less f lees for 1d4 rounds. 
+**Cause Fear:** One creature of 5 HD or less flees for 1d4 rounds. 
 **Charm Person:** Makes one person your friend. 
 **Comprehend Languages:** You understand all spoken and written languages. 
 **Cure Light Wounds:** Cures 1d8 damage +1/level (max +5). 
@@ -107,12 +107,12 @@ Will saves against sleep.
 **Deep Slumber:** Puts 10 HD of creatures to sleep. 
 **Dispel Magic:** Cancels magical spells and effects. 
 **Displacement:** Attacks miss subject 50% of the time. 
-**Fear:** Subjects within cone f lee for 1 round/level. 
-**Gaseous Form:** Subject becomes insubstantial and can f ly slowly. 
+**Fear:** Subjects within cone flee for 1 round/level. 
+**Gaseous Form:** Subject becomes insubstantial and can fy slowly. 
 **Geas, Lesser:** Commands subject of 7 HD or less. 
 **Glibness:** You gain +30 bonus on Bluff checks, and your lies can escape magical discernment. 
 **Good Hope:** Subjects gain +2 on attack rolls, damage rolls, saves, and checks. 
-**Haste:** One creature/level moves faster, +1 on attack rolls, AC, and Ref lex saves. 
+**Haste:** One creature/level moves faster, +1 on attack rolls, AC, and Reflex saves. 
 **Illusory Script^^MS^^:** Only intended reader can decipher. 
 **Invisibility Sphere:** Makes everyone within 10 ft. invisible. 
 **Major Image:** As silent image, plus sound, smell and thermal effects. 
@@ -123,8 +123,7 @@ Will saves against sleep.
 **Secret Page^^S^^:** Changes one page to hide its real content. 
 **See Invisibility:** Reveals invisible creatures or objects. 
 **Sepia Snake Sigil^^M^^:** Creates text symbol that immobilizes reader. 
-**Slow:** One subject/level takes only one action/round, –1 to AC, 
-Ref lex saves, and attack rolls. 
+**Slow:** One subject/level takes only one action/round, –1 to AC, Reflex saves, and attack rolls. 
 **Speak with Animals:** You can communicate with animals. 
 **Summon Monster III:** Calls extraplanar creature to fight for you. 
 **Tiny Hut^^S^^:** Creates shelter for 10 creatures. 
@@ -212,7 +211,7 @@ Ref lex saves, and attack rolls.
 **Bane:** Enemies take –1 on attack rolls and saves against fear. 
 **Bless:** Allies gain +1 on attack rolls and saves against fear. 
 **Bless Water^^M^^:** Makes holy water. 
-**Cause Fear:** One creature of 5 HD or less f lees for 1d4 rounds. 
+**Cause Fear:** One creature of 5 HD or less flees for 1d4 rounds. 
 **Command:** One subject obeys selected command for 1 round. 
 **Comprehend Languages:** You understand all spoken and written languages. 
 **Cure Light Wounds:** Cures 1d8 damage +1/level (max +5). 
@@ -225,14 +224,14 @@ Ref lex saves, and attack rolls.
 **Endure Elements:** Exist comfortably in hot or cold environments. 
 **Entropic Shield:** Ranged attacks against you have 20% miss chance. 
 **Hide from Undead:** Undead can’t perceive one subject/level. 
-**Inf lict Light Wounds:** Touch deals 1d8 damage +1/level (max +5). 
+**Inflict Light Wounds:** Touch deals 1d8 damage +1/level (max +5). 
 **Magic Stone:** Three stones gain +1 on attack, deal 1d6 +1 damage. 
 **Magic Weapon:** Weapon gains +1 bonus. 
 **Obscuring Mist:** Fog surrounds you. 
 **Protection from Chaos/Evil/Good/Law:** +2 to AC and saves, counter mind control, hedge out elementals and outsiders. 
 **Remove Fear:** Suppresses fear or gives +4 on saves against fear for one subject + one per four levels. 
 **Sanctuary:** Opponents can’t attack you, and you can’t attack. 
-**Shield of Faith:** Aura grants +2 or higher def lection bonus. 
+**Shield of Faith:** Aura grants +2 or higher deflection bonus. 
 **Summon Monster I:** Calls extraplanar creature to fight for you. 
 
 ++ [[# cleric-2]]2nd–Level Cleric Spells 
@@ -253,7 +252,7 @@ Ref lex saves, and attack rolls.
 **Find Traps:** Notice traps as a rogue does. 
 **Gentle Repose:** Preserves one corpse. 
 **Hold Person:** Paralyzes one humanoid for 1 round/level. 
-**Inf lict Moderate Wounds:** Touch attack, 2d8 damage +1/level (max +10). 
+**Inflict Moderate Wounds:** Touch attack, 2d8 damage +1/level (max +10). 
 **Make Whole:** Repairs an object. 
 **Owl’s Wisdom:** Subject gains +4 to Wis for 1 min./level. 
 **Remove Paralysis:** Frees one or more creatures from paralysis or slow effect. 
@@ -282,7 +281,7 @@ Ref lex saves, and attack rolls.
 **Dispel Magic:** Cancels spells and magical effects. 
 **Glyph of Warding^^MS^^:** Inscription harms those who pass it. 
 **Helping Hand^^S^^:** Ghostly hand leads subject to you. 
-**Inf lict Serious Wounds:** Touch attack, 3d8 damage +1/level (max +15). 
+**Inflict Serious Wounds:** Touch attack, 3d8 damage +1/level (max +15). 
 **Invisibility Purge:** Dispels invisibility within 5 ft./level. 
 **Locate Object:** Senses direction toward object (specific or type). 
 **Magic Circle against Chaos/Evil/Good/Law:** As protection spells, but 10-ft. radius and 10 min./level. 
@@ -300,7 +299,7 @@ Ref lex saves, and attack rolls.
 **Summon Monster III:** Calls extraplanar creature to f ight for you. 
 **Water Breathing:** Subjects can breathe underwater. 
 **Water Walk:** Subject treads on water as if solid. 
-**Wind Wall:** Def lects arrows, smaller creatures, and gases. 
+**Wind Wall:** Deflects arrows, smaller creatures, and gases. 
 
 ++ [[# cleric-4]]4th–Level Cleric Spells 
 **Air Walk:** Subject treads on air as if solid (climb at 45-degree angle). 
@@ -317,7 +316,7 @@ Ref lex saves, and attack rolls.
 **Giant Vermin^^S^^:** Turns centipedes, scorpions, or spiders into giant vermin. 
 **Holy Smite:** Harms and blinds evil creatures (1d8/2 levels). 
 **Imbue with Spell Ability:** Transfer spells to subject. 
-**Inf lict Critical Wounds:** Touch attack, 4d8 damage +1/level (max +20). 
+**Inflict Critical Wounds:** Touch attack, 4d8 damage +1/level (max +20). 
 **Magic Weapon, Greater:** +1 bonus/four levels (max +5). 
 **Neutralize Poison:** Immunizes subject against poison, detoxifies venom in or on subject. 
 **Order’s Wrath:** Harms and dazes chaotic creatures (1d8/2 levels). 
@@ -342,7 +341,7 @@ Ref lex saves, and attack rolls.
 **Disrupting Weapon:** Melee weapon destroys undead. 
 **Flame Strike:** Smites foes with divine fire (1d6/level damage). 
 **Hallow^^MS^^:** Designates location as holy. 
-**Inf lict Light Wounds, Mass:** Deals 1d8 damage +1/level to many creatures. 
+**Inflict Light Wounds, Mass:** Deals 1d8 damage +1/level to many creatures. 
 **Insect Plague:** Locust swarms attack creatures. 
 **Mark of Justice:** Designates action that will trigger curse on subject. 
 **Plane Shift^^F^^:** As many as eight subjects travel to another plane. 
@@ -376,7 +375,7 @@ Ref lex saves, and attack rolls.
 **Harm:** Deals 10 points/level damage to target. 
 **Heal:** Cures 10 points/level of damage, all diseases and mental conditions. 
 **Heroes’ Feast:** Food for one creature/level cures and grants combat bonuses. 
-**Inf lict Moderate Wounds, Mass:** Deals 2d8 damage +1/level to many creatures. 
+**Inflict Moderate Wounds, Mass:** Deals 2d8 damage +1/level to many creatures. 
 **Owl’s Wisdom, Mass:** As owl’s wisdom, affects one subject/ level. 
 **Planar Ally^^MS^^:** As lesser planar ally, but up to 12 HD. 
 **Summon Monster VI:** Calls extraplanar creature to fight for you. 
@@ -394,7 +393,7 @@ Ref lex saves, and attack rolls.
 **Dictum^^S^^:** Kills, paralyzes, slows, or deafens nonlawful subjects. 
 **Ethereal Jaunt^^S^^:** You become ethereal for 1 round/level. 
 **Holy Word^^S^^:** Kills, paralyzes, blinds, or deafens nongood subjects. 
-**Inf lict Serious Wounds, Mass:** Deals 3d8 damage +1/level to many creatures. 
+**Inflict Serious Wounds, Mass:** Deals 3d8 damage +1/level to many creatures. 
 **Refuge^^M^^:** Alters item to transport its possessor to you. 
 **Regenerate:** Subject’s severed limbs grow back, cures 4d8 damage +1/level (max +35). 
 **Repulsion:** Creatures can’t approach you. 
@@ -417,7 +416,7 @@ Ref lex saves, and attack rolls.
 **Fire Storm:** Deals 1d6/level fire damage. 
 **Holy Aura^^F^^:** +4 to AC, +4 resistance, and SR 25 against evil spells. 
 **Planar Ally, Greater^^MS^^:** As lesser planar ally, but up to 18 HD. 
-**Inf lict Critical Wounds, Mass:** Deals 4d8 damage +1/level to many creatures. 
+**Inflict Critical Wounds, Mass:** Deals 4d8 damage +1/level to many creatures. 
 **Shield of Law^^F^^:** +4 to AC, +4 resistance, and SR 25 against chaotic spells. 
 **Spell Immunity, Greater:** As spell immunity, but up to 8th-level spells. 
 **Summon Monster VIII:** Calls extraplanar creature to fight for you. 
@@ -536,10 +535,10 @@ Level Ability
 Caster 
 Level Ability
 **1st Destructive Smite (Su):** As a full-round action, you can make a single melee attack against an opponent with a bonus on damage equal to 1/2 your caster level (minimum 1). If the attack hits, all critical threats against the target are automatically confirmed for 1 round, including this attack.
-**2nd Inf lict Light Wounds (Sp):** You can cast inf lict light wounds 1/day per 2 caster levels you possess.
+**2nd Inflict Light Wounds (Sp):** You can cast inflict light wounds 1/day per 2 caster levels you possess.
 **4th Shatter (Sp):** You can cast shatter 1/day.
 **8th Aura of Destruction (Su):** You can emit a 30 ft. aura of destruction for a number of rounds per day equal to your caster level. All attacks made against targets inside this aura (including you) gain a bonus to damage equal to 1/2 your caster level and all critical threats are automatically confirmed. These rounds do not need to be consecutive.
-**12th Inf lict Critical Wounds (Sp):** You can cast inf lict critical wounds 3/day.
+**12th Inflict Critical Wounds (Sp):** You can cast inflict critical wounds 3/day.
 **16th Disintegrate (Sp):** You can cast disintegrate 1/day.
 **20th Implosion (Sp):** You can cast implosion 1/day. 
 
@@ -571,7 +570,7 @@ Level Ability
 **1st Fire Bolt (Su):** As a standard action, you can unleash a fire bolt targeting any foe within 30 feet as a ranged touch attack. The fire bolt deals 1d6 points of fire damage +1 for every two caster levels you possess.
 **2nd Burning Hands (Sp):** You can cast burning hands 1/day per 2 caster levels you possess.
 **4th Resist Energy (Sp):** You can cast resist energy 1/day, protecting against fire.
-**8th Crown of Flames (Su):** A crown of f lames can appear on your brow for a number of rounds per day equal to your caster level. While the crown of f lames is in effect, any adjacent foe striking you with a melee weapon takes 1d6 points of fire damage +1 per two caster levels you possess.
+**8th Crown of Flames (Su):** A crown of flames can appear on your brow for a number of rounds per day equal to your caster level. While the crown of flames is in effect, any adjacent foe striking you with a melee weapon takes 1d6 points of fire damage +1 per two caster levels you possess.
 **12th Wall of Fire (Sp):** You can cast wall of fire 3/day.
 **16th Fire Storm (Sp):** You can cast fire storm 1/day.
 **20th Elemental Swarm (Sp):** You can cast elemental swarm 1/day, summoning only fire creatures. 
@@ -704,7 +703,7 @@ Level Ability
 **1st Resistant Touch (Su):** You gain a +1 resistance bonus on saving throws. This bonus increases by +1 for every 5 levels you possess. As a standard action, you can touch an ally and grant them your resistance bonus for 1 minute. When you use this ability, you lose your resistance bonus granted by this ability for 1 minute.
 **2nd Sanctuary (Sp):** You can cast sanctuary 1/day per 2 caster levels you possess.
 **4th Shield Other (Sp):** You can cast shield other 1/day.
-**8th Aura of Protection (Su):** You can emit a 30-ft. aura of protection for a number of rounds per day equal to your caster level. You and your allies within this aura gain a +1 resistance bonus on all saving throws and a +1 def lection bonus to AC. These bonuses increase by +1 for every 4 caster levels you possess beyond 8th level. These rounds do not need to be consecutive.
+**8th Aura of Protection (Su):** You can emit a 30-ft. aura of protection for a number of rounds per day equal to your caster level. You and your allies within this aura gain a +1 resistance bonus on all saving throws and a +1 deflection bonus to AC. These bonuses increase by +1 for every 4 caster levels you possess beyond 8th level. These rounds do not need to be consecutive.
 **12th Spell Resistance (Sp):** You can cast spell resistance 1/ day.
 **16th Repulsion (Sp):** You can cast repulsion 1/day.
 **20th Prismatic Sphere (Sp):** You can cast prismatic sphere 1/ day. 
@@ -746,10 +745,10 @@ Level Ability
 Caster 
 Level Ability
 **1st Sun’s Touch (Su):** You can smite an undead creature as a melee touch attack, dealing 1d8 points of positive energy damage +1 for every two caster levels you possess. This touch has no effect on living creatures.
-**2nd Produce Flame (Sp):** You can cast produce f lame 1/day per 2 caster levels you possess.
+**2nd Produce Flame (Sp):** You can cast produce flame 1/day per 2 caster levels you possess.
 **4th Heat Metal (Sp):** You can cast heat metal 1/day.
 **8th Nimbus of Light (Su):** You can emit a 30-ft. nimbus of light for a number of rounds per day equal to your caster level. Undead within this radius take 1d8 points of positive energy damage +1 for every two caster levels you possess. Spells and spell-like abilities with the darkness descriptor are automatically dispelled if brought inside this nimbus. These rounds do not need to be consecutive. This nimbus has no effect on living creatures.
-**12th Flame Strike (Sp):** You can cast f lame strike 1/day.
+**12th Flame Strike (Sp):** You can cast flame strike 1/day.
 **16th Sunbeam (Sp):** You can cast sunbeam 1/day.
 **20th Prismatic Sphere (Sp):** You can cast prismatic sphere 1/ day. 
 
@@ -759,7 +758,7 @@ Level Ability
 **1st Dimensional Hop (Su):** You can teleport up to 10 feet per caster level per day as a swift action. This teleportation must be used in 5-foot increments and such movement does not provoke attacks of opportunity. You can bring other willing creatures with you, but you must expend an equal amount of distance for each creature brought with you.
 **2nd Expeditious Retreat (Sp):** You can cast expeditious retreat 1/day per 2 caster levels you possess.
 **4th Levitate (Sp):** You can cast levitate 1/day.
-**8th Flight (Su):** You can f ly at your base speed for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive. Your maneuverability while f lying in this manner is perfect, granting you a +8 racial bonus on Fly skill checks.
+**8th Flight (Su):** You can fly at your base speed for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive. Your maneuverability while flying in this manner is perfect, granting you a +8 racial bonus on Fly skill checks.
 **12th Dimension Door (Sp):** You can cast dimension door 3/ day.
 **16th Greater Teleport (Sp):** You can cast greater teleport 1/ day.
 **20th Astral Projection (Sp):** You can cast astral projection 1/ day. 
@@ -782,7 +781,7 @@ Level Ability
 **2nd Magic Weapon (Sp):** You can cast magic weapon 1/day per 2 caster levels you possess.
 **4th Spiritual Weapon (Sp):** You can cast spiritual weapon 1/day.
 **8th Weapon Master (Su):** You gain the use of one combat feat for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive and you can change the feat chosen each time you use this ability. You must meet the prerequisites to use these feats.
-**12th Flame Strike (Sp):** You can cast f lame strike 1/day.
+**12th Flame Strike (Sp):** You can cast flame strike 1/day.
 **16th Blade Barrier (Sp):** You can cast blade barrier 3/day.
 **20th Power Word Kill (Sp):** You can cast power word kill 1/ day. 
 
@@ -896,7 +895,7 @@ Level Ability
 **Stone Shape:** Sculpts stone into any shape. 
 **Summon Nature’s Ally III:** Calls creature to fight. 
 **Water Breathing:** Subjects can breathe underwater. 
-**Wind Wall:** Def lects arrows, smaller creatures, and gases. 
+**Wind Wall:** Deflects arrows, smaller creatures, and gases. 
 
 ++ [[# druid-4]]4th-Level Druid Spells 
 **Air Walk:** Subject treads on air as if solid (climb at 45-degree angle). 
@@ -1085,7 +1084,7 @@ Level Ability
 **Speak with Plants:** You can talk to normal plants and plant creatures. 
 **Spike Growth:** Creatures in area take 1d4 damage, may be slowed. 
 **Summon Nature’s Ally II:** Calls animal to fight for you. 
-**Wind Wall:** Def lects arrows, smaller creatures, and gases. 
+**Wind Wall:** Deflects arrows, smaller creatures, and gases. 
 
 ++ [[# ranger-3]]3rd-Level Ranger Spells 
 **Command Plants^^S^^:** Sway the actions of one or more plant creatures. 
@@ -1179,7 +1178,7 @@ Level Ability
 **Silent Image:** Creates minor illusion of your design. 
 **Ventriloquism:** Throws voice for 1 min./level. 
 +++ Necromancy 
-**Cause Fear:** One creature of 5 HD or less f lees for 1d4 rounds. 
+**Cause Fear:** One creature of 5 HD or less flees for 1d4 rounds. 
 **Chill Touch:** One touch/level deals 1d6 damage and possibly 1 Str damage. 
 **Ray of Enfeeblement:** Ray deals 1d6 +1 per two levels Str damage. 
 +++ Transmutation 
@@ -1280,7 +1279,7 @@ Level Ability
 **Fireball:** 1d6 damage per level, 20-ft. radius. 
 **Lightning Bolt:** Electricity deals 1d6/level damage. 
 **Tiny Hut^^S^^:** Creates shelter for ten creatures. 
-**Wind Wall:** Def lects arrows, smaller creatures, and gases. 
+**Wind Wall:** Deflects arrows, smaller creatures, and gases. 
 +++ Illusion 
 **Displacement:** Attacks miss subject 50% of the time. 
 **Illusory Script^^MS^^:** Only intended reader can decipher. 
@@ -1295,14 +1294,14 @@ Level Ability
 **Beast Shape I:** You take the form of a Small or Medium animal. 
 **Blink:** You randomly vanish and reappear for 1 round/ level. 
 **Flame Arrow:** Arrows deal +1d6 fire damage. 
-**Fly:** Subject f lies at speed of 60 ft. 
-**Gaseous Form:** Subject becomes insubstantial and can f ly slowly. 
-**Haste:** One creature/level moves faster, +1 on attack rolls, AC, and Ref lex saves. 
+**Fly:** Subject flies at speed of 60 ft. 
+**Gaseous Form:** Subject becomes insubstantial and can fly slowly. 
+**Haste:** One creature/level moves faster, +1 on attack rolls, AC, and Reflex saves. 
 **Keen Edge:** Doubles normal weapon’s threat range. 
 **Magic Weapon, Greater:** +1/four levels (max +5). 
 **Secret Page^^S^^:** Changes one page to hide its real content. 
 **Shrink Item^^S^^:** Object shrinks to one-sixteenth size. 
-**Slow:** One subject/level takes only one action/round, –1 to AC, Ref lex saves, and attack rolls. 
+**Slow:** One subject/level takes only one action/round, –1 to AC, Reflex saves, and attack rolls. 
 **Water Breathing:** Subjects can breathe underwater. 
 
 ++ [[# wizard-4]]4th-Level Sorcerer/Wizard Spells 
@@ -1320,7 +1319,7 @@ Level Ability
 **Solid Fog:** Blocks vision and slows movement. 
 **Summon Monster IV:** Calls extraplanar creature to f ight for you. 
 +++ Divination 
-**Arcane Eye:** Invisible f loating eye moves 30 ft./round. 
+**Arcane Eye:** Invisible floating eye moves 30 ft./round. 
 **Detect Scrying:** Alerts you of magical eavesdropping. 
 **Locate Creature:** Indicates direction to familiar creature. 
 **Scrying^^F^^:** Spies on subject from a distance. 
@@ -1338,7 +1337,7 @@ Level Ability
 **Wall of Ice:** Ice plane creates wall with 15 hp +1/level, or hemisphere can trap creatures inside. 
 +++ Illusion 
 **Hallucinatory Terrain:** Makes one type of terrain appear like another (field into forest, or the like). 
-**Illusory Wall:** Wall, f loor, or ceiling looks real, but anything can pass through. 
+**Illusory Wall:** Wall, floor, or ceiling looks real, but anything can pass through. 
 **Invisibility, Greater:** As invisibility, but subject can attack and stay invisible. 
 **Phantasmal Killer:** Fearsome illusion kills subject or deals 3d6 damage. 
 **Rainbow Pattern^^S^^:** Lights fascinate 24 HD of creatures. 
@@ -1348,7 +1347,7 @@ Level Ability
 **Bestow Curse:** –6 to an ability score; –4 on attack rolls, saves, and checks; or 50% chance of losing each action. 
 **Contagion:** Infects subject with chosen disease. 
 **Enervation:** Subject gains 1d4 negative levels. 
-**Fear:** Subjects within cone f lee for 1 round/level. 
+**Fear:** Subjects within cone flee for 1 round/level. 
 +++ Transmutation 
 **Beast Shape II:** You take the form of a Tiny or Large animal. 
 **Elemental Body I:** Turns you into a Small elemental. 
@@ -1373,7 +1372,7 @@ Level Ability
 **Wall of Stone:** Creates a stone wall that can be shaped. 
 +++ Divination 
 **Contact Other Plane:** Lets you ask question of extraplanar entity. 
-**Prying Eyes^^S^^:** 1d4 +1/level f loating eyes scout for you. 
+**Prying Eyes^^S^^:** 1d4 +1/level floating eyes scout for you. 
 **Telepathic Bond:** Link lets allies communicate. 
 +++ Enchantment 
 **Dominate Person:** Controls humanoid telepathically. 
@@ -1405,7 +1404,7 @@ Level Ability
 **Beast Shape III:** You take the form of a Diminutive or Huge animal. 
 **Elemental Body II:** Turns you into a Medium elemental. 
 **Fabricate^^S^^:** Transforms raw materials into finished items. 
-**Overland Flight:** You f ly at a speed of 40 ft. and can hustle over long distances. 
+**Overland Flight:** You fly at a speed of 40 ft. and can hustle over long distances. 
 **Passwall:** Creates passage through wood or stone wall. 
 **Plant Shape I:** Turns you into a Small or Medium plant. 
 **Polymorph:** Gives one willing subject a new form. 
@@ -1476,7 +1475,7 @@ Level Ability
 +++ Aburation 
 **Banishment:** Banishes 2 HD/level of extraplanar creatures. 
 **Sequester^^S^^:** Subject is invisible to sight and scrying; renders creature comatose. 
-**Spell Turning:** Ref lect 1d4+6 spell levels back at caster. 
+**Spell Turning:** Reflect 1d4+6 spell levels back at caster. 
 +++ Conjuration 
 **Instant Summons^^MS^^:** Prepared object appears in your hand. 
 **Mage’s Magnificent MansionF^^S^^:** Door leads to extradimensional mansion. 
@@ -1629,7 +1628,7 @@ A universalist can choose spells from any school. Once chosen, these spells cann
 **Specialist Bonus:** You gain resistance 5 to an energy type of your choice, chosen when you prepare spells. This resistance can be changed each day. At 11th level, this resistance increases to 10. 
 Caster 
 Level Ability
-**1st Protective Ward (Su):** As a standard action, you can create a 10-foot-radius field of protective magic centered on you. All allies in this area receive a +1 def lection bonus to their AC for one round. This  bonus increases by +1 for every 5 caster levels you possess.
+**1st Protective Ward (Su):** As a standard action, you can create a 10-foot-radius field of protective magic centered on you. All allies in this area receive a +1 deflection bonus to their AC for one round. This  bonus increases by +1 for every 5 caster levels you possess.
 **8th Energy Absorption (Su):** You gain an amount of energy absorption equal to 3 times your level per day. Whenever you take energy damage, apply resistance and immunity first and apply the rest to this absorption, reducing your daily total by that amount. Any damage in excess of your absorption is applied to you normally.
 **20th Elemental Immunity (Su):** Choose one element upon gaining 20th level. You are immune to damage from that element. 
 ++ [[# conjuration-school]]Conjuration School 
@@ -1641,12 +1640,12 @@ Level Ability
 **8th Dimensional Steps (Su):** You can teleport up to 30 feet per caster level per day as a standard action. This teleportation must be used in 5-foot increments and such movement does not provoke an attack of opportunity. You can bring other willing creatures with you, but you must expend an equal amount of distance for each creature brought with you.
 **20th Summoning Master (Su):** Once per day, you can cast any summon monster spell that you have prepared, extending its duration to 1 day. Creatures summoned in this way have maximum hit points and gain a +2 insight bonus on ability checks, attack rolls, saving throws, and skill checks. 
 ++ [[# divination-school]]Divination School 
-**Specialist Bonus:** You can always act in the surprise round, but you are still considered f lat-footed until you take an action. 
+**Specialist Bonus:** You can always act in the surprise round, but you are still considered flat-footed until you take an action. 
 Caster 
 Level Ability
 **1st Diviner’s Fortune (Su):** You can touch a creature as a standard action, giving it an enhancement bonus to a single attack roll, skill check, ability check, or saving throw equal to your caster level. This bonus lasts 3 rounds or until used. Once a creature has benefitted from diviner’s fortune, it can gain no further benefit from this ability for 1 day.
 **8th Scrying Adept (Su):** You are always aware when you are being observed via magic, as if you had a permanent detect scrying. In addition, whenever you scry on a subject, treat the subject as one step more familiar to you. Very familiar subjects get a –10 penalty on their save to avoid your scrying attempts.
-**20th Near Omniscience (Su):** You are never surprised and cannot be caught f lat-footed. You can cast scrying at will and subjects get a –10 penalty on their save, regardless of how familiar they are to you. You can even use this ability to scry on areas protected from scrying, although the subjects get a +5 bonus on their save to resist. 
+**20th Near Omniscience (Su):** You are never surprised and cannot be caught flat-footed. You can cast scrying at will and subjects get a –10 penalty on their save, regardless of how familiar they are to you. You can even use this ability to scry on areas protected from scrying, although the subjects get a +5 bonus on their save to resist. 
 ++ [[# enchantment-school]]Enchantment School 
 **Specialist Bonus:** You gain a +2 enhancement bonus on Bluff, 
 Diplomacy, and Intimidate skill checks. This bonus increases by +1 for every 5 caster levels you possess, to a maximum of +6 at 20th level. 
@@ -1687,7 +1686,7 @@ Level Ability
 **1st Telekinetic Fist (Su):** As a standard action, you can strike with a telekinetic fist targeting any foe within 30 feet as a ranged touch attack. The telekinetic fist deals 1d4 points of bludgeoning damage +1 for every two caster levels you possess.
 **8th Change Shape (Su):** You can change your shape for a number of rounds per day equal to your caster level. These rounds do not need to be consecutive. 
 This ability otherwise functions like beast shape II or elemental body I.
-**20th Fluid Form (Su):** As a swift action, you gain one of the following abilities:** blindsense with a range of 30 feet, burrow with a speed of 30 feet, climb with a speed of 60 feet, darkvision with a range of 120 feet, f ly with a speed of 120 feet, gaseous form, or swim with a speed of 60 feet. You can only have one of these abilities at any one time, but you can change the ability as often as you like. 
+**20th Fluid Form (Su):** As a swift action, you gain one of the following abilities:** blindsense with a range of 30 feet, burrow with a speed of 30 feet, climb with a speed of 60 feet, darkvision with a range of 120 feet, fly with a speed of 120 feet, gaseous form, or swim with a speed of 60 feet. You can only have one of these abilities at any one time, but you can change the ability as often as you like. 
 ++ [[# universal-school]]Universal School 
 The universal school does not grant a specialist ability. 
 Caster 
