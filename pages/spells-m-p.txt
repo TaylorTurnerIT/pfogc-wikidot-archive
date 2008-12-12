@@ -14,6 +14,7 @@ title:Spells M P
  
 An invisible but tangible field of force surrounds the subject of a mage armor spell, providing a +4 armor bonus to AC.
 Unlike mundane armor, mage armor entails no armor check penalty, arcane spell failure chance, or speed reduction. Since mage armor is made of force, incorporeal creatures can’t bypass it the way they do normal armor.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mage-hand]]Mage Hand
@@ -30,6 +31,7 @@ Unlike mundane armor, mage armor entails no armor check penalty, arcane spell fa
 **Saving Throw:** none; Spell Resistance no 
  
 You point your finger at an object and can lift it and move it at will from a distance. As a move action, you can propel the object as far as 15 feet in any direction, though the spell ends if the distance between you and the object ever exceeds the spell’s range.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mages-disjunction]]Mage’s Disjunction
@@ -49,6 +51,7 @@ All magical effects and magic items within the radius of the spell, except for t
 You also have a 1% chance per caster level of destroying an antimagic field. If the antimagic field survives the disjunction, no items within it are disjoined.
 You can also use this spell to target a single item. The item gets a Will save at a –5 penalty to avoid being permanently destroyed. Even artifacts are subject to disjunction, though there is only a 1% chance per caster level of actually affecting such powerful items. If successful, the artifact’s power unravels and it is destroyed (with no save). If an artifact is destroyed, you must make a DC 25 Will save or permanently lose all spellcasting abilities.
 These abilities cannot be recovered by mortal magic, not even miracle or wish. Destroying artifacts is a dangerous business, and it is 95% likely to attract the attention of some powerful being who has an interest in or connection with the device.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mages-faithful-hound]]Mage’s Faithful Hound 
@@ -69,6 +72,7 @@ The dog is considered ready to bite intruders, so it delivers its first bite on 
 
 The spell lasts for 1 hour per caster level, but once the hound begins barking, it lasts only 1 round per caster level. If you are ever more than 100 feet distant from the hound, the spell ends. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -84,6 +88,7 @@ You instantly recall any one spell of 5th level or lower that you have used duri
 
 If the recalled spell requires material components, you must provide them. The recovered spell is not usable until the material components are available. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -105,6 +110,7 @@ You can create any floor plan you desire to the limit of the spell’s effect. T
 
 Since the place can be entered only through its special portal, outside conditions do not affect the mansion, nor do conditions inside it pass to the plane beyond. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -128,6 +134,7 @@ The spell does not prevent creatures or objects from moving into and out of the 
 
 Mage’s private sanctum can be made permanent with a permanency spell. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -155,6 +162,7 @@ The sword cannot be attacked or harmed by physical attacks, but dispel magic, di
 
 If an attacked creature has spell resistance, the resistance is checked the first time Mage’s sword strikes it. If the sword is successfully resisted, the spell is dispelled. If not, the sword has its normal full effect on that creature for the duration of the spell. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -176,6 +184,7 @@ If the targeted item’s own aura is exceptionally powerful (if it is an artifac
 
 Note: A magic weapon, shield, or suit of armor must be a masterwork item, so a sword of average make, for example, looks suspicious if it has a magical aura. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -185,6 +194,7 @@ Note: A magic weapon, shield, or suit of armor must be a masterwork item, so a s
 **Level:** cleric 3, paladin 3, sorcerer/wizard 3 
  
 This spell functions like magic circle against evil, except that it is similar to protection from chaos instead of protection from evil, and it can imprison a nonlawful called creature.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# magic-circle-against-evil]]Magic Circle against Evil
@@ -208,6 +218,7 @@ You can add a special diagram (a two-dimensional bounded figure with no gaps alo
 A successful diagram allows you to cast a dimensional anchor spell on the magic circle during the round before casting any summoning spell.
 The anchor holds any called creatures in the magic circle for 24 hours per caster level. A creature cannot use its spell resistance against a magic circle prepared with a diagram, and none of its abilities or attacks can cross the diagram. If the creature tries a Charisma check to break free of the trap (see the lesser planar binding spell), the DC increases by 5. The creature is immediately released if anything disturbs the diagram—even a straw laid across it. The creature itself cannot disturb the diagram either directly or indirectly, as noted above.
 This spell is not cumulative with protection from evil and vice versa.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# magic-circle-against-good]]Magic Circle against Good
@@ -216,6 +227,7 @@ This spell is not cumulative with protection from evil and vice versa.
 **Level:** cleric 3, sorcerer/wizard 3 
  
 This spell functions like magic circle against evil, except that it is similar to protection from good instead of protection from evil, and it can imprison a nonevil called creature.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# magic-circle-against-law]]Magic Circle against Law
@@ -224,6 +236,7 @@ This spell functions like magic circle against evil, except that it is similar t
 **Level:** cleric 3, sorcerer/wizard 3 
  
 This spell functions like magic circle against evil, except that it is similar to protection from law instead of protection from evil, and it can imprison a nonchaotic called creature.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# magic-fang-greater]]Magic Fang, Greater
@@ -238,6 +251,7 @@ This spell functions like magic circle against evil, except that it is similar t
 This spell functions like magic fang, except that the enhancement bonus on attack and damage rolls is +1 per four caster levels (maximum +5). This bonus does not allow a natural weapon to bypass damage reduction aside from magic.
 Alternatively, you may imbue all of the creature’s natural weapons with a +1 enhancement bonus (regardless of your caster level).
 Greater magic fang can be made permanent with a permanency spell.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# magic-fang]]Magic Fang
@@ -255,6 +269,7 @@ Greater magic fang can be made permanent with a permanency spell.
  
 Magic fang gives one natural weapon of the subject a +1 enhancement bonus on attack and damage rolls. The spell can affect a slam attack, fist, bite, or other natural weapon. The spell does not change an unarmed strike’s damage from nonlethal damage to lethal damage.
 Magic fang can be made permanent with a permanency spell.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# magic-jar]]Magic Jar 
@@ -287,6 +302,7 @@ If the host body is slain, you return to the magic jar, if within range, and the
 
 If the spell ends while you are in the magic jar, you return to your body (or die if your body is out of range or destroyed). If the spell ends while you are in a host, you return to your body (or die, if it is out of range of your current position), and the soul in the magic jar returns to its body (or dies if it is out of range). Destroying the receptacle ends the spell, and the spell can be dispelled at either the magic jar or the host’s location. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -306,6 +322,7 @@ Targets up to five creatures, no two of which can be more than 15 ft. apart
 A missile of magical energy darts forth from your fingertip and strikes its target, dealing 1d4+1 points of force damage.
 The missile strikes unerringly, even if the target is in melee combat or has less than total cover or total concealment. Specific parts of a creature can’t be singled out. Objects are not damaged by the spell.
 For every two caster levels beyond 1st, you gain an additional missile— two at 3rd level, three at 5th, four at 7th, and the maximum of five missiles at 9th level or higher. If you shoot multiple missiles, you can have them strike a single creature or several creatures. A single missile can strike only one creature. You must designate targets before you check for spell resistance or roll damage.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# magic-mouth]]Magic Mouth 
@@ -326,6 +343,7 @@ The range limit of a trigger is 15 feet per caster level, so a 6th-level caster 
 
 Magic mouth can be made permanent with a permanency spell. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -344,6 +362,7 @@ Targets up to three pebbles touched
  
 You transmute as many as three pebbles, which can be no larger than sling bullets, so that they strike with great force when thrown or slung.
 If hurled, they have a range increment of 20 feet. If slung, treat them as sling bullets (range increment 50 feet). The spell gives them a +1 enhancement bonus on attack and damage rolls. The user of the stones makes a normal ranged attack. Each stone that hits deals 1d6+1 points of damage (including the spell’s enhancement bonus), or 2d6+2 points against undead.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# magic-vestment]]Magic Vestment
@@ -361,6 +380,7 @@ If hurled, they have a range increment of 20 feet. If slung, treat them as sling
  
 You imbue a suit of armor or a shield with an enhancement bonus of +1 per four caster levels (maximum +5 at 20th level).
 An outfit of regular clothing counts as armor that grants no AC bonus for the purpose of this spell.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# magic-weapon-greater]]Magic Weapon, Greater
@@ -379,6 +399,7 @@ An outfit of regular clothing counts as armor that grants no AC bonus for the pu
 This spell functions like magic weapon, except that it gives a weapon an enhancement bonus on attack and damage rolls of +1 per four caster levels (maximum +5). This bonus does not allow a weapon to bypass damage reduction aside from magic.
 Alternatively, you can affect as many as fifty arrows, bolts, or bullets.
 The projectiles must be of the same kind, and they have to be together (in the same quiver or other container). Projectiles, but not thrown weapons, lose their transmutation when used. Treat shuriken as projectiles, rather than as thrown weapons, for the purpose of this spell.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# magic-weapon]]Magic Weapon
@@ -396,6 +417,7 @@ The projectiles must be of the same kind, and they have to be together (in the s
  
 Magic weapon gives a weapon a +1 enhancement bonus on attack and damage rolls. An enhancement bonus does not stack with a masterwork weapon’s +1 bonus on attack rolls.
 You can’t cast this spell on a natural weapon, such as an unarmed strike (instead, see magic fang). A monk’s unarmed strike is considered a weapon, and thus it can be enhanced by this spell.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# major-creation]]Major Creation 
@@ -404,7 +426,7 @@ You can’t cast this spell on a natural weapon, such as an unarmed strike (inst
 **Casting Time:** 10 minutes 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Duration:** see text 
-This spell functions like minor creation, except that you can also create an object of mineral nature: stone, crystal, metal, or the like. The duration of the created item varies with its relative hardness and rarity, as indicated on the following table. 
+This spell functions like minor creation, except that you can also create an object of mineral nature: stone, crystal, metal, or the like. The duration of the created item varies with its relative hardness and rarity, as indicated on the following table.  
 
 ||~ Hardness and Rarity Examples||~ Duration||
 ||Vegetable matter|| 2 hr./level||
@@ -414,6 +436,7 @@ This spell functions like minor creation, except that you can also create an obj
 ||Rare metal^^1^^|| 1 round/level||
 ||||^^1^^ Includes adamantine, alchemical silver, and mithral. You can’t use major creation to create a cold iron item.||
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -426,6 +449,7 @@ This spell functions like minor creation, except that you can also create an obj
  
 This spell functions like silent image, except that sound, smell, and thermal illusions are included in the spell effect. While concentrating, you can move the image within the range.
 The image disappears when struck by an opponent unless you cause the illusion to react appropriately.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# make-whole]]Make Whole
@@ -437,6 +461,7 @@ The image disappears when struck by an opponent unless you cause the illusion to
 **Target:**one object of up to 10 cu. ft./level or one construct creature 
  
 This spell functions as mending, except that it repairs 1d6 points of damage per level. In addition, make whole can be used on broken magic items (at 0 hit points or less) and it restores the magic abilities of the item if your caster level is at least twice that of the item. Items with charges (such as wands) and single use items (such as potions and scrolls) cannot be repaired in this way. This spell repairs damage done to construct creatures, bypassing their immunity to magic as if it did not allow spell resistance. When used in this way, make whole can restore no more than 5d6 points of damage.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mark-of-justice]]Mark of Justice
@@ -458,6 +483,7 @@ Since this spell takes 10 minutes to cast and involves writing on the target, yo
 Like the effect of bestow curse, a mark of justice cannot be dispelled, but it can be removed with a break enchantment, limited wish, miracle, remove curse, or wish spell. Remove curse works only if its caster level is equal to or higher than your mark of justice caster level. These restrictions apply regardless of whether the mark has activated.
 Mass (Spell Name) 
 Any spell whose name begins with mass is alphabetized in this chapter according to the spell name. Thus, the description of a mass spell appears near the description of the spell on which it is based. Spell chains that have mass spells in them include those based on the spells bear’s endurance, bull’s strength, cat’s grace, charm monster, cure critical wounds, cure light wounds, cure moderate wounds, cure serious wounds, eagle’s splendor, enlarge person, fox’s cunning, heal, hold monster, hold person, inflict critical wounds, inflict light wounds, inflict moderate wounds, inflict serious wounds, invisibility, owl’s wisdom, reduce person, and suggestion.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# maze]]Maze
@@ -475,6 +501,7 @@ Any spell whose name begins with mass is alphabetized in this chapter according 
  
 You banish the subject into an extradimensional labyrinth of force planes. Each round on its turn, it may attempt a DC 20 Intelligence check to escape the labyrinth as a full-round action. If the subject doesn’t escape, the maze disappears after 10 minutes, forcing the subject to leave.
 On escaping or leaving the maze, the subject reappears where it had been when the maze spell was cast. If this location is filled with a solid object, the subject appears in the nearest open space. Spells and abilities that move a creature within a plane, such as teleport and dimension door, do not help a creature escape a maze spell, although a plane shift spell allows it to exit to whatever plane is designated in that spell. Minotaurs are not affected by this spell.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# meld-into-stone]]Meld into Stone
@@ -498,6 +525,7 @@ The following spells harm you if cast upon the stone that you are occupying: Sto
 Stone shape deals you 3d6 points of damage but does not expel you.
 Transmute rock to mud expels you and then slays you instantly unless you make a DC 18 Fortitude save, in which case you are merely expelled.
 Finally, passwall expels you without damage.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mending]]Mending
@@ -515,6 +543,7 @@ Saving Throw: Will negates (harmless, object); Spell Resistance: yes (harmless, 
  
 This spell repairs damaged objects, restoring 1d4 hit points to the object. If the object has the broken condition, this condition is removed if the object is restored to full hit points. All of the pieces of an object must be present for this spell to function. Magic items can be repaired by this spell, but you must have a caster level equal to or higher than that of the object. Magic items that are broken (at 0 hit points or less) can be repaired with this spell, but this spell does not restore their magic abilities. This spell does not affect creatures (including constructs).
 This spell has no effect on objects that have been warped or otherwise transmuted, but it can still repair damage done to such items.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# message]]Message
@@ -531,6 +560,7 @@ Targets one creature/level
 **Saving Throw:** none; Spell Resistance no 
  
 You can whisper messages and receive whispered replies with little chance of being overheard. You point your finger at each creature you want to receive the message. When you whisper, the whispered message is audible to all targeted creatures within range. Magical silence, 1 foot of stone, 1 inch of common metal (or a thin sheet of lead), or 3 feet of wood or dirt blocks the spell. The message does not have to travel in a straight line. It can circumvent a barrier if there is an open path between you and the subject, and the path’s entire length lies within the spell’s range. The creatures that receive the message can whisper a reply that you hear. The spell transmits sound, not meaning. It doesn’t transcend language barriers. To speak a message, you must mouth the words and whisper, possibly allowing observers the opportunity to read your lips.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# meteor-swarm]]Meteor Swarm
@@ -551,6 +581,7 @@ If you aim a sphere at a specific creature, you may make a ranged touch attack t
 If a targeted sphere misses its target, it simply explodes at the nearest corner of the target’s space. You may aim more than one meteor at the same target.
 Once a sphere reaches its destination, it explodes in a 40-foot-radius spread, dealing 6d6 points of fire damage to each creature in the area.
 If a creature is within the area of more than one sphere, it must save separately against each. Despite stemming from separate spheres, all of the fire damage is added together after the saves have been made, and fire resistance is applied only once.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mind-blank]]Mind Blank
@@ -568,6 +599,7 @@ Casting
  
 The subject is protected from all devices and spells that gather information about the target through divination magic (such as detect evil, locate creature, scry, and see invisibile). This spell also grants a +8 bonus on saving throws against all mind-affecting spells and effects.
 Mind blank even foils limited wish, miracle, and wish spells when they are used in such a way as to gain information about the target. In the case of scrying that scans an area the creature is in, such as arcane eye, the spell works but the creature simply isn’t detected. Scrying attempts that are targeted specifically at the subject do not work at all.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mind-fog]]Mind Fog 
@@ -588,6 +620,7 @@ A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind (21+ mph)
 
 The fog is thin and does not significantly hamper vision. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -605,6 +638,7 @@ You create a nonmagical, unattended object of nonliving vegetable matter. The vo
 
 Attempting to use any created object as a material component causes the spell to fail. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -616,6 +650,7 @@ Attempting to use any created object as a material component causes the spell to
 **Duration:** Concentration +2 rounds 
  
 This spell functions like silent image, except that minor image includes some minor sounds but not understandable speech.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# miracle]]Miracle
@@ -636,6 +671,7 @@ A miracle can do any of the following things. – Duplicate any cleric spell of 
 Alternatively, a cleric can make a very powerful request. Casting such a miracle costs the cleric 25,000 gp in powdered diamond because of the powerful divine energies involved. Examples of especially powerful miracles of this sort could include the following: – Swinging the tide of a battle in your favor by raising fallen allies to continue fighting. – Moving you and your allies, with all your and their gear, from one plane to a specific locale through planar barriers with no chance of error. – Protecting a city from an earthquake, volcanic eruption, flood, or other major natural disaster.
 In any event, a request that is out of line with the deity’s (or alignment’s) nature is refused.
 A duplicated spell allows saving throws and spell resistance as normal, but the save DCs are as for a 9th-level spell. When a miracle spell duplicates a spell with a material component that costs more than 100 gp, you must provide that component.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mirage-arcana]]Mirage Arcana
@@ -650,6 +686,7 @@ A duplicated spell allows saving throws and spell resistance as normal, but the 
 **Duration:** Concentration +1 hou./ level (D) 
  
 This spell functions like hallucinatory terrain, except that it enables you to make any area appear to be something other than it is. The illusion includes audible, visual, tactile, and olfactory elements. Unlike hallucinatory terrain, the spell can alter the appearance of structures (or add them where none are present). Still, it can’t disguise, conceal, or add creatures (though creatures within the area might hide themselves within the illusion just as they can hide themselves within a real location).
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mirror-image]]Mirror Image
@@ -667,6 +704,7 @@ Casting
 This spell creates a number of illusionary doubles of you that inhabit your square. These doubles make it difficult for enemies to precisely locate and attack you.
 When mirror image is cast, 1d4 images plus one image per three caster levels (maximum eight images total) are created. These images remain in your space and move with you, mimicking your movements, sounds, and actions exactly. Whenever you are attacked or are the target of a spell that requires an attack roll, there is a possibility that the attack targets one of your images instead. If the attack is a hit, roll randomly to see whether the selected target is real or a figment. If it is a figment, the figment is destroyed. If the attack targets you and misses by 5 or less, one of your figments is destroyed by the near miss. Area spells affect you normally and do not destroy any of your figments. Spells and effects that do not require an attack roll affect you normally and do not destroy any of your figments.
 An attacker must be able to see the figments to be fooled. If you are invisible or the attacker is blind, the spell has no effect (although the normal miss chances still apply).
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# misdirection]]Misdirection
@@ -684,6 +722,7 @@ An attacker must be able to see the figments to be fooled. If you are invisible 
  
 By means of this spell, you misdirect the information from divination spells that reveal auras (detect evil, detect magic, discern lies, and the like).
 On casting the spell, you choose another object within range. For the duration of the spell, the subject of misdirection is detected as if it were the other object. Neither the subject nor the other object gets a saving throw against this effect. Detection spells provide information based on the second object rather than on the actual target of the detection unless the caster of the detection succeeds on a Will save. For instance, you could make yourself detect as a tree if one were within range at casting: not evil, not lying, not magical, neutral in alignment, and so forth. This spell does not affect other types of divination magic (augury, detect thoughts, clairaudienc./clairvoyance, and the like).
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mislead]]Mislead
@@ -704,6 +743,7 @@ You become invisible (as improved invisibility, a glamer), and at the same time,
 You are then free to go elsewhere while your double moves away. The double appears within range but thereafter moves as you direct it (which requires concentration beginning on the first round after the casting). You can make the figment appear superimposed perfectly over your own body so that observers don’t notice an image appearing and you turning invisible. You and the figment can then move in different directions. The double moves at your speed and can talk and gesture as if it were real, but it cannot attack or cast spells, though it can pretend to do so.
 The illusory double lasts as long as you concentrate upon it, plus 3 additional rounds. After you cease concentration, the illusory double continues to carry out the same activity until the duration expires.
 The improved invisibility lasts for 1 round per level, regardless of concentration.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mnemonic-enhancer]]Mnemonic Enhancer 
@@ -722,6 +762,7 @@ Casting this spell allows you to prepare additional spells or retain spells rece
 
 In either event, the spell or spells prepared or retained fade after 24 hours (if not cast). 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -742,6 +783,7 @@ You reach into the subject’s mind and modify as many as 5 minutes of its memor
 This spell cannot negate charm, gea./quest, suggestion, or similar spells. – Allow the subject to recall with perfect clarity an event it actually experienced. – Change the details of an event the subject actually experienced. – Implant a memory of an event the subject never experienced.
 Casting the spell takes 1 round. If the subject fails to save, you proceed with the spell by spending as much as 5 minutes (a period of time equal to the amount of memory time you want to modify) visualizing the memory you wish to modify in the subject. If your concentration is disturbed before the visualization is complete, or if the subject is ever beyond the spell’s range during this time, the spell is lost.
 A modified memory does not necessarily affect the subject’s actions, particularly if it contradicts the creature’s natural inclinations. An illogical modified memory is dismissed by the creature as a bad dream, too much wine, or another similar excuse.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# moment-of-prescience]]Moment of Prescience
@@ -760,6 +802,7 @@ This spell grants you a powerful sixth sense in relation to yourself.
 Once during the spell’s duration, you may choose to use its effect. This spell grants you an insight bonus equal to your caster level (maximum +25) on any single attack roll, opposed ability or skill check, or saving throw. Alternatively, you can apply the insight bonus to your AC against a single attack (even if flat-footed). Activating the effect doesn’t take an action; you can even activate it on another character’s turn if needed.
 You must choose to use the moment of prescience before you make the roll it is to modify. Once used, the spell ends.
 You can’t have more than one moment of prescience active on you at the same time.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# mount]]Mount
@@ -776,6 +819,7 @@ You can’t have more than one moment of prescience active on you at the same ti
 **Saving Throw:** none; Spell Resistance no 
  
 You summon a light horse or a pony (your choice) to serve you as a mount. The steed serves willingly and well. The mount comes with a bit and bridle and a riding saddle.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# move-earth]]Move Earth
@@ -796,6 +840,7 @@ In no event can rock formations be collapsed or moved. The area to be affected d
 This spell does not violently break the surface of the ground. Instead, it creates wavelike crests and troughs, with the earth reacting with glacierlike fluidity until the desired result is achieved. Trees, structures, rock formations, and such are mostly unaffected except for changes in elevation and relative topography.
 The spell cannot be used for tunneling and is generally too slow to trap or bury creatures. Its primary use is for digging or filling moats or for adjusting terrain contours before a battle.
 This spell has no effect on earth creatures.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# neutralize-poison]]Neutralize Poison
@@ -814,6 +859,7 @@ Casting
 You detoxify any sort of venom in the creature or object touched. If the target is a creature, you must make a caster level check (1d20 + caster level) against the DC of each poison affecting the target. Success means that the poison is neutralized. A cured creature suffers no additional effects from the poison, and any temporary effects are ended, but the spell does not reverse instantaneous effects, such as hit point damage, temporary ability damage, or effects that don’t go away on their own.
 The creature is immune to any poison it is exposed to during the duration of the spell. Unlike with delay poison, such effects aren’t postponed until after the duration—the creature need not make any saves against poison effects applied to it during the length of the spell.
 This spell can instead neutralize the poison in a poisonous creature or object for the duration of the spell, at the caster’s option. If cast on a creature, the creature recieves a Will save to negate the effect.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# nightmare]]Nightmare 
@@ -854,6 +900,7 @@ You are defenseless, both physically and mentally, while in the trance. (You alw
 
 Creatures who don’t sleep (such as elves, but not half-elves) or dream are immune to this spell. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -873,6 +920,7 @@ Creatures who don’t sleep (such as elves, but not half-elves) or dream are imm
 The warded creature or object becomes difficult to detect by divination spells such as clairaudienc./clairvoyance, locate object, and detect spells.
 Nondetection also prevents location by such magic items as crystal balls. If a divination is attempted against the warded creature or item, the caster of the divination must succeed on a caster level check (1d20 + caster level) against a DC of 11 + the caster level of the spellcaster who cast nondetection. If you cast nondetection on yourself or on an item currently in your possession, the DC is 15 + your caster level.
 If cast on a creature, nondetection wards the creature’s gear as well as the creature itself.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# obscure-object]]Obscure Object
@@ -889,6 +937,7 @@ If cast on a creature, nondetection wards the creature’s gear as well as the c
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
  
 This spell hides an object from location by divination (scrying) effects, such as the scrying spell or a crystal ball. Such an attempt automatically fails (if the divination is targeted on the object) or fails to perceive the object (if the divination is targeted on a nearby location, object, or person).
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# obscuring-mist]]Obscuring Mist
@@ -908,6 +957,7 @@ A misty vapor arises around you. It is stationary. The vapor obscures all sight,
 A moderate wind (11+ mph), such as from a gust of wind spell, disperses the fog in 4 rounds. A strong wind (21+ mph) disperses the fog in 1 round.
 A fireball, flame strike, or similar spell burns away the fog in the explosive or fiery spell’s area. A wall of fire burns away the fog in the area into which it deals damage.
 This spell does not function underwater.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# open-close]]Open/Close
@@ -925,6 +975,7 @@ This spell does not function underwater.
  
 You can open or close (your choice) a door, chest, box, window, bag, pouch, bottle, barrel, or other container. If anything resists this activity (such as a bar on a door or a lock on a chest), the spell fails. In addition, the spell can only open and close things weighing 30 pounds or less.
 Thus, doors, chests, and similar objects sized for enormous creatures may be beyond this spell’s ability to affect.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# orders-wrath]]Order’s Wrath
@@ -943,6 +994,7 @@ Thus, doors, chests, and similar objects sized for enormous creatures may be bey
 You channel lawful power to smite enemies. The power takes the form of a three-dimensional grid of energy. Only chaotic and neutral (not lawful) creatures are harmed by the spell.
 The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to chaotic creatures (or 1d6 points of damage per caster level, maximum 10d6, to chaotic outsiders) and causes them to be dazed for 1 round. A successful Will save reduces the damage to half and negates the daze effect.
 The spell deals only half damage to creatures who are neither chaotic nor lawful, and they are not dazed. They can reduce the damage in half again (down to one-quarter of the roll) with a successful Will save.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# overland-flight]]Overland Flight
@@ -958,6 +1010,7 @@ The spell deals only half damage to creatures who are neither chaotic nor lawful
  
 This spell functions like a fly spell, except you can fly at a speed of 40 feet (30 feet if wearing medium or heavy armor, or if carrying a medium or heavy load) with bonus on Fly skill checks equal to half your caster level. When using this spell for long-distance movement, you can hustle without taking nonlethal damage (a forced march still requires 
 Constitution checks). This means you can cover 64 miles in an eighthour period of flight (or 48 miles at a speed of 30 feet).
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# owls-wisdom-mass]]Owl’s Wisdom, Mass
@@ -969,6 +1022,7 @@ Constitution checks). This means you can cover 64 miles in an eighthour period o
 **Target:**one creature/level, no two of which can be more than 30 ft. apart 
  
 This spell functions like owl’s wisdom, except that it affects multiple creatures.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# owls-wisdom]]Owl’s Wisdom
@@ -985,6 +1039,7 @@ This spell functions like owl’s wisdom, except that it affects multiple creatu
 **Saving Throw:** Will negates (harmless); Spell Resistance yes 
  
 The transmuted creature becomes wiser. The spell grants a +4 enhancement bonus to Wisdom, adding the usual benefit to Wisdomrelated skills. Clerics, druids, and rangers (and other Wisdom-based spellcasters) who receive owl’s wisdom do not gain any additional bonus spells for the increased Wisdom, but the save DCs for their spells increase.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# passwall]]Passwall
@@ -1001,6 +1056,7 @@ The transmuted creature becomes wiser. The spell grants a +4 enhancement bonus t
 **Saving Throw:** none; Spell Resistance no 
  
 You create a passage through wooden, plaster, or stone walls, but not through metal or other harder materials. The passage is 10 feet deep plus an additional 5 feet deep per three caster levels above 9th (15 feet at 12th, 20 feet at 15th, and a maximum of 25 feet deep at 18th level). If the wall’s thickness is more than the depth of the passage created, then a single passwall simply makes a niche or short tunnel. Several passwall spells can then form a continuing passage to breach very thick walls. When passwall ends, creatures within the passage are ejected out the nearest exit. If someone dispels the passwall or you dismiss it, creatures in the passage are ejected out the far exit, if there is one, or out the sole exit if there is only one.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# pass-without-trace]]Pass without Trace
@@ -1017,6 +1073,7 @@ Targets one creature/level touched
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
  
 The subject or subjects can move through any type of terrain and leave neither footprints nor scent. Tracking the subjects is impossible by nonmagical means.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# permanency]]Permanency 
@@ -1089,6 +1146,7 @@ Additionally, the following spells can be cast upon objects or areas only and re
 
 Spells cast on other creatures, objects, or locations (not on you) are vulnerable to dispel magic as normal. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1102,6 +1160,7 @@ Spells cast on other creatures, objects, or locations (not on you) are vulnerabl
  
 This spell functions like silent image, except that the figment includes visual, auditory, olfactory, and thermal elements, and the spell is permanent. By concentrating, you can move the image within the limits of the range, but it is static while you are not concentrating.
 Material Component: A bit of fleece plus powdered jade worth 100 gp.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# persistent-image]]Persistent Image
@@ -1112,6 +1171,7 @@ Material Component: A bit of fleece plus powdered jade worth 100 gp.
 **Duration:** 1 min./level (D) 
  
 This spell functions like silent image, except that the figment includes visual, auditory, olfactory, and thermal components, and the figment follows a script determined by you. The figment follows that script without your having to concentrate on it. The illusion can include intelligible speech if you wish.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# phantasmal-killer]]Phantasmal Killer
@@ -1130,6 +1190,7 @@ This spell functions like silent image, except that the figment includes visual,
  
 You create a phantasmal image of the most fearsome creature imaginable to the subject simply by forming the fears of the subject’s subconscious mind into something that its conscious mind can visualize: this most horrible beast. Only the spell’s subject can see the phantasmal killer. You see only a vague shape. The target first gets a Will save to recognize the image as unreal. If that save fails, the phantasm touches the subject, and the subject must succeed on a Fortitude save or die from fear. Even if the Fortitude save is successful, the subject takes 3d6 points of damage.
 If the subject of a phantasmal killer attack succeeds in disbelieving and is wearing a helm of telepathy, the beast can be turned upon you. You must then disbelieve it or become subject to its deadly fear attack.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# phantom-steed]]Phantom Steed 
@@ -1148,6 +1209,7 @@ The mount has an AC of 18 (–1 size, +4 natural armor, +5 Dex) and 7 hit points
 
 These mounts gain certain powers according to caster level. A mount’s abilities include those of mounts of lower caster levels. 8th Level: The mount can ride over sandy, muddy, or even swampy ground without difficulty or decrease in speed. 10th Level: The mount can use water walk at will (as the spell, no action required to activate this ability). 12th Level: The mount can use air walk at will (as the spell, no action required to activate this ability) for up to 1 round at a time, after which it falls to the ground. 14th Level: The mount can fly at its speed with a bonus on Fly skill checks equal to your caster level. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1165,6 +1227,7 @@ This spell makes a lock or other small mechanism seem to be trapped to anyone wh
 
 If another phantom trap is active within 50 feet when the spell is cast, the casting fails. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1185,6 +1248,7 @@ This spell creates an ethereal passage through wooden, plaster, or stone walls, 
 A phase door is subject to dispel magic. If anyone is within the passage when it is dispelled, he is harmlessly ejected just as if he were inside a passwall effect.
 You can allow other creatures to use the phase door by setting some triggering condition for the door. Such conditions can be as simple or elaborate as you desire. They can be based on a creature’s name, identity, or alignment, but otherwise must be based on observable actions or qualities. Intangibles such as level, class, Hit Dice, and hit points don’t qualify.
 Phase door can be made permanent with a permanency spell.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# planar-ally-greater]]Planar Ally, Greater 
@@ -1194,6 +1258,7 @@ Phase door can be made permanent with a permanency spell.
 **Effect:** up to three called elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear. 
 This spell functions like lesser planar ally, except that you may call a single creature of 18 HD or less, or up to three creatures of the same kind whose Hit Dice total no more than 18. The creatures agree to help you and request your return payment together. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1221,6 +1286,7 @@ At the end of its task, or when the duration bargained for expires, the creature
 
 Note: When you use a calling spell that calls an air, chaotic, earth, evil, fire, good, lawful, or water creature, it is a spell of that type. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1231,6 +1297,7 @@ Note: When you use a calling spell that calls an air, chaotic, earth, evil, fire
 **Effect:** one or two called elementals or outsiders, totaling no more than 12 HD, which cannot be more than 30 ft. apart when they appear 
 This spell functions like lesser planar ally, except you may call a single creature of 12 HD or less, or two creatures of the same kind whose Hit Dice total no more than 12. The creatures agree to help you and request your return payment together. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1241,6 +1308,7 @@ This spell functions like lesser planar ally, except you may call a single creat
 **Targets:** up to three elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear. 
 This spell functions like lesser planar binding, except that you may call a single creature of 18 HD or less, or up to three creatures of the same kind whose Hit Dice total no more than 18. Each creature gets a saving throw, makes an independent attempt to escape, and must be individually persuaded to aid you. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1270,6 +1338,7 @@ Once the requested service is completed, the creature need only to inform you to
 
 When you use a calling spell to call an air, chaotic, earth, evil, fire, good, lawful, or water creature, it is a spell of that type. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1280,6 +1349,7 @@ When you use a calling spell to call an air, chaotic, earth, evil, fire, good, l
 **Targets:** up to three elementals or outsiders, totaling no more than 12 HD, no two of which can be more than 30 ft. apart when they appear 
 This spell functions like lesser planar binding, except that you may call a single creature of 12 HD or less, or up to three creatures of the same kind whose Hit Dice total no more than 12. Each creature gets a saving throw, makes an independent attempt to escape, and must be individually persuaded to aid you. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1298,6 +1368,7 @@ This spell functions like lesser planar binding, except that you may call a sing
  
 You move yourself or some other creature to another plane of existence or alternate dimension. If several willing persons link hands in a circle, as many as eight can be affected by the plane shift at the same time.
 Precise accuracy as to a particular arrival location on the intended plane is nigh impossible. From the Material Plane, you can reach any other plane, though you appear 5 to 500 miles (5d%) from your intended destination. Plane shift transports creatures instantaneously and then ends. The creatures need to find other means if they are to travel back.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# plant-growth]]Plant Growth 
@@ -1322,6 +1393,7 @@ Plant growth counters diminish plants.
 
 This spell has no effect on plant creatures. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1333,6 +1405,7 @@ This spell has no effect on plant creatures.
 This spell functions as plant shape I except that it also allows you to assume the form of a Large creature of the plant type. If the creature has immunity or resistance to any elements, you gain resistance 20 to those elements. You are also immune to critical hits and sneak attacks while in plant shape. If the creature has vulnerability to one element, you gain that vulnerability.
 Large plant: If the form you take is that of a Large plant, you gain a +4 enhancement bonus to your Strength, a +2 enhancement bonus to your 
 Constitution, and a +4 natural armor bonus.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# plant-shape-ii]]Plant Shape III
@@ -1342,6 +1415,7 @@ Constitution, and a +4 natural armor bonus.
  
 This spell functions as plant shape I except that it also allows you to assume the form of a Huge creature of the plant type. If the form you assume has any of the following abilities, you gain the listed ability: darkvision 60 feet, low-light vision, constrict, DR, improved grab, poison, regeneration 5, shriek, and trample. If the form you assume does not possess the ability to move, your speed is reduced to 5 feet and you lose all other forms of movement. If the creature has immunity or resistance to any elements, you gain resistance 20 to those elements. You are also immune to critical hits and sneak attacks while in plant shape. If the creature has vulnerability to one element, you gain that vulnerability.
 Huge plant: If the form you take is that of a Huge plant, you gain a +8 enhancement bonus to your Strength, a –2 penalty to your Dexterity, a +4 enhancement bonus to your Constitution, and a +6 natural armor bonus.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# plant-shape-i]]Plant Shape I
@@ -1360,6 +1434,7 @@ When you cast this spell you can assume the form of any Small or
 Medium creature of the plant type. If the form you assume has any of the following abilities, you gain the listed ability: darkvision 60 feet, low-light vision, constrict, improved grab, poison, and shriek. If the form you assume does not possess the ability to move, your speed is reduced to 5 feet and you lose all other forms of movement. If the creature has vulnerability to one element, you gain that vulnerability.
 Small plant: If the form you take is that of a Small plant, you gain a +2 enhancement bonus to your Constitution and a +2 natural armor bonus.
 Medium plant: If the form you take is that of a Medium plant, you gain a +2 enhancement bonus to your Strength, a +2 enhancement bonus to your Constitution, and a +2 natural armor bonus.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# poison]]Poison
@@ -1377,6 +1452,7 @@ Medium plant: If the form you take is that of a Medium plant, you gain a +2 enha
  
 Calling upon the venomous powers of natural predators, you infect the subject with a horrible poison by making a successful melee touch attack. The poison deals 1d10 points of temporary Constitution damage immediately and another 1d10 points of temporary Constitution damage 1 minute later. Each instance of damage can be negated by a 
 Fortitude save (DC 10 + ./2 your caster level + your Wis modifier).
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# polar-ray]]Polar Ray
@@ -1393,6 +1469,7 @@ Fortitude save (DC 10 + ./2 your caster level + your Wis modifier).
 **Saving Throw:** none; Spell Resistance yes 
  
 A blue-white ray of freezing air and ice springs from your hand. You must succeed on a ranged touch attack with the ray to deal damage to a target. The ray deals 1d6 points of cold damage per caster level (maximum 25d6) and 1d4 points of Dexterity drain.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# polymorph-any-object]]Polymorph Any Object 
@@ -1434,6 +1511,7 @@ This spell cannot create material of great intrinsic value, such as copper, silv
 
 This spell can also be used to duplicate the effects of baleful polymorph, polymorph, flesh to stone, stone to flesh, transmute mud to rock, transmute metal to wood, or transmute rock to mud. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1444,6 +1522,7 @@ This spell can also be used to duplicate the effects of baleful polymorph, polym
  
 This spell functions as polymorph except that it allows the creature to take on the form of a dragon or plant creature. If you use this spell to cause the target to take on the form of an animal or magical beast, it functions as beast shape IV. If the form is that of an elemental, the spell functions as elemental body III. If the form is that of a humanoid, the spell functions as alter self. If the form is that of a plant, the spell functions as plant shape II. If the form is that of a dragon, the spell functions as form of the dragon I.
 The subject may choose to resume its normal form as a full-round action; doing so ends the spell.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# polymorph]]Polymorph
@@ -1460,6 +1539,7 @@ Casting
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
  
 This spell transforms a willing creature into an animal, humanoid or elemental of your choosing; the spell has no effect on unwilling creatures. If you use this spell to cause the target to take on the form of an animal or magical beast, it functions as beast shape II. If the form is that of an elemental, the spell functions as elemental body I. If the form is that of a humanoid, the spell functions as alter self. The subject may choose to resume its normal form as a full-round action; doing so ends the spell for that subject alone.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# power-word-blind]]Power Word Blind
@@ -1478,6 +1558,7 @@ This spell transforms a willing creature into an animal, humanoid or elemental o
 You utter a single word of power that causes one creature of your choice to become blinded, whether the creature can hear the word or not. The duration of the spell depends on the target’s current hit point total.
 Any creature that currently has 201 or more hit points is unaffected by power word blind.
 Hit Points D uration 50 or less Permanent 51–100 1d4+1 minutes 101–200 1d4+1 rounds 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# power-word-kill]]Power Word Kill
@@ -1494,6 +1575,7 @@ Hit Points D uration 50 or less Permanent 51–100 1d4+1 minutes 101–200 1d4+1
 **Saving Throw:** none; Spell Resistance yes 
  
 You utter a single word of power that instantly kills one creature of your choice, whether the creature can hear the word or not. Any creature that currently has 101 or more hit points is unaffected by power word kill.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# power-word-stun]]Power Word Stun
@@ -1511,6 +1593,7 @@ You utter a single word of power that instantly kills one creature of your choic
  
 You utter a single word of power that instantly causes one creature of your choice to become stunned, whether the creature can hear the word or not. The duration of the spell depends on the target’s current hit point total. Any creature that currently has 151 or more hit points is unaffected by power word stun.
 Hit Points D uration 50 or less 4d4 rounds 51–100 2d4 rounds 101–150 1d4 rounds 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# prayer]]Prayer
@@ -1527,6 +1610,7 @@ Hit Points D uration 50 or less 4d4 rounds 51–100 2d4 rounds 101–150 1d4 rou
 **Saving Throw:** none; Spell Resistance yes 
  
 You bring special favor upon yourself and your allies while bringing disfavor to your enemies. You and each of your allies gain a +1 luck bonus on attack rolls, weapon damage rolls, saves, and skill checks, while each of your foes takes a –1 penalty on such rolls.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# prestidigitation]]Prestidigitation
@@ -1545,6 +1629,7 @@ Target, Effect, or Area see text
 Prestidigitations are minor tricks that novice spellcasters use for practice. Once cast, a prestidigitation spell enables you to perform simple magical effects for 1 hour. The effects are minor and have severe limitations. A prestidigitation can slowly lift 1 pound of material. It can color, clean, or soil items in a 1-foot cube each round. It can chill, warm, or flavor 1 pound of nonliving material.
 It cannot deal damage or affect the concentration of spellcasters.
 Prestidigitation can create small objects, but they look crude and artificial. The materials created by a prestidigitation spell are extremely fragile, and they cannot be used as tools, weapons, or spell components. Finally, a prestidigitation lacks the power to duplicate any other spell effects. Any actual change to an object (beyond just moving, cleaning, or soiling it) persists only 1 hour.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# prismatic-sphere]]Prismatic Sphere
@@ -1564,6 +1649,7 @@ Other creatures that attempt to attack you or pass through suffer the effects of
 Typically, only the upper hemisphere of the globe will exist, since you are at the center of the sphere, so the lower half is usually excluded by the floor surface you are standing on.
 The colors of the sphere have the same effects as the colors of a prismatic wall.
 Prismatic sphere can be made permanent with a permanency spell.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# prismatic-spray]]Prismatic Spray
@@ -1581,6 +1667,7 @@ Prismatic sphere can be made permanent with a permanency spell.
  
 This spell causes seven shimmering, intertwined, multicolored beams of light to spray from your hand. Each beam has a different power.
 Creatures in the area of the spell with 8 HD or less are automatically blinded for 2d4 rounds. Every creature in the area is randomly struck by one or more beams, which have additional effects. 1d8 C olor of Beam Effect 1 Red 20 points fire damage (Reflex half ) 2 Orange 40 points acid damage (Reflex half ) 3 Yellow 80 points electricity damage (Reflex half ) 4 Green Poison (Kills; Fortitude partial, take 1d6 points of Con damage instead) 5 Blue Turned to stone (Fortitude negates) 6 Indigo Insane, as insanity spell (Will negates) 7 Violet Sent to another plane (Will negates) 8 Struck by two rays; roll twice more, ignoring any “8” results.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# prismatic-wall]]Prismatic Wall
@@ -1602,6 +1689,7 @@ The wall’s maximum proportions are 4 feet wide per caster level and 2 feet hig
 Each color in the wall has a special effect. The accompanying table shows the seven colors of the wall, the order in which they appear, their effects on creatures trying to attack you or pass through the wall, and the magic needed to negate each color.
 The wall can be destroyed, color by color, in consecutive order, by various magical effects; however, the first color must be brought down before the second can be affected, and so on. A rod of cancellation or a mage’s disjunction spell destroys a prismatic wall, but an antimagic field fails to penetrate it. Dispel magic and greater dispel magic cannot dispel the wall or anything beyond it. Spell resistance is effective against a prismatic wall, but the caster level check must be repeated for each color present.
 Prismatic wall can be made permanent with a permanency spell.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# produce-flame]]Produce Flame
@@ -1622,6 +1710,7 @@ In addition to providing illumination, the flames can be hurled or used to touch
 Alternatively, you can hurl the flames up to 120 feet as a thrown weapon.
 When doing so, you attack with a ranged touch attack (with no range penalty) and deal the same damage as with the melee attack. No sooner do you hurl the flames than a new set appears in your hand. Each attack you make reduces the remaining duration by 1 minute. If an attack reduces the remaining duration to 0 minutes or less, the spell ends after the attack resolves.
 This spell does not function underwater.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# programmed-image]]Programmed Image
@@ -1636,6 +1725,7 @@ This spell does not function underwater.
  
 This spell functions like silent image, except that this spell’s figment activates when a specific condition occurs. The figment includes visual, auditory, olfactory, and thermal elements, including intelligible speech.
 You set the triggering condition (which may be a special word) when casting the spell. The event that triggers the illusion can be as general or as specific and detailed as desired but must be based on an audible, tactile, olfactory, or visual trigger. The trigger cannot be based on some quality not normally obvious to the senses, such as alignment. See magic mouth for more details about such triggers.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# project-image]]Project Image
@@ -1657,6 +1747,7 @@ If you desire, any spell you cast whose range is touch or greater can originate 
 The spells affect other targets normally, despite originating from the projected image.
 Objects are affected by the projected image as if they had succeeded on their Will save.
 You must maintain line of effect to the projected image at all times. If your line of effect is obstructed, the spell ends. If you use dimension door, teleport, plane shift, or a similar spell that breaks your line of effect, even momentarily, the spell ends.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# protection-from-arrows]]Protection from Arrows
@@ -1673,6 +1764,7 @@ You must maintain line of effect to the projected image at all times. If your li
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
  
 The warded creature gains resistance to ranged weapons. The subject gains damage reduction 1./magic against ranged weapons. This spell doesn’t grant you the ability to damage creatures with similar damage reduction. Once the spell has prevented a total of 10 points of damage per caster level (maximum 100 points), it is discharged.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# protection-from-chaos]]Protection from Chaos
@@ -1681,6 +1773,7 @@ The warded creature gains resistance to ranged weapons. The subject gains damage
 **Level:** cleric 1, paladin 1, sorcerer/wizard 1 
  
 This spell functions like protection from evil, except that the deflection and resistance bonuses apply to attacks from chaotic creatures, and chaotic summoned creatures cannot touch the subject.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# protection-from-energy]]Protection from Energy
@@ -1700,6 +1793,7 @@ Protection from energy grants temporary immunity to the type of energy you speci
 When the spell absorbs 12 points per caster level of energy damage (to a maximum of 120 points at 10th level), it is discharged.
 Protection from energy overlaps (and does not stack with) resist energy.
 If a character is warded by protection from energy and resist energy, the protection spell absorbs damage until its power is exhausted.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# protection-from-evil]]Protection from Evil
@@ -1721,6 +1815,7 @@ Second, the barrier blocks any attempt to possess the warded creature (by a magi
 Third, the spell prevents bodily contact by summoned creatures.
 This causes the natural weapon attacks of such creatures to fail and the creatures to recoil if such attacks require touching the warded creature.
 Good summoned creatures are immune to this effect. The protection against contact by summoned creatures ends if the warded creature makes an attack against or tries to force the barrier against the blocked creature. Spell resistance can allow a creature to overcome this protection and touch the warded creature.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# protection-from-good]]Protection from Good
@@ -1729,6 +1824,7 @@ Good summoned creatures are immune to this effect. The protection against contac
 **Level:** cleric 1, sorcerer/wizard 1 
  
 This spell functions like protection from evil, except that the deflection and resistance bonuses apply to attacks from good creatures, and good summoned creatures cannot touch the subject.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# protection-from-law]]Protection from Law
@@ -1737,6 +1833,7 @@ This spell functions like protection from evil, except that the deflection and r
 **Level:** cleric 1, sorcerer/wizard 1 
  
 This spell functions like protection from evil, except that the deflection and resistance bonuses apply to attacks from lawful creatures, and lawful summoned creatures cannot touch the subject.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# protection-from-spells]]Protection from Spells
@@ -1753,6 +1850,7 @@ This spell functions like protection from evil, except that the deflection and r
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
  
 The subject gains a +8 resistance bonus on saving throws against spells and spell-like abilities (but not against supernatural and extraordinary abilities).
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# prying-eyes-greater]]Prying Eyes, Greater 
@@ -1760,6 +1858,7 @@ The subject gains a +8 resistance bonus on saving throws against spells and spel
 **Level:**sorcerer/wizard 8 
 This spell functions like prying eyes, except that the eyes can see all things as they actually are, just as if they had true seeing with a range of 120 feet. Thus, they can navigate darkened areas at full normal speed. Also, a greater prying eye’s maximum Perception modifier is +25 instead of +15. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1789,6 +1888,7 @@ If an eye ever gets more than 1 mile away from you, it instantly ceases to exist
 
 The eyes exist for up to 1 hour per caster level or until they return to you. Dispel magic can destroy eyes. Roll separately for each eye caught in an area dispel. Of course, if an eye is sent into darkness, it could hit a wall or similar obstacle and destroy itself. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 
@@ -1807,6 +1907,7 @@ The eyes exist for up to 1 hour per caster level or until they return to you. Di
  
 This spell makes spoiled, rotten, diseased, poisonous, or otherwise contaminated food and water pure and suitable for eating and drinking.
 This spell does not prevent subsequent natural decay or spoilage. Unholy water and similar food and drink of significance is spoiled by purify food and drink, but the spell has no effect on creatures of any type nor upon magic potions. Water weighs about 8 pounds per gallon. One cubic foot of water contains roughly 8 gallons and weighs about 60 pounds.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# pyrotechnics]]Pyrotechnics
@@ -1830,6 +1931,7 @@ Fireworks: The fireworks are a flashing, fiery, momentary burst of glowing, colo
 These creatures must have line of sight to the fire to be affected. Spell resistance can prevent blindness.
 Smoke Cloud: A writhing stream of smoke billows out from the source, forming a choking cloud. The cloud spreads 20 feet in all directions and lasts for 1 round per caster level. All sight, even darkvision, is ineffective in or through the cloud. All within the cloud take –4 penalties to Strength and Dexterity (Fortitude negates). These effects last for 1d4+1 rounds after the cloud dissipates or after the creature leaves the area of the cloud.
 Spell resistance does not apply.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 
 ++ [[# quench]]Quench 
@@ -1848,4 +1950,5 @@ Each elemental (fire) creature within the area of a quench spell takes 1d6 point
 
 Alternatively, you can target the spell on a single magic item that creates or controls flame. The item loses all its fire-based magical abilities for 1d4 hours unless it succeeds on a Will save. Artifacts are immune to this effect. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
