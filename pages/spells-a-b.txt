@@ -27,6 +27,7 @@ The arrow deals 2d4 points of acid damage with no splash damage. For every three
 **Saving Throw:** none; Spell Resistance no 
 Acid fog creates a billowing mass of misty vapors similar to that produced by a solid fog spell. In addition to slowing creatures down and obscuring sight, this spell’s vapors are highly acidic. Each round on your turn, starting when you cast the spell, the fog deals 2d6 points of acid damage to each creature and object within it.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# aid]]Aid
 
@@ -40,6 +41,7 @@ Acid fog creates a billowing mass of misty vapors similar to that produced by a 
 **Saving Throw:** none; Spell Resistance yes (harmless) 
 Aid grants the target a +1 morale bonus on attack rolls and saves against fear effects, plus temporary hit points equal to 1d8 + caster level (to a maximum of 1d8+10 temporary hit points at caster level 10th).
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# air-walk]]Air Walk
 
@@ -62,6 +64,7 @@ Should the spell duration expire while the subject is still aloft, the magic fai
 You can cast air walk on a specially trained mount so it can be ridden through the air. You can train a mount to move with the aid of air walk (counts as a trick; see Handle Animal skill) with one week of work and a 
 DC 25 Handle Animal check.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# alarm]]Alarm
 
@@ -85,6 +88,7 @@ Ethereal or astral creatures do not trigger the alarm.
 
 Alarm can be made permanent with a permanency spell.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# align-fang]]Align Fang
 
@@ -100,6 +104,7 @@ Align fang makes one natural weapon of the subject good, evil, lawful, or chaoti
 
 When you make a natural weapon good, evil, lawful, or chaotic, align fang is a good, evil, lawful, or chaotic spell, respectively.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# align-weapon]]Align Weapon
 
@@ -118,6 +123,7 @@ You can’t cast this spell on a natural weapon, such as an unarmed strike.
 
 When you make a weapon good, evil, lawful, or chaotic, align weapon is a good, evil, lawful, or chaotic spell, respectively.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# alter-self]]Alter Self
 
@@ -135,6 +141,7 @@ Small creature: If the form you take is that of a Small humanoid, you gain a +2 
 
 Medium creature: If the form you take is that of a Medium humanoid, you gain a +2 enhancement bonus to your Strength.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# analyze-dweomer]]Analyze Dweomer
 
@@ -152,6 +159,7 @@ An attended object may attempt a Will save to resist this effect if its holder s
 
 Analyze dweomer does not function when used on an artifact.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# animal-growth]]Animal Growth
 
@@ -175,6 +183,7 @@ The spell gives no means of command or influence over the enlarged animal.
 
 Multiple magical effects that increase size do not stack.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# animal-messenger]]Animal Messenger
 
@@ -192,6 +201,7 @@ Using some type of food desirable to the animal as a lure, you call the animal t
 
 During this period of waiting, the messenger allows others to approach it and remove any scroll or token it carries. The intended recipient gains no special ability to communicate with the animal or read any attached message (if it’s written in a language he doesn’t know, for example).
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# animal-shapes]]Animal Shapes
 
@@ -206,6 +216,7 @@ Targets up to one willing creature per level, all within 30 ft. of each other.
 **Saving Throw:** none, see text; Spell Resistance yes (harmless) 
 As beast shape III, except you change the form of up to one willing creature per caster level into an animal of your choice; the spell has no effect on unwilling creatures. All creatures must take the same kind of animal form. Recipients remain in the animal form until the spell expires or until you dismiss it for all recipients. In addition, an individual subject may choose to resume its normal form as a full-round action; doing so ends the spell for that subject alone.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# animal-trance]]Animal Trance
 
@@ -221,6 +232,7 @@ Your swaying motions and music (or singing, or chanting) compel animals and magi
 
 A magical beast, a dire animal, or an animal trained to attack or guard is allowed a saving throw; an animal not trained to attack or guard is not.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# animate-dead]]Animate Dead
 
@@ -245,6 +257,7 @@ Skeletons A skeleton can be created only from a mostly intact corpse or skeleton
 Zombies A zombie can be created only from a mostly intact corpse.
 
 The corpse must be that of a creature with a true anatomy.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# animate-objects]]Animate Objects 
 **School:** transmutation
@@ -266,6 +279,7 @@ This spell cannot affect objects carried or worn by a creature.
 
 Animate objects can be made permanent with a permanency spell. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# animate-plants]]Animate Plants
 
@@ -286,6 +300,7 @@ Animate plants cannot affect plant creatures, nor does it affect nonliving veget
 Entangle Alternatively, you may imbue all plants within range with a degree of mobility, which allows them to entwine around creatures in the area. This usage of the spell duplicates the effect of an entangle spell. Spell resistance does not keep creatures from being entangled.
 
 This effect lasts 1 hour per caster level.
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# animate-rope]]Animate Rope 
 **School:** transmutation
@@ -313,6 +328,7 @@ This spell grants a +2 bonus on any Use Rope checks you make when using the tran
 
 The spell cannot affect objects carried or worn by a creature. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# antilife-shell]]Antilife Shell
 
@@ -331,6 +347,7 @@ The effect hedges out animals, aberrations, dragons, fey, giants, humanoids, mag
 
 This spell may be used only defensively, not aggressively. Forcing an abjuration barrier against creatures that the spell keeps at bay collapses the barrier.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# antimagic-field]]Antimagic Field 
 **School:** abjuration
@@ -356,6 +373,7 @@ Two or more antimagic fields sharing any of the same space have no effect on eac
 
 Should a creature be larger than the area enclosed by the barrier, any part of it that lies outside the barrier is unaffected by the field. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# antipathy]]Antipathy 
 **School:** enchantment (compulsion) [mind-affecting]
@@ -375,6 +393,7 @@ A compulsion forces them to abandon the area or item, shunning it and never will
 
 Antipathy counters and dispels sympathy. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# antiplant-shell]]Antiplant Shell
 
@@ -389,6 +408,7 @@ Antipathy counters and dispels sympathy.
 **Saving Throw:** none; Spell Resistance yes 
 The antiplant shell spell creates an invisible, mobile barrier that keeps all creatures within the shell protected from attacks by plant creatures or animated plants. As with many abjuration spells, forcing the barrier against creatures that the spell keeps at bay strains and collapses the field.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# arcane-eye]]Arcane Eye
 
@@ -408,6 +428,7 @@ The eye can travel in any direction as long as the spell lasts. Solid barriers b
 
 You must concentrate to use an arcane eye. If you do not concentrate, the eye is inert until you again concentrate.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# arcane-lock]]Arcane Lock
 
@@ -421,6 +442,7 @@ You must concentrate to use an arcane eye. If you do not concentrate, the eye is
 **Saving Throw:** none; Spell Resistance no 
 An arcane lock spell cast upon a door, chest, or portal magically locks it. You can freely pass your own arcane lock without affecting it. If the locked object has a lock, the DC to open that lock increases by 10 while it remains attached to the object. If the object does not have a lock, this spell creates one that can only be opened with a DC 20 Disable Device skill check. A door or object secured with this spell can be opened only by breaking in or with a successful dispel magic or knock spell. Add 10 to the normal DC to break open a door or portal affected by this spell. A knock spell does not remove an arcane lock; it only suppresses the effect for 10 minutes.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# arcane-mark]]Arcane Mark
 
@@ -442,6 +464,7 @@ If an arcane mark is placed on a living being, normal wear gradually causes the 
 
 Arcane mark must be cast on an object prior to casting instant summons on the same object (see that spell description for details).
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# arcane-sight]]Arcane Sight
 
@@ -462,6 +485,7 @@ As with detect magic, you can use this spell to identify the properties of magic
 
 Arcane sight can be made permanent with a permanency spell.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# arcane-sight-greater]]Arcane Sight, Greater
 
@@ -471,6 +495,7 @@ This spell functions like arcane sight, except that you automatically know which
 
 Unlike arcane sight, this spell cannot be made permanent with a permanency spell.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# astral-projection]]Astral Projection 
 **School:** necromancy
@@ -498,6 +523,7 @@ This is a traumatic affair, however, and you gain two permanent negative levels 
 
 You and your companions may travel through the Astral Plane indefinitely. Your bodies simply wait behind in a state of suspended animation until you choose to return your spirits to them. The spell lasts until you desire to end it, or until it is terminated by some outside means, such as dispel magic cast upon either the physical body or the astral form, the breaking of the silver cord, or the destruction of your body back on the Material Plane (which kills you). 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# atonement]]Atonement 
 **School:** abjuration
@@ -527,6 +553,7 @@ Though the spell description refers to evil acts, atonement can also be used on 
 
 Note: Normally, changing alignment is up to the player. This use of atonement offers a method for a character to change his or her alignment drastically, suddenly, and definitively. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# augury]]Augury
 
@@ -545,6 +572,7 @@ If the spell fails, you get the “nothing” result. A cleric who gets the “n
 
 The augury can see into the future only about half an hour, so anything that might happen after that does not affect the result. Thus, the result might not take into account the long-term consequences of a contemplated action. All auguries cast by the same person about the same topic use the same dice result as the first casting.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# awaken]]Awaken
 
@@ -567,6 +595,7 @@ Its type becomes magical beast (augmented animal). An awakened animal can’t se
 An awakened tree or animal can speak one language that you know, plus one additional language that you know per point of Intelligence bonus (if any). This spell does not function on an animal or plant with an 
 Intelligence greater than 2.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# baleful-polymorph]]Baleful Polymorph
 
@@ -586,6 +615,7 @@ Charisma scores of its new form in place of its own. It still retains its class 
 
 Incorporeal or gaseous creatures are immune to baleful polymorph, and a creature with the shapechanger subtype can revert to its natural form as a standard action.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# bane]]Bane
 
@@ -603,6 +633,7 @@ Bane fills your enemies with fear and doubt. Each affected creature takes a –1
 
 Bane counters and dispels bless.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# banishment]]Banishment
 
@@ -620,6 +651,7 @@ You can improve the spell’s chance of success by presenting at least one objec
 
 Certain rare items might work twice as well as a normal item for the purpose of the bonuses (each providing a +2 bonus on the caster level check against spell resistance and increasing the save DC by 4).
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# barkskin]]Barkskin
 
@@ -635,6 +667,7 @@ Barkskin toughens a creature’s skin. The effect grants a +2 enhancement bonus 
 
 The enhancement bonus provided by barkskin stacks with the target’s natural armor bonus, but not with other enhancement bonuses to natural armor. A creature without natural armor has an effective natural armor bonus of +0.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# bears-endurance]]Bear’s Endurance
 
@@ -650,6 +683,7 @@ The affected creature gains greater vitality and stamina. The spell grants the s
 
 Hit points gained by a temporary increase in Constitution score are not temporary hit points. They go away when the subject’s Constitution drops back to normal. They are not lost first as temporary hit points are.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# bears-endurance-mass]]Bear’s Endurance, Mass
 
@@ -659,6 +693,7 @@ Hit points gained by a temporary increase in Constitution score are not temporar
 Targets one creature/level, no two of which can be more than 30 ft. apart 
 Mass bear’s endurance works like bear ’s endurance, except that it affects multiple creatures.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# beast-shape-i]]Beast Shape I
 
@@ -676,6 +711,7 @@ Small animal: If the form you take is that of a Small animal, you gain a +2 enha
 
 Medium animal: If the form you take is that of a Medium animal, you gain a +2 enhancement bonus to your Strength and a +2 natural armor bonus.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# beast-shape-ii]]Beast Shape II
 
@@ -687,6 +723,7 @@ Tiny animal: If the form you take is that of a Tiny animal, you gain a +4 enhanc
 
 Large animal: If the form you take is that of a Large animal, you gain a +4 enhancement bonus to your Strength, a –2 penalty to your Dexterity, and a +4 natural armor bonus.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# beast-shape-iii]]Beast Shape II
 
@@ -705,6 +742,7 @@ Small magical beast: If the form you take is that of a Small magical beast, you 
 
 Medium magical beast: If the form you take is that of a Medium magical beast, you gain a +4 enhancement bonus to your Strength and a +4 natural armor bonus.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# beast-shape-iv]]Beast Shape IV
 
@@ -717,6 +755,7 @@ Dexterity and a +3 natural armor bonus.
 
 Large magical beast: If the form you take is that of a Large magical beast, you gain a +6 enhancement bonus to your Strength, a –2 penalty on your Dexterity, a +2 enhancement bonus on your Constitution, and a +6 natural armor bonus.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# bestow-curse]]Bestow Curse
 
@@ -737,6 +776,7 @@ The curse bestowed by this spell cannot be dispelled, but it can be removed with
 
 Bestow curse counters remove curse.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# binding]]Binding 
 **School:** enchantment (compulsion) [mind-affecting]
@@ -778,6 +818,7 @@ Reduce the save DC by 4.
 
 You can’t dispel a binding spell with dispel magic or a similar effect, though an antimagic field or Mage’s disjunction affects it normally. A bound extraplanar creature cannot be sent back to its home plane due to dismissal, banishment, or a similar effect. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# black-tentacles]]Black Tentacles
 
@@ -799,6 +840,7 @@ If the tentacles succeed in grappling a foe, that foe takes 1d6+4 points of dama
 
 The tentacles created by this spell cannot be damaged, but they can be dispelled as normal. The entire area of effect is considered difficult terrain while the tentacles last.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# blade-barrier]]Blade Barrier
 
@@ -816,6 +858,7 @@ If you evoke the barrier so that it appears where creatures are, each creature t
 
 A blade barrier provides cover (+4 bonus to AC, +2 bonus on Reflex saves) against attacks made through it.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# blasphemy]]Blasphemy 
 **School:** evocation [evil, sonic]
@@ -856,6 +899,7 @@ This effect takes place regardless of whether the creatures hear the blasphemy o
 
 Creatures whose Hit Dice exceed your caster level are unaffected by blasphemy. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# bleed]]Bleed
 
@@ -869,6 +913,7 @@ Creatures whose Hit Dice exceed your caster level are unaffected by blasphemy.
 **Saving Throw:**: Will negates; Spell Resistance: yes 
 You cause a living creature that is below 0 hit points, but stabilized, to resume dying. Upon casting this spell, you target a living creature that has –1 or fewer hit points. That creature begins dying, taking 1 point of damage per round. The creature can be stabilized later normally. This spell causes a creature that is dying to take 1 point of damage.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# bless]]Bless
 
@@ -885,6 +930,7 @@ Bless fills your allies with courage. Each ally gains a +1 morale bonus on attac
 
 Bless counters and dispels bane.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# bless-water]]Bless Water
 
@@ -898,6 +944,7 @@ Bless counters and dispels bane.
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 This transmutation imbues a flask (1 pint) of water with positive energy, turning it into holy water.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# bless-weapon]]Bless Weapon
 
@@ -913,6 +960,7 @@ This transmutation makes a weapon strike true against evil foes. The weapon is t
 
 In addition, all critical hit rolls against evil foes are automatically successful, so every threat is a critical hit. This last effect does not apply to any weapon that already has a magical effect related to critical hits, such as a keen weapon or a vorpal sword.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# blight]]Blight 
 **School:** necromancy
@@ -927,6 +975,7 @@ This spell withers a single plant of any size. An affected plant creature takes 
 
 This spell has no effect on the soil or surrounding plant life. 
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# blindness-deafness]]Blindness/Deafness
 
@@ -940,6 +989,7 @@ This spell has no effect on the soil or surrounding plant life.
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 You call upon the powers of unlife to render the subject blinded or deafened, as you choose.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# blink]]Blink
 
@@ -973,6 +1023,7 @@ An ethereal creature can see and hear the Material Plane, but everything looks g
 
 Force effects and abjurations affect you normally. Their effects extend onto the Ethereal Plane from the Material Plane, but not vice versa. An ethereal creature can’t attack material creatures, and spells you cast while ethereal affect only other ethereal things. Certain material creatures or objects have attacks or effects that work on the Ethereal Plane. Treat other ethereal creatures and objects as material.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# blur]]Blur
 
@@ -990,6 +1041,7 @@ A see invisibility spell does not counteract the blur effect, but a true seeing 
 
 Opponents that cannot see the subject ignore the spell’s effect (though fighting an unseen opponent carries penalties of its own).
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# break-enchantment]]Break Enchantment
 
@@ -1009,6 +1061,7 @@ If the spell is one that cannot be dispelled by dispel magic, break enchantment 
 
 If the effect comes from some permanent magic item, break enchantment does not remove the curse from the item, but it does frees the victim from the item’s effects.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# breath-of-life]]Breath of Life
 
@@ -1031,6 +1084,7 @@ Creatures slain by death effects cannot be saved by breath of life.
 
 Like cure spells, breath of life deals damage to undead creatures rather than curing them.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# bulls-strength]]Bull’s Strength
 
@@ -1044,6 +1098,7 @@ Like cure spells, breath of life deals damage to undead creatures rather than cu
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 The subject becomes stronger. The spell grants a +4 enhancement bonus to Strength, adding the usual benefits to melee attack rolls, melee damage rolls, and other uses of the Strength modifier.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# bulls-strength-mass]]Bull’s Strength, Mass
 
@@ -1053,6 +1108,7 @@ The subject becomes stronger. The spell grants a +4 enhancement bonus to Strengt
 Targets one creature/level, no two of which can be more than 30 ft. apart 
 This spell functions like bull’s strength, except that it affects multiple creatures.
 
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
 ++ [[# burning-hands]]Burning Hands
 
@@ -1066,4 +1122,6 @@ This spell functions like bull’s strength, except that it affects multiple cre
 **Duration:** instantaneous 
 **Saving Throw:** Reflex half; Spell Resistance yes 
 A cone of searing flame shoots from your fingertips. Any creature in the area of the flames takes 1d4 points of fire damage per caster level (maximum 5d4). Flammable materials burn if the flames touch them. A character can extinguish burning items as a fullround action.
+
+[[[Main]]]  >> [[[Spells Index]]] >> Spells
 ----
