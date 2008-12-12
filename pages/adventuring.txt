@@ -1,4 +1,5 @@
 title:Adventuring
+parent:adventuring-index
 This section contains rules to help the GM adjudicate the game world, including rules for dungeons and their features, traps, various types of terrain, and environmental hazards. 
 
 ----
