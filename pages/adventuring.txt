@@ -1422,6 +1422,8 @@ The wind can create a stinging spray of sand or dust, fan a large fire, keel ove
 
 //Tornado (CR 10):// All flames are extinguished. All ranged attacks are impossible (even with siege weapons), as are sound-based Perception checks. Instead of being blown away (see Table 13–10), characters in close proximity to a tornado who fail their Fortitude saves are sucked toward the tornado. Those who come in contact with the actual funnel cloud are picked up and whirled around for 1d10 rounds, taking 6d6 points of damage per round, before being violently expelled (falling damage might apply). While a tornado’s rotational speed can be as great as 300 mph, the funnel itself moves forward at an average of 30 mph (roughly 250 feet per round). A tornado uproots trees, destroys buildings, and causes other similar forms of major destruction. 
 
+[[[Main]]] » [[[Adventuring Index]]] » Adventuring 
+----
 + [[# the-environment]]THE ENVIRONMENT 
 
 Environmental hazards specific to one kind of terrain are described in Wilderness, above. Environmental hazards common to more than one setting are detailed below. 
