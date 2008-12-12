@@ -173,6 +173,7 @@ You were born into a rich family, perhaps even the nobility, and even though you
 ++++ [[# suspicious]]Suspicious
 You discovered at an early age that someone you trusted, perhaps an older sibling or a parent, had lied to you, and often, about something you had taken for granted, leaving you quick to question the claims of others. You gain a +1 trait bonus on Sense Motive checks, and Sense Motive is always a class skill for you.
 
+----
 
 ++ [[# elf-racial-traits]]Elf Racial Traits
 
@@ -189,8 +190,9 @@ Choose a [[[skills#knowledge|Knowledge]]] skill; you gain a +1 trait bonus on [[
 ++++ [[# warrior-of-old]]Warrior of Old
 As a child, you put in long hours in combat drills, and though time has made this training a dim memory, you still have a knack for quickly responding to trouble.  You gain a +2 trait bonus on Initiative checks.
 
-++++ [[# youthful-mischief]]Youthful Mischief:  Though you gave up the life of a padfoot, scout, or minstrel decades before, you still know how to roll with the punches when things turn sour.  You gain a +1 trait bonus on Reflex saves.
-
+++++ [[# youthful-mischief]]Youthful Mischief
+Though you gave up the life of a padfoot, scout, or minstrel decades before, you still know how to roll with the punches when things turn sour.  You gain a +1 trait bonus on Reflex saves.
+----
 ++ [[# religious-traits]]Religious Traits
 
 ++++ [[# temple-prostitute]]Temple Prostitute
