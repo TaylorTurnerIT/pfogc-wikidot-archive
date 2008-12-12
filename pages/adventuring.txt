@@ -1177,6 +1177,8 @@ In spring, an enormous snowmelt can engorge the streams and rivers it feeds. Oth
 
 During a flood, rivers become wider, deeper, and swifter. Assume that a river rises by 1d10+10 feet during the spring flood, and its width increases by a factor of 1d4 × 50%. Fords might disappear for days, bridges might be swept away, and even ferries might not be able to manage the crossing of a flooded river. A river in flood makes Swim checks one category harder (calm water becomes rough, and rough water becomes stormy). Rivers also become 50% swifter. 
 
+[[[Main]]] » [[[Adventuring Index]]] » Adventuring 
+----
 + [[# urban-adventures]]URBAN ADVENTURES 
 
 At first glance, a city is much like a dungeon, made up of walls, doors, rooms, and corridors. Adventures that take place in cities have two salient differences from their dungeon counterparts, however. Characters have greater access to resources, and they must contend with law enforcement. 
