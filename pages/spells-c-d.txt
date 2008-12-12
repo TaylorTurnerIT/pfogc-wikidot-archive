@@ -17,7 +17,7 @@ If you are outdoors and in a stormy area—a rain shower, clouds and wind, hot a
 
 This spell functions indoors or underground but not underwater.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# call-lightning-Storm]]Call Lightning Storm
@@ -27,7 +27,7 @@ This spell functions indoors or underground but not underwater.
 **Range:** long (400 ft. + 40 ft./level) 
 This spell functions like call lightning, except that each bolt deals 5d6 points of electricity damage (or 5d10 if created outdoors in a stormy area), and you may call a maximum of 15 bolts.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# calm-animals]]Calm Animals
@@ -46,7 +46,7 @@ The affected creatures remain where they are and do not attack or flee.
 
 They are not helpless and defend themselves normally if attacked. Any threat breaks the spell on the threatened creatures.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# calm-emotions]]Calm Emotions
@@ -65,7 +65,7 @@ This spell automatically suppresses (but does not dispel) any morale bonuses gra
 
 It also suppresses any fear effects and removes the confused condition from all targets. While the spell lasts, a suppressed spell or effect has no effect. When the calm emotions spell ends, the original spell or effect takes hold of the creature again, provided that its duration has not expired in the meantime.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cats-grace]]Cat ’s Grace
@@ -81,7 +81,7 @@ It also suppresses any fear effects and removes the confused condition from all 
 The transmuted creature becomes more graceful, agile, and coordinated. The spell grants a +4 enhancement bonus to Dexterity, adding the usual benefits to AC, Reflex saves, and other uses of the 
 Dexterity modifier.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cats-grace-mass]]Cat’s Grace, Mass
@@ -92,7 +92,7 @@ Dexterity modifier.
 Targets one creature/level, no two of which can be more than 30 ft. apart 
 This spell functions like cat’s grace, except that it affects multiple creatures.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cause-fear]]Cause Fear
@@ -109,7 +109,7 @@ The affected creature becomes frightened. If the subject succeeds on a Will save
 
 Cause fear counters and dispels remove fear.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# chain-lightning]]Chain Lightning
@@ -128,7 +128,7 @@ The bolt deals 1d6 points of electricity damage per caster level (maximum 20d6) 
 
 Each target can attempt a Reflex saving throw for half damage. You choose secondary targets as you like, but they must all be within 30 feet of the primary target, and no target can be struck more than once. You can choose to affect fewer secondary targets than the maximum.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# changestaff]]Changestaff 
@@ -146,7 +146,7 @@ You change a specially prepared quarterstaff into a Huge treantlike creature, ab
 
 However, it is by no means a true treant; it cannot converse with actual treants or control trees. If the staff-treant is reduced to 0 or fewer hit points, it crumbles to powder and the staff is destroyed. Otherwise, the staff returns to its normal form when the spell duration expires (or when the spell is dismissed), and it can be used as the focus for another casting of the spell. The staff-treant is always at full strength when created, despite any wounds it may have incurred the last time it appeared.  
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# chaos-hammer]]Chaos Hammer
@@ -165,7 +165,7 @@ The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to lawf
 
 The spell deals only half damage against creatures who are neither lawful nor chaotic, and they are not slowed. Such a creature can reduce the damage by half again (down to one-quarter) with a successful Will save.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# charm-animal]]Charm Animal
@@ -175,7 +175,7 @@ The spell deals only half damage against creatures who are neither lawful nor ch
 **Target:** one animal 
 This spell functions like charm person, except that it affects a creature of the animal type.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# charm-monster]]Charm Monster
@@ -186,7 +186,7 @@ This spell functions like charm person, except that it affects a creature of the
 **Duration:** 1 day/level 
 This spell functions like charm person, except that the effect is not restricted by creature type or size.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# charm-monster-mass]]Charm Monster, Mass
@@ -198,7 +198,7 @@ Targets One or more creatures, no two of which can be more than 30 ft. apart
 **Duration:** 1 day/level 
 This spell functions like charm monster, except that mass charm monster affects a number of creatures whose combined HD do not exceed twice your level, or at least one creature regardless of HD. If there are more potential targets than you can affect, you choose them one at a time until you choose a creature with too many HD.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# charm-person]]Charm Person
@@ -215,7 +215,7 @@ This charm makes a humanoid creature regard you as its trusted friend and ally (
 
 The spell does not enable you to control the charmed person as if it were an automaton, but it perceives your words and actions in the most favorable way. You can try to give the subject orders, but you must win an opposed Charisma check to convince it to do anything it wouldn’t ordinarily do. (Retries are not allowed.) An affected creature never obeys suicidal or obviously harmful orders, but it might be convinced that something very dangerous is worth doing. Any act by you or your apparent allies that threatens the charmed person breaks the spell. You must speak the person’s language to communicate your commands, or else be good at pantomiming.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# chill-metal]]Chill Metal
@@ -239,7 +239,7 @@ Any heat intense enough to damage the creature negates cold damage from the spel
 
 Chill metal counters and dispels heat metal.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# chill-touch]]Chill Touch
@@ -259,7 +259,7 @@ You can use this melee touch attack up to one time per level.
 
 An undead creature you touch takes no damage of either sort, but it must make a successful Will saving throw or flee as if panicked for 1d4 rounds +1 round per caster level.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# circle-of-death]]Circle of Death
@@ -276,7 +276,7 @@ A circle of death snuffs out the life force of living creatures, killing them in
 
 The spell slays 1d4 HD worth of living creatures per caster level (maximum 20d4). Creatures with the fewest HD are affected first; among creatures with equal HD, those who are closest to the burst’s point of origin are affected first. No creature of 9 or more HD can be affected, and Hit Dice that are not sufficient to affect a creature are wasted.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# clairaudience-clairvoyance]]Clairaudience/Clairvoyance
@@ -293,7 +293,7 @@ Clairaudienc./clairvoyance creates an invisible magical sensor at a specific loc
 
 If it is naturally pitch black, you can see in a 10- foot radius around the center of the spell’s effect. Clairaudienc./clairvoyance functions only on the plane of existence you are currently occupying.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# clenched-fist]]Clenched Fist 
@@ -308,7 +308,7 @@ The clenched fist can also interpose itself as interposing hand does, or it can 
 
 Clerics who cast this spell name it for their deities. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cloak-of-chaos]]Cloak of Chaos
@@ -334,7 +334,7 @@ Third, the abjuration blocks possession and mental influence, just as protection
 
 Finally, if a lawful creature succeeds on a melee attack against a warded creature, the offending attacker is confused for 1 round (Will save negates, as with the confusion spell, but against the save DC of cloak of chaos).
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# clone]]Clone 
@@ -359,7 +359,7 @@ The spell duplicates only the original’s body and mind, not its equipment.
 
 A duplicate can be grown while the original still lives, or when the original soul is unavailable, but the resulting body is merely a soulless bit of inert flesh, which rots if not preserved. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cloudkill]]Cloudkill
@@ -382,7 +382,7 @@ Figure out the cloud’s new spread each round based on its new point of origin,
 
 Because the vapors are heavier than air, they sink to the lowest level of the land, even pouring down den or sinkhole openings. It cannot penetrate liquids, nor can it be cast underwater.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# color-spray]]Color Spray
@@ -400,7 +400,7 @@ A vivid cone of clashing colors springs forth from your hand, causing creatures 
 
 Sightless creatures are not affected by color spray.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# command]]Command
@@ -428,7 +428,7 @@ Halt: The subject stands in place for 1 round. It may not take any actions but i
 
 If the subject can’t carry out your command on its next turn, the spell automatically fails.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# command-greater]]Command, Greater
@@ -439,7 +439,7 @@ Targets one creature/level, no two of which can be more than 30 ft. apart
 **Duration:** 1 round/level 
 This spell functions like command, except that up to one creature per level may be affected, and the activities continue beyond 1 round. At the start of each commanded creature’s action after the first, it gets another Will save to attempt to break free from the spell. Each creature must receive the same command.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# command-plants]]Command Plants 
@@ -456,7 +456,7 @@ This spell allows you some degree of control over one or more plant creatures. A
 
 You can affect a number of plant creatures whose combined level or HD do not exceed twice your level. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# command-undead]]Command Undead
@@ -481,7 +481,7 @@ Any act by you or your apparent allies that threatens the commanded undead (rega
 
 Your commands are not telepathic. The undead creature must be able to hear you.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# commune]]Commune
@@ -499,7 +499,7 @@ The spell, at best, provides information to aid character decisions. The entitie
 
 If you lag, discuss the answers, or go off to do anything else, the spell ends.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# commune-with-nature]]Commune with Nature
@@ -515,7 +515,7 @@ You become one with nature, attaining knowledge of the surrounding territory. Yo
 
 In outdoor settings, the spell operates in a radius of 1 mile per caster level. In natural underground settings—caves, caverns, and the like—the radius is limited to 100 feet per caster level. The spell does not function where nature has been replaced by construction or settlement, such as in dungeons and towns.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# comprehend-languages]]Comprehend Languages
@@ -533,7 +533,7 @@ Written material can be read at the rate of one page (250 words) per minute. Mag
 
 Comprehend languages can be made permanent with a permanency spell.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cone-of-cold]]Cone of Cold
@@ -549,7 +549,7 @@ Comprehend languages can be made permanent with a permanency spell.
 **Saving Throw:** Reflex half; Spell Resistance yes 
 Cone of cold creates an area of extreme cold, originating at your hand and extending outward in a cone. It drains heat, dealing 1d6 points of cold damage per caster level (maximum 15d6).
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# confusion]]Confusion
@@ -569,7 +569,7 @@ Roll on the following table at the beginning of each subject’s turn each round
 
 A confused character who can’t carry out the indicated action does nothing but babble incoherently. Attackers are not at any special advantage when attacking a confused character. Any confused character who is attacked automatically attacks its attackers on its next turn, as long as it is still confused when its turn comes. Note that a confused character will not make attacks of opportunity against any creature that it is not already devoted to attacking (either because of its most recent action or because it has just been attacked).
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# confusion-lesser]]Confusion, Lesser
@@ -585,7 +585,7 @@ Casting
 **Saving Throw:** Will negates; Spell Resistance yes 
 This spell causes a single creature to become confused for 1 round.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# consecrate]]Consecrate 
@@ -606,7 +606,7 @@ If the area does contain an altar, shrine, or other permanent fixture of a deity
 
 Consecrate counters and dispels desecrate. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# contact-other-plane]]Contact Other Plane
@@ -640,7 +640,7 @@ Lie: The entity intentionally lies to you.
 
 Random Answer: The entity tries to lie but doesn’t know the answer, so it makes one up.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# contagion]]contagion
@@ -655,7 +655,7 @@ Random Answer: The entity tries to lie but doesn’t know the answer, so it make
 **Saving Throw:** Fortitude negates; Spell Resistance yes 
 The subject contracts one of the following diseases: blinding sickness, cackle fever, filth fever, mindfire, red ache, shakes, or slimy doom. Once contracted, use the standard DCs for any subsequent saving throws (use contagion’s normal save DC for the initial saving throw). For more information on these diseases, see the Glossary Chapter.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# contingency]]Contingency
@@ -677,7 +677,7 @@ The conditions needed to bring the spell into effect must be clear, although the
 
 You can use only one contingency spell at a time; if a second is cast, the first one (if still active) is dispelled.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# continual-flame]]Continual Flame
@@ -695,7 +695,7 @@ A flame, equivalent in brightness to a torch, springs forth from an object that 
 
 Light spells counter and dispel darkness spells of an equal or lower level.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# control-plants]]Control Plants 
@@ -712,7 +712,7 @@ This spell enables you to control the actions of one or more plant creatures for
 
 Suicidal or self-destructive commands are simply ignored. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# control-undead]]Control Undead
@@ -729,7 +729,7 @@ This spell enables you to command undead creatures for a short period of time. Y
 
 Intelligent undead creatures remember that you controlled them.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# control-water]]Control Water 
@@ -756,7 +756,7 @@ Boats raised in this way slide down the sides of the hump that the spell creates
 
 With either version, you may reduce one horizontal dimension by half and double the other horizontal dimension. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# control-weather]]Control Weather
@@ -783,7 +783,7 @@ Control weather can do away with atmospheric phenomena (naturally occurring or o
 
 A druid casting this spell doubles the duration and affects a circle with a 3-mile radius.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# control-winds]]Control Winds 
@@ -812,7 +812,7 @@ Hurricane force winds (75+ mph) destroy wooden buildings, uproot large trees, an
 
 A tornado (175+ mph) destroys all nonfortified buildings and often uproots large trees. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# create-food-and-water]]Create Food and Water
@@ -827,7 +827,7 @@ A tornado (175+ mph) destroys all nonfortified buildings and often uproots large
 **Saving Throw:** None; Spell Resistance no 
 The food that this spell creates is simple fare of your choice—highly nourishing, if rather bland. Food so created decays and becomes inedible within 24 hours, although it can be kept fresh for another 24 hours by casting a purify food and water spell on it. The water created by this spell is just like clean rain water, and it doesn’t go bad as the food does.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# create-greater-undead]]Create Greater Undead 
@@ -841,7 +841,7 @@ This spell functions like create undead, except that you can create more powerfu
 ||18th–19th|| Spectre||
 ||20th or higher|| Devourer||
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# create-undead]]Create Undead 
@@ -866,7 +866,7 @@ You may create less powerful undead than your level would allow if you choose. C
 
 This spell must be cast at night. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# create-water]]Create Water
@@ -883,7 +883,7 @@ This spell generates wholesome, drinkable water, just like clean rain water. Wat
 
 Note: Conjuration spells can’t create substances or objects within a creature. Water weighs about 8 pounds per gallon. One cubic foot of water contains roughly 8 gallons and weighs about 60 pounds.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# creeping-doom]]Creeping Doom
@@ -901,7 +901,7 @@ This spell summons four massive swarms of biting and stinging insects. These swa
 
 You may summon the swarms so that they share the area of other creatures. As a standard action, you can command any number of the swarms to move toward any prey within 100 feet of you. You cannot command any swarm to move more than 100 feet away from you, and if you move more than 100 feet from any swarm, that swarm remains stationary, attacking any creatures in its area (but can be commanded again if you move within 100 feet).
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# crushing-despair]]Crushing Despair
@@ -919,7 +919,7 @@ An invisible cone of despair causes great sadness in the subjects. Each affected
 
 Crushing despair counters and dispels good hope.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# crushing-hand]]Crushing Hand 
@@ -929,7 +929,7 @@ This spell functions as interposing hand, except that it can also grapple one op
 
 A crushing hand deals 2d6+12 points of damage on each successful grapple check against an opponent. The crushing hand can instead be directed to bull rush a target, using the same bonuses outlined above, or it can be directed to interpose itself, as interposing hand does. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cure-critical-wounds]]Cure Critical Wounds
@@ -938,7 +938,7 @@ A crushing hand deals 2d6+12 points of damage on each successful grapple check a
 **Level:** bard 4, cleric 4, druid 5 
 This spell functions like cure light wounds, except that it cures 4d8 points of damage +1 point per caster level (maximum +20).
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cure-critical-wounds-mass]]Cure Critical Wounds, Mass
@@ -947,7 +947,7 @@ This spell functions like cure light wounds, except that it cures 4d8 points of 
 **Level:** cleric 8, druid 9 
 This spell functions like mass cure light wounds, except that it cures 4d8 points of damage +1 point per caster level (maximum +40).
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cure-light-wounds]]Cure Light Wounds
@@ -964,7 +964,7 @@ When laying your hand upon a living creature, you channel positive energy that c
 
 Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can apply spell resistance, and can attempt a Will save to take half damage.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cure-light-wounds-mass]]Cure Light Wounds, Mass
@@ -982,7 +982,7 @@ You channel positive energy to cure 1d8 points of damage +1 point per caster lev
 Like other cure spells, mass cure light wounds deals damage to undead in its area rather than curing them. Each affected undead may attempt a 
 Will save for half damage.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cure-moderate-wounds]]Cure Moderate Wounds
@@ -991,7 +991,7 @@ Will save for half damage.
 **Level:** bard 2, cleric 2, druid 3, paladin 3, ranger 3 
 This spell functions like cure light wounds, except that it cures 2d8 points of damage +1 point per caster level (maximum +10).
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cure-moderate-wounds-mass]]Cure Moderate Wounds, Mass
@@ -1000,7 +1000,7 @@ This spell functions like cure light wounds, except that it cures 2d8 points of 
 **Level:** bard 6, cleric 6, druid 7 
 This spell functions like mass cure light wounds, except that it cures 2d8 points of damage +1 point per caster level (maximum +30).
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cure-serious-wounds]]Cure Serious Wounds
@@ -1009,7 +1009,7 @@ This spell functions like mass cure light wounds, except that it cures 2d8 point
 **Level:** bard 3, cleric 3, druid 4, paladin 4, ranger 4 
 This spell functions like cure light wounds, except that it cures 3d8 points of damage +1 point per caster level (maximum +15).
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# cure-serious-wounds-mass]]Cure Serious Wounds, Mass
@@ -1018,7 +1018,7 @@ This spell functions like cure light wounds, except that it cures 3d8 points of 
 **Level:** cleric 7, druid 8 
 This spell functions like mass cure light wounds, except that it cures 3d8 points of damage +1 point per caster level (maximum +35).
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# curse-water]]Curse Water
@@ -1032,7 +1032,7 @@ This spell functions like mass cure light wounds, except that it cures 3d8 point
 **Saving Throw:** Will negates (object); Spell Resistance yes (object) 
 This spell imbues a flask (1 pint) of water with negative energy, turning it into unholy water. Unholy water damages good outsiders the way holy water damages undead and evil outsiders.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dancing-lights]]Dancing Lights
@@ -1049,7 +1049,7 @@ Depending on the version selected, you create up to four lights that resemble la
 
 Dancing lights can be made permanent with a permanency spell.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# darknes]]Darknes
@@ -1071,7 +1071,7 @@ If darkness is cast on a small object that is then placed inside or under a ligh
 
 Darkness can be used to counter or dispel any light spell of equal or lower spell level.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# darkvision]]Darkvision
@@ -1090,7 +1090,7 @@ Darkvision is black and white only but otherwise like normal sight.
 
 Darkvision can be made permanent with a permanency spell.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# daylight]]Daylight
@@ -1111,7 +1111,7 @@ Daylight brought into an area of magical darkness (or vice versa) is temporarily
 
 Daylight counters or dispels any darkness spell of equal or lower level, such as darkness.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# daze]]Daze
@@ -1126,7 +1126,7 @@ Daylight counters or dispels any darkness spell of equal or lower level, such as
 **Saving Throw:** Will negates; Spell Resistance yes 
 This enchantment clouds the mind of a humanoid creature with 4 or fewer Hit Dice so that it takes no actions. Humanoids of 5 or more HD are not affected. A dazed subject is not stunned, so attackers get no special advantage against it.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# daze-monster]]Daze Monster
@@ -1137,7 +1137,7 @@ This enchantment clouds the mind of a humanoid creature with 4 or fewer Hit Dice
 **Target:** one living creature of 6 HD or less 
 This spell functions like daze, but daze monster can affect any one living creature of any type. Creatures of 7 or more HD are not affected.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# death-knell]]Death Knell
@@ -1154,7 +1154,7 @@ You draw forth the ebbing life force of a creature and use it to fuel your own p
 
 Additionally, your effective caster level goes up by +1, improving spell effects dependent on caster level. This increase in effective caster level does not grant you access to more spells. These effects last for 10 minutes per HD of the subject creature. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# death-ward]]Death Ward
@@ -1174,7 +1174,7 @@ This spell does not remove negative levels that the subject has already gained, 
 
 Death ward does not protect against other sorts of attacks, even if those attacks might be lethal.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# deathwatch]]Deathwatch
@@ -1192,7 +1192,7 @@ Using the powers of necromancy, you can determine the condition of creatures nea
 
 Deathwatch sees through any spell or ability that allows creatures to feign death.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# deeper-darkness]]Deeper Darkness
@@ -1204,7 +1204,7 @@ This spell functions as darkness, except that the object radiates darkness in a 
 
 Deeper Darkness can be used to counter or dispel any light spell of equal or lower spell level.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# deep-slumber]]Deep Slumber
@@ -1214,7 +1214,7 @@ Deeper Darkness can be used to counter or dispel any light spell of equal or low
 **Range:** close (25 ft. + 5 ft./2 levels) 
 This spell functions like sleep, except that it affects 10 HD of creatures.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# delayed-blast-fireball]]Delayed Blast Fireball
@@ -1226,7 +1226,7 @@ This spell functions like fireball, except that it is more powerful and can deto
 
 The glowing bead created by delayed blast fireball can detonate immediately if you desire, or you can choose to delay the burst for as many as 5 rounds. You select the amount of delay upon completing the spell, and that time cannot change once it has been set unless someone touches the bead. If you choose a delay, the glowing bead sits at its destination until it detonates. A creature can pick up and hurl the bead as a thrown weapon (range increment 10 feet). If a creature handles and moves the bead within 1 round of its detonation, there is a 25% chance that the bead detonates while being handled.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# delay-poison]]Delay Poison
@@ -1241,7 +1241,7 @@ The glowing bead created by delayed blast fireball can detonate immediately if y
 **Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
 The subject becomes temporarily immune to poison. Any poison in its system or any poison to which it is exposed during the spell’s duration does not affect the subject until the spell’s duration has expired. Delay poison does not cure any damage that poison may have already done.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# demand]]Demand
@@ -1253,7 +1253,7 @@ This spell functions like sending, but the message can also contain a suggestion
 
 The demand’s message to the creature must be 25 words or less, including the suggestion. The creature can also give a short reply immediately.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# desecrate]]Desecrate 
@@ -1276,7 +1276,7 @@ If the area contains an altar, shrine, or other permanent fixture of a deity, pa
 
 Desecrate counters and dispels consecrate. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# destruction]]Destruction
@@ -1291,7 +1291,7 @@ Desecrate counters and dispels consecrate.
 **Saving Throw:** Fortitude partial; Spell Resistance yes 
 This spell instantly delivers 10 points of damage per caster level. If the spell slays the target, it consumes the remains utterly in holy (or unholy) fire (but not its equipment or possessions). If the target’s Fortitude saving throw succeeds, it instead takes 10d6 points of damage. The only way to restore life to a character who has failed to save against this spell (and was slain) is to use true resurrection, a carefully worded wish spell followed by resurrection, or miracle.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-animals-or-plants]]Detect Animals or Plants 
@@ -1326,7 +1326,7 @@ If a creature falls into more than one category, the spell indicates the weaker 
 
 Each round you can turn to detect a kind of animal or plant in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-chaos]]Detect Chaos
@@ -1335,7 +1335,7 @@ Each round you can turn to detect a kind of animal or plant in a new area. The s
 **Level:** cleric 1 
 This spell functions like detect evil, except that it detects the auras of chaotic creatures, clerics of chaotic deities, chaotic spells, and chaotic magic items, and you are vulnerable to an overwhelming chaotic aura if you are lawful.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-evil]]Detect Evil
@@ -1367,7 +1367,7 @@ Animals, traps, poisons, and other potential perils are not evil, and as such th
 
 Each round, you can turn to detect evil in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-good]]Detect Good
@@ -1376,7 +1376,7 @@ Each round, you can turn to detect evil in a new area. The spell can penetrate b
 **Level:** cleric 1 
 This spell functions like detect evil, except that it detects the auras of good creatures, clerics or paladins of good deities, good spells, and good magic items, and you are vulnerable to an overwhelming good aura if you are evil. Healing potions, antidotes, and similar beneficial items are not good.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-law]]Detect Law
@@ -1385,7 +1385,7 @@ This spell functions like detect evil, except that it detects the auras of good 
 **Level:** cleric 1 
 This spell functions like detect evil, except that it detects the auras of lawful creatures, clerics of lawful deities, lawful spells, and lawful magic items, and you are vulnerable to an overwhelming lawful aura if you are chaotic.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-magic]]Detect Magic
@@ -1416,7 +1416,7 @@ Each round, you can turn to detect magic in a new area. The spell can penetrate 
 
 Detect magic can be made permanent with a permanency spell.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-poison]]Detect Poison
@@ -1434,7 +1434,7 @@ Wisdom check. A character with the Craft (alchemy) skill may try a DC 20 Craft (
 
 The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-scrying]]Detect Scrying
@@ -1452,7 +1452,7 @@ You immediately become aware of any attempt to observe you by means of a divinat
 
 If the scrying attempt originates within the area, you also know its location; otherwise, you and the scrier immediately make opposed caster level checks (1d20 + caster level). If you at least match the scrier’s result, you get a visual image of the scrier and an accurate sense of his direction and distance from you.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-secret-doors]]Detect Secret Doors
@@ -1470,7 +1470,7 @@ You can detect secret doors, compartments, caches, and so forth. Only passages, 
 
 Each Additional Round: The mechanism or trigger for one particular secret portal closely examined by you. Each round, you can turn to detect secret doors in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-snares-and-pits]]Detect Snares and Pits
@@ -1494,7 +1494,7 @@ Each Additional Round: The general type and trigger for one particular hazard cl
 
 Each round, you can turn to detect snares and pits in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-thoughts]]Detect Thoughts
@@ -1512,7 +1512,7 @@ You detect surface thoughts. The amount of information revealed depends on how l
 
 Each round, you can turn to detect thoughts in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# detect-undead]]Detect Undead
@@ -1541,7 +1541,7 @@ Strong 1d6x10 minutes
 Overwhelming 1d6 days 
 Each round, you can turn to detect undead in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dictum]]Dictum 
@@ -1576,7 +1576,7 @@ Furthermore, if you are on your home plane when you cast this spell, nonlawful e
 
 Creatures whose Hit Dice exceed your caster level are unaffected by dictum. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dimensional-anchor]]Dimensional Anchor
@@ -1593,7 +1593,7 @@ A green ray springs from your outstretched hand. You must make a ranged touch at
 
 A dimensional anchor does not interfere with the movement of creatures already in ethereal or astral form when the spell is cast, nor does it block extradimensional perception or attack forms. Also, dimensional anchor does not prevent summoned creatures from disappearing at the end of a summoning spell.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dimensional-lock]]Dimensional Lock
@@ -1610,7 +1610,7 @@ You create a shimmering emerald barrier that completely blocks extradimensional 
 
 A dimensional lock does not interfere with the movement of creatures already in ethereal or astral form when the spell is cast, nor does it block extradimensional perception or attack forms. Also, the spell does not prevent summoned creatures from disappearing at the end of a summoning spell.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dimension-door]]Dimension Door
@@ -1632,7 +1632,7 @@ If you arrive in a place that is already occupied by a solid body, you and each 
 
 If there is no free space within 100 feet, you and each creature traveling with you take an additional 2d6 points of damage and are shunted to a free space within 1,000 feet. If there is no free space within 1,000 feet, you and each creature travelling with you take an additional 4d6 points of damage and the spell simply fails.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# diminish-plants]]Diminish Plants 
@@ -1658,7 +1658,7 @@ You may also designate portions of the area that are not affected.
 
 This spell has no effect on plant creatures. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# discern-lies]]Discern Lies
@@ -1675,7 +1675,7 @@ Each round, you concentrate on one target, who must be within range. You know if
 
 Each round, you may concentrate on a different target.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# discern-location]]Discern Location
@@ -1692,7 +1692,7 @@ A discern location spell is among the most powerful means of locating creatures 
 
 To find a creature with the spell, you must have seen the creature or have some item that once belonged to it. To find an object, you must have touched it at least once.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# disguise-self]]Disguise Self
@@ -1708,7 +1708,7 @@ You make yourself—including clothing, armor, weapons, and equipment—look dif
 
 The spell does not provide the abilities or mannerisms of the chosen form, nor does it alter the perceived tactile (touch) or audible (sound) properties of you or your equipment. If you use this spell to create a disguise, you get a +10 bonus on the Disguise check. A creature that interacts with the glamer gets a Will save to recognize it as an illusion.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# disintegrate]]Disintegrate
@@ -1731,7 +1731,7 @@ A creature or object that makes a successful Fortitude save is partially affecte
 
 Only the first creature or object struck can be affected; that is, the ray affects only one target per casting.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dismissal]]Dismissal
@@ -1746,7 +1746,7 @@ Only the first creature or object struck can be affected; that is, the ray affec
 **Saving Throw:** Will negates; see text; Spell Resistance yes 
 This spell forces an extraplanar creature back to its proper plane if it fails a special Will save (DC = spell’s save DC – creature’s HD + your caster level). If the spell is successful, the creature is instantly whisked away, but there is a 20% chance of actually sending the subject to a plane other than its own.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dispel-chaos]]Dispel Chaos
@@ -1755,7 +1755,7 @@ This spell forces an extraplanar creature back to its proper plane if it fails a
 **Level:** cleric 5, paladin 4 
 This spell functions like dispel evil, except that you are surrounded by constant, blue, lawful energy, and the spell affects chaotic creatures and spells rather than evil ones.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dispel-evil]]Dispel Evil
@@ -1774,7 +1774,7 @@ Second, on making a successful melee touch attack against an evil creature from 
 
 Third, with a touch you can automatically dispel any one enchantment spell cast by an evil creature or any one evil spell. Spells that can’t be dispelled by dispel magic also can’t be dispelled by dispel evil. Saving throws and spell resistance do not apply to this effect. This use discharges and ends the spell.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dispel-good]]Dispel Good
@@ -1783,7 +1783,7 @@ Third, with a touch you can automatically dispel any one enchantment spell cast 
 **Level:** cleric 5 
 This spell functions like dispel evil, except that you are surrounded by dark, wavering, unholy energy, and the spell affects good creatures and spells rather than evil ones.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dispel-law]]Dispel Law
@@ -1792,7 +1792,7 @@ This spell functions like dispel evil, except that you are surrounded by dark, w
 **Level:** cleric 5 
 This spell functions like dispel evil, except that you are surrounded by flickering, yellow, chaotic energy, and the spell affects lawful creatures and spells rather than evil ones.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dispel-magic]]Dispel Magic
@@ -1833,7 +1833,7 @@ You may choose to automatically succeed on dispel checks against any spell that 
 
 Counterspell: When dispel magic is used in this way, the spell targets a spellcaster and is cast as a counterspell. Unlike a true counterspell, however, dispel magic may not work; you must make a dispel check to counter the other spellcaster’s spell.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dispel-magic-greater]]Dispel Magic, Greater
@@ -1844,7 +1844,7 @@ This spell functions like dispel magic, except that the maximum caster level on 
 
 Additionally, greater dispel magic has a chance to dispel any effect that remove curse can remove, even if dispel magic can’t dispel that effect.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# displacement]]Displacement
@@ -1859,7 +1859,7 @@ Additionally, greater dispel magic has a chance to dispel any effect that remove
 **Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
 The subject of this spell appears to be about 2 feet away from its true location. The creature benefits from a 50% miss chance as if it had total concealment. Unlike actual total concealment, displacement does not prevent enemies from targeting the creature normally. True seeing reveals its true location and negates the miss chance.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# disrupting-weapon]]Disrupting Weapon
@@ -1874,7 +1874,7 @@ Targets one melee weapon
 **Saving Throw:** Will negates (harmless, object); see text; Spell Resistance yes (harmless, object) 
 This spell makes a melee weapon deadly to undead. Any undead creature with HD equal to or less than your caster level must succeed on a Will save or be destroyed utterly if struck in combat with this weapon. Spell resistance does not apply against the destruction effect.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# disrupt-undead]]Disrupt Undead
@@ -1889,7 +1889,7 @@ This spell makes a melee weapon deadly to undead. Any undead creature with HD eq
 **Saving Throw:** none; Spell Resistance yes 
 You direct a ray of positive energy. You must make a ranged touch attack to hit, and if the ray hits an undead creature, it deals 1d6 points of damage to it.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# divination]]Divination
@@ -1907,7 +1907,7 @@ The base chance for a correct divination is 70% + 1% per caster level, to a maxi
 
 As with augury, multiple divinations about the same topic by the same caster use the same dice result as the first divination spell and yield the same answer each time.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# divine-favor]]Divine Favor
@@ -1921,7 +1921,7 @@ As with augury, multiple divinations about the same topic by the same caster use
 **Duration:** 1 minute 
 Calling upon the strength and wisdom of a deity, you gain a +1 luck bonus on attack and weapon damage rolls for every three caster levels you have (at least +1, maximum +6). The bonus doesn’t apply to spell damage.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# divine-power]]Divine Power
@@ -1935,7 +1935,7 @@ Calling upon the strength and wisdom of a deity, you gain a +1 luck bonus on att
 **Duration:** 1 round/level 
 Calling upon the divine power of your patron, you imbue yourself with strength and skill in combat. You gain a +1 luck bonus on attack rolls, weapon damage rolls, Strength checks, and Strength-based skill checks for every three caster levels you have (maximum +6). You also gain 1 temporary hit point per caster level. Whenever you make a full-attack action, you can make on additional attack at your full base attack bonus, plus any appropriate modifiers. This additional attack is not cumulative with similar effects, such as haste or weapons with the speed special ability.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dominate-animal]]Dominate Animal
@@ -1952,7 +1952,7 @@ You can enchant an animal and direct it with simple commands such as “Attack,�
 
 Dominate animal establishes a mental link between you and the subject creature. The animal can be directed by silent mental command as long as it remains in range. You need not see the creature to control it. You do not receive direct sensory input from the creature, but you know what it is experiencing. Because you are directing the animal with your own intelligence, it may be able to undertake actions normally beyond its own comprehension. You need not concentrate exclusively on controlling the creature unless you are trying to direct it to do something it normally couldn’t do. Changing your instructions or giving a dominated creature a new command is the equivalent of redirecting a spell, so it is a move action.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dominate-monster]]Dominate Monster
@@ -1962,7 +1962,7 @@ Dominate animal establishes a mental link between you and the subject creature. 
 **Target:** one creature 
 This spell functions like dominate person, except that the spell is not restricted by creature type.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dominate-person]]Dominate Person
@@ -1994,7 +1994,7 @@ If you don’t spend at least 1 round concentrating on the spell each day, the s
 
 Protection from evil or a similar spell can prevent you from exercising control or using the telepathic link while the subject is so warded, but such an effect neither prevents the establishment of domination nor dispels it.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# doom]]Doom
@@ -2009,7 +2009,7 @@ Protection from evil or a similar spell can prevent you from exercising control 
 **Saving Throw:** Will negates; Spell Resistance yes 
 This spell fills a single subject with a feeling of horrible dread that causes it to become shaken.
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
 
 ++ [[# dream]]Dream 
@@ -2032,5 +2032,5 @@ Creatures who don’t sleep (such as elves, but not half-elves) or don’t dream
 
 The messenger is unaware of its own surroundings or of the activities around it while in the trance. It is defenseless both physically and mentally (always fails any saving throw) while in the trance. 
 
-[[[Main]]]  >> [[[Spells Index]]] >> Spells
+
 ----
