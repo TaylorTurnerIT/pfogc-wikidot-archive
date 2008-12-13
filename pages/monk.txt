@@ -3,7 +3,7 @@ parent:classes
 [[div style="float:right; width: 70%; padding: 0 2%"]]
 ++ Table 4-8: Monk
 
-||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Flurry of Blows Attack Bonus||~ Unarmed Damage^^*^^||~ AC Bonus||~ Unarmored Speed Bonus||
+||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Flurry of Blows Attack Bonus||~ [#unarmed-damage Unarmed Damage]^^*^^||~ [#ac-bonus AC Bonus]||~ Unarmored Speed Bonus||
 ||1st||+0||+2||+2||+2||[#bonus-feat Bonus feat], [#flurry-of-blows flurry of blows], [#unarmed-strike unarmed strike]||–2/–2||1d6||+0||+0 ft.||
 ||2nd||+1||+3||+3||+3||[#bonus-feat Bonus feat], [#evasion evasion]||–1/–1||1d6||+0||+0 ft.||
 ||3rd||+2||+3||+3||+3||[#maneuver-training Maneuver training], [#still-mind still mind]||+0/+0||1d6||+0||+10 ft.||
