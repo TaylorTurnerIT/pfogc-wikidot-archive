@@ -1,4 +1,5 @@
 title:Skills Table
+parent:skills
 [[# table-5-4-new-skills]]
 +++ Table 5–4: New Skills
 ||~ Skill||~ Bbn||~ Brd||~ Clr||~ Drd||~ Ftr||~ Mnk||~ Pal||~ Rgr||~ Rog||~ Sor||~ Wiz||~ Untrained||~ Ability||
