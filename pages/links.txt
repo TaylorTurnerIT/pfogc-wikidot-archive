@@ -1,15 +1,13 @@
 title:Additional Links
-+ Fun Stuff
-[http://www.giantitp.com/Comics.html Order of the Stick]
-[http://nodwick.humor.gamespy.com/ffn/ Full Frontal Nerdity]
-[http://www.gobelins.fr/galerie/animation/gen2006-3.htm Gobelins]
-[http://www.failblog.org/ Fail Blog]
-
 + d20 Rules
 [http://www.d20srd.org D20 SRD]
 [http://personal.nbnet.nb.ca/shadows/Handbook/MonsterCalc.html Monster Stat Verifier]
 [http://www.dandwiki.com/wiki/Main_Page D&D Wiki]
 [http://d20npcs.wikia.com/wiki/Main_Page D&D NPC Wiki]
+
++ Fun Stuff
+[http://www.giantitp.com/Comics.html Order of the Stick]
+[http://nodwick.humor.gamespy.com/ffn/ Full Frontal Nerdity]
 
 + Publishers and Merchants
 [http://www.paizo.com Paizo Publishing]
