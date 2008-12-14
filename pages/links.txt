@@ -24,3 +24,4 @@ title:Links
 
 + Other
 [http://tuskmountain.wikidot.com/ Background and Content for the World of Tusk Mountain]
+[http://paizo.dmtools.org/ DMTools.org chat]
