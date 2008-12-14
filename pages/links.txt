@@ -1,4 +1,4 @@
-title:Additional Links
+title:Links
 + d20 Rules
 [http://www.d20srd.org D20 SRD]
 [http://personal.nbnet.nb.ca/shadows/Handbook/MonsterCalc.html Monster Stat Verifier]
