@@ -25,3 +25,5 @@ title:Main
 [[[system:join|Join this Site!]]]
 [[[forum:start|Forum]]]
 [[[forum:recent-posts|Recent Posts]]]
+----
+[[[links|Links to other resources]]]
