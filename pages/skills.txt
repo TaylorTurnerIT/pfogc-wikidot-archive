@@ -6,7 +6,7 @@ parent:main
 [[[skill-basics#skill-checks|Skill Checks]]]
 [[[skill-basics#skill-summary|Skill Summary]]]
 
-[[[Skills Table]]]
++++ [[[Skills Table]]]
 
 [[/div]]
 [[div style="float:left; width: 45%; padding: 0 2%"]]
