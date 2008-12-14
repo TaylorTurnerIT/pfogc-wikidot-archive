@@ -48,22 +48,16 @@ Whenever your character is required to make a skill check, roll 1d20 and add the
 [[div style="float:right; width: 25%; padding: 0 2%"]]
 [[# table-5-3-altered-skills]]
 +++ Table 5–3: Altered Skills
-||~ Old Skill||~ New Skill||
-||Balance|| Acrobatics||
-||Concentration|| Spellcraft||
-||Decipher Script|| Linguistics||
-||Forgery|| Linguistics||
-||Gather Information|| Diplomacy||
-||Hide|| Stealth||
-||Jump|| Acrobatics||
+||~ Old Skill||~ New Skill|| | ||~ Old Skill||~ New Skill||
+||Balance|| Acrobatics|| | ||Move Silently|| Stealth||
+||Concentration|| | || Spellcraft||Open Lock|| Disable Device||
+||Decipher Script|| | || Linguistics||Search|| Perception||
+||Forgery|| Linguistics|| | ||Speak Languages|| Linguistics||
+||Gather Information|| | || Diplomacy||Spot|| Perception||
+||Hide|| Stealth||Tumble|| | ||Acrobatics||
+||Jump|| Acrobatics|| | ||Use Rope|| —||
 ||Listen|| Perception||
-||Move Silently|| Stealth||
-||Open Lock|| Disable Device||
-||Search|| Perception||
-||Speak Languages|| Linguistics||
-||Spot|| Perception||
-||Tumble|| Acrobatics||
-||Use Rope|| —||
+
 [[/div]]
 
 
