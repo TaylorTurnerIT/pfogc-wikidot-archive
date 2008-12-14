@@ -50,10 +50,10 @@ Whenever your character is required to make a skill check, roll 1d20 and add the
 +++ Table 5–3: Altered Skills
 ||~ Old Skill||~ New Skill|| | ||~ Old Skill||~ New Skill||
 ||Balance|| Acrobatics|| | ||Move Silently|| Stealth||
-||Concentration|| | || Spellcraft||Open Lock|| Disable Device||
-||Decipher Script|| | || Linguistics||Search|| Perception||
+||Concentration|| Spellcraft|| | ||Open Lock|| Disable Device||
+||Decipher Script||  Linguistics|| | ||Search|| Perception||
 ||Forgery|| Linguistics|| | ||Speak Languages|| Linguistics||
-||Gather Information|| | || Diplomacy||Spot|| Perception||
+||Gather Information|| Diplomacy|| | ||Spot|| Perception||
 ||Hide|| Stealth||Tumble|| | ||Acrobatics||
 ||Jump|| Acrobatics|| | ||Use Rope|| —||
 ||Listen|| Perception||
