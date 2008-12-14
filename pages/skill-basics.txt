@@ -71,7 +71,7 @@ Whenever your character is required to make a skill check, roll 1d20 and add the
 +++ Skill Summary
 The following skill descriptions are either entirely new or altered from recent editions. For a complete summary of all of the skills, see Table 5–4. Some previous skills have been combined into one unified skill. For a summary of these changes, see Table 5–3.
 
-
+[include skills-table]
 [[# table-5-4-new-skills]]
 +++ Table 5–4: New Skills
 ||~ Skill||~ Bbn||~ Brd||~ Clr||~ Drd||~ Ftr||~ Mnk||~ Pal||~ Rgr||~ Rog||~ Sor||~ Wiz||~ Untrained||~ Ability||
