@@ -36,3 +36,5 @@ title:Skills Table
 ||[[[Survival]]]||C||—||—||C||C||—||—||C||—||—||—||Yes||Wis||
 ||[[[Swim]]]||C||—||—||C||C||C||—||C||C||—||—||Yes||Str,,1,,||
 ||[[[Use Magic Device]]]||—||C||—||—||—||—||—||—||C||C||—||No||Cha||
+
+C = Class Skill; ,,1,, = Armor check penalty applies
