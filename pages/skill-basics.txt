@@ -45,7 +45,7 @@ The number of skill ranks you gain when taking a level in one of the base classe
 Whenever your character is required to make a skill check, roll 1d20 and add the appropriate modifier. If the skill is one that you have put ranks into, you are considered trained. Each rank you place in a skill gives you a +1 bonus on checks made using that skill. When making a skill check, add your ranks and the appropriate ability score modifier to a 1d20 check. If the skill is a class skill and you have invested ranks into that skill, you also add +3 to the check. If you are not trained in the skill (and it may be tried untrained) you may attempt the skill using only the bonus (or penalty) provided by the associated ability score modifier. Any racial modifiers apply to all of these rolls. These values are summarized on Table 5–2.
 
 [[# skill-summary]]
-[[div style="float:right; width: 25%; padding: 0 2%"]]
+[[div style="float:right; width: 75%; padding: 0 2%"]]
 [[# table-5-3-altered-skills]]
 +++ Table 5–3: Altered Skills
 ||~ Old Skill||~ New Skill|| | ||~ Old Skill||~ New Skill||
