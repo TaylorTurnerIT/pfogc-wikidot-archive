@@ -1,9 +1,11 @@
 title:Ranger
 parent:classes
+[[div style="float:right; width: 70%; padding: 0 2%"]]
+
 ++ Table 4–10: Ranger
 
-||~ ||~ ||~ ||~ ||~ ||~ ||||||||~ Spells Per Day|| 
-||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||
+||~ ||~ Base Attack||~ Fort||~ Ref||~ Will||~ ||||||||~ Spells Per Day|| 
+||~ Level||~ Bonus||~ Save||~ Save||~ Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||
 ||1st||+1||+2||+2||+0||1st favored enemy, track, wild empathy||—||—||—||—||
 ||2nd||+2||+3||+3||+0||Combat style feat||—||—||—||—||
 ||3rd||+3||+3||+3||+1||Endurance, 1st favored terrain||—||—||—||—||
@@ -24,7 +26,7 @@ parent:classes
 ||18th||+18/+13/+8/+3||+11||+11||+6||4th favored terrain, combat style feat||4||3||2||2||
 ||19th||+19/+14/+9/+4||+11||+11||+6||Improved quarry||4||3||3||2||
 ||20th||+20/+15/+10/+5||+12||+12||+6||5th favored enemy, master hunter||4||4||3||3||
-
+[[/div]]
 +++ Alignment
 Any.
 +++ Hit Die
@@ -37,13 +39,7 @@ The ranger’s class skills are Climb (Str), Craft (Int), Handle Animal (Cha), H
 All of the following are class features of the ranger. 
 +++ Weapon and Armor Proficiency
 A ranger is proficient with all simple and martial weapons and with light armor and shields (except tower shields).
-+++ Favored Enemy (Ex)
-At 1st level, a ranger may select a type of creature from among those given on the Ranger Favored Enemies Table. The ranger gains a +2 bonus on Bluff, Perception, Sense Motive, and Survival checks when using these skills against creatures of his selected type. Likewise, he gets a +2 bonus on weapon attack and damage rolls against such creatures.
-
-At 5th level and every five levels thereafter (10th, 15th, and 20th level), the ranger may select an additional favored enemy from those given on the table. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by +2. 
-
-If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table. If a specific creature falls into more than one category of favored enemy, the ranger’s bonuses do not stack; he simply uses whichever bonus is higher. 
-
+[[div style="float:right; padding: 0 2%"]]
 ||||~ Table: Ranger Favored Enemies||
 ||~ Type (Subtype)||~ Type (Subtype)||
 ||Aberration|| Humanoid (reptilian)||
@@ -62,6 +58,15 @@ If the ranger chooses humanoids or outsiders as a favored enemy, he must also ch
 ||Humanoid (halfling)|| Plant||
 ||Humanoid (human)|| Undead||
 ||Humanoid (orc)|| Vermin||
+[[/div]]
++++ Favored Enemy (Ex)
+
+At 1st level, a ranger may select a type of creature from among those given on the Ranger Favored Enemies Table. The ranger gains a +2 bonus on Bluff, Perception, Sense Motive, and Survival checks when using these skills against creatures of his selected type. Likewise, he gets a +2 bonus on weapon attack and damage rolls against such creatures.
+
+At 5th level and every five levels thereafter (10th, 15th, and 20th level), the ranger may select an additional favored enemy from those given on the table. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by +2. 
+
+If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table. If a specific creature falls into more than one category of favored enemy, the ranger’s bonuses do not stack; he simply uses whichever bonus is higher. 
+
 
 +++ Track (Ex)
 A ranger adds half his level to Survival skill checks made to follow or identify tracks. 
@@ -83,13 +88,8 @@ Two-Weapon Fighting and Two-Weapon Rend.
 The benefits of the ranger’s chosen style feats apply only when he wears light or no armor. He loses all benefits of his combat style feats when wearing medium or heavy armor.
 +++ Endurance
 A ranger gains Endurance as a bonus feat at 3rd level. 
-+++ Favored Terrain (Ex)
-At 3rd level, a ranger may select a type of terrain from among those given on the Favored Terrain Table. The ranger gains a +2 bonus on Knowledge (geography), Perception, Stealth, and Survival skill checks when he is in this terrain. Likewise, he gets a +1 bonus on initiative checks when in this terrain. 
 
-At 8th level and every five levels thereafter (13th and 18th level), the ranger may select an additional favored terrain from those given on the table. In addition, at each such interval, the skill bonus in any one favored terrain (including the one just selected, if so desired) increase by +2, while the initiative bonus increases by +1.
-
-If a specific terrain falls into more than one category of favored terrain, the ranger’s bonuses do not stack; he simply uses whichever bonus is higher.
-
+[[div style="float:right; padding: 0 2%"]]
 ||~ Favored Terrains Table||
 ||Cold (ice, glaciers, snow, and tundra)||
 ||Desert (sand and wastelands)||
@@ -104,6 +104,13 @@ If a specific terrain falls into more than one category of favored terrain, the 
 ||Urban (buildings, streets, and sewers)||
 ||Water (on boats and other craft)||
 ||Water (below surface)||
+[[/div]]
++++ Favored Terrain (Ex)
+At 3rd level, a ranger may select a type of terrain from among those given on the Favored Terrain Table. The ranger gains a +2 bonus on Knowledge (geography), Perception, Stealth, and Survival skill checks when he is in this terrain. Likewise, he gets a +1 bonus on initiative checks when in this terrain. 
+
+At 8th level and every five levels thereafter (13th and 18th level), the ranger may select an additional favored terrain from those given on the table. In addition, at each such interval, the skill bonus in any one favored terrain (including the one just selected, if so desired) increase by +2, while the initiative bonus increases by +1.
+
+If a specific terrain falls into more than one category of favored terrain, the ranger’s bonuses do not stack; he simply uses whichever bonus is higher.
 
 +++ Hunter’s Bond (Ex)
 At 4th level, a ranger forms a bond with those he hunts with. This bond can take one of two forms. The first is a bond to his companions. This bond allows him to spend a move action to grant half his favored enemy bonus against a single target to all allies within 30 feet who can see or hear him. This bonus lasts for a number of rounds equal to the ranger’s Wisdom modifier (minimum 1). This bonus does not stack with any favored enemy bonuses possessed by his allies; they use whichever bonus is higher.
@@ -141,5 +148,3 @@ While in any sort of natural terrain, a ranger of 17th level or higher can use t
 At 19th level, the ranger’s ability to hunt his quarry improves. He can now select a quarry as a free action. He can now take 20 while using Survival to track his quarry, while moving at normal speed without penalty. His insight bonus to attack his quarry increases to +4. If his quarry is killed or dismissed, he can select a new one after 10 minutes have passed. 
 +++ Master Hunter (Ex)
 A ranger of 20th level becomes a master hunter. He can always move at full speed while using Survival to follow tracks without penalty. He can, as a standard action, make a single attack against a favored enemy at his full attack bonus. If the attack hits, the target takes damage normally and must make a Fortitude save or die. The DC of this save is equal to 20 plus the ranger’s Wisdom modifier. A ranger can choose instead to deal an amount of nonlethal damage equal to the creature’s current hit points. A successful save negates this  damage. A ranger can use this ability once per day against each favored enemy type he possesses, but not against the same creature more than once in a 24-hour period.
-
-[[[start |pfogc]]]:[[[classes]]]:ranger
