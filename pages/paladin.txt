@@ -1,9 +1,9 @@
 title:Paladin
 parent:classes
 ++ Table 4-9: Paladin
-
-||~ ||~ ||~ ||~ ||~ ||~ ||||||||~ Spells Per Day||
-||~ Level||~ Base-Attack-Bonus||~ Fort-Save||~ Ref-Save||~ Will-Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||
+[[div style="float:right; width: 70%; padding: 0 2%"]]
+||~ ||~ Base Attack||~ Fort||~ Ref||~ Will||~ ||||||||~ Spells Per Day||
+||~ Level||~ Bonus||~ Save||~ Save||~ Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||
 ||1st||+1||+2||+0||+0||[#aura-of-good Aura of good], [#detect-evil detect evil], [#smite-evil smite evil] 1/day||—||—||—||—||
 ||2nd||+2||+3||+0||+0||[#divine-grace Divine grace], [#lay-on-hands lay on hands]||—||—||—||—||
 ||3rd||+3||+3||+1||+1||[#aura-of-courage Aura of courage], [#divine-health divine health]||—||—||—||—||
@@ -24,7 +24,7 @@ parent:classes
 ||18th||+18/+13/+8/+3||+11||+6||+6||[#heal Heal]||4||3||2||2||
 ||19th||+19/+14/+9/+4||+11||+6||+6||[#smite-evil Smite evil] 7/day||4||3||3||2||
 ||20th||+20/+15/+10/+5||+12||+6||+6||[#holy-champion Holy champion]||4||4||3||3||
-
+[[/div]]
 +++ Alignment
 Lawful Good.
 +++ Hit Die
@@ -37,7 +37,7 @@ The paladin’s class skills are [[[skills#craft|Craft (Int)]]], [[[skills#diplo
 All of the following are class features of the paladin. 
 +++ Weapon and Armor Proficiency
 Paladins are proficient with all simple and martial weapons, with all types of armor (heavy, medium, and light), and with shields (except tower shields).
-+++ [[# aura-of-good]]Aura of Good [[[ability-types#extraordinary-abilities|(Ex)]]
++++ [[# aura-of-good]]Aura of Good [[[ability-types#extraordinary-abilities|(Ex)]]]
 The power of a paladin’s aura of good (see the detect good spell) is equal to her paladin level. 
 +++ [[# detect-evil]]Detect Evil [[[ability-types#spell-like-abilities|(Sp)]]]
 At will, a paladin can use detect evil, as the spell.
@@ -53,7 +53,7 @@ Alternatively, a paladin can use this healing power to deal damage to undead cre
 Beginning at 3rd level, a paladin is immune to fear (magical or otherwise). Each ally within 10 feet of her gains a +4 morale bonus on saving throws against fear effects.
 
 This ability functions while the paladin is conscious, but not if she is unconscious or dead.
-+++ [[# divine-health]]Divine Health [[[ability-types#extraordinary-abilities|(Ex)]]
++++ [[# divine-health]]Divine Health [[[ability-types#extraordinary-abilities|(Ex)]]]
 At 3rd level, a paladin gains immunity to all diseases, including supernatural and magical diseases.
 +++ [[# channel-positive-energy]]Channel Positive Energy [[[ability-types#supernatural-abilities|(Su)]]]
 When a paladin reaches 4th level, she gains the supernatural ability to channel positive energy. She may use this ability a number of times per day equal to 1 + her Charisma modifier. She channels positive energy as a cleric of three levels lower would. 
@@ -141,15 +141,15 @@ This is the mount’s Intelligence score.
 The paladin has an empathic link with her mount to a distance of 1 mile. The paladin cannot see through the mount’s eyes, but the two can communicate empathically. Note that even intelligent mounts see the world differently from humans, so misunderstandings are always possible.
 
 Because of this empathic link, the paladin has the same connection to an item or place that her mount does, just as with a wizard and his familiar (see Familiars).
-+++ [[# improved-evasion]]Improved Evasion [[[ability-types#extraordinary-abilities|(Ex)]]
++++ [[# improved-evasion]]Improved Evasion [[[ability-types#extraordinary-abilities|(Ex)]]]
 When subjected to an attack that normally allows a Ref lex saving throw for half damage, a mount takes no damage if it makes a successful saving throw and half damage if the saving throw fails.
 +++ [[# share-spells]]Share Spells
 The paladin may cast a spell with a target of “You” on her mount (as a touch range spell) instead of on herself. A paladin may cast spells on her mount even if the spells normally do not affect creatures of the mount’s type (magical beast).
 +++ [[# share-saving-throws]]Share Saving Throws
 For each of its saving throws, the mount uses its own base save bonus or the paladin’s, whichever is higher. The mount applies its own ability modifiers to saves, and it doesn’t share any other bonuses on saves that the master might have.
-+++ [[# improved-speed]]Improved Speed [[[ability-types#extraordinary-abilities|(Ex)]]
++++ [[# improved-speed]]Improved Speed [[[ability-types#extraordinary-abilities|(Ex)]]]
 The mount’s speed increases by 10 feet.
 +++ [[# command]]Command [[[ability-types#spell-like-abilities|(Sp)]]]
 Once per day per two paladin levels of its master, a mount can use this ability to command any normal animal of approximately the same kind as itself (for warhorses and warponies, this category includes donkeys, mules, and ponies), as long as the target creature has fewer Hit Dice than the mount. This ability functions like the command spell, but the mount must make a DC 21 Spellcraft check to succeed if the target is being ridden at the time. If the check fails, the ability does not work that time, but it still counts against the mount’s daily uses. Each target may attempt a Will save (DC 10 + 1/2 paladin’s level + paladin’s Cha modifier) to negate the effect.
-+++ [[# spell-resistance]]Spell Resistance [[[ability-types#extraordinary-abilities|(Ex)]]
++++ [[# spell-resistance]]Spell Resistance [[[ability-types#extraordinary-abilities|(Ex)]]]
 A mount’s spell resistance equals its master’s paladin level + 5. To affect the mount with a spell, a spellcaster must get a result on a caster level check (1d20 + caster level) that equals or exceeds the mount’s spell resistance.
