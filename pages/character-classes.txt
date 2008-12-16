@@ -1,4 +1,5 @@
 title:Character Classes
+parent:classes
 ++++ Character Classes
 [[[Barbarian]]]
 [[[Bard]]]
