@@ -1,0 +1,29 @@
+title:Main2
+[[[basicsRacesDescription|Basics, Races and Description]]]
+[[[Classes]]]
+[[[Skills]]]
+[[[feats-index|Feats]]]
+[[[traits-index|Traits]]]
+----
+[[[Magic Items]]]
+[[[Equipment]]]
+----
+[[[Combat-Index|Combat]]]
+[[[Condition Summary]]]
+[[[Special Abilities]]]
+----
+[[[magic-index|Magic]]]
+[[[Spell Lists and Domains]]]
+[[[spells-index|Spells]]]
+----
+[[[adventuring-index|Adventuring]]]
+[[[Nonplayer Characters]]]
+[[[Tables]]]
+----
+[[[open-game-license|Open Game License]]]
+----
+[[[system:join|Join this Site!]]]
+[[[forum:start|Forum]]]
+[[[forum:recent-posts|Recent Posts]]]
+----
+[[[links|Links to other resources]]]
