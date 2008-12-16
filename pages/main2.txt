@@ -9,7 +9,11 @@ title:Main2
 * [[[NPC Classes]]]
 * [[[Prestige Classes]]]
 [[[Skills]]]
+* [[[Skills Basics]]]
+* [[[skill-basics#skill-summary Skills Table]]]
+* [[[Skill Descriptions]]]
 [[[feats-index|Feats]]]
+
 [[[traits-index|Traits]]]
 [[/div]]
 
