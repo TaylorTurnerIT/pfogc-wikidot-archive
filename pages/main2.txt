@@ -1,17 +1,25 @@
 title:Main2
+[[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[basicsRacesDescription|Basics, Races and Description]]]
-[[[Classes]]]
+* [[[Ability Scores|Basics - Ability Scores]]]
+* [[[Races|Races]]]
+* [[[Description|Description]]]
+* [[[Classes]]]
 [[[Skills]]]
 [[[feats-index|Feats]]]
 [[[traits-index|Traits]]]
-----
+
+[[/div]]
+[[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[Magic Items]]]
 [[[Equipment]]]
 ----
 [[[Combat-Index|Combat]]]
 [[[Condition Summary]]]
 [[[Special Abilities]]]
-----
+
+[[/div]]
+[[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[magic-index|Magic]]]
 [[[Spell Lists and Domains]]]
 [[[spells-index|Spells]]]
@@ -19,6 +27,10 @@ title:Main2
 [[[adventuring-index|Adventuring]]]
 [[[Nonplayer Characters]]]
 [[[Tables]]]
+[[/div]]
+
+----
+----
 ----
 [[[open-game-license|Open Game License]]]
 ----
