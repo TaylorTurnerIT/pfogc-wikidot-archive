@@ -10,7 +10,7 @@ title:Main2
 * [[[Prestige Classes]]]
 [[[Skills]]]
 * [[[Skill Basics]]]
-* [[[skill-basics#skill-summary |Skills Table]]]
+* [[[skill-basics#table-5-4-new-skills |Skills Table]]]
 * [[[Skill Descriptions]]]
 [[[feats-index|Feats]]]
 
