@@ -333,7 +333,7 @@ The word “level” in the spell lists that follow always refers to caster leve
 **[[[spells#unholy-blight|Unholy Blight:]]]** Harms and sickens good creatures (1d8/2 levels). 
 
 ++ [[# cleric-5]]5th–Level Cleric Spells 
-**[[[spells#atonementf|AtonementF:]]]**^^MS^^ Removes burden of misdeeds from subject. 
+**[[[spells#atonement|Atonement:]]]**^^FMS^^ Removes burden of misdeeds from subject. 
 **[[[spells#break-enchantment|Break Enchantment:]]]** Frees subjects from enchantments, alterations, curses, and petrification. 
 **[[[spells#breath-of-life|Breath of Life:]]]** Cures 5d8 damage +1/level and restores life to recently dead creatures. 
 **[[[spells#command-greater|Command, Greater:]]]** As command, but affects one subject/ level. 
