@@ -19,8 +19,8 @@ title:Main2
 
 [[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[Magic Items]]]
-* [[[Armor]]]
-* [[[Weapons]]]
+* [[[Magic Armor]]]
+* [[[Magic Weapons]]]
 * [[[Potions]]]
 * [[[Rings]]]
 * [[[Rods]]]
