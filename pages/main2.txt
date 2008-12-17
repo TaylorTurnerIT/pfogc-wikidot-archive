@@ -19,6 +19,14 @@ title:Main2
 
 [[div style="float:left; width: 25%; padding: 0 2%"]]
 [[[Magic Items]]]
+* [[[Armor]]]
+* [[[Weapons]]]
+* [[[Potions]]]
+* [[[Rings]]]
+* [[[Rods]]]
+* [[[Scrolls]]]
+* [[[Staves]]]
+* [[[Wondrous Items]]]
 [[[Equipment]]]
 ----
 [[[Combat-Index|Combat]]]
