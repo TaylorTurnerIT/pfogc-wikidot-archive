@@ -28,6 +28,10 @@ title:Main2
 * [[[Staves]]]
 * [[[Wondrous Items]]]
 [[[Equipment]]]
+* [[[Wealth and Money]]]
+* [[[Weapons]]]
+* [[[Armor]]]
+* [[[Goods and Services]]]
 ----
 [[[Combat-Index|Combat]]]
 [[[Condition Summary]]]
