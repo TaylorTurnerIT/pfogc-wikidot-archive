@@ -10,433 +10,437 @@ Hit Dice of creatures. Creatures with Hit Dice only from their race, not from cl
 The word “level” in the spell lists that follow always refers to caster level. 
 **Creatures and Characters:** The words “creature” and “character” are used synonymously in the spell descriptions. 
 
+
 + [[# bard-spells]]BARD SPELLS 
 ++ [[# bard-0]]0-Level Bard Spells 
-**Dancing Lights:** Creates torches or other lights. 
-**Daze:** Humanoid creature of 4 HD or less loses next action. 
-**Detect Magic:** Detects spells and magic items within 60 ft. 
-**Flare:** Dazzles one creature (–1 on attack rolls). 
-**Ghost Sound:** Figment sounds. 
-**Know Direction:** You discern north. 
-**Light:** Object shines like a torch. 
-**Lullaby:** Makes subject drowsy; –5 on Perception checks, –2 on 
+**[[[spells#Dancing-Lights|Dancing Lights:]]]** Creates torches or other lights. 
+**[[[spells#Daze|Daze:]]]** Humanoid creature of 4 HD or less loses next action. 
+**[[[spells#Detect-Magic|Detect Magic:]]]** Detects spells and magic items within 60 ft. 
+**[[[spells#Flare|Flare:]]]** Dazzles one creature (–1 on attack rolls). 
+**[[[spells#Ghost-Sound|Ghost Sound:]]]** Figment sounds. 
+**[[[spells#Know-Direction|Know Direction:]]]** You discern north. 
+**[[[spells#Light|Light:]]]** Object shines like a torch. 
+**[[[spells#Lullaby|Lullaby:]]]** Makes subject drowsy; –5 on Perception checks, –2 on 
 Will saves against sleep. 
-**Mage Hand:** 5-pound telekinesis. 
-**Mending:** Makes minor repairs on an object. 
-**Message:** Whispered conversation at distance. 
-**Open/Close:** Opens or closes small or light things. 
-**Prestidigitation:** Performs minor tricks. 
-**Read Magic:** Read scrolls and spellbooks. 
-**Resistance:** Subject gains +1 on saving throws. 
-**Summon Instrument:** Summons one instrument of the caster’s choice. 
+**[[[spells#Mage-Hand|Mage Hand:]]]** 5-pound telekinesis. 
+**[[[spells#Mending|Mending:]]]** Makes minor repairs on an object. 
+**[[[spells#Message|Message:]]]** Whispered conversation at distance. 
+**[[[spells#Open/Close|Open/Close:]]]** Opens or closes small or light things. 
+**[[[spells#Prestidigitation|Prestidigitation:]]]** Performs minor tricks. 
+**[[[spells#Read-Magic|Read Magic:]]]** Read scrolls and spellbooks. 
+**[[[spells#Resistance|Resistance:]]]** Subject gains +1 on saving throws. 
+**[[[spells#Summon-Instrument|Summon Instrument:]]]** Summons one instrument of the caster’s choice. 
 
 ++ [[# bard-1]]1st-Level Bard Spells 
-**Alarm:** Wards an area for 2 hours/level. 
-**Animate Rope^^S^^:** Makes a rope move at your command. 
-**Cause Fear:** One creature of 5 HD or less flees for 1d4 rounds. 
-**Charm Person:** Makes one person your friend. 
-**Comprehend Languages:** You understand all spoken and written languages. 
-**Cure Light Wounds:** Cures 1d8 damage +1/level (max +5). 
-**Detect Secret Doors:** Reveals hidden doors within 60 ft. 
-**Disguise Self:** Changes your appearance. 
-**Erase:** Mundane or magical writing vanishes. 
-**Expeditious Retreat:** Your base land speed increases by 30 ft. 
-**Feather Fall:** Objects or creatures fall slowly. 
-**Grease:** Makes 10-ft. square or one object slippery. 
-**Hideous Laughter:** Subject loses actions for 1 round/ level. 
-**Hypnotism:** Fascinates 2d4 HD of creatures. 
-**Identify:** Determines properties of magic item. 
-**Lesser Confusion:** One creature is confused for 1 round. 
-**Magic Mouth^^MS^^:** Speaks once when triggered. 
-**Magic Aura^^S^^:** Alters object’s magic aura. 
-**Obscure Object:** Masks object against scrying. 
-**Remove Fear:** Suppresses fear or gives +4 on saves against fear for one subject + one per four levels. 
-**Silent Image:** Creates minor illusion of your design. 
-**Sleep:** Puts 4 HD of creatures into magical slumber. 
-**Summon Monster I:** Calls extraplanar creature to f ight for you. 
-**Undetectable Alignment:** Conceals alignment for 24 hours. 
-**Unseen Servant:** Invisible force obeys your commands. 
-**Ventriloquism:** Throws voice for 1 min./level. 
+**[[[spells#Alarm|Alarm:]]]** Wards an area for 2 hours/level. 
+**[[[spells#Animate-Rope|Animate Rope^^S^^:]]]** Makes a rope move at your command. 
+**[[[spells#Cause-Fear|Cause Fear:]]]** One creature of 5 HD or less flees for 1d4 rounds. 
+**[[[spells#Charm-Person|Charm Person:]]]** Makes one person your friend. 
+**[[[spells#Comprehend-Languages|Comprehend Languages:]]]** You understand all spoken and written languages. 
+**[[[spells#Cure-Light-Wounds|Cure Light Wounds:]]]** Cures 1d8 damage +1/level (max +5). 
+**[[[spells#Detect-Secret-Doors|Detect Secret Doors:]]]** Reveals hidden doors within 60 ft. 
+**[[[spells#Disguise-Self|Disguise Self:]]]** Changes your appearance. 
+**[[[spells#Erase|Erase:]]]** Mundane or magical writing vanishes. 
+**[[[spells#Expeditious-Retreat|Expeditious Retreat:]]]** Your base land speed increases by 30 ft. 
+**[[[spells#Feather-Fall|Feather Fall:]]]** Objects or creatures fall slowly. 
+**[[[spells#Grease|Grease:]]]** Makes 10-ft. square or one object slippery. 
+**[[[spells#Hideous-Laughter|Hideous Laughter:]]]** Subject loses actions for 1 round/ level. 
+**[[[spells#Hypnotism|Hypnotism:]]]** Fascinates 2d4 HD of creatures. 
+**[[[spells#Identify|Identify:]]]** Determines properties of magic item. 
+**[[[spells#Lesser-Confusion|Lesser Confusion:]]]** One creature is confused for 1 round. 
+**[[[spells#Magic-Mouth|Magic Mouth^^MS^^:]]]** Speaks once when triggered. 
+**[[[spells#Magic-Aura|Magic Aura^^S^^:]]]** Alters object’s magic aura. 
+**[[[spells#Obscure-Object|Obscure Object:]]]** Masks object against scrying. 
+**[[[spells#Remove-Fear|Remove Fear:]]]** Suppresses fear or gives +4 on saves against fear for one subject + one per four levels. 
+**[[[spells#Silent-Image|Silent Image:]]]** Creates minor illusion of your design. 
+**[[[spells#Sleep|Sleep:]]]** Puts 4 HD of creatures into magical slumber. 
+**[[[spells#Summon-Monster-I|Summon Monster I:]]]** Calls extraplanar creature to f ight for you. 
+**[[[spells#Undetectable-Alignment|Undetectable Alignment:]]]** Conceals alignment for 24 hours. 
+**[[[spells#Unseen-Servant|Unseen Servant:]]]** Invisible force obeys your commands. 
+**[[[spells#Ventriloquism|Ventriloquism:]]]** Throws voice for 1 min./level. 
 
 
 ++ [[# bard-2]]2nd-Level Bard Spells 
-**Alter Self:** Assume form of a similar creature. 
-**Animal Messenger:** Sends a Tiny animal to a specific place. 
-**Animal Trance:** Fascinates 2d6 HD of animals. 
-**Blindness/Deafness:** Makes subject blind or deaf. 
-**Blur:** Attacks miss subject 20% of the time. 
-**Calm Emotions:** Calms creatures, negating emotion effects. 
-**Cat’s Grace:** Subject gains +4 to Dex for 1 min./level. 
-**Cure Moderate Wounds:** Cures 2d8 damage +1/level (max +10). 
-**Darkness:** 20-ft. radius of supernatural shadow. 
-**Daze Monster:** Living creature of 6 HD or less loses next action. 
-**Delay Poison:** Stops poison from harming subject for 1 hour/ level. 
-**Detect Thoughts:** Allows “listening” to surface thoughts. 
-**Eagle’s Splendor:** Subject gains +4 to Cha for 1 min./level. 
-**Enthrall:** Captivates all within 100 ft. + 10 ft./level. 
-**Fox’s Cunning:** Subject gains +4 to Int for 1 min./level. 
-**Glitterdust:** Blinds creatures, outlines invisible creatures. 
-**Heroism:** Gives +2 on attack rolls, saves, skill checks. 
-**Hold Person:** Paralyzes one humanoid for 1 round/level. 
-**Hypnotic Pattern:** Fascinates (2d4 + level) HD of creatures. 
-**Invisibility:** Subject is invisible for 1 min./level or until it attacks. 
-**Locate Object:** Senses direction toward object (specif ic or type). 
-**Minor Image:** As silent image, plus some sound. 
-**Mirror Image:** Creates decoy duplicates of you (1d4 +1 per three levels, max 8). 
-**Misdirection:** Misleads divinations for one creature or object. 
-**Pyrotechnics:** Turns fire into blinding light or choking smoke. 
-**Rage:** Gives +2 to Str and Con, +1 on Will saves, –2 to AC. 
-**Scare:** Panics creatures of less than 6 HD. 
-**Shatter:** Sonic vibration damages objects or crystalline creatures. 
-**Silence:** Negates sound in 20-ft. radius. 
-**Sound Burst:** Deals 1d8 sonic damage to subjects; may stun them. 
-**Suggestion:** Compels subject to follow stated course of action. 
-**Summon Monster II:** Calls extraplanar creature to f ight for you. 
-**Summon Swarm:** Summons swarm of bats, rats, or spiders. 
-**Tongues:** Speak any language. 
-**Whispering Wind:** Sends a short message 1 mile/level. 
+**[[[spells#Alter-Self|Alter Self:]]]** Assume form of a similar creature. 
+**[[[spells#Animal-Messenger|Animal Messenger:]]]** Sends a Tiny animal to a specific place. 
+**[[[spells#Animal-Trance|Animal Trance:]]]** Fascinates 2d6 HD of animals. 
+**[[[spells#Blindness/Deafness|Blindness/Deafness:]]]** Makes subject blind or deaf. 
+**[[[spells#Blur|Blur:]]]** Attacks miss subject 20% of the time. 
+**[[[spells#Calm-Emotions|Calm Emotions:]]]** Calms creatures, negating emotion effects. 
+**[[[spells#Cat’s-Grace|Cat’s Grace:]]]** Subject gains +4 to Dex for 1 min./level. 
+**[[[spells#Cure-Moderate-Wounds|Cure Moderate Wounds:]]]** Cures 2d8 damage +1/level (max +10). 
+**[[[spells#Darkness|Darkness:]]]** 20-ft. radius of supernatural shadow. 
+**[[[spells#Daze-Monster|Daze Monster:]]]** Living creature of 6 HD or less loses next action. 
+**[[[spells#Delay-Poison|Delay Poison:]]]** Stops poison from harming subject for 1 hour/ level. 
+**[[[spells#Detect-Thoughts|Detect Thoughts:]]]** Allows “listening” to surface thoughts. 
+**[[[spells#Eagle’s-Splendor|Eagle’s Splendor:]]]** Subject gains +4 to Cha for 1 min./level. 
+**[[[spells#Enthrall|Enthrall:]]]** Captivates all within 100 ft. + 10 ft./level. 
+**[[[spells#Fox’s-Cunning|Fox’s Cunning:]]]** Subject gains +4 to Int for 1 min./level. 
+**[[[spells#Glitterdust|Glitterdust:]]]** Blinds creatures, outlines invisible creatures. 
+**[[[spells#Heroism|Heroism:]]]** Gives +2 on attack rolls, saves, skill checks. 
+**[[[spells#Hold-Person|Hold Person:]]]** Paralyzes one humanoid for 1 round/level. 
+**[[[spells#Hypnotic-Pattern|Hypnotic Pattern:]]]** Fascinates (2d4 + level) HD of creatures. 
+**[[[spells#Invisibility|Invisibility:]]]** Subject is invisible for 1 min./level or until it attacks. 
+**[[[spells#Locate-Object|Locate Object:]]]** Senses direction toward object (specif ic or type). 
+**[[[spells#Minor-Image|Minor Image:]]]** As silent image, plus some sound. 
+**[[[spells#Mirror-Image|Mirror Image:]]]** Creates decoy duplicates of you (1d4 +1 per three levels, max 8). 
+**[[[spells#Misdirection|Misdirection:]]]** Misleads divinations for one creature or object. 
+**[[[spells#Pyrotechnics|Pyrotechnics:]]]** Turns fire into blinding light or choking smoke. 
+**[[[spells#Rage|Rage:]]]** Gives +2 to Str and Con, +1 on Will saves, –2 to AC. 
+**[[[spells#Scare|Scare:]]]** Panics creatures of less than 6 HD. 
+**[[[spells#Shatter|Shatter:]]]** Sonic vibration damages objects or crystalline creatures. 
+**[[[spells#Silence|Silence:]]]** Negates sound in 20-ft. radius. 
+**[[[spells#Sound-Burst|Sound Burst:]]]** Deals 1d8 sonic damage to subjects; may stun them. 
+**[[[spells#Suggestion|Suggestion:]]]** Compels subject to follow stated course of action. 
+**[[[spells#Summon-Monster-II|Summon Monster II:]]]** Calls extraplanar creature to f ight for you. 
+**[[[spells#Summon-Swarm|Summon Swarm:]]]** Summons swarm of bats, rats, or spiders. 
+**[[[spells#Tongues|Tongues:]]]** Speak any language. 
+**[[[spells#Whispering-Wind|Whispering Wind:]]]** Sends a short message 1 mile/level. 
 
 ++ [[# bard-3]]3rd-Level Bard Spells 
-**Blink:** You randomly vanish and reappear for 1 round/level. 
-**Charm Monster:** Makes monster believe it is your ally. 
-**Clairaudience/Clairvoyance:** Hear or see at a distance for 1 min./level. 
-**Confusion:** Subjects behave oddly for 1 round/level. 
-**Crushing Despair:** Subjects take –2 on attack rolls, damage rolls, saves, and checks. 
-**Cure Serious Wounds:** Cures 3d8 damage +1/level (max +15). 
-**Daylight:** 60-ft. radius of bright light. 
-**Deep Slumber:** Puts 10 HD of creatures to sleep. 
-**Dispel Magic:** Cancels magical spells and effects. 
-**Displacement:** Attacks miss subject 50% of the time. 
-**Fear:** Subjects within cone flee for 1 round/level. 
-**Gaseous Form:** Subject becomes insubstantial and can fy slowly. 
-**Geas, Lesser:** Commands subject of 7 HD or less. 
-**Glibness:** You gain +30 bonus on Bluff checks, and your lies can escape magical discernment. 
-**Good Hope:** Subjects gain +2 on attack rolls, damage rolls, saves, and checks. 
-**Haste:** One creature/level moves faster, +1 on attack rolls, AC, and Reflex saves. 
-**Illusory Script^^MS^^:** Only intended reader can decipher. 
-**Invisibility Sphere:** Makes everyone within 10 ft. invisible. 
-**Major Image:** As silent image, plus sound, smell and thermal effects. 
-**Phantom Steed^^S^^:** Magic horse appears for 1 hour/level. 
-**Remove Curse:** Frees object or person from curse. 
-**Scrying^^F^^:** Spies on subject from a distance. 
-**Sculpt Sound:** Creates new sounds or changes existing ones. 
-**Secret Page^^S^^:** Changes one page to hide its real content. 
-**See Invisibility:** Reveals invisible creatures or objects. 
-**Sepia Snake Sigil^^M^^:** Creates text symbol that immobilizes reader. 
-**Slow:** One subject/level takes only one action/round, –1 to AC, Reflex saves, and attack rolls. 
-**Speak with Animals:** You can communicate with animals. 
-**Summon Monster III:** Calls extraplanar creature to fight for you. 
-**Tiny Hut^^S^^:** Creates shelter for 10 creatures. 
+**[[[spells#Blink|Blink:]]]** You randomly vanish and reappear for 1 round/level. 
+**[[[spells#Charm-Monster|Charm Monster:]]]** Makes monster believe it is your ally. 
+**[[[spells#Clairaudience/Clairvoyance|Clairaudience/Clairvoyance:]]]** Hear or see at a distance for 1 min./level. 
+**[[[spells#Confusion|Confusion:]]]** Subjects behave oddly for 1 round/level. 
+**[[[spells#Crushing-Despair|Crushing Despair:]]]** Subjects take –2 on attack rolls, damage rolls, saves, and checks. 
+**[[[spells#Cure-Serious-Wounds|Cure Serious Wounds:]]]** Cures 3d8 damage +1/level (max +15). 
+**[[[spells#Daylight|Daylight:]]]** 60-ft. radius of bright light. 
+**[[[spells#Deep-Slumber|Deep Slumber:]]]** Puts 10 HD of creatures to sleep. 
+**[[[spells#Dispel-Magic|Dispel Magic:]]]** Cancels magical spells and effects. 
+**[[[spells#Displacement|Displacement:]]]** Attacks miss subject 50% of the time. 
+**[[[spells#Fear|Fear:]]]** Subjects within cone flee for 1 round/level. 
+**[[[spells#Gaseous-Form|Gaseous Form:]]]** Subject becomes insubstantial and can fy slowly. 
+**[[[spells#Geas-Lesser|Geas, Lesser:]]]** Commands subject of 7 HD or less. 
+**[[[spells#Glibness|Glibness:]]]** You gain +30 bonus on Bluff checks, and your lies can escape magical discernment. 
+**[[[spells#Good-Hope|Good Hope:]]]** Subjects gain +2 on attack rolls, damage rolls, saves, and checks. 
+**[[[spells#Haste|Haste:]]]** One creature/level moves faster, +1 on attack rolls, AC, and Reflex saves. 
+**[[[spells#Illusory-Script|Illusory Script^^MS^^:]]]** Only intended reader can decipher. 
+**[[[spells#Invisibility-Sphere|Invisibility Sphere:]]]** Makes everyone within 10 ft. invisible. 
+**[[[spells#Major-Image|Major Image:]]]** As silent image, plus sound, smell and thermal effects. 
+**[[[spells#Phantom-Steed|Phantom Steed^^S^^:]]]** Magic horse appears for 1 hour/level. 
+**[[[spells#Remove-Curse|Remove Curse:]]]** Frees object or person from curse. 
+**[[[spells#Scrying|Scrying^^F^^:]]]** Spies on subject from a distance. 
+**[[[spells#Sculpt-Sound|Sculpt Sound:]]]** Creates new sounds or changes existing ones. 
+**[[[spells#Secret-Page|Secret Page^^S^^:]]]** Changes one page to hide its real content. 
+**[[[spells#See-Invisibility|See Invisibility:]]]** Reveals invisible creatures or objects. 
+**[[[spells#Sepia-Snake-Sigil|Sepia Snake Sigil^^M^^:]]]** Creates text symbol that immobilizes reader. 
+**[[[spells#Slow|Slow:]]]** One subject/level takes only one action/round, –1 to AC, Reflex saves, and attack rolls. 
+**[[[spells#Speak-with-Animals|Speak with Animals:]]]** You can communicate with animals. 
+**[[[spells#Summon-Monster-III|Summon Monster III:]]]** Calls extraplanar creature to fight for you. 
+**[[[spells#Tiny-Hut|Tiny Hut^^S^^:]]]** Creates shelter for 10 creatures. 
 
 ++ [[# bard-4]]4th-Level Bard Spells 
-**Break Enchantment:** Frees subjects from enchantments, alterations, curses, and petrification. 
-**Cure Critical Wounds:** Cures 4d8 damage +1/level (max +20). 
-**Detect Scrying:** Alerts you to magical eavesdropping. 
-**Dimension Door:** Teleports you short distance. 
-**Dominate Person:** Controls humanoid telepathically. 
-**Freedom of Movement:** Subject moves normally despite impediments. 
-**Hallucinatory Terrain:** Makes one type of terrain appear like another (field into forest, or the like). 
-**Hold Monster:** As hold person, but any creature. 
-**Invisibility, Greater:** As invisibility, but subject can attack and stay invisible. 
-**Legend LoreM^^F^^:** Lets you learn tales about a person, place, or thing. 
-**Locate Creature:** Indicates direction to familiar creature. 
-**Modify Memory:** Changes 5 minutes of subject’s memories. 
-**Neutralize Poison:** Immunizes subject against poison, detoxifies venom in or on subject. 
-**Rainbow Pattern^^S^^:** Lights fascinate 24 HD of creatures. 
-**Repel Vermin^^S^^:** Insects, spiders, and other vermin stay 10 ft. away. 
-**Secure Shelter^^S^^:** Creates sturdy cottage. 
-**Shadow Conjuration^^S^^:** Mimics conjuring below 4th level, but only 20% real. 
-**Shout:** Deafens all within cone and deals 5d6 sonic damage. 
-**Speak with Plants:** You can talk to normal plants and plant creatures. 
-**Summon Monster IV:** Calls extraplanar creature to fight for you. 
-**Zone of Silence:** Keeps eavesdroppers from overhearing conversations. 
+**[[[spells#Break-Enchantment|Break Enchantment:]]]** Frees subjects from enchantments, alterations, curses, and petrification. 
+**[[[spells#Cure-Critical-Wounds|Cure Critical Wounds:]]]** Cures 4d8 damage +1/level (max +20). 
+**[[[spells#Detect-Scrying|Detect Scrying:]]]** Alerts you to magical eavesdropping. 
+**[[[spells#Dimension-Door|Dimension Door:]]]** Teleports you short distance. 
+**[[[spells#Dominate-Person|Dominate Person:]]]** Controls humanoid telepathically. 
+**[[[spells#Freedom-of-Movement|Freedom of Movement:]]]** Subject moves normally despite impediments. 
+**[[[spells#Hallucinatory-Terrain|Hallucinatory Terrain:]]]** Makes one type of terrain appear like another (field into forest, or the like). 
+**[[[spells#Hold-Monster|Hold Monster:]]]** As hold person, but any creature. 
+**[[[spells#Invisibility-Greater|Invisibility, Greater:]]]** As invisibility, but subject can attack and stay invisible. 
+**[[[spells#Legend-LoreM|Legend LoreM^^F^^:]]]** Lets you learn tales about a person, place, or thing. 
+**[[[spells#Locate-Creature|Locate Creature:]]]** Indicates direction to familiar creature. 
+**[[[spells#Modify-Memory|Modify Memory:]]]** Changes 5 minutes of subject’s memories. 
+**[[[spells#Neutralize-Poison|Neutralize Poison:]]]** Immunizes subject against poison, detoxifies venom in or on subject. 
+**[[[spells#Rainbow-Pattern|Rainbow Pattern^^S^^:]]]** Lights fascinate 24 HD of creatures. 
+**[[[spells#Repel-Vermin|Repel Vermin^^S^^:]]]** Insects, spiders, and other vermin stay 10 ft. away. 
+**[[[spells#Secure-Shelter|Secure Shelter^^S^^:]]]** Creates sturdy cottage. 
+**[[[spells#Shadow-Conjuration|Shadow Conjuration^^S^^:]]]** Mimics conjuring below 4th level, but only 20% real. 
+**[[[spells#Shout|Shout:]]]** Deafens all within cone and deals 5d6 sonic damage. 
+**[[[spells#Speak-with-Plants|Speak with Plants:]]]** You can talk to normal plants and plant creatures. 
+**[[[spells#Summon-Monster-IV|Summon Monster IV:]]]** Calls extraplanar creature to fight for you. 
+**[[[spells#Zone-of-Silence|Zone of Silence:]]]** Keeps eavesdroppers from overhearing conversations. 
 
 ++ [[# bard-5]]5th-Level Bard Spells 
-**Cure Light Wounds, Mass:** Cures 1d8 damage +1/level for many creatures. 
-**Dispel Magic, Greater:** As dispel magic, but +20 on check. 
-**Dream^^S^^:** Sends message to anyone sleeping. 
-**False Vision^^M^^:** Fools scrying with an illusion. 
-**Heroism, Greater:** Gives +4 bonus on attack rolls, saves, skill checks; immunity to fear; temporary hp. 
-**Mind Fog^^S^^:** Subjects in fog get –10 to Wis and Will checks. 
-**Mirage Arcana:** As hallucinatory terrain, plus structures. 
-**Mislead:** Turns you invisible and creates illusory double. 
-**Nightmare^^S^^:** Sends vision dealing 1d10 damage, fatigue. 
-**Persistent Image:** As major image, but no concentration required. 
-**Seeming:** Changes appearance of one person per two levels. 
-**Shadow Evocation^^S^^:** Mimics evocation of lower than 5th level, but only 20% real. 
-**Shadow Walk:** Step into shadow to travel rapidly. 
-**Song of Discord:** Forces targets to attack each other. 
-**Suggestion, Mass:** As suggestion, plus one subject/level. 
-**Summon Monster V:** Calls extraplanar creature to fight for you. 
+**[[[spells#Cure-Light-Wounds-Mass|Cure Light Wounds, Mass:]]]** Cures 1d8 damage +1/level for many creatures. 
+**[[[spells#Dispel-Magic-Greater|Dispel Magic, Greater:]]]** As dispel magic, but +20 on check. 
+**[[[spells#Dream|Dream^^S^^:]]]** Sends message to anyone sleeping. 
+**[[[spells#False-Vision|False Vision^^M^^:]]]** Fools scrying with an illusion. 
+**[[[spells#Heroism-Greater|Heroism, Greater:]]]** Gives +4 bonus on attack rolls, saves, skill checks; immunity to fear; temporary hp. 
+**[[[spells#Mind-Fog|Mind Fog^^S^^:]]]** Subjects in fog get –10 to Wis and Will checks. 
+**[[[spells#Mirage-Arcana|Mirage Arcana:]]]** As hallucinatory terrain, plus structures. 
+**[[[spells#Mislead|Mislead:]]]** Turns you invisible and creates illusory double. 
+**[[[spells#Nightmare|Nightmare^^S^^:]]]** Sends vision dealing 1d10 damage, fatigue. 
+**[[[spells#Persistent-Image|Persistent Image:]]]** As major image, but no concentration required. 
+**[[[spells#Seeming|Seeming:]]]** Changes appearance of one person per two levels. 
+**[[[spells#Shadow-Evocation|Shadow Evocation^^S^^:]]]** Mimics evocation of lower than 5th level, but only 20% real. 
+**[[[spells#Shadow-Walk|Shadow Walk:]]]** Step into shadow to travel rapidly. 
+**[[[spells#Song-of-Discord|Song of Discord:]]]** Forces targets to attack each other. 
+**[[[spells#Suggestion-Mass|Suggestion, Mass:]]]** As suggestion, plus one subject/level. 
+**[[[spells#Summon-Monster-V|Summon Monster V:]]]** Calls extraplanar creature to fight for you. 
 
 ++ [[# bard-6]]6th-Level Bard Spells 
-**Analyze Dweomer^^F^^:** Reveals magical aspects of subject. 
-**Animate Objects^^S^^:** Objects attack your foes. 
-**Cat’s Grace, Mass:** As cat’s grace, affects one subject/level. 
-**Charm Monster, Mass:** As charm monster, but all within 30 ft. 
-**Cure Moderate Wounds, Mass:** Cures 2d8 damage +1/level for many creatures. 
-**Eagle’s Splendor, Mass:** As eagle’s splendor, affects one subject/level. 
-**Eyebite:** Target becomes panicked, sickened, and comatose. 
-**Find the Path:** Shows most direct way to a location. 
-**Fox’s Cunning, Mass:** As fox’s cunning, affects one subject/ level. 
-**Geas/Quest:** As lesser geas, plus it affects any creature. 
-**Heroes’ Feast:** Food for one creature/level cures and grants combat bonuses. 
-**Irresistible Dance:** Forces subject to dance. 
-**Permanent Image:** Includes sight, sound, and smell. 
-**Programmed Image^^M^^:** As major image, plus triggered by event. 
-**Project Image:** Illusory double can talk and cast spells. 
-**Scrying, Greater:** As scrying, but faster and longer. 
-**Shout, Greater:** Devastating yell deals 10d6 sonic damage; stuns creatures. 
-**Summon Monster VI:** Calls extraplanar creature to fight for you. 
-**Sympathetic Vibration^^S^^:** Deals 2d10 damage/round to freestanding structure. 
-**Veil^^S^^:** Changes appearance of group of creatures. 
+**[[[spells#Analyze-Dweomer|Analyze Dweomer^^F^^:]]]** Reveals magical aspects of subject. 
+**[[[spells#Animate-Objects|Animate Objects^^S^^:]]]** Objects attack your foes. 
+**[[[spells#Cat’s-Grace-Mass|Cat’s Grace, Mass:]]]** As cat’s grace, affects one subject/level. 
+**[[[spells#Charm-Monster-Mass|Charm Monster, Mass:]]]** As charm monster, but all within 30 ft. 
+**[[[spells#Cure-Moderate-Wounds-Mass|Cure Moderate Wounds, Mass:]]]** Cures 2d8 damage +1/level for many creatures. 
+**[[[spells#Eagle’s-Splendor-Mass|Eagle’s Splendor, Mass:]]]** As eagle’s splendor, affects one subject/level. 
+**[[[spells#Eyebite|Eyebite:]]]** Target becomes panicked, sickened, and comatose. 
+**[[[spells#Find-the-Path|Find the Path:]]]** Shows most direct way to a location. 
+**[[[spells#Fox’s-Cunning-Mass|Fox’s Cunning, Mass:]]]** As fox’s cunning, affects one subject/ level. 
+**[[[spells#Geas/Quest|Geas/Quest:]]]** As lesser geas, plus it affects any creature. 
+**[[[spells#Heroes’-Feast|Heroes’ Feast:]]]** Food for one creature/level cures and grants combat bonuses. 
+**[[[spells#Irresistible-Dance|Irresistible Dance:]]]** Forces subject to dance. 
+**[[[spells#Permanent-Image|Permanent Image:]]]** Includes sight, sound, and smell. 
+**[[[spells#Programmed-Image|Programmed Image^^M^^:]]]** As major image, plus triggered by event. 
+**[[[spells#Project-Image|Project Image:]]]** Illusory double can talk and cast spells. 
+**[[[spells#Scrying-Greater|Scrying, Greater:]]]** As scrying, but faster and longer. 
+**[[[spells#Shout-Greater|Shout, Greater:]]]** Devastating yell deals 10d6 sonic damage; stuns creatures. 
+**[[[spells#Summon-Monster-VI|Summon Monster VI:]]]** Calls extraplanar creature to fight for you. 
+**[[[spells#Sympathetic-Vibration|Sympathetic Vibration^^S^^:]]]** Deals 2d10 damage/round to freestanding structure. 
+**[[[spells#Veil|Veil^^S^^:]]]** Changes appearance of group of creatures. 
 
 
 + [[# cleric-spells]]CLERIC SPELLS 
 ++ [[# cleric-0]]0-Level Cleric Spells (Orisons) 
-**Bleed:** Cause a stabilized creature to resume dying. 
-**Create Water:** Creates 2 gallons/level of pure water. 
-**Detect Magic:** Detects spells and magic items within 60 ft. 
-**Detect Poison:** Detects poison in one creature or object. 
-**Guidance:** +1 on one attack roll, saving throw, or skill check. 
-**Light:** Object shines like a torch. 
-**Mending:** Makes minor repairs on an object. 
-**Purify Food and Drink:** Purifies 1 cu. ft./level of food or water. 
-**Read Magic:** Read scrolls and spellbooks. 
-**Resistance:** Subject gains +1 on saving throws. 
-**Stabilize:** Cause a dying creature to stabilize. 
-**Virtue:** Subject gains 1 temporary hp. 
+**[[[spells#Bleed|Bleed:]]]** Cause a stabilized creature to resume dying. 
+**[[[spells#Create-Water|Create Water:]]]** Creates 2 gallons/level of pure water. 
+**[[[spells#Detect-Magic|Detect Magic:]]]** Detects spells and magic items within 60 ft. 
+**[[[spells#Detect-Poison|Detect Poison:]]]** Detects poison in one creature or object. 
+**[[[spells#Guidance|Guidance:]]]** +1 on one attack roll, saving throw, or skill check. 
+**[[[spells#Light|Light:]]]** Object shines like a torch. 
+**[[[spells#Mending|Mending:]]]** Makes minor repairs on an object. 
+**[[[spells#Purify-Food-and-Drink|Purify Food and Drink:]]]** Purifies 1 cu. ft./level of food or water. 
+**[[[spells#Read-Magic|Read Magic:]]]** Read scrolls and spellbooks. 
+**[[[spells#Resistance|Resistance:]]]** Subject gains +1 on saving throws. 
+**[[[spells#Stabilize|Stabilize:]]]** Cause a dying creature to stabilize. 
+**[[[spells#Virtue|Virtue:]]]** Subject gains 1 temporary hp. 
 
 ++ [[# cleric-1]]1st-Level Cleric Spells 
-**Bane:** Enemies take –1 on attack rolls and saves against fear. 
-**Bless:** Allies gain +1 on attack rolls and saves against fear. 
-**Bless Water^^M^^:** Makes holy water. 
-**Cause Fear:** One creature of 5 HD or less flees for 1d4 rounds. 
-**Command:** One subject obeys selected command for 1 round. 
-**Comprehend Languages:** You understand all spoken and written languages. 
-**Cure Light Wounds:** Cures 1d8 damage +1/level (max +5). 
-**Curse Water^^M^^:** Makes unholy water. 
-**Deathwatch:** Reveals how near death subjects within 30 ft. are. 
-**Detect Chaos/Evil/Good/Law:** Reveals creatures, spells, or objects of selected alignment. 
-**Detect Undead:** Reveals undead within 60 ft. 
-**Divine Favor:** You gain +1 per three levels on attack and damage rolls. 
-**Doom:** One subject takes –2 on attack rolls, damage rolls, saves, and checks. 
-**Endure Elements:** Exist comfortably in hot or cold environments. 
-**Entropic Shield:** Ranged attacks against you have 20% miss chance. 
-**Hide from Undead:** Undead can’t perceive one subject/level. 
-**Inflict Light Wounds:** Touch deals 1d8 damage +1/level (max +5). 
-**Magic Stone:** Three stones gain +1 on attack, deal 1d6 +1 damage. 
-**Magic Weapon:** Weapon gains +1 bonus. 
-**Obscuring Mist:** Fog surrounds you. 
-**Protection from Chaos/Evil/Good/Law:** +2 to AC and saves, counter mind control, hedge out elementals and outsiders. 
-**Remove Fear:** Suppresses fear or gives +4 on saves against fear for one subject + one per four levels. 
-**Sanctuary:** Opponents can’t attack you, and you can’t attack. 
-**Shield of Faith:** Aura grants +2 or higher deflection bonus. 
-**Summon Monster I:** Calls extraplanar creature to fight for you. 
+**[[[spells#Bane|Bane:]]]** Enemies take –1 on attack rolls and saves against fear. 
+**[[[spells#Bless|Bless:]]]** Allies gain +1 on attack rolls and saves against fear. 
+**[[[spells#Bless-Water|Bless Water^^M^^:]]]** Makes holy water. 
+**[[[spells#Cause-Fear|Cause Fear:]]]** One creature of 5 HD or less flees for 1d4 rounds. 
+**[[[spells#Command|Command:]]]** One subject obeys selected command for 1 round. 
+**[[[spells#Comprehend-Languages|Comprehend Languages:]]]** You understand all spoken and written languages. 
+**[[[spells#Cure-Light-Wounds|Cure Light Wounds:]]]** Cures 1d8 damage +1/level (max +5). 
+**[[[spells#Curse-Water|Curse Water^^M^^:]]]** Makes unholy water. 
+**[[[spells#Deathwatch|Deathwatch:]]]** Reveals how near death subjects within 30 ft. are. 
+**[[[spells#Detect-Chaos/Evil/Good/Law|Detect Chaos/Evil/Good/Law:]]]** Reveals creatures, spells, or objects of selected alignment. 
+**[[[spells#Detect-Undead|Detect Undead:]]]** Reveals undead within 60 ft. 
+**[[[spells#Divine-Favor|Divine Favor:]]]** You gain +1 per three levels on attack and damage rolls. 
+**[[[spells#Doom|Doom:]]]** One subject takes –2 on attack rolls, damage rolls, saves, and checks. 
+**[[[spells#Endure-Elements|Endure Elements:]]]** Exist comfortably in hot or cold environments. 
+**[[[spells#Entropic-Shield|Entropic Shield:]]]** Ranged attacks against you have 20% miss chance. 
+**[[[spells#Hide-from-Undead|Hide from Undead:]]]** Undead can’t perceive one subject/level. 
+**[[[spells#Inflict-Light-Wounds|Inflict Light Wounds:]]]** Touch deals 1d8 damage +1/level (max +5). 
+**[[[spells#Magic-Stone|Magic Stone:]]]** Three stones gain +1 on attack, deal 1d6 +1 damage. 
+**[[[spells#Magic-Weapon|Magic Weapon:]]]** Weapon gains +1 bonus. 
+**[[[spells#Obscuring-Mist|Obscuring Mist:]]]** Fog surrounds you. 
+**[[[spells#Protection-from-Chaos/Evil/Good/Law|Protection from Chaos/Evil/Good/Law:]]]** +2 to AC and saves, counter mind control, hedge out elementals and outsiders. 
+**[[[spells#Remove-Fear|Remove Fear:]]]** Suppresses fear or gives +4 on saves against fear for one subject + one per four levels. 
+**[[[spells#Sanctuary|Sanctuary:]]]** Opponents can’t attack you, and you can’t attack. 
+**[[[spells#Shield-of-Faith|Shield of Faith:]]]** Aura grants +2 or higher deflection bonus. 
+**[[[spells#Summon-Monster-I|Summon Monster I:]]]** Calls extraplanar creature to fight for you. 
 
 ++ [[# cleric-2]]2nd–Level Cleric Spells 
-**Aid:** +1 on attack rolls and saves against fear, 1d8 temporary hp +1/level (max +10). 
-**Align Weapon:** Weapon becomes good, evil, lawful, or chaotic. 
-**AuguryM^^F^^:** Learns whether an action will be good or bad. 
-**Bear’s Endurance:** Subject gains +4 to Con for 1 min./level. 
-**Bull’s Strength:** Subject gains +4 to Str for 1 min./level. 
-**Calm Emotions:** Calms creatures, negating emotion effects. 
-**Consecrate^^MS^^:** Fills area with positive energy, making undead weaker. 
-**Cure Moderate Wounds:** Cures 2d8 damage +1/level (max +10). 
-**Darkness:** 20-ft. radius of supernatural shadow. 
-**Death Knell:** Kills dying creature; you gain 1d8 temporary hp, +2 to Str, and +1 level. 
-**Delay Poison:** Stops poison from harming subject for 1 hour/ level. 
-**Desecrate^^MS^^:** Fills area with negative energy, making undead stronger. 
-**Eagle’s Splendor:** Subject gains +4 to Cha for 1 min./level. 
-**Enthrall:** Captivates all within 100 ft. + 10 ft./level. 
-**Find Traps:** Notice traps as a rogue does. 
-**Gentle Repose:** Preserves one corpse. 
-**Hold Person:** Paralyzes one humanoid for 1 round/level. 
-**Inflict Moderate Wounds:** Touch attack, 2d8 damage +1/level (max +10). 
-**Make Whole:** Repairs an object. 
-**Owl’s Wisdom:** Subject gains +4 to Wis for 1 min./level. 
-**Remove Paralysis:** Frees one or more creatures from paralysis or slow effect. 
-**Resist Energy:** Ignores 10 (or more) points of damage/attack from specified energy type. 
-**Restoration, Lesser:** Dispels magical ability penalty or repairs 1d4 ability damage. 
-**Shatter:** Sonic vibration damages objects or crystalline creatures. 
-**Shield Other^^F^^:** You take half of subject’s damage. 
-**Silence:** Negates sound in 20-ft. radius. 
-**Sound Burst:** Deals 1d8 sonic damage to subjects; may stun them. 
-**Spiritual Weapon:** Magic weapon attacks on its own. 
-**Status:** Monitors condition, position of allies. 
-**Summon Monster II:** Calls extraplanar creature to fight for you. 
-**Undetectable Alignment:** Conceals alignment for 24 hours. 
-**Zone of Truth:** Subjects within range cannot lie. 
+**[[[spells#Aid|Aid:]]]** +1 on attack rolls and saves against fear, 1d8 temporary hp +1/level (max +10). 
+**[[[spells#Align-Weapon|Align Weapon:]]]** Weapon becomes good, evil, lawful, or chaotic. 
+**[[[spells#AuguryM|AuguryM^^F^^:]]]** Learns whether an action will be good or bad. 
+**[[[spells#Bear’s-Endurance|Bear’s Endurance:]]]** Subject gains +4 to Con for 1 min./level. 
+**[[[spells#Bull’s-Strength|Bull’s Strength:]]]** Subject gains +4 to Str for 1 min./level. 
+**[[[spells#Calm-Emotions|Calm Emotions:]]]** Calms creatures, negating emotion effects. 
+**[[[spells#Consecrate|Consecrate^^MS^^:]]]** Fills area with positive energy, making undead weaker. 
+**[[[spells#Cure-Moderate-Wounds|Cure Moderate Wounds:]]]** Cures 2d8 damage +1/level (max +10). 
+**[[[spells#Darkness|Darkness:]]]** 20-ft. radius of supernatural shadow. 
+**[[[spells#Death-Knell|Death Knell:]]]** Kills dying creature; you gain 1d8 temporary hp, +2 to Str, and +1 level. 
+**[[[spells#Delay-Poison|Delay Poison:]]]** Stops poison from harming subject for 1 hour/ level. 
+**[[[spells#Desecrate|Desecrate^^MS^^:]]]** Fills area with negative energy, making undead stronger. 
+**[[[spells#Eagle’s-Splendor|Eagle’s Splendor:]]]** Subject gains +4 to Cha for 1 min./level. 
+**[[[spells#Enthrall|Enthrall:]]]** Captivates all within 100 ft. + 10 ft./level. 
+**[[[spells#Find-Traps|Find Traps:]]]** Notice traps as a rogue does. 
+**[[[spells#Gentle-Repose|Gentle Repose:]]]** Preserves one corpse. 
+**[[[spells#Hold-Person|Hold Person:]]]** Paralyzes one humanoid for 1 round/level. 
+**[[[spells#Inflict-Moderate-Wounds|Inflict Moderate Wounds:]]]** Touch attack, 2d8 damage +1/level (max +10). 
+**[[[spells#Make-Whole|Make Whole:]]]** Repairs an object. 
+**[[[spells#Owl’s-Wisdom|Owl’s Wisdom:]]]** Subject gains +4 to Wis for 1 min./level. 
+**[[[spells#Remove-Paralysis|Remove Paralysis:]]]** Frees one or more creatures from paralysis or slow effect. 
+**[[[spells#Resist-Energy|Resist Energy:]]]** Ignores 10 (or more) points of damage/attack from specified energy type. 
+**[[[spells#Restoration-Lesser|Restoration, Lesser:]]]** Dispels magical ability penalty or repairs 1d4 ability damage. 
+**[[[spells#Shatter|Shatter:]]]** Sonic vibration damages objects or crystalline creatures. 
+**[[[spells#Shield-Other|Shield Other^^F^^:]]]** You take half of subject’s damage. 
+**[[[spells#Silence|Silence:]]]** Negates sound in 20-ft. radius. 
+**[[[spells#Sound-Burst|Sound Burst:]]]** Deals 1d8 sonic damage to subjects; may stun them. 
+**[[[spells#Spiritual-Weapon|Spiritual Weapon:]]]** Magic weapon attacks on its own. 
+**[[[spells#Status|Status:]]]** Monitors condition, position of allies. 
+**[[[spells#Summon-Monster-II|Summon Monster II:]]]** Calls extraplanar creature to fight for you. 
+**[[[spells#Undetectable-Alignment|Undetectable Alignment:]]]** Conceals alignment for 24 hours. 
+**[[[spells#Zone-of-Truth|Zone of Truth:]]]** Subjects within range cannot lie. 
 
 ++ [[# cleric-3]]3rd–Level Cleric Spells 
-**Animate Dead^^M^^:** Creates undead skeletons and zombies. 
-**Bestow Curse:** –6 to an ability score; –4 on attack rolls, saves, and checks; or 50% chance of losing each action. 
-**Blindness/Deafness:** Makes subject blinded or deafened. 
-**Contagion:** Infects subject with chosen disease. 
-**Continual Flame^^M^^:** Makes a permanent, heatless torch. 
-**Create Food and Water:** Feeds three humans (or one horse)/ level. 
-**Cure Serious Wounds:** Cures 3d8 damage +1/level (max +15). 
-**Daylight:** 60-ft. radius of bright light. 
-**Deeper Darkness:** Object sheds supernatural shadow in 60-ft. radius. 
-**Dispel Magic:** Cancels spells and magical effects. 
-**Glyph of Warding^^MS^^:** Inscription harms those who pass it. 
-**Helping Hand^^S^^:** Ghostly hand leads subject to you. 
-**Inflict Serious Wounds:** Touch attack, 3d8 damage +1/level (max +15). 
-**Invisibility Purge:** Dispels invisibility within 5 ft./level. 
-**Locate Object:** Senses direction toward object (specific or type). 
-**Magic Circle against Chaos/Evil/Good/Law:** As protection spells, but 10-ft. radius and 10 min./level. 
-**Magic Vestment:** Armor or shield gains +1 enhancement per four levels. 
-**Meld into Stone:** You and your gear merge with stone. 
-**Obscure Object:** Masks object against scrying. 
-**Prayer:** Allies +1 bonus on most rolls, enemies –1 penalty. 
-**Protection from Energy:** Absorb 12 points/level of damage from one kind of energy. 
-**Remove Blindness/Deafness:** Cures normal or magical conditions. 
-**Remove Curse:** Frees object or person from curse. 
-**Remove Disease:** Cures all diseases affecting subject. 
-**Searing Light:** Ray deals 1d8/two levels damage, more against undead. 
-**Speak with Dead:** Corpse answers one question/two levels. 
-**Stone Shape:** Sculpts stone into any shape. 
-**Summon Monster III:** Calls extraplanar creature to f ight for you. 
-**Water Breathing:** Subjects can breathe underwater. 
-**Water Walk:** Subject treads on water as if solid. 
-**Wind Wall:** Deflects arrows, smaller creatures, and gases. 
+**[[[spells#Animate-Dead|Animate Dead^^M^^:]]]** Creates undead skeletons and zombies. 
+**[[[spells#Bestow-Curse|Bestow Curse:]]]** –6 to an ability score; –4 on attack rolls, saves, and checks; or 50% chance of losing each action. 
+**[[[spells#Blindness/Deafness|Blindness/Deafness:]]]** Makes subject blinded or deafened. 
+**[[[spells#Contagion|Contagion:]]]** Infects subject with chosen disease. 
+**[[[spells#Continual-Flame|Continual Flame^^M^^:]]]** Makes a permanent, heatless torch. 
+**[[[spells#Create-Food-and-Water|Create Food and Water:]]]** Feeds three humans (or one horse)/ level. 
+**[[[spells#Cure-Serious-Wounds|Cure Serious Wounds:]]]** Cures 3d8 damage +1/level (max +15). 
+**[[[spells#Daylight|Daylight:]]]** 60-ft. radius of bright light. 
+**[[[spells#Deeper-Darkness|Deeper Darkness:]]]** Object sheds supernatural shadow in 60-ft. radius. 
+**[[[spells#Dispel-Magic|Dispel Magic:]]]** Cancels spells and magical effects. 
+**[[[spells#Glyph-of-Warding|Glyph of Warding^^MS^^:]]]** Inscription harms those who pass it. 
+**[[[spells#Helping-Hand|Helping Hand^^S^^:]]]** Ghostly hand leads subject to you. 
+**[[[spells#Inflict-Serious-Wounds|Inflict Serious Wounds:]]]** Touch attack, 3d8 damage +1/level (max +15). 
+**[[[spells#Invisibility-Purge|Invisibility Purge:]]]** Dispels invisibility within 5 ft./level. 
+**[[[spells#Locate-Object|Locate Object:]]]** Senses direction toward object (specific or type). 
+**[[[spells#Magic-Circle-against-Chaos/Evil/Good/Law|Magic Circle against Chaos/Evil/Good/Law:]]]** As protection spells, but 10-ft. radius and 10 min./level. 
+**[[[spells#Magic-Vestment|Magic Vestment:]]]** Armor or shield gains +1 enhancement per four levels. 
+**[[[spells#Meld-into-Stone|Meld into Stone:]]]** You and your gear merge with stone. 
+**[[[spells#Obscure-Object|Obscure Object:]]]** Masks object against scrying. 
+**[[[spells#Prayer|Prayer:]]]** Allies +1 bonus on most rolls, enemies –1 penalty. 
+**[[[spells#Protection-from-Energy|Protection from Energy:]]]** Absorb 12 points/level of damage from one kind of energy. 
+**[[[spells#Remove-Blindness/Deafness|Remove Blindness/Deafness:]]]** Cures normal or magical conditions. 
+**[[[spells#Remove-Curse|Remove Curse:]]]** Frees object or person from curse. 
+**[[[spells#Remove-Disease|Remove Disease:]]]** Cures all diseases affecting subject. 
+**[[[spells#Searing-Light|Searing Light:]]]** Ray deals 1d8/two levels damage, more against undead. 
+**[[[spells#Speak-with-Dead|Speak with Dead:]]]** Corpse answers one question/two levels. 
+**[[[spells#Stone-Shape|Stone Shape:]]]** Sculpts stone into any shape. 
+**[[[spells#Summon-Monster-III|Summon Monster III:]]]** Calls extraplanar creature to f ight for you. 
+**[[[spells#Water-Breathing|Water Breathing:]]]** Subjects can breathe underwater. 
+**[[[spells#Water-Walk|Water Walk:]]]** Subject treads on water as if solid. 
+**[[[spells#Wind-Wall|Wind Wall:]]]** Deflects arrows, smaller creatures, and gases. 
 
 ++ [[# cleric-4]]4th–Level Cleric Spells 
-**Air Walk:** Subject treads on air as if solid (climb at 45-degree angle). 
-**Chaos Hammer:** Harms and slows lawful creatures (1d8/2 levels). 
-**Control Water^^S^^:** Raises or lowers bodies of water. 
-**Cure Critical Wounds:** Cures 4d8 damage +1/level (max +20). 
-**Death Ward:** Grants immunity to death spells and negative energy effects. 
-**Dimensional Anchor:** Bars extradimensional movement. 
-**Discern Lies:** Reveals deliberate falsehoods. 
-**Dismissal:** Forces a creature to return to native plane. 
-**Divination^^M^^:** Provides useful advice for specific proposed actions. 
-**Divine Power:** You gain attack bonuses and 1 hp/level. 
-**Freedom of Movement:** Subject moves normally despite impediments. 
-**Giant Vermin^^S^^:** Turns centipedes, scorpions, or spiders into giant vermin. 
-**Holy Smite:** Harms and blinds evil creatures (1d8/2 levels). 
-**Imbue with Spell Ability:** Transfer spells to subject. 
-**Inflict Critical Wounds:** Touch attack, 4d8 damage +1/level (max +20). 
-**Magic Weapon, Greater:** +1 bonus/four levels (max +5). 
-**Neutralize Poison:** Immunizes subject against poison, detoxifies venom in or on subject. 
-**Order’s Wrath:** Harms and dazes chaotic creatures (1d8/2 levels). 
-**Planar Ally, Lesser^^MS^^:** Exchange services with a 6 HD extraplanar creature. 
-**Poison:** Touch deals 1d10 Con damage, repeats in 1 min. 
-**Repel Vermin^^S^^:** Insects, spiders, and other vermin stay 10 ft. away. 
-**Restoration^^M^^:** Restores level and ability score drains. 
-**Sending:** Delivers short message anywhere, instantly. 
-**Spell Immunity:** Subject is immune to one spell per four levels. 
-**Summon Monster IV:** Calls extraplanar creature to fight for you. 
-**Tongues:** Speak any language. 
-**Unholy Blight:** Harms and sickens good creatures (1d8/2 levels). 
+**[[[spells#Air-Walk|Air Walk:]]]** Subject treads on air as if solid (climb at 45-degree angle). 
+**[[[spells#Chaos-Hammer|Chaos Hammer:]]]** Harms and slows lawful creatures (1d8/2 levels). 
+**[[[spells#Control-Water|Control Water^^S^^:]]]** Raises or lowers bodies of water. 
+**[[[spells#Cure-Critical-Wounds|Cure Critical Wounds:]]]** Cures 4d8 damage +1/level (max +20). 
+**[[[spells#Death-Ward|Death Ward:]]]** Grants immunity to death spells and negative energy effects. 
+**[[[spells#Dimensional-Anchor|Dimensional Anchor:]]]** Bars extradimensional movement. 
+**[[[spells#Discern-Lies|Discern Lies:]]]** Reveals deliberate falsehoods. 
+**[[[spells#Dismissal|Dismissal:]]]** Forces a creature to return to native plane. 
+**[[[spells#Divination|Divination^^M^^:]]]** Provides useful advice for specific proposed actions. 
+**[[[spells#Divine-Power|Divine Power:]]]** You gain attack bonuses and 1 hp/level. 
+**[[[spells#Freedom-of-Movement|Freedom of Movement:]]]** Subject moves normally despite impediments. 
+**[[[spells#Giant-Vermin|Giant Vermin^^S^^:]]]** Turns centipedes, scorpions, or spiders into giant vermin. 
+**[[[spells#Holy-Smite|Holy Smite:]]]** Harms and blinds evil creatures (1d8/2 levels). 
+**[[[spells#Imbue-with-Spell-Ability|Imbue with Spell Ability:]]]** Transfer spells to subject. 
+**[[[spells#Inflict-Critical-Wounds|Inflict Critical Wounds:]]]** Touch attack, 4d8 damage +1/level (max +20). 
+**[[[spells#Magic-Weapon-Greater|Magic Weapon, Greater:]]]** +1 bonus/four levels (max +5). 
+**[[[spells#Neutralize-Poison|Neutralize Poison:]]]** Immunizes subject against poison, detoxifies venom in or on subject. 
+**[[[spells#Order’s-Wrath|Order’s Wrath:]]]** Harms and dazes chaotic creatures (1d8/2 levels). 
+**[[[spells#Planar-Ally-Lesser|Planar Ally, Lesser^^MS^^:]]]** Exchange services with a 6 HD extraplanar creature. 
+**[[[spells#Poison|Poison:]]]** Touch deals 1d10 Con damage, repeats in 1 min. 
+**[[[spells#Repel-Vermin|Repel Vermin^^S^^:]]]** Insects, spiders, and other vermin stay 10 ft. away. 
+**[[[spells#Restoration|Restoration^^M^^:]]]** Restores level and ability score drains. 
+**[[[spells#Sending|Sending:]]]** Delivers short message anywhere, instantly. 
+**[[[spells#Spell-Immunity|Spell Immunity:]]]** Subject is immune to one spell per four levels. 
+**[[[spells#Summon-Monster-IV|Summon Monster IV:]]]** Calls extraplanar creature to fight for you. 
+**[[[spells#Tongues|Tongues:]]]** Speak any language. 
+**[[[spells#Unholy-Blight|Unholy Blight:]]]** Harms and sickens good creatures (1d8/2 levels). 
 
 ++ [[# cleric-5]]5th–Level Cleric Spells 
-**AtonementF^^MS^^:** Removes burden of misdeeds from subject. 
-**Break Enchantment:** Frees subjects from enchantments, alterations, curses, and petrification. 
-**Breath of Life:** Cures 5d8 damage +1/level and restores life to recently dead creatures. 
-**Command, Greater:** As command, but affects one subject/ level. 
-**Commune^^M^^:** Deity answers one yes-or-no question/level. 
-**Cure Light Wounds, Mass:** Cures 1d8 damage +1/level for many creatures. 
-**Dispel Chaos/Evil/Good/Law:** +4 bonus against attacks. 
-**Disrupting Weapon:** Melee weapon destroys undead. 
-**Flame Strike:** Smites foes with divine fire (1d6/level damage). 
-**Hallow^^MS^^:** Designates location as holy. 
-**Inflict Light Wounds, Mass:** Deals 1d8 damage +1/level to many creatures. 
-**Insect Plague:** Locust swarms attack creatures. 
-**Mark of Justice:** Designates action that will trigger curse on subject. 
-**Plane Shift^^F^^:** As many as eight subjects travel to another plane. 
-**Raise Dead^^M^^:** Restores life to subject who died as long as one day/level ago. 
-**Righteous Might:** Your size increases, and you gain combat bonuses. 
-**Scrying^^F^^:** Spies on subject from a distance. 
-**Slay Living:** Touch attack kills subject. 
-**Spell Resistance:** Subject gains SR 12 + level. 
-**Summon Monster V:** Calls extraplanar creature to fight for you. 
-**Symbol of Pain^^MS^^:** Triggered rune wracks nearby creatures with pain. 
-**Symbol of Sleep^^MS^^:** Triggered rune puts nearby creatures into catatonic slumber. 
-**True Seeing^^M^^:** Lets you see all things as they really are. 
-**Unhallow^^MS^^:** Designates location as unholy. 
-**Wall of Stone:** Creates a stone wall that can be shaped. 
+**[[[spells#AtonementF|AtonementF^^MS^^:]]]** Removes burden of misdeeds from subject. 
+**[[[spells#Break-Enchantment|Break Enchantment:]]]** Frees subjects from enchantments, alterations, curses, and petrification. 
+**[[[spells#Breath-of-Life|Breath of Life:]]]** Cures 5d8 damage +1/level and restores life to recently dead creatures. 
+**[[[spells#Command-Greater|Command, Greater:]]]** As command, but affects one subject/ level. 
+**[[[spells#Commune|Commune^^M^^:]]]** Deity answers one yes-or-no question/level. 
+**[[[spells#Cure-Light-Wounds-Mass|Cure Light Wounds, Mass:]]]** Cures 1d8 damage +1/level for many creatures. 
+**[[[spells#Dispel-Chaos/Evil/Good/Law|Dispel Chaos/Evil/Good/Law:]]]** +4 bonus against attacks. 
+**[[[spells#Disrupting-Weapon|Disrupting Weapon:]]]** Melee weapon destroys undead. 
+**[[[spells#Flame-Strike|Flame Strike:]]]** Smites foes with divine fire (1d6/level damage). 
+**[[[spells#Hallow|Hallow^^MS^^:]]]** Designates location as holy. 
+**[[[spells#Inflict-Light-Wounds-Mass|Inflict Light Wounds, Mass:]]]** Deals 1d8 damage +1/level to many creatures. 
+**[[[spells#Insect-Plague|Insect Plague:]]]** Locust swarms attack creatures. 
+**[[[spells#Mark-of-Justice|Mark of Justice:]]]** Designates action that will trigger curse on subject. 
+**[[[spells#Plane-Shift|Plane Shift^^F^^:]]]** As many as eight subjects travel to another plane. 
+**[[[spells#Raise-Dead|Raise Dead^^M^^:]]]** Restores life to subject who died as long as one day/level ago. 
+**[[[spells#Righteous-Might|Righteous Might:]]]** Your size increases, and you gain combat bonuses. 
+**[[[spells#Scrying|Scrying^^F^^:]]]** Spies on subject from a distance. 
+**[[[spells#Slay-Living|Slay Living:]]]** Touch attack kills subject. 
+**[[[spells#Spell-Resistance|Spell Resistance:]]]** Subject gains SR 12 + level. 
+**[[[spells#Summon-Monster-V|Summon Monster V:]]]** Calls extraplanar creature to fight for you. 
+**[[[spells#Symbol-of-Pain|Symbol of Pain^^MS^^:]]]** Triggered rune wracks nearby creatures with pain. 
+**[[[spells#Symbol-of-Sleep|Symbol of Sleep^^MS^^:]]]** Triggered rune puts nearby creatures into catatonic slumber. 
+**[[[spells#True-Seeing|True Seeing^^M^^:]]]** Lets you see all things as they really are. 
+**[[[spells#Unhallow|Unhallow^^MS^^:]]]** Designates location as unholy. 
+**[[[spells#Wall-of-Stone|Wall of Stone:]]]** Creates a stone wall that can be shaped. 
 
 ++ [[# cleric-6]]6th–Level Cleric Spells 
-**Animate Objects^^S^^:** Objects attack your foes. 
-**Antilife Shell:** 10-ft. field hedges out living creatures. 
-**Banishment:** Banishes 2 HD/level of extraplanar creatures. 
-**Bear’s Endurance, Mass:** As bear’s endurance, affects one subject/ level. 
-**Blade Barrier:** Wall of blades deals 1d6/level damage. 
-**Bull’s Strength, Mass:** As bull’s strength, affects one subject/ level. 
-**Create Undead^^S^^:** Create ghouls, ghasts, mummies, or mohrgs. 
-**Cure Moderate Wounds, Mass:** Cures 2d8 damage +1/level for many creatures. 
-**Dispel Magic, Greater:** As dispel magic, but up to +20 on check. 
-**Eagle’s Splendor, Mass:** As eagle’s splendor, affects one subject/level. 
-**Find the Path:** Shows most direct way to a location. 
-**Forbiddance^^MS^^:** Blocks planar travel, damages creatures of different alignment. 
-**Geas/Quest:** As lesser geas, plus it affects any creature. 
-**Glyph of Warding, Greater^^S^^:** As glyph of warding, but up to 10d8 damage or 6th-level spell. 
-**Harm:** Deals 10 points/level damage to target. 
-**Heal:** Cures 10 points/level of damage, all diseases and mental conditions. 
-**Heroes’ Feast:** Food for one creature/level cures and grants combat bonuses. 
-**Inflict Moderate Wounds, Mass:** Deals 2d8 damage +1/level to many creatures. 
-**Owl’s Wisdom, Mass:** As owl’s wisdom, affects one subject/ level. 
-**Planar Ally^^MS^^:** As lesser planar ally, but up to 12 HD. 
-**Summon Monster VI:** Calls extraplanar creature to fight for you. 
-**Symbol of Fear^^MS^^:** Triggered rune panics nearby creatures. 
-**Symbol of Persuasion^^MS^^:** Triggered rune charms nearby creatures. 
-**Undeath to Death^^M^^:** Destroys 1d4 HD/level undead (max 20d4). 
-**Wind Walk:** You and your allies turn vaporous and travel fast. 
-**Word of Recall:** Teleports you back to designated place. 
+**[[[spells#Animate-Objects|Animate Objects^^S^^:]]]** Objects attack your foes. 
+**[[[spells#Antilife-Shell|Antilife Shell:]]]** 10-ft. field hedges out living creatures. 
+**[[[spells#Banishment|Banishment:]]]** Banishes 2 HD/level of extraplanar creatures. 
+**[[[spells#Bear’s-Endurance-Mass|Bear’s Endurance, Mass:]]]** As bear’s endurance, affects one subject/ level. 
+**[[[spells#Blade-Barrier|Blade Barrier:]]]** Wall of blades deals 1d6/level damage. 
+**[[[spells#Bull’s-Strength-Mass|Bull’s Strength, Mass:]]]** As bull’s strength, affects one subject/ level. 
+**[[[spells#Create-Undead|Create Undead^^S^^:]]]** Create ghouls, ghasts, mummies, or mohrgs. 
+**[[[spells#Cure-Moderate-Wounds-Mass|Cure Moderate Wounds, Mass:]]]** Cures 2d8 damage +1/level for many creatures. 
+**[[[spells#Dispel-Magic-Greater|Dispel Magic, Greater:]]]** As dispel magic, but up to +20 on check. 
+**[[[spells#Eagle’s-Splendor-Mass|Eagle’s Splendor, Mass:]]]** As eagle’s splendor, affects one subject/level. 
+**[[[spells#Find-the-Path|Find the Path:]]]** Shows most direct way to a location. 
+**[[[spells#Forbiddance|Forbiddance^^MS^^:]]]** Blocks planar travel, damages creatures of different alignment. 
+**[[[spells#Geas/Quest|Geas/Quest:]]]** As lesser geas, plus it affects any creature. 
+**[[[spells#Glyph-of-Warding-Greater|Glyph of Warding, Greater^^S^^:]]]** As glyph of warding, but up to 10d8 damage or 6th-level spell. 
+**[[[spells#Harm|Harm:]]]** Deals 10 points/level damage to target. 
+**[[[spells#Heal|Heal:]]]** Cures 10 points/level of damage, all diseases and mental conditions. 
+**[[[spells#Heroes’-Feast|Heroes’ Feast:]]]** Food for one creature/level cures and grants combat bonuses. 
+**[[[spells#Inflict-Moderate-Wounds-Mass|Inflict Moderate Wounds, Mass:]]]** Deals 2d8 damage +1/level to many creatures. 
+**[[[spells#Owl’s-Wisdom-Mass|Owl’s Wisdom, Mass:]]]** As owl’s wisdom, affects one subject/ level. 
+**[[[spells#Planar-Ally|Planar Ally^^MS^^:]]]** As lesser planar ally, but up to 12 HD. 
+**[[[spells#Summon-Monster-VI|Summon Monster VI:]]]** Calls extraplanar creature to fight for you. 
+**[[[spells#Symbol-of-Fear|Symbol of Fear^^MS^^:]]]** Triggered rune panics nearby creatures. 
+**[[[spells#Symbol-of-Persuasion|Symbol of Persuasion^^MS^^:]]]** Triggered rune charms nearby creatures. 
+**[[[spells#Undeath-to-Death|Undeath to Death^^M^^:]]]** Destroys 1d4 HD/level undead (max 20d4). 
+**[[[spells#Wind-Walk|Wind Walk:]]]** You and your allies turn vaporous and travel fast. 
+**[[[spells#Word-of-Recall|Word of Recall:]]]** Teleports you back to designated place. 
 
 ++ [[# cleric-7]]7th–Level Cleric Spells 
-**Blasphemy^^S^^:** Kills, paralyzes, weakens, or dazes nonevil subjects. 
-**Control Weather:** Changes weather in local area. 
-**Cure Serious Wounds, Mass:** Cures 3d8 damage +1/level for many creatures. 
-**Destruction^^F^^:** Kills subject and destroys remains. 
-**Dictum^^S^^:** Kills, paralyzes, slows, or deafens nonlawful subjects. 
-**Ethereal Jaunt^^S^^:** You become ethereal for 1 round/level. 
-**Holy Word^^S^^:** Kills, paralyzes, blinds, or deafens nongood subjects. 
-**Inflict Serious Wounds, Mass:** Deals 3d8 damage +1/level to many creatures. 
-**Refuge^^M^^:** Alters item to transport its possessor to you. 
-**Regenerate:** Subject’s severed limbs grow back, cures 4d8 damage +1/level (max +35). 
-**Repulsion:** Creatures can’t approach you. 
-**Restoration, Greater^^M^^:** As restoration, plus restores all levels and ability scores. 
-**Resurrection^^M^^:** Fully restore dead subject. 
-**Scrying, Greater:** As scrying, but faster and longer. 
-**Summon Monster VII:** Calls extraplanar creature to f ight for you. 
-**Symbol of Stunning^^MS^^:** Triggered rune stuns nearby creatures. 
-**Symbol of Weakness^^MS^^:** Triggered rune weakens nearby creatures. 
-**Word of Chaos^^S^^:** Kills, confuses, stuns, or deafens nonchaotic subjects. 
+**[[[spells#Blasphemy|Blasphemy^^S^^:]]]** Kills, paralyzes, weakens, or dazes nonevil subjects. 
+**[[[spells#Control-Weather|Control Weather:]]]** Changes weather in local area. 
+**[[[spells#Cure-Serious-Wounds-Mass|Cure Serious Wounds, Mass:]]]** Cures 3d8 damage +1/level for many creatures. 
+**[[[spells#Destruction|Destruction^^F^^:]]]** Kills subject and destroys remains. 
+**[[[spells#Dictum|Dictum^^S^^:]]]** Kills, paralyzes, slows, or deafens nonlawful subjects. 
+**[[[spells#Ethereal-Jaunt|Ethereal Jaunt^^S^^:]]]** You become ethereal for 1 round/level. 
+**[[[spells#Holy-Word|Holy Word^^S^^:]]]** Kills, paralyzes, blinds, or deafens nongood subjects. 
+**[[[spells#Inflict-Serious-Wounds-Mass|Inflict Serious Wounds, Mass:]]]** Deals 3d8 damage +1/level to many creatures. 
+**[[[spells#Refuge|Refuge^^M^^:]]]** Alters item to transport its possessor to you. 
+**[[[spells#Regenerate|Regenerate:]]]** Subject’s severed limbs grow back, cures 4d8 damage +1/level (max +35). 
+**[[[spells#Repulsion|Repulsion:]]]** Creatures can’t approach you. 
+**[[[spells#Restoration-Greater|Restoration, Greater^^M^^:]]]** As restoration, plus restores all levels and ability scores. 
+**[[[spells#Resurrection|Resurrection^^M^^:]]]** Fully restore dead subject. 
+**[[[spells#Scrying-Greater|Scrying, Greater:]]]** As scrying, but faster and longer. 
+**[[[spells#Summon-Monster-VII|Summon Monster VII:]]]** Calls extraplanar creature to f ight for you. 
+**[[[spells#Symbol-of-Stunning|Symbol of Stunning^^MS^^:]]]** Triggered rune stuns nearby creatures. 
+**[[[spells#Symbol-of-Weakness|Symbol of Weakness^^MS^^:]]]** Triggered rune weakens nearby creatures. 
+**[[[spells#Word-of-Chaos|Word of Chaos^^S^^:]]]** Kills, confuses, stuns, or deafens nonchaotic subjects. 
 
 ++ [[# cleric-8]]8th–Level Cleric Spells 
-**Antimagic Field^^S^^:** Negates magic within 10 ft. 
-**Cloak of Chaos^^F^^:** +4 to AC, +4 resistance, and SR 25 against lawful spells. 
-**Create Greater Undead^^MS^^:** Create shadows, wraiths, spectres, or devourers. 
-**Cure Critical Wounds, Mass:** Cures 4d8 damage +1/level for many creatures. 
-**Dimensional Lock:** Teleportation and interplanar travel blocked for one day/level. 
-**Discern Location:** Reveals exact location of creature or object. 
-**Earthquake^^S^^:** Intense tremor shakes 80-ft.-radius. 
-**Fire Storm:** Deals 1d6/level fire damage. 
-**Holy Aura^^F^^:** +4 to AC, +4 resistance, and SR 25 against evil spells. 
-**Planar Ally, Greater^^MS^^:** As lesser planar ally, but up to 18 HD. 
-**Inflict Critical Wounds, Mass:** Deals 4d8 damage +1/level to many creatures. 
-**Shield of Law^^F^^:** +4 to AC, +4 resistance, and SR 25 against chaotic spells. 
-**Spell Immunity, Greater:** As spell immunity, but up to 8th-level spells. 
-**Summon Monster VIII:** Calls extraplanar creature to fight for you. 
-**Symbol of Death^^MS^^:** Triggered rune slays nearby creatures. 
-**Symbol of Insanity^^MS^^:** Triggered rune renders nearby creatures insane. 
-**Unholy Aura^^F^^:** +4 to AC, +4 resistance, and SR 25 against good spells. 
+**[[[spells#Antimagic-Field|Antimagic Field^^S^^:]]]** Negates magic within 10 ft. 
+**[[[spells#Cloak-of-Chaos|Cloak of Chaos^^F^^:]]]** +4 to AC, +4 resistance, and SR 25 against lawful spells. 
+**[[[spells#Create-Greater-Undead|Create Greater Undead^^MS^^:]]]** Create shadows, wraiths, spectres, or devourers. 
+**[[[spells#Cure-Critical-Wounds-Mass|Cure Critical Wounds, Mass:]]]** Cures 4d8 damage +1/level for many creatures. 
+**[[[spells#Dimensional-Lock|Dimensional Lock:]]]** Teleportation and interplanar travel blocked for one day/level. 
+**[[[spells#Discern-Location|Discern Location:]]]** Reveals exact location of creature or object. 
+**[[[spells#Earthquake|Earthquake^^S^^:]]]** Intense tremor shakes 80-ft.-radius. 
+**[[[spells#Fire-Storm|Fire Storm:]]]** Deals 1d6/level fire damage. 
+**[[[spells#Holy-Aura|Holy Aura^^F^^:]]]** +4 to AC, +4 resistance, and SR 25 against evil spells. 
+**[[[spells#Planar-Ally-Greater|Planar Ally, Greater^^MS^^:]]]** As lesser planar ally, but up to 18 HD. 
+**[[[spells#Inflict-Critical-Wounds-Mass|Inflict Critical Wounds, Mass:]]]** Deals 4d8 damage +1/level to many creatures. 
+**[[[spells#Shield-of-Law|Shield of Law^^F^^:]]]** +4 to AC, +4 resistance, and SR 25 against chaotic spells. 
+**[[[spells#Spell-Immunity-Greater|Spell Immunity, Greater:]]]** As spell immunity, but up to 8th-level spells. 
+**[[[spells#Summon-Monster-VIII|Summon Monster VIII:]]]** Calls extraplanar creature to fight for you. 
+**[[[spells#Symbol-of-Death|Symbol of Death^^MS^^:]]]** Triggered rune slays nearby creatures. 
+**[[[spells#Symbol-of-Insanity|Symbol of Insanity^^MS^^:]]]** Triggered rune renders nearby creatures insane. 
+**[[[spells#Unholy-Aura|Unholy Aura^^F^^:]]]** +4 to AC, +4 resistance, and SR 25 against good spells. 
 
 ++ [[# cleric-9]]9th–Level Cleric Spells 
-**Astral Projection^^MS^^:** Projects you and companions onto 
+**[[[spells#Astral-Projection|Astral Projection^^MS^^:]]]** Projects you and companions onto 
 Astral Plane. 
-**Energy Drain:** Subject gains 2d4 negative levels. 
-**Etherealness^^S^^:** Travel to Ethereal Plane with companions. 
-**Gate^^MS^^:** Connects two planes for travel or summoning. 
-**Heal, Mass:** As heal, but with several subjects. 
-**Implosion:** Kills one creature/round. 
-**Miracle^^M^^:** Requests a deity’s intercession. 
-**Soul Bind^^F^^:** Traps newly dead soul to prevent resurrection. 
-**Storm of Vengeance:** Storm rains acid, lightning, and hail. 
-**Summon Monster IX:** Calls extraplanar creature to fight for you. 
-**True Resurrection^^M^^:** As resurrection, plus remains aren’t needed.
+**[[[spells#Energy-Drain|Energy Drain:]]]** Subject gains 2d4 negative levels. 
+**[[[spells#Etherealness|Etherealness^^S^^:]]]** Travel to Ethereal Plane with companions. 
+**[[[spells#Gate|Gate^^MS^^:]]]** Connects two planes for travel or summoning. 
+**[[[spells#Heal-Mass|Heal, Mass:]]]** As heal, but with several subjects. 
+**[[[spells#Implosion|Implosion:]]]** Kills one creature/round. 
+**[[[spells#Miracle|Miracle^^M^^:]]]** Requests a deity’s intercession. 
+**[[[spells#Soul-Bind|Soul Bind^^F^^:]]]** Traps newly dead soul to prevent resurrection. 
+**[[[spells#Storm-of-Vengeance|Storm of Vengeance:]]]** Storm rains acid, lightning, and hail. 
+**[[[spells#Summon-Monster-IX|Summon Monster IX:]]]** Calls extraplanar creature to fight for you. 
+**[[[spells#True-Resurrection|True Resurrection^^M^^:]]]** As resurrection, plus remains aren’t needed.
+
+
+
  
 + [[# domains]]Domains 
 Each deity has a number of spheres of influence, ideals and concepts that they represent and champion. Their followers can draw upon these domains for additional powers and abilities. Each cleric chooses two of the domains granted by their deity upon taking their f irst level. Druids who forgo taking an animal companion can choose one domain from the following list: air, animal, earth, f ire, plant, water, or weather (see the Classes Chapter). 
