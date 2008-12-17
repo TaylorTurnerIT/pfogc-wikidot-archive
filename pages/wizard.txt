@@ -65,7 +65,7 @@ Wizards can prepare a number of cantrips, or 0-level spells, each day. They can 
 +++ School Powers
 At 1st level, a wizard may choose one school of magic to focus on, and two other schools of magic to ignore (called prohibited schools). Wizards who do not choose a school of focus instead gain the powers listed for the universal school and do not need to choose any prohibited schools. Wizards may prepare and cast spells from their prohibited schools, but they do not gain the specialist bonus ability of their chosen school for that day if they do so. 
 
-Each arcane school grants a number of school powers dependent upon the level of the wizard. In addition, each arcane school (except the universal school) also grants a specialist bonus power so long as the wizard does not have any spells prepared from his prohibited schools. See the Spells and Magic chapter for more information.
+Each arcane school grants a number of [[[spell-lists#arcane-schools |school powers]]] dependent upon the level of the wizard. In addition, each arcane school (except the universal school) also grants a specialist bonus power so long as the wizard does not have any spells prepared from his prohibited schools. See the Spells and Magic chapter for more information.
 
 +++ Scribe Scroll
 At 1st level, a wizard gains Scribe Scroll as a bonus feat.
