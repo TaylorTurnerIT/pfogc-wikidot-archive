@@ -1532,7 +1532,7 @@ Level Ability
 **[[[spells#dimensional-lock|Dimensional Lock:]]]** Teleportation and interplanar travel blocked for one day/level. 
 **[[[spells#mind-blank|Mind Blank:]]]** Subject is immune to mental/emotional magic and scrying. 
 **[[[spells#prismatic-wall|Prismatic Wall:]]]** Wall’s colors have array of effects. 
-**[[[spells#protection-from-spellsm|Protection from SpellsM:]]]**^^F^^ Confers +8 resistance bonus. 
+**[[[spells#protection-from-spells|Protection from Spells:]]]**^^MF^^ Confers +8 resistance bonus. 
 +++ Conjuration 
 **[[[spells#incendiary-cloud|Incendiary Cloud:]]]** Cloud deals 4d6 fire damage/round. 
 **[[[spells#maze|Maze:]]]** Traps subject in extradimensional maze. 
@@ -1563,7 +1563,7 @@ Level Ability
 **[[[spells#screen|Screen:]]]** Illusion hides area from vision, scrying. 
 **[[[spells#shadow-evocation-greater|Shadow Evocation, Greater:]]]**^^S^^ As shadow evocation, but up to 7th level and 60% real. 
 +++ Necromancy 
-**[[[spells#clonemf|CloneMF:]]]**^^S^^ Duplicate awakens when original dies. 
+**[[[spells#clone|Clone:]]]**^^MFS^^ Duplicate awakens when original dies. 
 **[[[spells#create-greater-undead|Create Greater Undead:]]]**^^MS^^ Creates shadows, wraiths, spectres, or devourers. 
 **[[[spells#horrid-wilting|Horrid Wilting:]]]** Deals 1d6/level damage within 30 ft. 
 **[[[spells#symbol-of-death|Symbol of Death:]]]**^^MS^^ Triggered rune slays nearby creatures. 
