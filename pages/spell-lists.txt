@@ -1597,16 +1597,15 @@ Level Ability
 **[[[spells#shades|Shades]]]:**^^S^^ As shadow conjuration, but up to 8th level and 80% real. 
 **[[[spells#weird|Weird]]]:** As phantasmal killer, but affects all within 30 ft. 
 +++ Necromancy 
-**[[[spells#astral-projection|Astral Projection]]]:**^^MS^^ Projects you and companions onto 
-+++ Astral Plane. 
+**[[[spells#astral-projection|Astral Projection]]]:**^^MS^^ Projects you and companions onto Astral Plane. 
 **[[[spells#energy-drain|Energy Drain]]]:** Subject gains 2d4 negative levels. 
 **[[[spells#soul-bind|Soul Bind]]]:**^^F^^ Traps newly dead soul to prevent resurrection. 
 **[[[spells#wail-of-the-banshee|Wail of the Banshee]]]:** Kills one creature/level. 
 +++ Transmutation 
 **[[[spells#etherealness|Etherealness]]]:**^^S^^ Travel to Ethereal Plane with companions. 
-**[[[spells#shapechange|Shapechange]]]:**^^F^^ Transforms you into any creature, and change forms once per round. 
+**[[[spells#shapechange|Shapechange]]]:**^^F^^ Transforms you into any creature, and change forms once per round.
 **[[[spells#time-stop|Time Stop]]]:** You act freely for 1d4+1 rounds. 
-+++ Universal 
++++ Universal
 **[[[spells#wish|Wish]]]:**^^M^^ As limited wish, but with fewer limits.
 
 
