@@ -1116,51 +1116,62 @@ Level Ability
 
 + [[# wizard-spells]]SORCERER /WIZARD SPELLS 
 ++ [[# wizard-0]]0-Level Sorcerer/Wizard Spells (Cantrips) 
-+++++ Aburation 
+
+**Aburation** 
 **[[[spells#resistance|Resistance]]]:** Subject gains +1 on saving throws. 
-+++ Conjuration 
+
+**Conjuration** 
 **[[[spells#acid-splash|Acid Splash]]]:** Orb deals 1d3 acid damage. 
-+++ Divination 
+
+**Divination** 
 **[[[spells#detect-poison|Detect Poison]]]:** Detects poison in one creature or small object. 
 **[[[spells#detect-magic|Detect Magic]]]:** Detects spells and magic items within 60 ft. 
 **[[[spells#read-magic|Read Magic]]]:** Read scrolls and spellbooks. 
 +++ Enchantment 
 **[[[spells#daze|Daze]]]:** Humanoid creature of 4 HD or less loses next action. 
-+++ Evocation 
+
+**Evocation **
 **[[[spells#dancing-lights|Dancing Lights]]]:** Creates torches or other lights. 
 **[[[spells#flare|Flare]]]:** Dazzles one creature (–1 on attack rolls). 
 **[[[spells#light|Light]]]:** Object shines like a torch. 
 **[[[spells#ray-of-frost|Ray of Frost]]]:** Ray deals 1d3 cold damage. 
-+++ Illusion 
+
+**Illusion**
 **[[[spells#ghost-sound|Ghost Sound]]]:** Figment sounds. 
-+++ Necromancy 
+
+**Necromancy** 
 **[[[spells#bleed|Bleed]]]:** Cause a stabilized creature to resume dying. 
 **[[[spells#disrupt-undead|Disrupt Undead]]]:** Deals 1d6 damage to one undead. 
 **[[[spells#touch-of-fatigue|Touch of Fatigue]]]:** Touch attack fatigues target. 
-+++ Transmutation 
+
+**Transmutation** 
 **[[[spells#mage-hand|Mage Hand]]]:** 5-pound telekinesis. 
 **[[[spells#mending|Mending]]]:** Makes minor repairs on an object. 
 **[[[spells#message|Message]]]:** Whispered conversation at distance. 
 **[[[spells#open-close|Open/Close]]]:** Opens or closes small or light things. 
-+++ Universal 
+
+**Universal** 
 **[[[spells#arcane-mark|Arcane Mark]]]:** Inscribes a personal rune (visible or invisible). 
 **[[[spells#prestidigitation|Prestidigitation]]]:** Performs minor tricks. 
 
 ++ [[# wizard-1]]1st-Level Sorcerer/Wizard Spells 
-+++ Aburation 
+
+**Aburation** 
 **[[[spells#alarm|Alarm]]]:** Wards an area for 2 hours/level. 
 **[[[spells#endure-elements|Endure Elements]]]:** Exist comfortably in hot or cold environments. 
 **[[[spells#hold-portal|Hold Portal]]]:** Holds door shut. 
 **[[[spells#protection-from-chaos-evil-good-law|Protection from Chaos/Evil/Good/Law]]]:** +2 to AC and saves, counter mind control, hedge out elementals and outsiders. 
 **[[[spells#shield|Shield]]]:** Invisible disc gives +4 to AC, blocks magic missiles. 
-+++ Conjuration 
+
+**Conjuration** 
 **[[[spells#grease|Grease]]]:** Makes 10-ft. square or one object slippery. 
 **[[[spells#mage-armor|Mage Armor]]]:** Gives subject +4 armor bonus. 
 **[[[spells#mount|Mount]]]:** Summons riding horse for 2 hours/level. 
 **[[[spells#obscuring-mist|Obscuring Mist]]]:** Fog surrounds you. 
 **[[[spells#summon-monster-i|Summon Monster I]]]:** Calls extraplanar creature to fight for you. 
 **[[[spells#unseen-servant|Unseen Servant]]]:** Invisible force obeys your commands. 
-+++ Divination 
+
+**Divination** 
 **[[[spells#comprehend-languages|Comprehend Languages]]]:** You understand all spoken and written languages. 
 **[[[spells#detect-secret-doors|Detect Secret Doors]]]:** Reveals hidden doors within 60 ft. 
 **[[[spells#detect-undead|Detect Undead]]]:** Reveals undead within 60 ft. 
@@ -1170,22 +1181,26 @@ Level Ability
 **[[[spells#charm-person|Charm Person]]]:** Makes one person your friend. 
 **[[[spells#hypnotism|Hypnotism]]]:** Fascinates 2d4 HD of creatures. 
 **[[[spells#sleep|Sleep]]]:** Puts 4 HD of creatures into magical slumber. 
-+++ Evocation 
+
+**Evocation **
 **[[[spells#burning-hands|Burning Hands]]]:** 1d4/level fire damage (max 5d4). 
 **[[[spells#floating-disk|Floating Disk]]]:** Creates 3-ft.-diameter horizontal disk that holds 100 lb./level. 
 **[[[spells#magic-missile|Magic Missile]]]:** 1d4 +1 damage; +1 missile per two levels above 1st (max 5). 
 **[[[spells#shocking-grasp|Shocking Grasp]]]:** Touch delivers 1d6/level electricity damage (max 5d6). 
-+++ Illusion 
+
+**Illusion**
 **[[[spells#color-spray|Color Spray]]]:** Knocks unconscious, blinds, and/or stuns weak creatures. 
 **[[[spells#disguise-self|Disguise Self]]]:** Changes your appearance. 
 **[[[spells#magic-aura|Magic Aura]]]:**^^S^^ Alters object’s magic aura. 
 **[[[spells#silent-image|Silent Image]]]:** Creates minor illusion of your design. 
 **[[[spells#ventriloquism|Ventriloquism]]]:** Throws voice for 1 min./level. 
-+++ Necromancy 
+
+**Necromancy** 
 **[[[spells#cause-fear|Cause Fear]]]:** One creature of 5 HD or less flees for 1d4 rounds. 
 **[[[spells#chill-touch|Chill Touch]]]:** One touch/level deals 1d6 damage and possibly 1 Str damage. 
 **[[[spells#ray-of-enfeeblement|Ray of Enfeeblement]]]:** Ray deals 1d6 +1 per two levels Str damage. 
-+++ Transmutation 
+
+**Transmutation** 
 **[[[spells#animate-rope|Animate Rope]]]:**^^S^^ Makes a rope move at your command. 
 **[[[spells#enlarge-person|Enlarge Person]]]:** Humanoid creature doubles in size. 
 **[[[spells#erase|Erase]]]:** Mundane or magical writing vanishes. 
@@ -1196,19 +1211,22 @@ Level Ability
 **[[[spells#reduce-person|Reduce Person]]]:** Humanoid creature halves in size. 
 
 ++ [[# wizard-2]]2nd-Level Sorcerer/Wizard Spells 
-+++ Aburation 
+
+**Aburation** 
 **[[[spells#arcane-lock|Arcane Lock]]]:**^^M^^ Magically locks a portal or chest. 
 **[[[spells#obscure-object|Obscure Object]]]:** Masks object against scrying. 
 **[[[spells#protection-from-arrows|Protection from Arrows]]]:** Subject immune to most ranged attacks. 
 **[[[spells#resist-energy|Resist Energy]]]:** Ignores first 10 (or more) points of damage/ attack from specified energy type. 
-+++ Conjuration 
+
+**Conjuration** 
 **[[[spells#acid-arrow|Acid Arrow]]]:** Ranged touch attack; 2d4 damage for 1 round +1 round/three levels. 
 **[[[spells#fog-cloud|Fog Cloud]]]:** Fog obscures vision. 
 **[[[spells#glitterdust|Glitterdust]]]:** Blinds creatures, outlines invisible creatures. 
 **[[[spells#summon-monster-ii|Summon Monster II]]]:** Calls extraplanar creature to fight for you. 
 **[[[spells#summon-swarm|Summon Swarm]]]:** Summons swarm of bats, rats, or spiders. 
 **[[[spells#web|Web]]]:** Fills 20-ft.-radius spread with sticky spiderwebs. 
-+++ Divination 
+
+**Divination** 
 **[[[spells#detect-thoughts|Detect Thoughts]]]:** Allows “listening” to surface thoughts. 
 **[[[spells#locate-object|Locate Object]]]:** Senses direction toward object (specific or type). 
 **[[[spells#see-invisibility|See Invisibility]]]:** Reveals invisible creatures or objects. 
@@ -1216,14 +1234,16 @@ Level Ability
 **[[[spells#daze-monster|Daze Monster]]]:** Living creature of 6 HD or less loses next action. 
 **[[[spells#hideous-laughter|Hideous Laughter]]]:** Subject loses actions for 1 round/level. 
 **[[[spells#touch-of-idiocy|Touch of Idiocy]]]:** Subject takes 1d6 points of Int, Wis, and Cha damage. 
-+++ Evocation 
+
+**Evocation **
 **[[[spells#continual-flame|Continual Flame]]]:**^^M^^ Makes a permanent, heatless torch. 
 **[[[spells#darkness|Darkness]]]:** 20-ft. radius of supernatural shadow. 
 **[[[spells#flaming-sphere|Flaming Sphere]]]:** Creates rolling ball of fire, 3d6 damage, lasts 1 round/level. 
 **[[[spells#gust-of-wind|Gust of Wind]]]:**^^S^^ Blows away or knocks down smaller creatures. 
 **[[[spells#scorching-ray|Scorching Ray]]]:** Ranged touch attack deals 4d6 fire damage, +1 ray/four levels (max 3). 
 **[[[spells#shatter|Shatter]]]:** Sonic vibration damages objects or crystalline creatures. 
-+++ Illusion 
+
+**Illusion**
 **[[[spells#blur|Blur]]]:** Attacks miss subject 20% of the time. 
 **[[[spells#hypnotic-pattern|Hypnotic Pattern]]]:** Fascinates (2d4 + level) HD of creatures. 
 **[[[spells#invisibility|Invisibility]]]:** Subject is invisible for 1 min./level or until it attacks. 
@@ -1232,14 +1252,16 @@ Level Ability
 **[[[spells#mirror-image|Mirror Image]]]:** Creates decoy duplicates of you (1d4 +1 per three levels, max 8). 
 **[[[spells#misdirection|Misdirection]]]:** Misleads divinations for one creature or object. 
 **[[[spells#phantom-trap|Phantom Trap]]]:**^^MS^^ Makes item seem trapped. 
-+++ Necromancy 
+
+**Necromancy** 
 **[[[spells#blindness-deafness|Blindness/Deafness]]]:** Makes subject blinded or deafened. 
 **[[[spells#command-undead|Command Undead]]]:** Undead creature obeys your commands. 
 **[[[spells#false-life|False Life]]]:** Gain 1d10 temporary hp +1/level (max +10). 
 **[[[spells#ghoul-touch|Ghoul Touch]]]:** Paralyzes one subject, which exudes stench that makes those nearby sickened. 
 **[[[spells#scare|Scare]]]:** Panics creatures of less than 6 HD. 
 **[[[spells#spectral-hand|Spectral Hand]]]:** Creates disembodied glowing hand to deliver touch attacks. 
-+++ Transmutation 
+
+**Transmutation** 
 **[[[spells#alter-self|Alter Self]]]:** Assume form of a similar creature. 
 **[[[spells#bears-endurance|Bear’s Endurance]]]:** Subject gains +4 to Con for 1 min./level. 
 **[[[spells#bulls-strength|Bull’s Strength]]]:** Subject gains +4 to Str for 1 min./level. 
@@ -1256,19 +1278,22 @@ Level Ability
 **[[[spells#whispering-wind|Whispering Wind]]]:** Sends a short message 1 mile/level. 
 
 ++ [[# wizard-3]]3rd-Level Sorcerer/Wizard Spells 
-+++ Aburation 
+
+**Aburation** 
 **[[[spells#dispel-magic|Dispel Magic]]]:** Cancels magical spells and effects. 
 **[[[spells#explosive-runes|Explosive Runes]]]:** Deals 6d6 damage when read. 
 **[[[spells#magic-circle-against-chaos-evil-good-law|Magic Circle against Chaos/Evil/Good/Law]]]:** As protection spells, but 10-ft. radius and 10 min./level. 
 **[[[spells#nondetection|Nondetection]]]:**^^M^^ Hides subject from divination, scrying. 
 **[[[spells#protection-from-energy|Protection from Energy]]]:** Absorbs 12 points/level of damage from one kind of energy. 
-+++ Conjuration 
+
+**Conjuration** 
 **[[[spells#phantom-steed|Phantom Steed]]]:**^^S^^ Magic horse appears for 1 hour/level. 
 **[[[spells#sepia-snake-sigil|Sepia Snake Sigil]]]:**^^MS^^ Creates text symbol that immobilizes reader. 
 **[[[spells#sleet-storm|Sleet Storm]]]:** Hampers vision and movement. 
 **[[[spells#stinking-cloud|Stinking Cloud]]]:** Nauseating vapors, 1 round/level. 
 **[[[spells#summon-monster-iii|Summon Monster III]]]:** Calls extraplanar creature to fight for you. 
-+++ Divination 
+
+**Divination** 
 **[[[spells#arcane-sight|Arcane Sight]]]:** Magical auras become visible to you. 
 **[[[spells#clairaudience-clairvoyance|Clairaudience/Clairvoyance]]]:** Hear or see at a distance for 1 min./level. 
 **[[[spells#tongues|Tongues]]]:** Speak any language. 
@@ -1278,23 +1303,27 @@ Level Ability
 **[[[spells#hold-person|Hold Person]]]:** Paralyzes one humanoid for 1 round/level. 
 **[[[spells#rage|Rage]]]:** Subjects gains +2 to Str and Con, +1 on Will saves, –2 to AC. 
 **[[[spells#suggestion|Suggestion]]]:** Compels subject to follow stated course of action. 
-+++ Evocation 
+
+**Evocation **
 **[[[spells#daylight|Daylight]]]:** 60-ft. radius of bright light. 
 **[[[spells#fireball|Fireball]]]:** 1d6 damage per level, 20-ft. radius. 
 **[[[spells#lightning-bolt|Lightning Bolt]]]:** Electricity deals 1d6/level damage. 
 **[[[spells#tiny-hut|Tiny Hut]]]:**^^S^^ Creates shelter for ten creatures. 
 **[[[spells#wind-wall|Wind Wall]]]:** Deflects arrows, smaller creatures, and gases. 
-+++ Illusion 
+
+**Illusion**
 **[[[spells#displacement|Displacement]]]:** Attacks miss subject 50% of the time. 
 **[[[spells#illusory-script|Illusory Script]]]:**^^MS^^ Only intended reader can decipher. 
 **[[[spells#invisibility-sphere|Invisibility Sphere]]]:** Makes everyone within 10 ft. invisible. 
 **[[[spells#major-image|Major Image]]]:** As silent image, plus sound, smell and thermal effects. 
-+++ Necromancy 
+
+**Necromancy** 
 **[[[spells#gentle-repose|Gentle Repose]]]:** Preserves one corpse. 
 **[[[spells#halt-undead|Halt Undead]]]:**^^S^^ Immobilizes undead for 1 round/level. 
 **[[[spells#ray-of-exhaustion|Ray of Exhaustion]]]:** Ray makes subject exhausted. 
 **[[[spells#vampiric-touch|Vampiric Touch]]]:** Touch deals 1d6/two levels damage; caster gains damage as hp. 
-+++ Transmutation 
+
+**Transmutation** 
 **[[[spells#beast-shape-i|Beast Shape I]]]:** You take the form of a Small or Medium animal. 
 **[[[spells#blink|Blink]]]:** You randomly vanish and reappear for 1 round/ level. 
 **[[[spells#flame-arrow|Flame Arrow]]]:** Arrows deal +1d6 fire damage. 
@@ -1309,20 +1338,23 @@ Level Ability
 **[[[spells#water-breathing|Water Breathing]]]:** Subjects can breathe underwater. 
 
 ++ [[# wizard-4]]4th-Level Sorcerer/Wizard Spells 
-+++ Aburation 
+
+**Aburation** 
 **[[[spells#dimensional-anchor|Dimensional Anchor]]]:** Bars extradimensional movement. 
 **[[[spells#fire-trap|Fire Trap]]]:**^^M^^ Opened object deals 1d4 damage +1/level. 
 **[[[spells#globe-of-invulnerability-lesser|Globe of Invulnerability, Lesser]]]:** Stops 1st- through 3rdlevel spell effects. 
 **[[[spells#remove-curse|Remove Curse]]]:** Frees object or person from curse. 
 **[[[spells#stoneskin|Stoneskin]]]:**^^M^^ Ignore 10 points of damage per attack. 
-+++ Conjuration 
+
+**Conjuration** 
 **[[[spells#black-tentacles|Black Tentacles]]]:** Tentacles grapple all within 20 ft. spread. 
 **[[[spells#dimension-door|Dimension Door]]]:** Teleports you short distance. 
 **[[[spells#minor-creation|Minor Creation]]]:**^^S^^ Creates one cloth or wood object. 
 **[[[spells#secure-shelter|Secure Shelter]]]:**^^S^^ Creates sturdy cottage. 
 **[[[spells#solid-fog|Solid Fog]]]:** Blocks vision and slows movement. 
 **[[[spells#summon-monster-iv|Summon Monster IV]]]:** Calls extraplanar creature to f ight for you. 
-+++ Divination 
+
+**Divination** 
 **[[[spells#arcane-eye|Arcane Eye]]]:** Invisible floating eye moves 30 ft./round. 
 **[[[spells#detect-scrying|Detect Scrying]]]:** Alerts you of magical eavesdropping. 
 **[[[spells#locate-creature|Locate Creature]]]:** Indicates direction to familiar creature. 
@@ -1332,27 +1364,31 @@ Level Ability
 **[[[spells#confusion|Confusion]]]:** Subjects behave oddly for 1 round/level. 
 **[[[spells#crushing-despair|Crushing Despair]]]:** Subjects take –2 on attack rolls, damage rolls, saves, and checks. 
 **[[[spells#geas-lesser|Geas, Lesser]]]:** Commands subject of 7 HD or less. 
-+++ Evocation 
+
+**Evocation **
 **[[[spells#fire-shield|Fire Shield]]]:** Creatures attacking you take fire damage; you’re protected from heat or cold. 
 **[[[spells#ice-storm|Ice Storm]]]:** Hail deals 5d6 damage in cylinder 40 ft. across. 
 **[[[spells#resilient-sphere|Resilient Sphere]]]:**^^S^^ Force globe protects but traps one subject. 
 **[[[spells#shout|Shout]]]:** Deafens all within cone and deals 5d6 sonic damage. 
 **[[[spells#wall-of-fire|Wall of Fire]]]:** Deals 2d4 fire damage out to 10 ft. and 1d4 out to 20 ft. Passing through wall deals 2d6 damage +1/level. 
 **[[[spells#wall-of-ice|Wall of Ice]]]:** Ice plane creates wall with 15 hp +1/level, or hemisphere can trap creatures inside. 
-+++ Illusion 
+
+**Illusion**
 **[[[spells#hallucinatory-terrain|Hallucinatory Terrain]]]:** Makes one type of terrain appear like another (field into forest, or the like). 
 **[[[spells#illusory-wall|Illusory Wall]]]:** Wall, floor, or ceiling looks real, but anything can pass through. 
 **[[[spells#invisibility-greater|Invisibility, Greater]]]:** As invisibility, but subject can attack and stay invisible. 
 **[[[spells#phantasmal-killer|Phantasmal Killer]]]:** Fearsome illusion kills subject or deals 3d6 damage. 
 **[[[spells#rainbow-pattern|Rainbow Pattern]]]:**^^S^^ Lights fascinate 24 HD of creatures. 
 **[[[spells#shadow-conjuration|Shadow Conjuration]]]:**^^S^^ Mimics conjuration below 4th level, but only 20% real. 
-+++ Necromancy 
+
+**Necromancy** 
 **[[[spells#animate-dead|Animate Dead]]]:**^^M^^ Creates undead skeletons and zombies. 
 **[[[spells#bestow-curse|Bestow Curse]]]:** –6 to an ability score; –4 on attack rolls, saves, and checks; or 50% chance of losing each action. 
 **[[[spells#contagion|Contagion]]]:** Infects subject with chosen disease. 
 **[[[spells#enervation|Enervation]]]:** Subject gains 1d4 negative levels. 
 **[[[spells#fear|Fear]]]:** Subjects within cone flee for 1 round/level. 
-+++ Transmutation 
+
+**Transmutation** 
 **[[[spells#beast-shape-ii|Beast Shape II]]]:** You take the form of a Tiny or Large animal. 
 **[[[spells#elemental-body-i|Elemental Body I]]]:** Turns you into a Small elemental. 
 **[[[spells#enlarge-person-mass|Enlarge Person, Mass]]]:** Enlarges several creatures. 
@@ -1361,11 +1397,13 @@ Level Ability
 **[[[spells#stone-shape|Stone Shape]]]:** Sculpts stone into any shape. 
 
 ++ [[# wizard-5]]5th-Level Sorcerer/Wizard Spells 
-+++ Aburation 
+
+**Aburation** 
 **[[[spells#break-enchantment|Break Enchantment]]]:** Frees subjects from enchantments, alterations, curses, and petrification. 
 **[[[spells#dismissal|Dismissal]]]:** Forces a creature to return to native plane. 
 **[[[spells#mages-private-sanctum|Mage’s Private Sanctum]]]:**^^S^^ Prevents anyone from viewing or scrying an area for 24 hours. 
-+++ Conjuration 
+
+**Conjuration** 
 **[[[spells#cloudkill|Cloudkill]]]:** Kills 3 HD or less; 4–6 HD save or die, 6+ HD take Con damage. 
 **[[[spells#mages-faithful-hound|Mage’s Faithful Hound]]]:**^^S^^ Phantom dog can guard, attack. 
 **[[[spells#major-creation|Major Creation]]]:**^^S^^ As minor creation, plus stone and metal. 
@@ -1374,7 +1412,8 @@ Level Ability
 **[[[spells#summon-monster-v|Summon Monster V]]]:** Calls extraplanar creature to f ight for you. 
 **[[[spells#teleport|Teleport]]]:** Instantly transports you as far as 100 miles/level. 
 **[[[spells#wall-of-stone|Wall of Stone]]]:** Creates a stone wall that can be shaped. 
-+++ Divination 
+
+**Divination** 
 **[[[spells#contact-other-plane|Contact Other Plane]]]:** Lets you ask question of extraplanar entity. 
 **[[[spells#prying-eyes|Prying Eyes]]]:**^^S^^ 1d4 +1/level floating eyes scout for you. 
 **[[[spells#telepathic-bond|Telepathic Bond]]]:** Link lets allies communicate. 
@@ -1384,12 +1423,14 @@ Level Ability
 **[[[spells#hold-monster|Hold Monster]]]:** As hold person, but any creature. 
 **[[[spells#mind-fog|Mind Fog]]]:**^^S^^ Subjects in fog get –10 to Wis and Will checks. 
 **[[[spells#symbol-of-sleep|Symbol of Sleep]]]:**^^M^^ Triggered rune puts nearby creatures into catatonic slumber. 
-+++ Evocation 
+
+**Evocation **
 **[[[spells#cone-of-cold|Cone of Cold]]]:** 1d6/level cold damage. 
 **[[[spells#interposing-hand|Interposing Hand]]]:**^^S^^ Hand provides cover against one opponent. 
 **[[[spells#sending|Sending]]]:** Delivers short message anywhere, instantly. 
 **[[[spells#wall-of-force|Wall of Force]]]:** Wall is immune to damage. 
-+++ Illusion 
+
+**Illusion**
 **[[[spells#dream|Dream]]]:**^^S^^ Sends message to anyone sleeping. 
 **[[[spells#false-vision|False Vision]]]:**^^M^^ Fools scrying with an illusion. 
 **[[[spells#mirage-arcana|Mirage Arcana]]]:** As hallucinatory terrain, plus structures. 
@@ -1397,12 +1438,14 @@ Level Ability
 **[[[spells#persistent-image|Persistent Image]]]:** As major image, but no concentration required. 
 **[[[spells#seeming|Seeming]]]:** Changes appearance of one person per two levels. 
 **[[[spells#shadow-evocation|Shadow Evocation]]]:**^^S^^ Mimics evocation below 5th level, but only 20% real. 
-+++ Necromancy 
+
+**Necromancy** 
 **[[[spells#blight|Blight]]]:** Withers one plant or deals 1d6/level damage to plant creature. 
 **[[[spells#magic-jar|Magic Jar]]]:**^^FS^^ Enables possession of another creature. 
 **[[[spells#symbol-of-pain|Symbol of Pain]]]:**^^M^^ Triggered rune wracks nearby creatures with pain. 
 **[[[spells#waves-of-fatigue|Waves of Fatigue]]]:** Several targets become fatigued. 
-+++ Transmutation 
+
+**Transmutation** 
 **[[[spells#animal-growth|Animal Growth]]]:** One animal/two levels doubles in size. 
 **[[[spells#baleful-polymorph|Baleful Polymorph]]]:** Transforms subject into harmless animal. 
 **[[[spells#beast-shape-iii|Beast Shape III]]]:** You take the form of a Diminutive or Huge animal. 
@@ -1415,22 +1458,26 @@ Level Ability
 **[[[spells#telekinesis|Telekinesis]]]:**^^S^^ Moves object, attacks creature, or hurls object or creature. 
 **[[[spells#transmute-mud-to-rock|Transmute Mud to Rock]]]:**^^S^^ Transforms two 10-ft. cubes per level. 
 **[[[spells#transmute-rock-to-mud|Transmute Rock to Mud]]]:**^^S^^ Transforms two 10-ft. cubes per level. 
-+++ Universal 
+
+**Universal** 
 **[[[spells#permanency|Permanency]]]:**^^MS^^ Makes certain spells permanent. 
 
 ++ [[# wizard-6]]6th-Level Sorcerer/Wizard Spells 
-+++ Aburation 
+
+**Aburation** 
 **[[[spells#antimagic-field|Antimagic Field]]]:**^^S^^ Negates magic within 10 ft. 
 **[[[spells#dispel-magic-greater|Dispel Magic, Greater]]]:** As dispel magic, but +20 on check. 
 **[[[spells#globe-of-invulnerability|Globe of Invulnerability]]]:** As lesser globe of invulnerability, plus 4th-level spell effects. 
 **[[[spells#guards-and-wards|Guards and Wards]]]:**^^S^^ Array of magic effects protect area. 
 **[[[spells#repulsion|Repulsion]]]:** Creatures can’t approach you. 
-+++ Conjuration 
+
+**Conjuration** 
 **[[[spells#acid-fog|Acid Fog]]]:** Fog deals acid damage. 
 **[[[spells#planar-binding|Planar Binding]]]:**^^S^^ As lesser planar binding, but up to 12 HD. 
 **[[[spells#summon-monster-vi|Summon Monster VI]]]:** Calls extraplanar creature to fight for you. 
 **[[[spells#wall-of-iron|Wall of Iron]]]:**^^MS^^ 30 hp/four levels; can topple onto foes. 
-+++ Divination 
+
+**Divination** 
 **[[[spells#analyze-dweomer|Analyze Dweomer]]]:**^^F^^ Reveals magical aspects of subject. 
 **[[[spells#legend-lore|Legend Lore]]]:**^^MF^^ Lets you learn tales about a person, place, or thing. 
 **[[[spells#true-seeing|True Seeing]]]:**^^M^^ Lets you see all things as they really are. 
@@ -1439,24 +1486,28 @@ Level Ability
 **[[[spells#heroism-greater|Heroism, Greater]]]:** Gives +4 bonus on attack rolls, saves, skill checks; immunity to fear; temporary hp. 
 **[[[spells#suggestion-mass|Suggestion, Mass]]]:** As suggestion, plus one subject/level. 
 **[[[spells#symbol-of-persuasion|Symbol of Persuasion]]]:**^^M^^ Triggered rune charms nearby creatures. 
-+++ Evocation 
+
+**Evocation **
 **[[[spells#chain-lightning|Chain Lightning]]]:** 1d6/level damage; 1 secondary bolt/level each deals half damage. 
 **[[[spells#contingency|Contingency]]]:**^^F^^ Sets trigger condition for another spell. 
 **[[[spells#forceful-hand|Forceful Hand]]]:**^^S^^ Hand pushes creatures away. 
 **[[[spells#freezing-sphere|Freezing Sphere]]]:**^^S^^ Freezes water or deals cold damage. 
-+++ Illusion 
+
+**Illusion**
 **[[[spells#mislead|Mislead]]]:** Turns you invisible and creates illusory double. 
 **[[[spells#permanent-image|Permanent Image]]]:** Includes sight, sound, and smell. 
 **[[[spells#programmed-image|Programmed Image]]]:**^^M^^ As major image, plus triggered by event. 
 **[[[spells#shadow-walk|Shadow Walk]]]:** Step into shadow to travel rapidly. 
 **[[[spells#veil|Veil]]]:**^^S^^ Changes appearance of group of creatures. 
-+++ Necromancy 
+
+**Necromancy** 
 **[[[spells#circle-of-death|Circle of Death]]]:**^^M^^ Kills 1d4/level HD of creatures. 
 **[[[spells#create-undead|Create Undead]]]:**^^MS^^ Creates ghouls, ghasts, mummies, or mohrgs. 
 **[[[spells#eyebite|Eyebite]]]:** Target becomes panicked, sickened, and comatose. 
 **[[[spells#symbol-of-fear|Symbol of Fear]]]:**^^M^^ Triggered rune panics nearby creatures. 
 **[[[spells#undeath-to-death|Undeath to Death]]]:**^^M^^ Destroys 1d4/level HD of undead (max 20d4). 
-+++ Transmutation 
+
+**Transmutation** 
 **[[[spells#bears-endurance-mass|Bear’s Endurance, Mass]]]:** As bear’s endurance, affects one subject/level. 
 **[[[spells#beast-shape-iv|Beast Shape IV]]]:** You take the form of a Tiny or Large magical beast. 
 **[[[spells#bulls-strength-mass|Bull’s Strength, Mass]]]:** As bull’s strength, affects one subject/ level. 
@@ -1476,11 +1527,13 @@ Level Ability
 **[[[spells#transformation|Transformation]]]:**^^MS^^ You gain combat bonuses. 
 
 ++ [[# wizard-7]]7th-Level Sorcerer/Wizard Spells 
-+++ Aburation 
+
+**Aburation** 
 **[[[spells#banishment|Banishment]]]:** Banishes 2 HD/level of extraplanar creatures. 
 **[[[spells#sequester|Sequester]]]:**^^S^^ Subject is invisible to sight and scrying; renders creature comatose. 
 **[[[spells#spell-turning|Spell Turning]]]:** Reflect 1d4+6 spell levels back at caster. 
-+++ Conjuration 
+
+**Conjuration** 
 **[[[spells#instant-summons|Instant Summons]]]:**^^MS^^ Prepared object appears in your hand. 
 **[[[spells#mages-magnificent-mansion|Mage’s Magnificent Mansion]]]:**^^FS^^ Door leads to extradimensional mansion. 
 **[[[spells#phase-door|Phase Door]]]:** Creates an invisible passage through wood or stone. 
@@ -1488,7 +1541,8 @@ Level Ability
 **[[[spells#summon-monster-vii|Summon Monster VII]]]:** Calls extraplanar creature to fight for you. 
 **[[[spells#teleport-greater|Teleport, Greater]]]:** As teleport, but no range limit and no offtarget arrival. 
 **[[[spells#teleport-object|Teleport Object]]]:** As teleport, but affects a touched object. 
-+++ Divination 
+
+**Divination** 
 **[[[spells#arcane-sight-greater|Arcane Sight, Greater]]]:** As arcane sight, but also reveals magic effects on creatures and objects. 
 **[[[spells#scrying-greater|Scrying, Greater]]]:** As scrying, but faster and longer. 
 **[[[spells#vision|Vision]]]:**^^M^^ As legend lore, but quicker and strenuous. 
@@ -1497,23 +1551,27 @@ Level Ability
 **[[[spells#insanity|Insanity]]]:** Subject suffers continuous confusion. 
 **[[[spells#power-word-blind|Power Word Blind]]]:** Blinds creature with 200 hp or less. 
 **[[[spells#symbol-of-stunning|Symbol of Stunning]]]:**^^M^^ Triggered rune stuns nearby creatures. 
-+++ Evocation 
+
+**Evocation **
 **[[[spells#delayed-blast-fireball|Delayed Blast Fireball]]]:** 1d6/level fire damage; you can postpone blast for up to 5 rounds. 
 **[[[spells#forcecage|Forcecage]]]:**^^M^^ Cube or cage of force imprisons all inside. 
 **[[[spells#grasping-hand|Grasping Hand]]]:**^^S^^ Hand provides cover, pushes, or grapples. 
 **[[[spells#mages-sword|Mage’s Sword]]]:**^^FS^^ Floating magic blade strikes opponents. 
 **[[[spells#prismatic-spray|Prismatic Spray]]]:** Rays hit subjects with variety of effects. 
-+++ Illusion 
+
+**Illusion**
 **[[[spells#invisibility-mass|Invisibility, Mass]]]:** As invisibility, but affects all in range. 
 **[[[spells#project-image|Project Image]]]:** Illusory double can talk and cast spells. 
 **[[[spells#shadow-conjuration-greater|Shadow Conjuration, Greater]]]:**^^S^^ As shadow conjuration, but up to 6th level and 60% real. 
 **[[[spells#simulacrum|Simulacrum]]]:**^^MS^^ Creates partially real double of a creature. 
-+++ Necromancy 
+
+**Necromancy** 
 **[[[spells#control-undead|Control Undead]]]:** Undead don’t attack you while under your command. 
 **[[[spells#finger-of-death|Finger of Death]]]:** Kills one subject. 
 **[[[spells#symbol-of-weakness|Symbol of Weakness]]]:**^^MS^^ Triggered rune weakens nearby creatures. 
 **[[[spells#waves-of-exhaustion|Waves of Exhaustion]]]:** Several targets become exhausted. 
-+++ Transmutation 
+
+**Transmutation** 
 **[[[spells#control-weather|Control Weather]]]:** Changes weather in local area. 
 **[[[spells#ethereal-jaunt|Ethereal Jaunt]]]:**^^S^^ You become ethereal for 1 round/level. 
 **[[[spells#elemental-body-iv|Elemental Body IV]]]:** Turns you into a Huge elemental. 
@@ -1523,22 +1581,26 @@ Level Ability
 **[[[spells#polymorph-greater|Polymorph, Greater]]]:** Gives one willing subject a new, more powerful form. 
 **[[[spells#reverse-gravity|Reverse Gravity]]]:** Objects and creatures fall upward. 
 **[[[spells#statue|Statue]]]:**^^S^^ Subject can become a statue at will. 
-+++ Universal 
+
+**Universal** 
 **[[[spells#limited-wish|Limited Wish]]]:**^^M^^ Alters reality—within spell limits. 
 
 ++ [[# wizard-8]]8th-Level Sorcerer/Wizard Spells 
-+++ Aburation 
+
+**Aburation** 
 **[[[spells#dimensional-lock|Dimensional Lock]]]:** Teleportation and interplanar travel blocked for one day/level. 
 **[[[spells#mind-blank|Mind Blank]]]:** Subject is immune to mental/emotional magic and scrying. 
 **[[[spells#prismatic-wall|Prismatic Wall]]]:** Wall’s colors have array of effects. 
 **[[[spells#protection-from-spells|Protection from Spells]]]:**^^MF^^ Confers +8 resistance bonus. 
-+++ Conjuration 
+
+**Conjuration** 
 **[[[spells#incendiary-cloud|Incendiary Cloud]]]:** Cloud deals 4d6 fire damage/round. 
 **[[[spells#maze|Maze]]]:** Traps subject in extradimensional maze. 
 **[[[spells#planar-binding-greater|Planar Binding, Greater]]]:**^^S^^ As lesser planar binding, but up to 18 HD. 
 **[[[spells#summon-monster-viii|Summon Monster VIII]]]:** Calls extraplanar creature to fight for you. 
 **[[[spells#trap-the-soul|Trap the Soul]]]:**^^MFS^^ Imprisons subject within gem. 
-+++ Divination 
+
+**Divination** 
 **[[[spells#discern-location|Discern Location]]]:** Reveals exact location of creature or object. 
 **[[[spells#moment-of-prescience|Moment of Prescience]]]:** You gain an insight bonus on single attack roll, check, or save. 
 **[[[spells#prying-eyes-greater|Prying Eyes, Greater]]]:**^^S^^ As prying eyes, but eyes have true seeing. 
@@ -1551,22 +1613,26 @@ Level Ability
 **[[[spells#power-word-stun|Power Word Stun]]]:** Stuns creature with 150 hp or less. 
 **[[[spells#symbol-of-insanity|Symbol of Insanity]]]:**^^MS^^ Triggered rune renders nearby creatures insane. 
 **[[[spells#sympathy|Sympathy]]]:**^^FS^^ Object or location attracts certain creatures. 
-+++ Evocation 
+
+**Evocation **
 **[[[spells#clenched-fist|Clenched Fist]]]:**^^S^^ Large hand provides cover, pushes, or attacks your foes. 
 **[[[spells#polar-ray|Polar Ray]]]:** Ranged touch attack deals 1d6/level cold damage. 
 **[[[spells#shout-greater|Shout, Greater]]]:** Devastating yell deals 10d6 sonic damage; stuns creatures, damages objects. 
 **[[[spells#sunburst|Sunburst]]]:** Blinds all within 10 ft., deals 6d6 damage. 
 **[[[spells#telekinetic-sphere|Telekinetic Sphere]]]:**^^S^^ As resilient sphere, but you move sphere telekinetically. 
-+++ Illusion 
+
+**Illusion**
 **[[[spells#scintillating-pattern|Scintillating Pattern]]]:** Twisting colors confuse, stun, or render unconscious. 
 **[[[spells#screen|Screen]]]:** Illusion hides area from vision, scrying. 
 **[[[spells#shadow-evocation-greater|Shadow Evocation, Greater]]]:**^^S^^ As shadow evocation, but up to 7th level and 60% real. 
-+++ Necromancy 
+
+**Necromancy** 
 **[[[spells#clone|Clone]]]:**^^MFS^^ Duplicate awakens when original dies. 
 **[[[spells#create-greater-undead|Create Greater Undead]]]:**^^MS^^ Creates shadows, wraiths, spectres, or devourers. 
 **[[[spells#horrid-wilting|Horrid Wilting]]]:** Deals 1d6/level damage within 30 ft. 
 **[[[spells#symbol-of-death|Symbol of Death]]]:**^^MS^^ Triggered rune slays nearby creatures. 
-+++ Transmutation 
+
+**Transmutation** 
 **[[[spells#form-of-the-dragon-iii|Form of the Dragon III]]]:** Turns you into a Huge dragon. 
 **[[[spells#giant-form-ii|Giant Form II]]]:** Turns you into a Huge giant. 
 **[[[spells#iron-body|Iron Body]]]:**^^S^^ Your body becomes living iron. 
@@ -1574,39 +1640,48 @@ Level Ability
 **[[[spells#temporal-stasis|Temporal Stasis]]]:**^^M^^ Puts subject into suspended animation. 
 
 ++ [[# wizard-9]]9th-Level Sorcerer/Wizard Spells 
-+++ Aburation 
+
+**Aburation** 
 **[[[spells#freedom|Freedom]]]:** Releases creature from imprisonment. 
 **[[[spells#imprisonment|Imprisonment]]]:** Entombs subject beneath the earth. 
 **[[[spells#mages-disjunction|Mage’s Disjunction]]]:** Dispels magic, disenchants magic items. 
 **[[[spells#prismatic-sphere|Prismatic Sphere]]]:** As prismatic wall, but surrounds on all sides. 
-+++ Conjuration 
+
+**Conjuration**
 **[[[spells#gate|Gate]]]:**^^MS^^ Connects two planes for travel or summoning. 
 **[[[spells#refuge|Refuge]]]:**^^M^^ Alters item to transport its possessor to you. 
 **[[[spells#summon-monster-ix|Summon Monster IX]]]:** Calls extraplanar creature to fight for you. 
 **[[[spells#teleportation-circle|Teleportation Circle]]]:**^^M^^ Circle teleports any creature inside to designated spot. 
-+++ Divination 
+
+**Divination** 
 **[[[spells#foresight|Foresight]]]:** “Sixth sense” warns of impending danger. 
 +++ Enchantment 
 **[[[spells#dominate-monster|Dominate Monster]]]:** As dominate person, but any creature. 
 **[[[spells#hold-monster-mass|Hold Monster, Mass]]]:** As hold monster, but all within 30 ft. 
 **[[[spells#power-word-kill|Power Word Kill]]]:** Kills one creature with 100 hp or less. 
-+++ Evocation 
+
+**Evocation**
 **[[[spells#crushing-hand|Crushing Hand]]]:**^^S^^ Large hand provides cover, pushes, or crushes your foes. 
 **[[[spells#meteor-swarm|Meteor Swarm]]]:** Four exploding spheres each deal 6d6 fire damage. 
-+++ Illusion 
+
+**Illusion**
 **[[[spells#shades|Shades]]]:**^^S^^ As shadow conjuration, but up to 8th level and 80% real. 
 **[[[spells#weird|Weird]]]:** As phantasmal killer, but affects all within 30 ft. 
-+++ Necromancy 
+
+**Necromancy** 
 **[[[spells#astral-projection|Astral Projection]]]:**^^MS^^ Projects you and companions onto Astral Plane. 
 **[[[spells#energy-drain|Energy Drain]]]:** Subject gains 2d4 negative levels. 
 **[[[spells#soul-bind|Soul Bind]]]:**^^F^^ Traps newly dead soul to prevent resurrection. 
 **[[[spells#wail-of-the-banshee|Wail of the Banshee]]]:** Kills one creature/level. 
-+++ Transmutation 
+
+**Transmutation**
 **[[[spells#etherealness|Etherealness]]]:**^^S^^ Travel to Ethereal Plane with companions. 
 **[[[spells#shapechange|Shapechange]]]:**^^F^^ Transforms you into any creature, and change forms once per round.
 **[[[spells#time-stop|Time Stop]]]:** You act freely for 1d4+1 rounds. 
-+++ Universal
+
+**Universal**
 **[[[spells#wish|Wish]]]:**^^M^^ As limited wish, but with fewer limits.
+
 
 
 
