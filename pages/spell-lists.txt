@@ -1127,7 +1127,8 @@ Level Ability
 **[[[spells#detect-poison|Detect Poison]]]:** Detects poison in one creature or small object. 
 **[[[spells#detect-magic|Detect Magic]]]:** Detects spells and magic items within 60 ft. 
 **[[[spells#read-magic|Read Magic]]]:** Read scrolls and spellbooks. 
-+++ Enchantment 
+
+**Enchantment** 
 **[[[spells#daze|Daze]]]:** Humanoid creature of 4 HD or less loses next action. 
 
 **Evocation **
@@ -1177,7 +1178,8 @@ Level Ability
 **[[[spells#detect-undead|Detect Undead]]]:** Reveals undead within 60 ft. 
 **[[[spells#identify|Identify]]]:** Determines properties of magic item. 
 **[[[spells#true-strike|True Strike]]]:** +20 on your next attack roll. 
-+++ Enchantment 
+
+**Enchantment** 
 **[[[spells#charm-person|Charm Person]]]:** Makes one person your friend. 
 **[[[spells#hypnotism|Hypnotism]]]:** Fascinates 2d4 HD of creatures. 
 **[[[spells#sleep|Sleep]]]:** Puts 4 HD of creatures into magical slumber. 
@@ -1230,7 +1232,8 @@ Level Ability
 **[[[spells#detect-thoughts|Detect Thoughts]]]:** Allows “listening” to surface thoughts. 
 **[[[spells#locate-object|Locate Object]]]:** Senses direction toward object (specific or type). 
 **[[[spells#see-invisibility|See Invisibility]]]:** Reveals invisible creatures or objects. 
-+++ Enchantment 
+
+**Enchantment** 
 **[[[spells#daze-monster|Daze Monster]]]:** Living creature of 6 HD or less loses next action. 
 **[[[spells#hideous-laughter|Hideous Laughter]]]:** Subject loses actions for 1 round/level. 
 **[[[spells#touch-of-idiocy|Touch of Idiocy]]]:** Subject takes 1d6 points of Int, Wis, and Cha damage. 
@@ -1297,7 +1300,8 @@ Level Ability
 **[[[spells#arcane-sight|Arcane Sight]]]:** Magical auras become visible to you. 
 **[[[spells#clairaudience-clairvoyance|Clairaudience/Clairvoyance]]]:** Hear or see at a distance for 1 min./level. 
 **[[[spells#tongues|Tongues]]]:** Speak any language. 
-+++ Enchantment 
+
+**Enchantment** 
 **[[[spells#deep-slumber|Deep Slumber]]]:** Puts 10 HD of creatures to sleep. 
 **[[[spells#heroism|Heroism]]]:** Gives +2 bonus on attack rolls, saves, skill checks. 
 **[[[spells#hold-person|Hold Person]]]:** Paralyzes one humanoid for 1 round/level. 
@@ -1359,7 +1363,8 @@ Level Ability
 **[[[spells#detect-scrying|Detect Scrying]]]:** Alerts you of magical eavesdropping. 
 **[[[spells#locate-creature|Locate Creature]]]:** Indicates direction to familiar creature. 
 **[[[spells#scrying|Scrying]]]:**^^F^^ Spies on subject from a distance. 
-+++ Enchantment 
+
+**Enchantment** 
 **[[[spells#charm-monster|Charm Monster]]]:** Makes monster believe it is your ally. 
 **[[[spells#confusion|Confusion]]]:** Subjects behave oddly for 1 round/level. 
 **[[[spells#crushing-despair|Crushing Despair]]]:** Subjects take –2 on attack rolls, damage rolls, saves, and checks. 
@@ -1417,7 +1422,8 @@ Level Ability
 **[[[spells#contact-other-plane|Contact Other Plane]]]:** Lets you ask question of extraplanar entity. 
 **[[[spells#prying-eyes|Prying Eyes]]]:**^^S^^ 1d4 +1/level floating eyes scout for you. 
 **[[[spells#telepathic-bond|Telepathic Bond]]]:** Link lets allies communicate. 
-+++ Enchantment 
+
+**Enchantment** 
 **[[[spells#dominate-person|Dominate Person]]]:** Controls humanoid telepathically. 
 **[[[spells#feeblemind|Feeblemind]]]:** Subject’s Int and Cha drop to 1. 
 **[[[spells#hold-monster|Hold Monster]]]:** As hold person, but any creature. 
@@ -1481,7 +1487,8 @@ Level Ability
 **[[[spells#analyze-dweomer|Analyze Dweomer]]]:**^^F^^ Reveals magical aspects of subject. 
 **[[[spells#legend-lore|Legend Lore]]]:**^^MF^^ Lets you learn tales about a person, place, or thing. 
 **[[[spells#true-seeing|True Seeing]]]:**^^M^^ Lets you see all things as they really are. 
-+++ Enchantment 
+
+**Enchantment** 
 **[[[spells#geas-quest|Geas/Quest]]]:** As lesser geas, plus it affects any creature. 
 **[[[spells#heroism-greater|Heroism, Greater]]]:** Gives +4 bonus on attack rolls, saves, skill checks; immunity to fear; temporary hp. 
 **[[[spells#suggestion-mass|Suggestion, Mass]]]:** As suggestion, plus one subject/level. 
@@ -1546,7 +1553,8 @@ Level Ability
 **[[[spells#arcane-sight-greater|Arcane Sight, Greater]]]:** As arcane sight, but also reveals magic effects on creatures and objects. 
 **[[[spells#scrying-greater|Scrying, Greater]]]:** As scrying, but faster and longer. 
 **[[[spells#vision|Vision]]]:**^^M^^ As legend lore, but quicker and strenuous. 
-+++ Enchantment 
+
+**Enchantment** 
 **[[[spells#hold-person-mass|Hold Person, Mass]]]:** As hold person, but all within 30 ft. 
 **[[[spells#insanity|Insanity]]]:** Subject suffers continuous confusion. 
 **[[[spells#power-word-blind|Power Word Blind]]]:** Blinds creature with 200 hp or less. 
@@ -1604,7 +1612,8 @@ Level Ability
 **[[[spells#discern-location|Discern Location]]]:** Reveals exact location of creature or object. 
 **[[[spells#moment-of-prescience|Moment of Prescience]]]:** You gain an insight bonus on single attack roll, check, or save. 
 **[[[spells#prying-eyes-greater|Prying Eyes, Greater]]]:**^^S^^ As prying eyes, but eyes have true seeing. 
-+++ Enchantment 
+
+**Enchantment** 
 **[[[spells#antipathy|Antipathy]]]:**^^S^^ Object or location affected by spell repels certain creatures. 
 **[[[spells#binding|Binding]]]:**^^MS^^ Utilizes an array of techniques to imprison a creature. 
 **[[[spells#charm-monster-mass|Charm Monster, Mass]]]:** As charm monster, but all within 30 ft. 
@@ -1655,7 +1664,8 @@ Level Ability
 
 **Divination** 
 **[[[spells#foresight|Foresight]]]:** “Sixth sense” warns of impending danger. 
-+++ Enchantment 
+
+**Enchantment** 
 **[[[spells#dominate-monster|Dominate Monster]]]:** As dominate person, but any creature. 
 **[[[spells#hold-monster-mass|Hold Monster, Mass]]]:** As hold monster, but all within 30 ft. 
 **[[[spells#power-word-kill|Power Word Kill]]]:** Kills one creature with 100 hp or less. 
@@ -1681,6 +1691,7 @@ Level Ability
 
 **Universal**
 **[[[spells#wish|Wish]]]:**^^M^^ As limited wish, but with fewer limits.
+
 
 
 
