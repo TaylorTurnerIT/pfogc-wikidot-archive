@@ -1116,7 +1116,7 @@ Level Ability
 
 + [[# wizard-spells]]SORCERER /WIZARD SPELLS 
 ++ [[# wizard-0]]0-Level Sorcerer/Wizard Spells (Cantrips) 
-+++ Aburation 
++++++ Aburation 
 **[[[spells#resistance|Resistance]]]:** Subject gains +1 on saving throws. 
 +++ Conjuration 
 **[[[spells#acid-splash|Acid Splash]]]:** Orb deals 1d3 acid damage. 
