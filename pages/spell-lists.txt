@@ -139,7 +139,7 @@ The word “level” in the spell lists that follow always refers to caster leve
 **[[[spells#hallucinatory-terrain|Hallucinatory Terrain]]]:** Makes one type of terrain appear like another (field into forest, or the like). 
 **[[[spells#hold-monster|Hold Monster]]]:** As hold person, but any creature. 
 **[[[spells#invisibility-greater|Invisibility, Greater]]]:** As invisibility, but subject can attack and stay invisible. 
-**[[[spells#legend-lorem|Legend LoreM]]]:**^^F^^ Lets you learn tales about a person, place, or thing. 
+**[[[spells#legend-lore|Legend Lore]]]:**^^MF^^ Lets you learn tales about a person, place, or thing. 
 **[[[spells#locate-creature|Locate Creature]]]:** Indicates direction to familiar creature. 
 **[[[spells#modify-memory|Modify Memory]]]:** Changes 5 minutes of subject’s memories. 
 **[[[spells#neutralize-poison|Neutralize Poison]]]:** Immunizes subject against poison, detoxifies venom in or on subject. 
@@ -238,7 +238,7 @@ The word “level” in the spell lists that follow always refers to caster leve
 ++ [[# cleric-2]]2nd–Level Cleric Spells 
 **[[[spells#aid|Aid]]]:** +1 on attack rolls and saves against fear, 1d8 temporary hp +1/level (max +10). 
 **[[[spells#align-weapon|Align Weapon]]]:** Weapon becomes good, evil, lawful, or chaotic. 
-**[[[spells#augurym|AuguryM]]]:**^^F^^ Learns whether an action will be good or bad. 
+**[[[spells#augury|Augury]]]:**^^MF^^ Learns whether an action will be good or bad. 
 **[[[spells#bears-endurance|Bear’s Endurance]]]:** Subject gains +4 to Con for 1 min./level. 
 **[[[spells#bulls-strength|Bull’s Strength]]]:** Subject gains +4 to Str for 1 min./level. 
 **[[[spells#calm-emotions|Calm Emotions]]]:** Calms creatures, negating emotion effects. 
@@ -922,7 +922,7 @@ Level Ability
 
 ++ [[# druid-5]]5th-Level Druid Spells 
 **[[[spells#animal-growth|Animal Growth]]]:** One animal/two levels doubles in size. 
-**[[[spells#atonementf|AtonementF]]]:**^^MS^^ Removes burden of misdeeds from subject. 
+**[[[spells#atonement|Atonement]]]:**^^FMS^^ Removes burden of misdeeds from subject. 
 **[[[spells#awaken|Awaken]]]:**^^M^^ Animal or tree gains human intellect. 
 **[[[spells#baleful-polymorph|Baleful Polymorph]]]:** Transforms subject into harmless animal. 
 **[[[spells#call-lightning-storm|Call Lightning Storm]]]:** As call lightning, but 5d6 damage per bolt. 
@@ -1432,7 +1432,7 @@ Level Ability
 **[[[spells#wall-of-iron|Wall of Iron]]]:**^^MS^^ 30 hp/four levels; can topple onto foes. 
 +++ Divination 
 **[[[spells#analyze-dweomer|Analyze Dweomer]]]:**^^F^^ Reveals magical aspects of subject. 
-**[[[spells#legend-lorem|Legend LoreM]]]:**^^F^^ Lets you learn tales about a person, place, or thing. 
+**[[[spells#legend-lore|Legend Lore]]]:**^^MF^^ Lets you learn tales about a person, place, or thing. 
 **[[[spells#true-seeing|True Seeing]]]:**^^M^^ Lets you see all things as they really are. 
 +++ Enchantment 
 **[[[spells#geas-quest|Geas/Quest]]]:** As lesser geas, plus it affects any creature. 
