@@ -1356,7 +1356,7 @@ Level Ability
 **[[[spells#beast-shape-ii|Beast Shape II]]]:** You take the form of a Tiny or Large animal. 
 **[[[spells#elemental-body-i|Elemental Body I]]]:** Turns you into a Small elemental. 
 **[[[spells#enlarge-person-mass|Enlarge Person, Mass]]]:** Enlarges several creatures. 
-**[[[spells#mnemonic-enhancerf|Mnemonic EnhancerF]]]:**^^S^^ Wizard only. Prepare extra spells or retain one just cast. 
+**[[[spells#mnemonic-enhancer|Mnemonic Enhancer]]]:**^^FS^^ Wizard only. Prepare extra spells or retain one just cast. 
 **[[[spells#reduce-person-mass|Reduce Person, Mass]]]:** Reduces several creatures. 
 **[[[spells#stone-shape|Stone Shape]]]:** Sculpts stone into any shape. 
 
@@ -1370,7 +1370,7 @@ Level Ability
 **[[[spells#mages-faithful-hound|Mage’s Faithful Hound]]]:**^^S^^ Phantom dog can guard, attack. 
 **[[[spells#major-creation|Major Creation]]]:**^^S^^ As minor creation, plus stone and metal. 
 **[[[spells#planar-binding-lesser|Planar Binding, Lesser]]]:**^^S^^ Traps extraplanar creature of 6 HD or less until it performs a task. 
-**[[[spells#secret-chestf|Secret ChestF]]]:**^^S^^ Hides expensive chest on Ethereal Plane; you retrieve it at will. 
+**[[[spells#secret-chest|Secret Chest]]]:**^^FS^^ Hides expensive chest on Ethereal Plane; you retrieve it at will. 
 **[[[spells#summon-monster-v|Summon Monster V]]]:** Calls extraplanar creature to f ight for you. 
 **[[[spells#teleport|Teleport]]]:** Instantly transports you as far as 100 miles/level. 
 **[[[spells#wall-of-stone|Wall of Stone]]]:** Creates a stone wall that can be shaped. 
@@ -1399,7 +1399,7 @@ Level Ability
 **[[[spells#shadow-evocation|Shadow Evocation]]]:**^^S^^ Mimics evocation below 5th level, but only 20% real. 
 +++ Necromancy 
 **[[[spells#blight|Blight]]]:** Withers one plant or deals 1d6/level damage to plant creature. 
-**[[[spells#magic-jarf|Magic JarF]]]:**^^S^^ Enables possession of another creature. 
+**[[[spells#magic-jar|Magic Jar]]]:**^^FS^^ Enables possession of another creature. 
 **[[[spells#symbol-of-pain|Symbol of Pain]]]:**^^M^^ Triggered rune wracks nearby creatures with pain. 
 **[[[spells#waves-of-fatigue|Waves of Fatigue]]]:** Several targets become fatigued. 
 +++ Transmutation 
@@ -1482,7 +1482,7 @@ Level Ability
 **[[[spells#spell-turning|Spell Turning]]]:** Reflect 1d4+6 spell levels back at caster. 
 +++ Conjuration 
 **[[[spells#instant-summons|Instant Summons]]]:**^^MS^^ Prepared object appears in your hand. 
-**[[[spells#mages-magnificent-mansionf|Mage’s Magnificent MansionF]]]:**^^S^^ Door leads to extradimensional mansion. 
+**[[[spells#mages-magnificent-mansion|Mage’s Magnificent Mansion]]]:**^^FS^^ Door leads to extradimensional mansion. 
 **[[[spells#phase-door|Phase Door]]]:** Creates an invisible passage through wood or stone. 
 **[[[spells#plane-shift|Plane Shift]]]:**^^F^^ As many as eight subjects travel to another plane. 
 **[[[spells#summon-monster-vii|Summon Monster VII]]]:** Calls extraplanar creature to fight for you. 
@@ -1501,7 +1501,7 @@ Level Ability
 **[[[spells#delayed-blast-fireball|Delayed Blast Fireball]]]:** 1d6/level fire damage; you can postpone blast for up to 5 rounds. 
 **[[[spells#forcecage|Forcecage]]]:**^^M^^ Cube or cage of force imprisons all inside. 
 **[[[spells#grasping-hand|Grasping Hand]]]:**^^S^^ Hand provides cover, pushes, or grapples. 
-**[[[spells#mages-swordf|Mage’s SwordF]]]:**^^S^^ Floating magic blade strikes opponents. 
+**[[[spells#mages-sword|Mage’s Sword]]]:**^^FS^^ Floating magic blade strikes opponents. 
 **[[[spells#prismatic-spray|Prismatic Spray]]]:** Rays hit subjects with variety of effects. 
 +++ Illusion 
 **[[[spells#invisibility-mass|Invisibility, Mass]]]:** As invisibility, but affects all in range. 
@@ -1537,7 +1537,7 @@ Level Ability
 **[[[spells#maze|Maze]]]:** Traps subject in extradimensional maze. 
 **[[[spells#planar-binding-greater|Planar Binding, Greater]]]:**^^S^^ As lesser planar binding, but up to 18 HD. 
 **[[[spells#summon-monster-viii|Summon Monster VIII]]]:** Calls extraplanar creature to fight for you. 
-**[[[spells#trap-the-soulmf|Trap the SoulMF]]]:**^^S^^ Imprisons subject within gem. 
+**[[[spells#trap-the-soul|Trap the Soul]]]:**^^MFS^^ Imprisons subject within gem. 
 +++ Divination 
 **[[[spells#discern-location|Discern Location]]]:** Reveals exact location of creature or object. 
 **[[[spells#moment-of-prescience|Moment of Prescience]]]:** You gain an insight bonus on single attack roll, check, or save. 
@@ -1550,7 +1550,7 @@ Level Ability
 **[[[spells#irresistible-dance|Irresistible Dance]]]:** Forces subject to dance. 
 **[[[spells#power-word-stun|Power Word Stun]]]:** Stuns creature with 150 hp or less. 
 **[[[spells#symbol-of-insanity|Symbol of Insanity]]]:**^^MS^^ Triggered rune renders nearby creatures insane. 
-**[[[spells#sympathyf|SympathyF]]]:**^^S^^ Object or location attracts certain creatures. 
+**[[[spells#sympathy|Sympathy]]]:**^^FS^^ Object or location attracts certain creatures. 
 +++ Evocation 
 **[[[spells#clenched-fist|Clenched Fist]]]:**^^S^^ Large hand provides cover, pushes, or attacks your foes. 
 **[[[spells#polar-ray|Polar Ray]]]:** Ranged touch attack deals 1d6/level cold damage. 
