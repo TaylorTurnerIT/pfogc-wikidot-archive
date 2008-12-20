@@ -13,7 +13,7 @@ The word “level” in the spell lists that follow always refers to caster leve
 
 
 + [[# bard-spells]]BARD SPELLS 
-**[[# bard-0]]0-Level Bard Spells**
+++ [[# bard-0]]0-Level Bard Spells 
 **[[[spells#dancing-lights|Dancing Lights]]]:** Creates torches or other lights. 
 **[[[spells#daze|Daze]]]:** Humanoid creature of 4 HD or less loses next action. 
 **[[[spells#detect-magic|Detect Magic]]]:** Detects spells and magic items within 60 ft. 
@@ -31,7 +31,7 @@ The word “level” in the spell lists that follow always refers to caster leve
 **[[[spells#resistance|Resistance]]]:** Subject gains +1 on saving throws. 
 **[[[spells#summon-instrument|Summon Instrument]]]:** Summons one instrument of the caster’s choice. 
 
-**[[# bard-1]]1st-Level Bard Spells**
+++ [[# bard-1]]1st-Level Bard Spells 
 **[[[spells#alarm|Alarm]]]:** Wards an area for 2 hours/level. 
 **[[[spells#animate-rope|Animate Rope]]]:**^^S^^ Makes a rope move at your command. 
 **[[[spells#cause-fear|Cause Fear]]]:** One creature of 5 HD or less flees for 1d4 rounds. 
@@ -60,7 +60,7 @@ The word “level” in the spell lists that follow always refers to caster leve
 **[[[spells#ventriloquism|Ventriloquism]]]:** Throws voice for 1 min./level. 
 
 
-**[[# bard-2]]2nd-Level Bard Spells** 
+++ [[# bard-2]]2nd-Level Bard Spells 
 **[[[spells#alter-self|Alter Self]]]:** Assume form of a similar creature. 
 **[[[spells#animal-messenger|Animal Messenger]]]:** Sends a Tiny animal to a specific place. 
 **[[[spells#animal-trance|Animal Trance]]]:** Fascinates 2d6 HD of animals. 
@@ -97,7 +97,7 @@ The word “level” in the spell lists that follow always refers to caster leve
 **[[[spells#tongues|Tongues]]]:** Speak any language. 
 **[[[spells#whispering-wind|Whispering Wind]]]:** Sends a short message 1 mile/level. 
 
-**[[# bard-3]]3rd-Level Bard Spells** 
+++ [[# bard-3]]3rd-Level Bard Spells 
 **[[[spells#blink|Blink]]]:** You randomly vanish and reappear for 1 round/level. 
 **[[[spells#charm-monster|Charm Monster]]]:** Makes monster believe it is your ally. 
 **[[[spells#clairaudience-clairvoyance|Clairaudience/Clairvoyance]]]:** Hear or see at a distance for 1 min./level. 
@@ -129,7 +129,7 @@ The word “level” in the spell lists that follow always refers to caster leve
 **[[[spells#summon-monster-iii|Summon Monster III]]]:** Calls extraplanar creature to fight for you. 
 **[[[spells#tiny-hut|Tiny Hut]]]:**^^S^^ Creates shelter for 10 creatures. 
 
-**[[# bard-4]]4th-Level Bard Spells**
+++ [[# bard-4]]4th-Level Bard Spells 
 **[[[spells#break-enchantment|Break Enchantment]]]:** Frees subjects from enchantments, alterations, curses, and petrification. 
 **[[[spells#cure-critical-wounds|Cure Critical Wounds]]]:** Cures 4d8 damage +1/level (max +20). 
 **[[[spells#detect-scrying|Detect Scrying]]]:** Alerts you to magical eavesdropping. 
@@ -152,7 +152,7 @@ The word “level” in the spell lists that follow always refers to caster leve
 **[[[spells#summon-monster-iv|Summon Monster IV]]]:** Calls extraplanar creature to fight for you. 
 **[[[spells#zone-of-silence|Zone of Silence]]]:** Keeps eavesdroppers from overhearing conversations. 
 
-**[[# bard-5]]5th-Level Bard Spells** 
+++ [[# bard-5]]5th-Level Bard Spells 
 **[[[spells#cure-light-wounds-mass|Cure Light Wounds, Mass]]]:** Cures 1d8 damage +1/level for many creatures. 
 **[[[spells#dispel-magic-greater|Dispel Magic, Greater]]]:** As dispel magic, but +20 on check. 
 **[[[spells#dream|Dream]]]:**^^S^^ Sends message to anyone sleeping. 
