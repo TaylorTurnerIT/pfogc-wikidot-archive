@@ -1131,7 +1131,7 @@ Level Ability
 **Enchantment** 
 **[[[spells#daze|Daze]]]:** Humanoid creature of 4 HD or less loses next action. 
 
-**Evocation **
+**Evocation**
 **[[[spells#dancing-lights|Dancing Lights]]]:** Creates torches or other lights. 
 **[[[spells#flare|Flare]]]:** Dazzles one creature (–1 on attack rolls). 
 **[[[spells#light|Light]]]:** Object shines like a torch. 
@@ -1184,7 +1184,7 @@ Level Ability
 **[[[spells#hypnotism|Hypnotism]]]:** Fascinates 2d4 HD of creatures. 
 **[[[spells#sleep|Sleep]]]:** Puts 4 HD of creatures into magical slumber. 
 
-**Evocation **
+**Evocation**
 **[[[spells#burning-hands|Burning Hands]]]:** 1d4/level fire damage (max 5d4). 
 **[[[spells#floating-disk|Floating Disk]]]:** Creates 3-ft.-diameter horizontal disk that holds 100 lb./level. 
 **[[[spells#magic-missile|Magic Missile]]]:** 1d4 +1 damage; +1 missile per two levels above 1st (max 5). 
@@ -1238,7 +1238,7 @@ Level Ability
 **[[[spells#hideous-laughter|Hideous Laughter]]]:** Subject loses actions for 1 round/level. 
 **[[[spells#touch-of-idiocy|Touch of Idiocy]]]:** Subject takes 1d6 points of Int, Wis, and Cha damage. 
 
-**Evocation **
+**Evocation**
 **[[[spells#continual-flame|Continual Flame]]]:**^^M^^ Makes a permanent, heatless torch. 
 **[[[spells#darkness|Darkness]]]:** 20-ft. radius of supernatural shadow. 
 **[[[spells#flaming-sphere|Flaming Sphere]]]:** Creates rolling ball of fire, 3d6 damage, lasts 1 round/level. 
@@ -1308,7 +1308,7 @@ Level Ability
 **[[[spells#rage|Rage]]]:** Subjects gains +2 to Str and Con, +1 on Will saves, –2 to AC. 
 **[[[spells#suggestion|Suggestion]]]:** Compels subject to follow stated course of action. 
 
-**Evocation **
+**Evocation**
 **[[[spells#daylight|Daylight]]]:** 60-ft. radius of bright light. 
 **[[[spells#fireball|Fireball]]]:** 1d6 damage per level, 20-ft. radius. 
 **[[[spells#lightning-bolt|Lightning Bolt]]]:** Electricity deals 1d6/level damage. 
@@ -1370,7 +1370,7 @@ Level Ability
 **[[[spells#crushing-despair|Crushing Despair]]]:** Subjects take –2 on attack rolls, damage rolls, saves, and checks. 
 **[[[spells#geas-lesser|Geas, Lesser]]]:** Commands subject of 7 HD or less. 
 
-**Evocation **
+**Evocation**
 **[[[spells#fire-shield|Fire Shield]]]:** Creatures attacking you take fire damage; you’re protected from heat or cold. 
 **[[[spells#ice-storm|Ice Storm]]]:** Hail deals 5d6 damage in cylinder 40 ft. across. 
 **[[[spells#resilient-sphere|Resilient Sphere]]]:**^^S^^ Force globe protects but traps one subject. 
@@ -1430,7 +1430,7 @@ Level Ability
 **[[[spells#mind-fog|Mind Fog]]]:**^^S^^ Subjects in fog get –10 to Wis and Will checks. 
 **[[[spells#symbol-of-sleep|Symbol of Sleep]]]:**^^M^^ Triggered rune puts nearby creatures into catatonic slumber. 
 
-**Evocation **
+**Evocation**
 **[[[spells#cone-of-cold|Cone of Cold]]]:** 1d6/level cold damage. 
 **[[[spells#interposing-hand|Interposing Hand]]]:**^^S^^ Hand provides cover against one opponent. 
 **[[[spells#sending|Sending]]]:** Delivers short message anywhere, instantly. 
@@ -1494,7 +1494,7 @@ Level Ability
 **[[[spells#suggestion-mass|Suggestion, Mass]]]:** As suggestion, plus one subject/level. 
 **[[[spells#symbol-of-persuasion|Symbol of Persuasion]]]:**^^M^^ Triggered rune charms nearby creatures. 
 
-**Evocation **
+**Evocation**
 **[[[spells#chain-lightning|Chain Lightning]]]:** 1d6/level damage; 1 secondary bolt/level each deals half damage. 
 **[[[spells#contingency|Contingency]]]:**^^F^^ Sets trigger condition for another spell. 
 **[[[spells#forceful-hand|Forceful Hand]]]:**^^S^^ Hand pushes creatures away. 
@@ -1560,7 +1560,7 @@ Level Ability
 **[[[spells#power-word-blind|Power Word Blind]]]:** Blinds creature with 200 hp or less. 
 **[[[spells#symbol-of-stunning|Symbol of Stunning]]]:**^^M^^ Triggered rune stuns nearby creatures. 
 
-**Evocation **
+**Evocation**
 **[[[spells#delayed-blast-fireball|Delayed Blast Fireball]]]:** 1d6/level fire damage; you can postpone blast for up to 5 rounds. 
 **[[[spells#forcecage|Forcecage]]]:**^^M^^ Cube or cage of force imprisons all inside. 
 **[[[spells#grasping-hand|Grasping Hand]]]:**^^S^^ Hand provides cover, pushes, or grapples. 
@@ -1623,7 +1623,7 @@ Level Ability
 **[[[spells#symbol-of-insanity|Symbol of Insanity]]]:**^^MS^^ Triggered rune renders nearby creatures insane. 
 **[[[spells#sympathy|Sympathy]]]:**^^FS^^ Object or location attracts certain creatures. 
 
-**Evocation **
+**Evocation**
 **[[[spells#clenched-fist|Clenched Fist]]]:**^^S^^ Large hand provides cover, pushes, or attacks your foes. 
 **[[[spells#polar-ray|Polar Ray]]]:** Ranged touch attack deals 1d6/level cold damage. 
 **[[[spells#shout-greater|Shout, Greater]]]:** Devastating yell deals 10d6 sonic damage; stuns creatures, damages objects. 
@@ -1691,6 +1691,7 @@ Level Ability
 
 **Universal**
 **[[[spells#wish|Wish]]]:**^^M^^ As limited wish, but with fewer limits.
+
 
 
 
