@@ -114,18 +114,20 @@ Additionally, a paladin’s code requires that she respect legitimate authority,
 While she may adventure with characters of any good or neutral alignment, a paladin will never knowingly associate with evil characters, nor will she continue an association with someone who consistently offends her moral code. A paladin may accept only henchmen, followers, or cohorts who are lawful good. 
 ++ [[# ex-paladins]]Ex-Paladins
 A paladin who ceases to be lawful good, who willfully commits an evil act, or who grossly violates the code of conduct loses all paladin spells and abilities (including the service of the paladin’s mount, but not weapon, armor, and shield proficiencies). She may not progress any farther in levels as a paladin. She regains her abilities and advancement potential if she atones for her violations (see the atonement spell description), as appropriate. 
+----
 ++ [[# the-paladins-bonded-mount]]The Paladin’s Bonded Mount
 The paladin’s mount is superior to a normal mount of its kind and has special powers, as described below. The standard mount for a Medium paladin is a heavy warhorse, and the standard mount for a Small paladin is a warpony. Another kind of mount, such as a riding dog (for a half ling paladin) or a Large shark (for a paladin in an aquatic campaign) may be allowed as well. 
 
 A paladin’s mount is treated as a magical beast, not an animal, for the purpose of all effects that depend on its type (though it retains an animal’s HD, base attack bonus, saves, skill points, and feats).
+[[div style="float:right; width: 50%; padding: 0 2%"]]
+||~ Paladin Level||~ Bonus HD||~ Natural Armor||~ Str Adj.||~ Int||~ Special||
+||5th–7th|| +2|| +4|| +1|| 6|| [#empathic-link Empathic link], [#improved-evasion improved evasion],  [#share-spells share spells], [#share-saving-throws share saving throws]||
+||8th–10th|| +4|| +6|| +2|| 7|| [#improved-speed Improved speed]||
+||11th–14th|| +6|| +8|| +3|| 8|| [#command Command creatures of its kind]||
+||15th–20th|| +8|| +10|| +4|| 9|| [#spell-resistance Spell resistance]||
+[[/div]]
 +++ [[# paladins-mount-basics]]Paladin’s Mount Basics
 Use the base statistics for a creature of the mount’s kind, but make changes to take into account the attributes and characteristics summarized on the table and described below. 
-
-||~ Paladin Level||~ Bonus HD||~ Natural Armor||~ Str Adj.||~ Int||~ Special||
-||5th–7th|| +2|| +4|| +1|| 6|| Empathic link, improved evasion,  share spells, share saving throws||
-||8th–10th|| +4|| +6|| +2|| 7|| Improved speed||
-||11th–14th|| +6|| +8|| +3|| 8|| Command creatures of its kind||
-||15th–20th|| +8|| +10|| +4|| 9|| Spell resistance||
 
 +++ [[# bonus-hd]]Bonus HD
 Extra eight-sided (d8) Hit Dice, each of which gains a Constitution modifier, as normal. Extra Hit Dice improve the mount’s base attack and base save bonuses. A special mount’s base attack bonus is equal to that of a cleric of a level equal to the mount’s HD. A mount has good Fortitude and Ref lex saves (treat it as a character whose level equals the animal’s HD). 
