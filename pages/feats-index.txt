@@ -105,7 +105,7 @@ parent:main
 || ||||||[[[feats#far-shot|Far Shot]]]^^[#combat-feat-footnote 1]^^|| [[[feats#point-blank-shot|Point Blank Shot]]]|| Decrease ranged penalties by half||
 || ||||||[[[feats#precise-shot|Precise Shot]]]^^[#combat-feat-footnote 1]^^|| [[[feats#point-blank-shot|Point Blank Shot]]]|| No penalty for shooting into melee||
 || || ||||[[[feats#improved-precise-shot|Improved Precise Shot]]]^^[#combat-feat-footnote 1]^^|| Dex 19, [[[feats#precise-shot|Precise Shot]]], base attack bonus +11|| No cover or concealment chance on ranged attacks||
-|| || || ||[[[feats#pinpoint-targeting|Pinpoint Targeting]]]^^[#combat-feat-footnote 1]^^|| [[[improved-precise-shot|Improved Precise Shot]]], base attack bonus +16|| No armor or shield bonus on one ranged attack||
+|| || || ||[[[feats#pinpoint-targeting|Pinpoint Targeting]]]^^[#combat-feat-footnote 1]^^|| [[[feats#improved-precise-shot|Improved Precise Shot]]], base attack bonus +16|| No armor or shield bonus on one ranged attack||
 || ||||||[[[feats#shot-on-the-run|Shot on the Run]]]^^[#combat-feat-footnote 1]^^|| Dex 13, [[[feats#mobility|Mobility]]], [[[feats#point-blank-shot|Point Blank Shot]]], base attack bonus +4|| Move before and after ranged attack||
 || ||||||[[[feats#rapid-shot|Rapid Shot]]]^^[#combat-feat-footnote 1]^^|| Dex 13, [[[feats#point-blank-shot|Point Blank Shot]]]|| Make one extra ranged attack||
 || || ||||[[[feats#many-shot|Manyshot]]]^^[#combat-feat-footnote 1]^^|| Dex 17, [[[feats#rapid-shot|Rapid Shot]]], base attack bonus +6|| Shoot two arrows simultaneously||
@@ -131,7 +131,7 @@ parent:main
 || || ||||[[[feats#shield-mastery|Shield Mastery]]]^^[#combat-feat-footnote 1]^^|| [[[feats#shield-focus|Shield Focus]]], [[[feats#shield-proficiency|Shield Proficiency]]], 4th-level fighter||Gain DR 2/- with a shield||
 || || || || [[[feats#greater-shield-mastery]]]^^[#combat-feat-footnote 1]^^|| [[[feats#shield-focus|Shield Focus]]], [[[feats#shield-mastery|Shield Mastery]]], [[[feats#shield-proficiency|Shield Proficiency]]], 12th-level fighter||Gain DR 2/- with a shield||
 || ||||||[[[feats#improved-shield-bash|Improved Shield Bash]]]^^[#combat-feat-footnote 1]^^|| [[[feats#shield-proficiency|Shield Proficiency]]]|| Keep your shield bonus when shield bashing||
-|| || ||||[[[feats#shield-slam|Shield Slam]]]^^[#combat-feat-footnote 1]^^|| [[[feats#improved-shield- bash|Improved Shield Bash]]], base attack bonus +6|| Free bull rush with a bash attack||
+|| || ||||[[[feats#shield-slam|Shield Slam]]]^^[#combat-feat-footnote 1]^^|| [[[feats#improved-shield-bash|Improved Shield Bash]]], base attack bonus +6|| Free bull rush with a bash attack||
 || || || ||[[[feats#shield-master|Shield Master]]]^^[#combat-feat-footnote 1]^^|| [[[feats#shield-slam|Shield Slam]]], base attack bonus +11|| No two-weapon penalties when using a shield||
 || ||||||[[[feats#tower-shield-proficiency|Tower Shield Proficiency]]]^^[#combat-feat-footnote 1]^^|| [[[feats#shield-proficiency|Shield Proficiency]]]|| No penalties on attack rolls when using a tower shield||
 ||||||||[[[feats#simple-weapon-proficiency|Simple Weapon Proficiency]]]|| —|| No penalty on attacks made with simple weapons||
