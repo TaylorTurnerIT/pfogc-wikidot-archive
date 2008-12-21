@@ -1,30 +1,31 @@
 title:Wizard
 parent:classes
+[[div style="float:right; width: 75%; padding: 0 2%"]]
 +++ Table 4–14: Wizard
 
 ||~ ||~ ||~ ||~ ||~ ||~ ||||||||||||||||||||~ Spells Per Day||
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ [[[spell-lists#wizard-0|0]]]||~ [[[spell-lists#wizard-1|1st]]]||~ [[[spell-lists#wizard-2|2nd]]]||~ [[[spell-lists#wizard-3|3rd]]]||~ [[[spell-lists#wizard-4|4th]]]||~ [[[spell-lists#wizard-5|5th]]]||~ [[[spell-lists#wizard-6|6th]]]||~ [[[spell-lists#wizard-7|7th]]]||~ [[[spell-lists#wizard-8|8th]]]||~ [[[spell-lists#wizard-9|9th]]]||
-||1st||+0||+0||+0||+2||Arcane bond, cantrips, school power, Scribe Scroll||3||1||—||—||—||—||—||—||—||—||
-||2nd||+1||+0||+0||+3||School power||4||2||—||—||—||—||—||—||—||—||
+||1st||+0||+0||+0||+2||[#arcane-bond Arcane bond], [#cantrips cantrips], [#school-power school power], [#scribe-scroll Scribe Scroll]||3||1||—||—||—||—||—||—||—||—||
+||2nd||+1||+0||+0||+3||[#school-power School power]||4||2||—||—||—||—||—||—||—||—||
 ||3rd||+1||+1||+1||+3|| ||4||2||1||—||—||—||—||—||—||—||
-||4th||+2||+1||+1||+4||School power||4||3||2||—||—||—||—||—||—||—||
-||5th||+2||+1||+1||+4||Bonus feat||4||3||2||1||—||—||—||—||—||—||
-||6th||+3||+2||+2||+5||School power||4||3||3||2||—||—||—||—||—||—||
+||4th||+2||+1||+1||+4||[#school-power School power]||4||3||2||—||—||—||—||—||—||—||
+||5th||+2||+1||+1||+4||[#bonus-feat Bonus feat]||4||3||2||1||—||—||—||—||—||—||
+||6th||+3||+2||+2||+5||[#school-power School power]||4||3||3||2||—||—||—||—||—||—||
 ||7th||+3||+2||+2||+5|| ||4||4||3||2||1||—||—||—||—||—||
-||8th||+4||+2||+2||+6||School power||4||4||3||3||2||—||—||—||—||—||
+||8th||+4||+2||+2||+6||[#school-power School power]||4||4||3||3||2||—||—||—||—||—||
 ||9th||+4||+3||+3||+6|| ||4||4||4||3||2||1||—||—||—||—||
-||10th||+5||+3||+3||+7||Bonus feat, school power||4||4||4||3||3||2||—||—||—||—||
+||10th||+5||+3||+3||+7||[#bonus-feat Bonus feat], [#school-power school power]||4||4||4||3||3||2||—||—||—||—||
 ||11th||+5||+3||+3||+7|| ||4||4||4||4||3||2||1||—||—||—||
-||12th||+6/+1||+4||+4||+8||School power||4||4||4||4||3||3||2||—||—||—||
+||12th||+6/+1||+4||+4||+8||[#school-power School power]||4||4||4||4||3||3||2||—||—||—||
 ||13th||+6/+1||+4||+4||+8|| ||4||4||4||4||4||3||2||1||—||—||
-||14th||+7/+2||+4||+4||+9||School power||4||4||4||4||4||3||3||2||—||—||
-||15th||+7/+2||+5||+5||+9||Bonus feat||4||4||4||4||4||4||3||2||1||—||
-||16th||+8/+3||+5||+5||+10||School power||4||4||4||4||4||4||3||3||2||—||
+||14th||+7/+2||+4||+4||+9||[#school-power School power]||4||4||4||4||4||3||3||2||—||—||
+||15th||+7/+2||+5||+5||+9||[#bonus-feat Bonus feat]||4||4||4||4||4||4||3||2||1||—||
+||16th||+8/+3||+5||+5||+10||[#school-power School power]||4||4||4||4||4||4||3||3||2||—||
 ||17th||+8/+3||+5||+5||+10|| ||4||4||4||4||4||4||4||3||2||1||
-||18th||+9/+4||+6||+6||+11||School power||4||4||4||4||4||4||4||3||3||2||
+||18th||+9/+4||+6||+6||+11||[#school-power School power]||4||4||4||4||4||4||4||3||3||2||
 ||19th||+9/+4||+6||+6||+11|| ||4||4||4||4||4||4||4||4||3||3||
-||20th||+10/+5||+6||+6||+12||Bonus feat, school power||4||4||4||4||4||4||4||4||4||4||
-
+||20th||+10/+5||+6||+6||+12||[#bonus-feat Bonus feat], [#school-power school power]||4||4||4||4||4||4||4||4||4||4||
+[[/div]]
 +++ Alignment
 Any.
 +++ Hit Die
@@ -48,7 +49,7 @@ Unlike a bard or sorcerer, a wizard may know any number of spells. He must choos
 
 +++ Bonus Languages
 A wizard may substitute Draconic for one of the bonus languages available to the character because of his race.
-+++ Arcane Bond (Su)
++++ [[# arcane-bond]]Arcane Bond [[[ability-types#supernatural-abilities|(Su)]]]
 At 1st level, wizards forge a powerful bond with an object or creature. This bond can take one of two forms: The first is a familiar, following the standard rules for such creatures (see Familiars) and the second is a bond with an object, using it to cast spells and enchanting it with even greater powers. 
 
 Objects that are the subject of an arcane bond must fall into one of the following categories: amulet, ring, staff, wand, or weapon. These objects are always masterwork. If the object is an amulet or ring, it must be worn to have effect, while staves, wands, and weapons must be wielded. If a wizard attempts to cast a spell without his bonded object worn or in hand, he must make a Spellcraft check or lose the spell. The DC for this check is equal to 20 + the spell’s level.
@@ -59,18 +60,18 @@ A wizard can enchant his bonded object as if he had the required feats. If the b
 
 If a bonded object is damaged, it is restored to full hit points the next time the wizard prepares his spells. If the subject of an arcane bond is lost or destroyed, it can be replaced after 1 week’s time in a special ritual that costs 200 gp per wizard level. This ritual takes 8 hours to complete. 
 
-+++ Cantrips (Sp)
++++ [[# cantrips]]Cantrips [[[ability-types#spell-like-abilities|(Sp)]]]
 Wizards can prepare a number of cantrips, or 0-level spells, each day. They can cast these spells at will as a spell-like ability. The number of cantrips a wizard can prepare each day is noted on Table 4–14 under “Spells per Day.” Cantrips are treated like any other spell cast by the wizard in terms of duration and other variables based on level.
 
-+++ School Powers
++++ [[# school-power]]School Powers
 At 1st level, a wizard may choose one school of magic to focus on, and two other schools of magic to ignore (called prohibited schools). Wizards who do not choose a school of focus instead gain the powers listed for the universal school and do not need to choose any prohibited schools. Wizards may prepare and cast spells from their prohibited schools, but they do not gain the specialist bonus ability of their chosen school for that day if they do so. 
 
 Each arcane school grants a number of [[[spell-lists#arcane-schools |school powers]]] dependent upon the level of the wizard. In addition, each arcane school (except the universal school) also grants a specialist bonus power so long as the wizard does not have any spells prepared from his prohibited schools. See the Spells and Magic chapter for more information.
 
-+++ Scribe Scroll
++++ [[# scribe-scroll]]Scribe Scroll
 At 1st level, a wizard gains Scribe Scroll as a bonus feat.
 
-+++ Bonus Feats
++++ [[# bonus-feat]]Bonus Feats
 At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, he can choose a metamagic feat, an item creation feat, or Spell Mastery. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums. 
 
 These bonus feats are in addition to the feats that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing those feats.
@@ -80,13 +81,13 @@ A wizard must study his spellbook each day to prepare his spells. He cannot prep
 
 A wizard begins play with a spellbook containing all 0-level wizard spells (except those from his prohibited school or schools, if any; see School Powers) plus three 1st-level spells of his choice. For each point of Intelligence bonus the wizard has, the spellbook holds one additional 1st-level spell of his choice. At each new wizard level, he gains two new spells of any spell level or levels that he can cast (based on his new wizard level) for his spellbook. At any time, a wizard can also add spells found in other wizards’ spellbooks to his own.
 
-++ Familiars
+++ [[# familiars]]Familiars
 A familiar is a normal animal that gains new powers and becomes a magical beast when summoned to service by a sorcerer or wizard. It retains the appearance, Hit Dice, base attack bonus, base save bonuses, skills, and feats of the normal animal it once was, but is treated as a magical beast instead of an animal for the purpose of any effect that depends on its type. Only a normal, unmodified animal may become a familiar. An animal companion cannot also function as a familiar.
 
 A familiar also grants special abilities to its master (a sorcerer or wizard), as given on the table below. These special abilities apply only when the master and familiar are within 1 mile of each other. 
 
 Levels of different classes that are entitled to familiars stack for the purpose of determining any familiar abilities that depend on the master’s level.
-
+[[div style="float:right; width: 50%; padding: 0 2%"]]
 ||~ Familiar||~ Special||
 ||Bat|| Master gains a +3 bonus on hearing-based and opposed Perception checks||
 ||Cat|| Master gains a +3 bonus on Stealth checks||
@@ -101,7 +102,7 @@ Levels of different classes that are entitled to familiars stack for the purpose
 ||Weasel|| Master gains a +2 bonus on Reflex saves||
 ||||^^1^^ A raven familiar can speak one language of its master’s choice as a supernatural ability.||
 ||||^^2^^ Tiny viper.||
-
+[[/div]]
 +++ Familiar Basics
 Use the basic statistics for a creature of the familiar’s kind, but make the following changes:
 : //Hit Dice// : For the purpose of effects related to number of Hit Dice, use the master’s character level or the familiar’s normal HD total, whichever is higher.
@@ -109,32 +110,33 @@ Use the basic statistics for a creature of the familiar’s kind, but make the f
 : //Attacks// : Use the master’s base attack bonus, as calculated from all his classes. Use the familiar’s Dexterity or Strength modifier, whichever is greater, to get the familiar’s melee attack bonus with natural weapons. Damage equals that of a normal creature of the familiar’s kind.
 : //Saving Throws// : For each saving throw, use either the familiar’s base save bonus (Fortitude +2, Ref lex +2, Will +0) or the master’s (as calculated from all his classes), whichever is better. The familiar uses its own ability modifiers to saves, and it doesn’t share any of the other bonuses that the master might have on saves. 
 : //Skills// : For each skill in which either the master or the familiar has ranks, use either the normal skill ranks for an animal of that type or the master’s skill ranks, whichever are better. In either case, the familiar uses its own ability modifiers. Regardless of a familiar’s total skill modifiers, some skills may remain beyond the familiar’s ability to use.
+[[div style="float:right; width: 40%; padding: 0 2%"]]
+||~ Master Class Level||~ Natural Armor Adj.||~ Int||~ Special||
+||1st–2nd|| +1|| 6|| [#alertness Alertness], [#improved-evasion improved evasion], [#share-spells share spells], [#empathic-link empathic link]||
+||3rd–4th|| +2|| 7|| [#deliver-touch-spells Deliver touch spells]||
+||5th–6th|| +3|| 8|| [#speak-with-master Speak with master]||
+||7th–8th|| +4|| 9|| [#speak-with-animals-of-its-kind Speak with animals of its kind]||
+||9th–10th|| +5|| 10|| —||
+||11th–12th|| +6|| 11|| [#spell-resistance Spell resistance]||
+||13th–14th|| +7|| 12|| [#scry-on-familiar Scry on familiar]||
+||15th–16th|| +8|| 13|| —||
+||17th–18th|| +9|| 14|| —||
+||19th–20th|| +10|| 15|| —||
+[[/div]]
 +++ Familiar Ability Descriptions
 All familiars have special abilities (or impart abilities to their masters) depending on the master’s combined level in classes that grant familiars, as shown on the table below. The abilities given on the table are cumulative.
 
 : //Natural Armor Adj.// : The number noted here is in addition to the familiar’s existing natural armor bonus.
 : //Int// : The familiar’s Intelligence score.
-: //Alertness (Ex)// : While a familiar is within arm’s reach, the master gains the Alertness feat.
-: //Improved Evasion (Ex)// : When subjected to an attack that normally allows a Ref lex saving throw for half damage, a familiar takes no damage if it makes a successful saving throw and half damage even if the saving throw fails.
-: //Share Spells// : The wizard may cast a spell with a target of “You” on his familiar (as a touch spell) instead of on himself. A wizard may cast spells on his familiar even if the spells normally do not affect creatures of the familiar’s type (magical beast).
-: //Empathic Link (Su)// : The master has an empathic link with his familiar to a distance of 1 mile. The master cannot see through the familiar’s eyes, but they can communicate empathically. Because of the limited nature of the link, only general emotions can be communicated. As a result, the master has the same connection to an item or place that his familiar does.
-: //Deliver Touch Spells (Su)// : If the master is 3rd level or higher, a familiar can deliver touch spells for him. If the master and the familiar are in contact at the time the master casts a touch spell, he can designate his familiar as the “toucher.” The familiar can then deliver the touch spell just as the master would. As usual, if the master casts another spell before the touch is delivered, the touch spell dissipates. 
-: //Speak with Master (Ex)// : If the master is 5th level or higher, a familiar and the master can communicate verbally as if they were using a common language. Other creatures do not understand the communication without magical help. 
-: //Speak with Animals of its Kind (Ex)// : If the master is 7th level or higher, a familiar can communicate with animals of approximately the same kind as itself (including dire varieties): bats with bats, rats with rodents, cats with felines, hawks and owls and ravens with birds, lizards and snakes with reptiles, toads with amphibians, weasels with ermines and minks. Such communication is limited by the intelligence of the conversing creatures.
-: //Spell Resistance (Ex)// : If the master is 11th level or higher, a familiar gains spell resistance equal to the master’s level +5. To affect the familiar with a spell, another spellcaster must get a result on a caster level check (1d20 + caster level) that equals or exceeds the familiar’s spell resistance. 
-: //Scry on Familiar (Sp)// : If the master is 13th level or higher, he may scry on his familiar (as if casting the scrying spell) once per day.
-
-||~ Master Class Level||~ Natural Armor Adj.||~ Int||~ Special||
-||1st–2nd|| +1|| 6|| Alertness, improved evasion, share spells, empathic link||
-||3rd–4th|| +2|| 7|| Deliver touch spells||
-||5th–6th|| +3|| 8|| Speak with master||
-||7th–8th|| +4|| 9|| Speak with animals of its kind||
-||9th–10th|| +5|| 10|| —||
-||11th–12th|| +6|| 11|| Spell resistance||
-||13th–14th|| +7|| 12|| Scry on familiar||
-||15th–16th|| +8|| 13|| —||
-||17th–18th|| +9|| 14|| —||
-||19th–20th|| +10|| 15|| —||
+: //[[# alertness]]Alertness [[[ability-types#extraordinary-abilities|(Ex)]]]// : While a familiar is within arm’s reach, the master gains the Alertness feat.
+: //[[# improved-evasion]]Improved Evasion [[[ability-types#extraordinary-abilities|(Ex)]]]// : When subjected to an attack that normally allows a Ref lex saving throw for half damage, a familiar takes no damage if it makes a successful saving throw and half damage even if the saving throw fails.
+: //[[# share-spells]]Share Spells// : The wizard may cast a spell with a target of “You” on his familiar (as a touch spell) instead of on himself. A wizard may cast spells on his familiar even if the spells normally do not affect creatures of the familiar’s type (magical beast).
+: //[[# empathic-link]]Empathic Link [[[ability-types#supernatural-abilities|(Su)]]]// : The master has an empathic link with his familiar to a distance of 1 mile. The master cannot see through the familiar’s eyes, but they can communicate empathically. Because of the limited nature of the link, only general emotions can be communicated. As a result, the master has the same connection to an item or place that his familiar does.
+: //[[# deliver-touch-spells]]Deliver Touch Spells [[[ability-types#supernatural-abilities|(Su)]]]// : If the master is 3rd level or higher, a familiar can deliver touch spells for him. If the master and the familiar are in contact at the time the master casts a touch spell, he can designate his familiar as the “toucher.” The familiar can then deliver the touch spell just as the master would. As usual, if the master casts another spell before the touch is delivered, the touch spell dissipates. 
+: //[[# speak-with-master]]Speak with Master [[[ability-types#extraordinary-abilities|(Ex)]]]// : If the master is 5th level or higher, a familiar and the master can communicate verbally as if they were using a common language. Other creatures do not understand the communication without magical help. 
+: //[[# speak-with-animals-of-its-kind]]Speak with Animals of its Kind [[[ability-types#extraordinary-abilities|(Ex)]]]// : If the master is 7th level or higher, a familiar can communicate with animals of approximately the same kind as itself (including dire varieties): bats with bats, rats with rodents, cats with felines, hawks and owls and ravens with birds, lizards and snakes with reptiles, toads with amphibians, weasels with ermines and minks. Such communication is limited by the intelligence of the conversing creatures.
+: //[[# spell-resistance]]Spell Resistance [[[ability-types#extraordinary-abilities|(Ex)]]]// : If the master is 11th level or higher, a familiar gains spell resistance equal to the master’s level +5. To affect the familiar with a spell, another spellcaster must get a result on a caster level check (1d20 + caster level) that equals or exceeds the familiar’s spell resistance. 
+: //[[# scry-on-familiar]]Scry on Familiar [[[ability-types#spell-like-abilities|(Sp)]]]// : If the master is 13th level or higher, he may scry on his familiar (as if casting the scrying spell) once per day.
 
 ++ Arcane Spells and Armor
 Armor restricts the complicated gestures that a wizard or sorcerer must make while casting any spell that has a somatic component. The armor and shield descriptions list the arcane spell failure chance for different armors and shields.
