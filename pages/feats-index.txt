@@ -61,7 +61,7 @@ parent:main
 ||||||||[[[feats#extra-ki|Extra Ki]]]|| Ki pool class feature|| Increase your ki pool by 2 points||
 ||||||||[[[feats#extra-lay-on-hands|Extra Lay on Hands]]]|| Lay on hands class feature|| Use lay on hands two additional times per day||
 ||||||||[[[feats#extra-rage|Extra Rage]]]|| Rage class feature|| Gain 6 rage points||
-||||||||[[[feats#extra-turning|Extra Turning]]]|| [[[cleric#channel-energyChannel|Channel energy]]] class feature|| Channel energy two additional times per day||
+||||||||[[[feats#extra-turning|Extra Turning]]]|| [[[cleric#channel-energy|Channel energy]]] class feature|| Channel energy two additional times per day||
 ||||||||[[[feats#fleet|Fleet]]]|| — ||Your base speed increases by 5 feet||
 ||||||||[[[feats#great-fortitude|Great Fortitude]]]|| —|| +2 on Fortitude saves||
 || ||||||[[[feats#improved-greater-fortitude|Improved Greater Fortitude]]]|| [[[feats#great-fortitude|Great Fortitude]]]|| You may re-roll a fortitude save||
