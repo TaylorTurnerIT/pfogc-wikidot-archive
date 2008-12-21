@@ -171,6 +171,7 @@ parent:main
 * [[[goods-and-services#thieves-tools-masterwork|Thieve's Tools, Masterwork]]]
 * [[[goods-and-services#tool-masterwork|Tool, Masterwork]]]
 * [[[goods-and-services#water-clock|Water Clock]]]
+----
 * [[[goods-and-services#artisans-outfit|Artisan's Outfit]]]
 * [[[goods-and-services#clerics-vestments|Cleric's Vestments]]]
 * [[[goods-and-services#cold-weather-outfit|Cold Weather Outfit]]]
@@ -182,6 +183,7 @@ parent:main
 * [[[goods-and-services#peasants-outfit|Peasant's Outfit]]]
 * [[[goods-and-services#royal-outfit|Royal Outfit]]]
 * [[[goods-and-services#scholars-outfit|Scholar's Outfit]]]
+----
 * [[[goods-and-services#inn|Inn]]]
 * [[[goods-and-services#meals|Meals]]]
 * [[[goods-and-services#barding-medium-creature-and-large-creature|Barding, Medium Creature and Large Creature]]]
