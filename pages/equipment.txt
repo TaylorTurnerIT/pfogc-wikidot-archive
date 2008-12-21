@@ -155,6 +155,7 @@ parent:main
 * [[[goods-and-services#tanglefoot-bag|Tanglefoot Bag]]]
 * [[[goods-and-services#thunderstone|Thunderstone]]]
 * [[[goods-and-services#tindertwig|Tindertwig]]]
+----
 * [[[goods-and-services#alchemists-lab|Alchemists Lab]]]
 * [[[goods-and-services#artisans-tools|Artisan's Tools]]]
 * [[[goods-and-services#artisans-tools-masterwork|Artisan's Tools,Masterwork]]]
@@ -186,6 +187,7 @@ parent:main
 ----
 * [[[goods-and-services#inn|Inn]]]
 * [[[goods-and-services#meals|Meals]]]
+----
 * [[[goods-and-services#barding-medium-creature-and-large-creature|Barding, Medium Creature and Large Creature]]]
 * [[[goods-and-services#dog-riding|Dog, Riding]]]
 * [[[goods-and-services#donkey-or-mule|Donkey or Mule]]]
@@ -194,6 +196,7 @@ parent:main
 * [[[goods-and-services#saddle-exotic|Saddle, Exotic]]]
 * [[[goods-and-services#saddle-military|Saddle, Military]]]
 * [[[goods-and-services#saddle-pack|Saddle, Pack]]]
+----
 * [[[goods-and-services#carriage|Carriage]]]
 * [[[goods-and-services#galley|Galley]]]
 * [[[goods-and-services#keelboat|Keelboat]]]
