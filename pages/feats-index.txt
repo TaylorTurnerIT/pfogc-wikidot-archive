@@ -61,7 +61,7 @@ parent:main
 ||||||||[[[feats#extra-ki|Extra Ki]]]|| Ki pool class feature|| Increase your ki pool by 2 points||
 ||||||||[[[feats#extra-lay-on-hands|Extra Lay on Hands]]]|| Lay on hands class feature|| Use lay on hands two additional times per day||
 ||||||||[[[feats#extra-rage|Extra Rage]]]|| Rage class feature|| Gain 6 rage points||
-||||||||[[[feats#extra-turning|Extra Turning]]]|| [[[cleric#channel-energy|Channel energy]]] class feature|| Channel energy two additional times per day||
+||||||||[[[feats#extra-turning|Extra Turning]]]|| [[[combat#channel-energy|Channel energy]]] class feature|| Channel energy two additional times per day||
 ||||||||[[[feats#fleet|Fleet]]]|| — ||Your base speed increases by 5 feet||
 ||||||||[[[feats#great-fortitude|Great Fortitude]]]|| —|| +2 on Fortitude saves||
 || ||||||[[[feats#improved-greater-fortitude|Improved Greater Fortitude]]]|| [[[feats#great-fortitude|Great Fortitude]]]|| You may re-roll a fortitude save||
@@ -69,7 +69,7 @@ parent:main
 ||||||||[[[feats#improved-critical|Improved Critical]]]^^[#combat-feat-footnote 1]^^|| Proficiency with weapon, base attack bonus +8|| Double the threat range of one weapon||
 ||||||||[[[feats#improved-familiar|Improved Familiar]]]|| Ability to acquire a familiar, see feat|| Gain a more powerful familiar||
 ||||||||[[[feats#improved-initiative|Improved Initiative]]]^^[#combat-feat-footnote 1]^^|| —|| +4 bonus on initiative checks||
-||||||||[[[feats#improved-turning|Improved Turning]]]|| [[[cleric#channel-energy|Channel energy]]] class feature|| +2 bonus on channel energy DC||
+||||||||[[[feats#improved-turning|Improved Turning]]]|| [[[combat#channel-energy|Channel energy]]] class feature|| +2 bonus on channel energy DC||
 ||||||||[[[feats#improved-unarmed-strike|Improved Unarmed Strike]]]^^[#combat-feat-footnote 1]^^|| —|| Always considered armed||
 || ||||||[[[feats#deflect-arrows|Deflect Arrows]]]^^[#combat-feat-footnote 1]^^|| Dex 13, [[[feats#improved-unarmed-strike|Improved Unarmed Strike]]]|| Avoid one ranged attack per round||
 || || ||||[[[feats#snatch-arrows|Snatch Arrows]]]^^[#combat-feat-footnote 1]^^|| Dex 15, [[[feats#deflect-arrows|Deflect Arrows]]]|| Catch one ranged attack per round||
@@ -123,7 +123,7 @@ parent:main
 ||||||||[[[feats#rapid-reload|Rapid Reload]]]^^[#combat-feat-footnote 1]^^|| —|| Reload crossbow quickly||
 ||||||||[[[feats#razor-sharp-chair-leg|Razor Sharp Chair Leg]]]^^[#combat-feat-footnote 1]^^|| [[[feats#caught-off-guard|Caught Off Guard]]] or [[[feats#throw-anything|Throw Anything]]], base attack bonus +8|| Make an improvised weapon deadly||
 ||||||||[[[feats#run|Run]]]|| —|| Run at 5 times your normal speed||
-||||||||[[[feats#selective-channeling|Selective Channeling]]]|| Cha 13, [[[cleric#channel-energy|channel energy]]] class feature|| Choose who to affect with channel energy||
+||||||||[[[feats#selective-channeling|Selective Channeling]]]|| Cha 13, [[[combat#channel-energy|channel energy]]] class feature|| Choose who to affect with channel energy||
 ||||||||[[[feats#self-sufficient|Self-Sufficient]]]|| —|| +2 bonus on [[[skills#heal|Heal]]] and [[[skills#survival|Survival]]] checks||
 ||||||||[[[feats#shield-proficiency|Shield Proficiency]]]|| —|| No penalties on attack rolls when using a shield||
 || ||||||[[[feats#shield-focus|Shield Focus]]]^^[#combat-feat-footnote 1]^^|| [[[feats#shield-proficiency|Shield Proficiency]]], base attack bonus +1||+1 to Shield AC||
@@ -146,7 +146,7 @@ parent:main
 ||||||||[[[feats#strike-back|Strike Back]]]^^[#combat-feat-footnote 1]^^||  Base attack bonus +11||Strike at foes who have reach||
 ||||||||[[[feats#throw-anything|Throw Anything]]]^^[#combat-feat-footnote 1]^^|| —|| No penalties for improvised ranged weapons||
 ||||||||[[[feats#toughness|Toughness]]]|| —|| +3 hit points, +1 per Hit Die||
-||||||||[[[feats#turning-smite|Turning Smite]]]|| [[[cleric#channel-energy|Channel energy]]] class feature|| Add a turning attempt to your attack||
+||||||||[[[feats#turning-smite|Turning Smite]]]|| [[[combat#channel-energy|Channel energy]]] class feature|| Add a turning attempt to your attack||
 ||||||||[[[feats#two-weapon-fighting|Two-Weapon Fighting]]]^^[#combat-feat-footnote 1]^^|| Dex 15|| Reduce two-weapon fighting penalties to –2||
 || ||||||[[[feats#double-slice|Double Slice]]]^^[#combat-feat-footnote 1]^^|| [[[feats#two-weapon-fighting|Two-Weapon Fighting]]]|| +2 bonus on attacks made with your off-hand||
 || || ||||[[[feats#two-weapon-rend|Two-Weapon Rend]]]^^[#combat-feat-footnote 1]^^|| [[[feats#double-slice|Double Slice]]], [[[feats#improved-two-weapon-fighting|Improved Two-Weapon Fighting]]], base attack bonus +11|| Rend a foe hit by both your weapons||
