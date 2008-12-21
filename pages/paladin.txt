@@ -1,7 +1,7 @@
 title:Paladin
 parent:classes
-++ Table 4-9: Paladin
 [[div style="float:right; width: 70%; padding: 0 2%"]]
+++ Table 4-9: Paladin
 ||~ ||~ Base Attack||~ Fort||~ Ref||~ Will||~ ||||||||~ Spells Per Day||
 ||~ Level||~ Bonus||~ Save||~ Save||~ Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||
 ||1st||+1||+2||+0||+0||[#aura-of-good Aura of good], [#detect-evil detect evil], [#smite-evil smite evil] 1/day||—||—||—||—||
