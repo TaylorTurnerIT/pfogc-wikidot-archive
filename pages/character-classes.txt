@@ -3,12 +3,12 @@ parent:classes
 ++++ Character Classes
 [[[Barbarian]]]
 [[[Bard]]]
-[[[Cleric]]], ^^[[[spell-lists#domains| Domains]]]^^
+[[[Cleric]]] ^^[[[spell-lists#domains| Domains]]]^^
 [[[Druid]]]
 [[[Fighter]]]
 [[[Monk]]]
 [[[Paladin]]]
 [[[Ranger]]]
 [[[Rogue]]]
-[[[Sorcerer]]], [[[Bloodlines]]]
-[[[Wizard]]], [[[spell-lists#arcane-schools|Arcane Schools]]]
+[[[Sorcerer]]], ^^[[[Bloodlines]]]^^
+[[[Wizard]]], ^^[[[spell-lists#arcane-schools|Arcane Schools]]]^^
