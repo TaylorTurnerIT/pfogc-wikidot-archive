@@ -3,7 +3,7 @@ parent:classes
 ++++ Character Classes
 [[[Barbarian]]]
 [[[Bard]]]
-[[[Cleric]]], [[size 80%]][[[spell-lists#domains| Domains]]][[/size]]
+[[[Cleric]]], ^^[[[spell-lists#domains| Domains]]]^^
 [[[Druid]]]
 [[[Fighter]]]
 [[[Monk]]]
