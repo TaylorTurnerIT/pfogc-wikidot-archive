@@ -105,7 +105,7 @@ Your celestial heritage grants you a great many powers, but they come at a price
 Your family is destined for greatness in some way. Your birth could have been foretold in prophecy, or perhaps it occurred during an especially auspicious event, such as a solar eclipse. Regardless of your bloodline’s origin, you have a great future ahead of you.
 
 +++ Class Skill
-Knowledge (history).
+[[[knowledge|Knowledge (history)]]].
 
 +++ Bonus Spells
 [[[spells#alarm|alarm]]] (3rd), [[[spells#blur|blur]]] (5th), [[[spells#protection-from-energy|protection from energy]]] (7th), [[[spells#freedom-of-movement|freedom of movement]]] (9th), [[[spells#break-enchantment|break enchantment]]] (11th), [[[spells#mislead|mislead]]] (13th), [[[spells#spell-turning|spell turning]]] (15th), [[[spells#moment-of-prescience|moment of prescience]]] (17th), [[[spells#foresight|foresight]]] (19th).
@@ -146,7 +146,7 @@ At some point in your family’s history, a dragon interbred with your bloodline
 [[[Perception]]].
 
 +++ Bonus Spells
-mage armor (3rd), resist energy (5th), fly (7th), fear (9th), spell resistance (11th), form of the dragon I (13th), form of the dragon II (15th), form of the dragon III (17th), wish (19th).
+[[[spells#mage-armor|mage armor]]] (3rd), [[[spells#resist-energy|resist energy]]] (5th), [[[spells#fly|fly]]] (7th), [[[spells#fear|fear]]] (9th), [[[spells#spell-resistance|spell resistance]]] (11th), [[[spells#form-of-the-dragon-i|form of the dragon I]]] (13th), [[[spells#form-of-the-dragon-ii|form of the dragon II]]](15th), [[[spells#form-of-the-dragon-iii|form of the dragon III]]](17th), wish (19th).
 
 +++ Bonus Feats
 Blind-Fight, Great Fortitude, Improved Initiative, Power Attack, Quicken Spell, Skill Focus (Fly), Skill Focus (Knowledge [arcana]), Toughness.
