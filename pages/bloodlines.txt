@@ -1,4 +1,5 @@
 title:Sorcerer Bloodlines
+parent:sorcerer
 The following bloodlines represent only some of the possible sources of power that a sorcerer can draw upon. Unless otherwise noted, most sorcerers are assumed to have the arcane bloodline.
 
 ----
