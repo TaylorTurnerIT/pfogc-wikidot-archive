@@ -11,7 +11,7 @@ There is a taint in your blood, one that is alien and bizarre. You tend to think
 [[[Knowledge |Knowledge (dungeoneering)]]].
 
 +++ Bonus Spells
-[[[spells#enlarge-person|enlarge person]]] (3rd), [[[spells#see-invisibility|see invisibility]]](5th), [[[spells#tongues|tongues]]] (7th), spells#black-tentacles|black tentacles]]] (9th), [[[spells#feeblemind|feeblemind]]] (11th), [[[spells#veil|veil]]] (13th), [[[spells#plane-shift|plane shift]]] (15th), [[[spells#mind-blank|mind blank]]](17th), [[[spells#shapechange|shapechange]]] (19th).
+[[[spells#enlarge-person|enlarge person]]] (3rd), [[[spells#see-invisibility|see invisibility]]](5th), [[[spells#tongues|tongues]]] (7th), [[[spells#black-tentacles|black tentacles]]] (9th), [[[spells#feeblemind|feeblemind]]] (11th), [[[spells#veil|veil]]] (13th), [[[spells#plane-shift|plane shift]]] (15th), [[[spells#mind-blank|mind blank]]](17th), [[[spells#shapechange|shapechange]]] (19th).
 
 +++ Bonus Feats
 Combat Casting, Improved Disarm, Improved Grapple, Improved Initiative, Improved Unarmed Strike, Iron Will, Silent Spell, Skill Focus (Knowledge [dungeoneering]).
