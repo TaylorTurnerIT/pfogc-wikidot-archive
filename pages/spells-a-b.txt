@@ -8,11 +8,11 @@ title:Spells A B
 **Range:** long (400 ft. + 40 ft./level) 
 **Effect:** one arrow of acid 
 **Duration:** 1 round + 1 round per three levels 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none; **Spell Resistance:** no 
+
 A magical arrow of acid springs from your hand and speeds to its target. You must succeed on a ranged touch attack to hit your target.
 
 The arrow deals 2d4 points of acid damage with no splash damage. For every three caster levels you possess (to a maximum of 6 additional rounds at 18th level), the acid, unless somehow neutralized, lasts for another round, dealing another 2d4 points of damage in that round.
-
 
 ----
 ++ [[# acid-fog]]Acid Fog
@@ -24,7 +24,8 @@ The arrow deals 2d4 points of acid damage with no splash damage. For every three
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** fog spreads in 20-ft. radius, 20 ft. high 
 **Duration:** 1 round/level 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none; **Spell Resistance:** no 
+
 Acid fog creates a billowing mass of misty vapors similar to that produced by a solid fog spell. In addition to slowing creatures down and obscuring sight, this spell’s vapors are highly acidic. Each round on your turn, starting when you cast the spell, the fog deals 2d6 points of acid damage to each creature and object within it.
 
 
@@ -38,7 +39,8 @@ Acid fog creates a billowing mass of misty vapors similar to that produced by a 
 **Range:** touch 
 **Target:**living creature touched 
 **Duration:** 1 min./level 
-**Saving Throw:** none; Spell Resistance yes (harmless) 
+**Saving Throw:** none; **Spell Resistance:** yes (harmless) 
+
 Aid grants the target a +1 morale bonus on attack rolls and saves against fear effects, plus temporary hit points equal to 1d8 + caster level (to a maximum of 1d8+10 temporary hit points at caster level 10th).
 
 
@@ -52,7 +54,8 @@ Aid grants the target a +1 morale bonus on attack rolls and saves against fear e
 **Range:** touch 
 **Target:**creature (Gargantuan or smaller) touched 
 **Duration:** 10 min./level 
-**Saving Throw:** none; Spell Resistance yes (harmless) 
+**Saving Throw:** none; **Spell Resistance:** yes (harmless) 
+
 The subject can tread on air as if walking on solid ground. Moving upward is similar to walking up a hill. The maximum upward or downward angle possible is 45 degrees, at a rate equal to one-half the air walker’s normal speed.
 
 A strong wind (21+ mph) can push the subject along or hold it back.
@@ -61,8 +64,7 @@ At the end of its turn each round, the wind blows the air walker 5 feet for each
 
 Should the spell duration expire while the subject is still aloft, the magic fails slowly. The subject floats downward 60 feet per round for 1d6 rounds. If it reaches the ground in that amount of time, it lands safely. If not, it falls the rest of the distance, taking 1d6 points of damage per 10 feet of fall. Since dispelling a spell effectively ends it, the subject also descends in this way if the air walk spell is dispelled, but not if it is negated by an antimagic field.
 
-You can cast air walk on a specially trained mount so it can be ridden through the air. You can train a mount to move with the aid of air walk (counts as a trick; see Handle Animal skill) with one week of work and a 
-DC 25 Handle Animal check.
+You can cast air walk on a specially trained mount so it can be ridden through the air. You can train a mount to move with the aid of air walk (counts as a trick; see Handle Animal skill) with one week of work and a DC 25 Handle Animal check.
 
 
 ----
@@ -75,7 +77,8 @@ DC 25 Handle Animal check.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Area:** 20-ft.-radius emanation centered on a point in space 
 **Duration:** 2 hours/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none; **Spell Resistance:** no 
+
 Alarm sounds a mental or audible alarm each time a creature of Tiny or larger size enters the warded area or touches it. A creature that speaks the password (determined by you at the time of casting) does not set off the alarm. You decide at the time of casting whether the alarm will be mental or audible.
 
 Mental Alarm A mental alarm alerts you (and only you) so long as you remain within 1 mile of the warded area. You note a single mental “ping” that awakens you from normal sleep but does not otherwise disturb concentration. A silence spell has no effect on a mental alarm.
@@ -99,7 +102,8 @@ Alarm can be made permanent with a permanency spell.
 **Range:** touch 
 **Target:**living creature touched 
 **Duration:** 1 min/level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless); **Spell Resistance:** yes (harmless) 
+
 Align fang makes one natural weapon of the subject good, evil, lawful, or chaotic, as you choose. A natural weapon that is aligned can bypass the damage reduction of certain creatures. This spell has no effect on a natural weapon that already has an alignment.
 
 When you make a natural weapon good, evil, lawful, or chaotic, align fang is a good, evil, lawful, or chaotic spell, respectively.
@@ -115,8 +119,8 @@ When you make a natural weapon good, evil, lawful, or chaotic, align fang is a g
 **Range:** touch 
 **Target:**weapon touched or fifty projectiles (all of which must be in contact with each other at the time of casting) 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless, object); Spell Resistance yes (harmless, object) 
-DEScription 
+**Saving Throw:** Will negates (harmless, object); **Spell Resistance:** yes (harmless, object) 
+ 
 Align weapon makes a weapon good, evil, lawful, or chaotic, as you choose. A weapon that is aligned can bypass the damage reduction of certain creatures. This spell has no effect on a weapon that already has an alignment.
 
 You can’t cast this spell on a natural weapon, such as an unarmed strike.
@@ -134,8 +138,8 @@ When you make a weapon good, evil, lawful, or chaotic, align weapon is a good, e
 **Range:** personal 
 **Target:**you 
 **Duration:** 1 min/level (D) 
-When you cast this spell, you can assume the form of any Small or 
-Medium creature of the humanoid type. If the form you assume has any of the following abilities, you gain the listed ability: swim 30 feet, darkvision 60 feet, low-light vision, and scent.
+
+When you cast this spell, you can assume the form of any Small or Medium creature of the humanoid type. If the form you assume has any of the following abilities, you gain the listed ability: swim 30 feet, darkvision 60 feet, low-light vision, and scent.
 
 Small creature: If the form you take is that of a Small humanoid, you gain a +2 enhancement bonus to your Dexterity.
 
@@ -152,7 +156,8 @@ Medium creature: If the form you take is that of a Medium humanoid, you gain a +
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets one object or creature per caster level 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** none or Will negates, see text; Spell Resistance no 
+**Saving Throw:** none or Will negates, see text; **Spell Resistance:** no 
+
 You discern all spells and magical properties present in a number of creatures or objects. Each round, you may examine a single creature or object that you can see as a free action. In the case of a magic item, you learn its functions, how to activate its functions (if appropriate), and how many charges are left (if it uses charges). In the case of an object or creature with active spells cast upon it, you learn each spell, its effect, and its caster level.
 
 An attended object may attempt a Will save to resist this effect if its holder so desires. If the save succeeds, you learn nothing about the object except what you can discern by looking at it. An object that makes its save cannot be affected by any other analyze dweomer spells for 24 hours.
@@ -170,7 +175,8 @@ Analyze dweomer does not function when used on an artifact.
 **Range:** medium (100 ft. + 10 ft./level) 
 **Target:**one animal (Gargantuan or smaller) 
 **Duration:** 1 min/level 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates; **Spell Resistance:** yes 
+
 The target animal grows to twice its normal size and eight times its normal weight. This alteration changes the animal’s size category to the next largest, grants it a +8 size bonus to Strength and a +4 size bonus to Constitution (and thus an extra 2 hit points per HD), and imposes a –2 size penalty to Dexterity. The creature’s existing natural armor bonus increases by 2. The size change also affects the animal’s modifier to AC and attack rolls and its base damage. The animal’s space and reach change as appropriate to the new size, but its speed does not change.
 
 If insufficient room is available for the desired growth, the creature attains the maximum possible size and may make a Strength check (using its increased Strength) to burst any enclosures in the process. If it fails, it is constrained without harm by the materials enclosing it—the spell cannot be used to crush a creature by increasing its size.
@@ -194,7 +200,8 @@ Multiple magical effects that increase size do not stack.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:**one Tiny animal 
 **Duration:** 1 day/level 
-**Saving Throw:** none; see text; Spell Resistance yes 
+**Saving Throw:** none; see text; **Spell Resistance:** yes 
+
 You compel a Tiny animal to go to a spot you designate. The most common use for this spell is to get an animal to carry a message to your allies. The animal cannot be one tamed or trained by someone else, including such creatures as familiars and animal companions.
 
 Using some type of food desirable to the animal as a lure, you call the animal to you. It advances and awaits your bidding. You can mentally impress on the animal a certain place well known to you or an obvious landmark. The directions must be simple, because the animal depends on your knowledge and can’t find a destination on its own. You can attach some small item or note to the messenger. The animal then goes to the designated location and waits there until the duration of the spell expires, whereupon it resumes its normal activities.
@@ -213,7 +220,8 @@ During this period of waiting, the messenger allows others to approach it and re
 Targets up to one willing creature per level, all within 30 ft. of each other.
 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** none, see text; Spell Resistance yes (harmless) 
+**Saving Throw:** none, see text; **Spell Resistance:** yes (harmless) 
+
 As beast shape III, except you change the form of up to one willing creature per caster level into an animal of your choice; the spell has no effect on unwilling creatures. All creatures must take the same kind of animal form. Recipients remain in the animal form until the spell expires or until you dismiss it for all recipients. In addition, an individual subject may choose to resume its normal form as a full-round action; doing so ends the spell for that subject alone.
 
 
@@ -227,7 +235,8 @@ As beast shape III, except you change the form of up to one willing creature per
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets animals or magical beasts with Intelligence 1 or 2 
 **Duration:** concentration 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
+**Saving Throw:** Will negates; see text; **Spell Resistance:** yes 
+
 Your swaying motions and music (or singing, or chanting) compel animals and magical beasts to do nothing but watch you. Only a creature with an Intelligence score of 1 or 2 can be fascinated by this spell. Roll 2d6 to determine the total number of HD worth of creatures that you fascinate. The closest targets are selected first until no more targets within range can be affected.
 
 A magical beast, a dire animal, or an animal trained to attack or guard is allowed a saving throw; an animal not trained to attack or guard is not.
@@ -243,7 +252,8 @@ A magical beast, a dire animal, or an animal trained to attack or guard is allow
 **Range:** touch 
 Targets one or more corpses touched 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none; **Spell Resistance:** no 
+
 This spell turns the bones or bodies of dead creatures into undead skeletons or zombies that follow your spoken commands.
 
 The undead can follow you, or they can remain in an area and attack any creature (or just a specific kind of creature) entering the place. They remain animated until they are destroyed. A destroyed skeleton or zombie can’t be animated again.
@@ -269,6 +279,7 @@ The corpse must be that of a creature with a true anatomy.
 **Duration:** 1 round/level 
 **Saving Throw:** none
 **Spell Resistance:** no 
+
 You imbue inanimate objects with mobility and a semblance of life. Each such animated object then immediately attacks whomever or whatever you initially designate. 
 
 An animated object can be of any nonmagical material. 
@@ -290,7 +301,8 @@ Animate objects can be made permanent with a permanency spell.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets one Large plant per three caster levels or all plants within range; see text 
 **Duration:** 1 round/level or 1 hour/level; see text 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none; **Spell Resistance:** no 
+
 You imbue inanimate plants with mobility and a semblance of life. Each animated plant then immediately attacks whomever or whatever you initially designate as though it were an animated object of the appropriate size category. You may animate one Large or smaller plant, or an equivalent number of larger plants, per three caster levels. A Huge plant counts as two Large or smaller plants, a Gargantuan plant as four, and a Colossal plant as eight. You can change the designated target or targets as a move action, as if directing an active spell.
 
 Use the statistics for animated objects, except that plants smaller than Large usually don’t have hardness.
@@ -312,6 +324,7 @@ This effect lasts 1 hour per caster level.
 **Duration:** 1 round/level 
 **Saving Throw:** none
 **Spell Resistance:** no 
+
 You can animate a nonliving ropelike object. The maximum length assumes a rope with a 1-inch diameter. 
 
 Reduce the maximum length by 50% for every additional inch of thickness, and increase it by 50% for each reduction of the rope’s diameter by half. 
@@ -340,7 +353,8 @@ The spell cannot affect objects carried or worn by a creature.
 
 **Area:** 10-ft.-radius emanation, centered on you 
 **Duration:** 10 min./level (D) 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none; **Spell Resistance:** yes 
+
 You bring into being a mobile, hemispherical energy field that prevents the entrance of most types of living creatures.
 
 The effect hedges out animals, aberrations, dragons, fey, giants, humanoids, magical beasts, monstrous humanoids, oozes, plants, and vermin, but not constructs, elementals, outsiders, or undead.
@@ -359,6 +373,7 @@ This spell may be used only defensively, not aggressively. Forcing an abjuration
 **Duration:** 10 min./level (D) 
 **Saving Throw:** none
 **Spell Resistance:** see text 
+
 An invisible barrier surrounds you and moves with you. The space within this barrier is impervious to most magical effects, including spells, spell-like abilities, and supernatural abilities. 
 
 Likewise, it prevents the functioning of any magic items or spells within its confines. 
@@ -385,6 +400,7 @@ Should a creature be larger than the area enclosed by the barrier, any part of i
 **Duration:** 2 hours/level (D) 
 **Saving Throw:** Will partial
 **Spell Resistance:** yes 
+
 You cause an object or location to emanate magical vibrations that repel either a specific kind of intelligent creature or creatures of a particular alignment, as defined by you. The kind of creature to be affected must be named specifically. A creature subtype is not specific enough. Likewise, the specific alignment to be repelled must be named. 
 
 Creatures of the designated kind or alignment feel an urge to leave the area or to avoid the affected item. 
@@ -405,7 +421,8 @@ Antipathy counters and dispels sympathy.
 
 **Area:** 10-ft.-radius emanation, centered on you 
 **Duration:** 10 min./level (D) 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none; **Spell Resistance:** yes 
+
 The antiplant shell spell creates an invisible, mobile barrier that keeps all creatures within the shell protected from attacks by plant creatures or animated plants. As with many abjuration spells, forcing the barrier against creatures that the spell keeps at bay strains and collapses the field.
 
 
@@ -419,7 +436,8 @@ The antiplant shell spell creates an invisible, mobile barrier that keeps all cr
 **Range:** unlimited 
 **Effect:** magical sensor 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none; **Spell Resistance:** no 
+
 You create an invisible magical sensor that sends you visual information.
 
 You can create the arcane eye at any point you can see, but it can then travel outside your line of sight without hindrance. An arcane eye travels at 30 feet per round (300 feet per minute) if viewing an area ahead as a human would (primarily looking at the floor) or 10 feet per round (100 feet per minute) if examining the ceiling and walls as well as the floor ahead. It sees exactly as you would see if you were there.
@@ -439,7 +457,8 @@ You must concentrate to use an arcane eye. If you do not concentrate, the eye is
 **Range:** touch 
 **Target:**door, chest, or portal touched, up to 30 sq. ft./level in size 
 **Duration:** permanent 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none; **Spell Resistance:** no 
+
 An arcane lock spell cast upon a door, chest, or portal magically locks it. You can freely pass your own arcane lock without affecting it. If the locked object has a lock, the DC to open that lock increases by 10 while it remains attached to the object. If the object does not have a lock, this spell creates one that can only be opened with a DC 20 Disable Device skill check. A door or object secured with this spell can be opened only by breaking in or with a successful dispel magic or knock spell. Add 10 to the normal DC to break open a door or portal affected by this spell. A knock spell does not remove an arcane lock; it only suppresses the effect for 10 minutes.
 
 
@@ -451,11 +470,10 @@ An arcane lock spell cast upon a door, chest, or portal magically locks it. You 
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 **Range:** 0 ft.
-
 **Effect:** one personal rune or mark, all of which must fit within 1 sq. ft.
-
 **Duration:** permanent 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none; **Spell Resistance:** no 
+
 This spell allows you to inscribe your personal rune or mark, which can consist of no more than six characters. The writing can be visible or invisible. An arcane mark spell enables you to etch the rune upon any substance without harm to the material upon which it is placed. If an invisible mark is made, a detect magic spell causes it to glow and be visible, though not necessarily understandable.
 
 See invisibility, true seeing, a gem of seeing, or a robe of eyes likewise allows the user to see an invisible arcane mark. A read magic spell reveals the words, if any. The mark cannot be dispelled, but it can be removed by the caster or by an erase spell.
@@ -475,6 +493,7 @@ Arcane mark must be cast on an object prior to casting instant summons on the sa
 **Range:** personal 
 **Target:**you 
 **Duration:** 1 min./level (D) 
+
 This spell makes your eyes glow blue and allows you to see magical auras within 120 feet of you. The effect is similar to that of a detect magic spell, but arcane sight does not require concentration and discerns aura location and power more quickly.
 
 You know the location and power of all magical auras within your sight. An aura’s power depends on a spell’s functioning level or an item’s caster level, as noted in the description of the detect magic spell. If the items or creatures bearing the auras are in line of sight, you can make 
@@ -491,6 +510,7 @@ Arcane sight can be made permanent with a permanency spell.
 
 **School:** divination
 **Level:** sorcerer/wizard 7 
+
 This spell functions like arcane sight, except that you automatically know which spells or magical effects are active upon any individual or object you see.
 
 Unlike arcane sight, this spell cannot be made permanent with a permanency spell.
@@ -507,6 +527,7 @@ Unlike arcane sight, this spell cannot be made permanent with a permanency spell
 **Duration:** see text 
 **Saving Throw:** none
 **Spell Resistance:** yes 
+
 By freeing your spirit from your physical body, this spell allows you to project an astral body onto another plane altogether. 
 
 You can bring the astral forms of other willing creatures with you, provided that these subjects are linked in a circle with you at the time of the casting. These fellow travelers are dependent upon you and must accompany you at all times. If something happens to you during the journey, your companions are stranded wherever you left them. 
@@ -535,6 +556,7 @@ You and your companions may travel through the Astral Plane indefinitely. Your b
 **Duration:** instantaneous 
 **Saving Throw:** none
 **Spell Resistance:** yes 
+
 This spell removes the burden of misdeeds from the subject. 
 
 The creature seeking atonement must be truly repentant and desirous of setting right its misdeeds. If the atoning creature committed the evil act unwittingly or under some form of compulsion, atonement operates normally at no cost to you.  However, in the case of a creature atoning for deliberate misdeeds, you must intercede with your deity (requiring you to expend 2,500 gp in rare incense and offerings). 
@@ -564,6 +586,7 @@ Note: Normally, changing alignment is up to the player. This use of atonement of
 **Range:** personal 
 **Target:**you 
 **Duration:** instantaneous 
+
 An augury can tell you whether a particular action will bring good or bad results for you in the immediate future.
 
 The base chance for receiving a meaningful reply is 70% + 1% per caster level, to a maximum of 90%; this roll is made secretly. A question may be so straightforward that a successful result is automatic, or so vague as to have no chance of success. If the augury succeeds, you get one of four results –Weal (if the action will probably bring good results). –Woe (for bad results). –Weal and woe (for both). –Nothing (for actions that don’t have especially good or bad results).
@@ -583,7 +606,8 @@ The augury can see into the future only about half an hour, so anything that mig
 **Range:** touch 
 **Target:**animal or tree touched 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates; **Spell Resistance:** yes 
+
 You awaken a tree or animal to humanlike sentience. To succeed, you must make a Will save (DC 10 + the animal’s current HD, or the HD the tree will have once awakened). The awakened animal or tree is friendly toward you. You have no special empathy or connection with a creature you awaken, although it serves you in specific tasks or endeavors if you communicate your desires to it. If you cast awaken again, any previously awakened creatures remain friendly to you, but they no longer undertake tasks for you unless it is in their best interests.
 
 An awakened tree has characteristics as if it were an animated object, except that it gains the plant type and its Intelligence, Wisdom, and Charisma scores are each 3d6. An awakened plant gains the ability to move its limbs, roots, vines, creepers, and so forth, and it has senses similar to a human’s.
@@ -592,8 +616,7 @@ An awakened animal gets 3d6 Intelligence, +1d3 Charisma, and +2 HD.
 
 Its type becomes magical beast (augmented animal). An awakened animal can’t serve as an animal companion, familiar, or special mount.
 
-An awakened tree or animal can speak one language that you know, plus one additional language that you know per point of Intelligence bonus (if any). This spell does not function on an animal or plant with an 
-Intelligence greater than 2.
+An awakened tree or animal can speak one language that you know, plus one additional language that you know per point of Intelligence bonus (if any). This spell does not function on an animal or plant with an Intelligence greater than 2.
 
 
 ----
@@ -606,12 +629,10 @@ Intelligence greater than 2.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:**one creature 
 **Duration:** permanent 
-**Saving Throw:**: Fortitude negates, Will partial, see text; Spell 
-Resistance: yes 
+**Saving Throw:**: Fortitude negates, Will partial, see text; **Spell Resistance:** yes 
 As beast shape III, except that you change the subject into a Small or smaller animal of no more than 1 HD. If the new form would prove fatal to the creature, such as an aquatic creature not in water, the subject gets a +4 bonus on the save.
 
-If the spell succeeds, the subject must also make a Will save. If this second save fails, the creature loses its extraordinary, supernatural, and spell-like abilities, loses its ability to cast spells (if it had the ability), and gains the alignment, special abilities, and Intelligence, Wisdom, and 
-Charisma scores of its new form in place of its own. It still retains its class and level (or HD), as well as all benefits deriving therefrom (such as base attack bonus, base save bonuses, and hit points). It retains any class features (other than spellcasting) that aren’t extraordinary, supernatural, or spell-like abilities.
+If the spell succeeds, the subject must also make a Will save. If this second save fails, the creature loses its extraordinary, supernatural, and spell-like abilities, loses its ability to cast spells (if it had the ability), and gains the alignment, special abilities, and Intelligence, Wisdom, and Charisma scores of its new form in place of its own. It still retains its class and level (or HD), as well as all benefits deriving therefrom (such as base attack bonus, base save bonuses, and hit points). It retains any class features (other than spellcasting) that aren’t extraordinary, supernatural, or spell-like abilities.
 
 Incorporeal or gaseous creatures are immune to baleful polymorph, and a creature with the shapechanger subtype can revert to its natural form as a standard action.
 
@@ -624,11 +645,10 @@ Incorporeal or gaseous creatures are immune to baleful polymorph, and a creature
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
 **Range:** 50 ft.
-
 **Area:** all enemies within 50 ft.
-
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates; **Spell Resistance:** yes 
+
 Bane fills your enemies with fear and doubt. Each affected creature takes a –1 penalty on attack rolls and a –1 penalty on saving throws against fear effects.
 
 Bane counters and dispels bless.
@@ -644,7 +664,8 @@ Bane counters and dispels bless.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets one or more extraplanar creatures, no two of which can be more than 30 ft. apart 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates; **Spell Resistance:** yes 
+
 A banishment spell is a more powerful version of the dismissal spell. It enables you to force extraplanar creatures out of your home plane. As many as 2 Hit Dice of creatures per caster level can be banished.
 
 You can improve the spell’s chance of success by presenting at least one object or substance that the target hates, fears, or otherwise opposes. For each such object or substance, you gain a +1 bonus on your caster level check to overcome the target’s spell resistance (if any), and the saving throw DC increases by 2.
@@ -662,7 +683,8 @@ Certain rare items might work twice as well as a normal item for the purpose of 
 **Range:** touch 
 **Target:**living creature touched 
 **Duration:** 10 min./level 
-**Saving Throw:** none; Spell Resistance yes (harmless) 
+**Saving Throw:** none; **Spell Resistance:** yes (harmless) 
+
 Barkskin toughens a creature’s skin. The effect grants a +2 enhancement bonus to the creature’s existing natural armor bonus. This enhancement bonus increases by 1 for every three caster levels above 3rd, to a maximum of +5 at caster level 12th.
 
 The enhancement bonus provided by barkskin stacks with the target’s natural armor bonus, but not with other enhancement bonuses to natural armor. A creature without natural armor has an effective natural armor bonus of +0.
@@ -678,7 +700,8 @@ The enhancement bonus provided by barkskin stacks with the target’s natural ar
 **Range:** touch 
 **Target:**creature touched 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes 
+**Saving Throw:** Will negates (harmless); **Spell Resistance:** yes 
+
 The affected creature gains greater vitality and stamina. The spell grants the subject a +4 enhancement bonus to Constitution, which adds the usual benefits to hit points, Fortitude saves, Constitution checks, and so forth.
 
 Hit points gained by a temporary increase in Constitution score are not temporary hit points. They go away when the subject’s Constitution drops back to normal. They are not lost first as temporary hit points are.
@@ -690,8 +713,10 @@ Hit points gained by a temporary increase in Constitution score are not temporar
 **School:** transmutation
 **Level:** cleric 6, druid 6, sorcerer/wizard 6 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Targets one creature/level, no two of which can be more than 30 ft. apart 
-Mass bear’s endurance works like bear ’s endurance, except that it affects multiple creatures.
+
+Targets one creature/level, no two of which can be more than 30 ft. apart.
+
+Mass bear’s endurance works like bear’s endurance, except that it affects multiple creatures.
 
 
 ----
@@ -704,8 +729,8 @@ Mass bear’s endurance works like bear ’s endurance, except that it affects m
 **Range:** personal 
 **Target:**you 
 **Duration:** 1 min/level (D) 
-When you cast this spell, you can assume the form of any Small or 
-Medium creature of the animal type. If the form you assume has any of the following abilities, you gain the listed ability: climb 30 feet, fly 30 feet (average maneuverability), swim 30 feet, darkvision 60 feet, lowlight vision, and scent.
+
+When you cast this spell, you can assume the form of any Small or Medium creature of the animal type. If the form you assume has any of the following abilities, you gain the listed ability: climb 30 feet, fly 30 feet (average maneuverability), swim 30 feet, darkvision 60 feet, lowlight vision, and scent.
 
 Small animal: If the form you take is that of a Small animal, you gain a +2 enhancement bonus to your Dexterity and a +1 natural armor bonus.
 
@@ -717,6 +742,7 @@ Medium animal: If the form you take is that of a Medium animal, you gain a +2 en
 
 **School:** transmutation (polymorph)
 **Level:** wizar./sorcerer 4 
+
 This spell functions as beast shape I, except that it also allows you to assume the form of a Tiny or Large creature of the animal type. If the form you assume has any of the following abilities, you gain the listed ability: climb 60 feet, fly 60 feet (good maneuverability), swim 60 feet, darkvision 60 feet, low-light vision, scent, improved grab, pounce, and trip.
 
 Tiny animal: If the form you take is that of a Tiny animal, you gain a +4 enhancement bonus to your Dexterity, a –2 penalty to your Strength, and a +1 natural armor bonus.
@@ -729,6 +755,7 @@ Large animal: If the form you take is that of a Large animal, you gain a +4 enha
 
 **School:** transmutation (polymorph)
 **Level:** wizar./sorcerer 5 
+
 This spell functions as beast shape II, except that it also allows you to assume the form of a Diminutive or Huge creature of the animal type.
 
 This spell also allows you to take on the form of a Small or Medium creature of the magical beast type. If the form you assume has any of the following abilities, you gain the listed ability: burrow 30 feet, climb 90 feet, fly 90 feet (good maneuverability), swim 90 feet, blindsense 30 feet, darkvision 60 feet, low-light vision, scent, constrict, ferocity, improved grab, jet, poison, pounce, rake, trample, trip, and web.
@@ -748,6 +775,7 @@ Medium magical beast: If the form you take is that of a Medium magical beast, yo
 
 **School:** transmutation (polymorph)
 **Level:** wizar./sorcerer 6 
+
 This spell functions as beast shape III except that it also allows you to assume the form of a Tiny or Large creature of the magical beast type. If the form you assume has any of the following abilities you gain the listed ability: burrow 60 feet, climb 90 feet, fly 120 feet (good maneuverability), swim 120 feet, blindsense 60 feet, darkvision 90 feet, low-light vision, scent, tremorsense 60 feet, breath weapon, constrict, ferocity, improved grab, jet, poison, pounce, rake, rend, roar, spikes, trample, trip, and web. If the creature has immunity or resistance to any elements, you gain resistance 20 to those elements. If the creature has vulnerability to an element, you gain that vulnerability.
 
 Tiny magical beast: If the form you take is that of a Tiny magical beast, you gain a –2 penalty to your Strength, a +8 enhancement bonus to your 
@@ -766,8 +794,8 @@ Large magical beast: If the form you take is that of a Large magical beast, you 
 **Range:** touch 
 **Target:**creature touched 
 **Duration:** permanent 
-**Saving Throw:** Will negates; Spell Resistance yes 
-Decription 
+**Saving Throw:** Will negates; **Spell Resistance:** yes 
+
 You place a curse on the subject. Choose one of the following three effects. • –6 decrease to an ability score (minimum 1). • –4 penalty on attack rolls, saves, ability checks, and skill checks. • Each turn, the target has a 50% chance to act normally; otherwise, it takes no action.
 
 You may also invent your own curse, but it should be no more powerful than those described above.
@@ -788,6 +816,7 @@ Bestow curse counters remove curse.
 **Duration:** see text (D) 
 **Saving Throw:** Will negates; see text
 **Spell Resistance:** yes 
+
 A binding spell creates a magical restraint to hold a creature. 
 
 The target gets an initial saving throw only if its Hit Dice equal at least one-half your caster level. 
@@ -812,9 +841,7 @@ Hedged Prison: The subject is transported to or otherwise brought within a confi
 
 Metamorphosis: The subject assumes gaseous form, except for its head or face. It is held harmless in a jar or other container, which may be transparent if you so choose. The creature remains aware of its surroundings and can speak, but it cannot leave the container, attack, or use any of its powers or abilities. The binding is permanent. The subject does not need to breathe, eat, or drink while metamorphosed, nor does it age. Reduce the save DC by 4. 
 
-Minimus Containment: The subject is shrunk to a height of 1 inch or even less and held within some gem, jar, or similar object. The binding is permanent. The subject does not need to breathe, eat, or drink while contained, nor does it age. 
-
-Reduce the save DC by 4. 
+Minimus Containment: The subject is shrunk to a height of 1 inch or even less and held within some gem, jar, or similar object. The binding is permanent. The subject does not need to breathe, eat, or drink while contained, nor does it age. Reduce the save DC by 4. 
 
 You can’t dispel a binding spell with dispel magic or a similar effect, though an antimagic field or Mage’s disjunction affects it normally. A bound extraplanar creature cannot be sent back to its home plane due to dismissal, banishment, or a similar effect. 
 
@@ -829,7 +856,8 @@ You can’t dispel a binding spell with dispel magic or a similar effect, though
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** 20-ft.-radius spread 
 **Duration:** 1 round/level (D) 
-**Saving Throw:**: none; Spell Resistance: no 
+**Saving Throw:**: none; **Spell Resistance:**: no 
+
 This spell causes a field of rubbery black tentacles to appear, burrowing up from the floor and reaching for any creature in the area.
 
 Every creature within the area of the spell is the target of a combat maneuver check made to grapple each round at the beginning of your turn, including the round that black tentacles is cast. Creatures that enter the area of effect are also automatically attacked. The tentacles do not provoke attacks of opportunity. When determining the tentacles’ combat maneuver bonus, the tentacles use your caster level as their base attack bonus and receive a +4 bonus due to their Strength and a +1 size bonus.
@@ -851,7 +879,8 @@ The tentacles created by this spell cannot be damaged, but they can be dispelled
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** wall of whirling blades up to 20 ft. long/level, or a ringed wall of whirling blades with a radius of up to 5 ft. per two levels; either form 20 ft. high 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** Reflex half or Reflex negates; see text; Spell Resistance yes 
+**Saving Throw:** Reflex half or Reflex negates; see text; **Spell Resistance:** yes 
+
 An immobile, vertical curtain of whirling blades shaped of pure force springs into existence. Any creature passing through the wall takes 1d6 points of damage per caster level (maximum 15d6), with a Reflex save for half damage.
 
 If you evoke the barrier so that it appears where creatures are, each creature takes damage as if passing through the wall. Each such creature can avoid the wall (ending up on the side of its choice) and thus take no damage by making a successful Reflex save.
@@ -871,6 +900,7 @@ A blade barrier provides cover (+4 bonus to AC, +2 bonus on Reflex saves) agains
 **Duration:** instantaneous 
 **Saving Throw:** Will partial
 **Spell Resistance:** yes 
+
 Any nonevil creature within the area of a blasphemy spell suffers the following ill effects. 
 
 ||~ HD||~ Effect ||
@@ -910,7 +940,8 @@ Creatures whose Hit Dice exceed your caster level are unaffected by blasphemy.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:**one living creature 
 **Duration:** instantaneous 
-**Saving Throw:**: Will negates; Spell Resistance: yes 
+**Saving Throw:**: Will negates; **Spell Resistance:**: yes 
+
 You cause a living creature that is below 0 hit points, but stabilized, to resume dying. Upon casting this spell, you target a living creature that has –1 or fewer hit points. That creature begins dying, taking 1 point of damage per round. The creature can be stabilized later normally. This spell causes a creature that is dying to take 1 point of damage.
 
 
@@ -922,10 +953,10 @@ You cause a living creature that is below 0 hit points, but stabilized, to resum
 **Casting Time:**  1 standard action 
 **Components:**  V, S, DF 
 **Range:** 50 ft.
-
 **Area:** The caster and all allies within a 50-ft. burst, centered on the caster 
 **Duration:** 1 min./level 
-**Saving Throw:** none; Spell Resistance yes (harmless) 
+**Saving Throw:** none; **Spell Resistance:** yes (harmless) 
+
 Bless fills your allies with courage. Each ally gains a +1 morale bonus on attack rolls and on saving throws against fear effects.
 
 Bless counters and dispels bane.
@@ -941,7 +972,8 @@ Bless counters and dispels bane.
 **Range:** touch 
 **Target:**flask of water touched 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates (object); Spell Resistance yes (object) 
+**Saving Throw:** Will negates (object); **Spell Resistance:** yes (object) 
+
 This transmutation imbues a flask (1 pint) of water with positive energy, turning it into holy water.
 
 
@@ -955,7 +987,8 @@ This transmutation imbues a flask (1 pint) of water with positive energy, turnin
 **Range:** touch 
 **Target:**weapon touched 
 **Duration:** 1 min./level 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none; **Spell Resistance:** no 
+
 This transmutation makes a weapon strike true against evil foes. The weapon is treated as having a +1 enhancement bonus for the purpose of bypassing the damage reduction of evil creatures or striking evil incorporeal creatures (though the spell doesn’t grant an actual enhancement bonus). The weapon also becomes good, which means it can bypass the damage reduction of certain creatures. (This effect overrides and suppresses any other alignment the weapon might have.) Individual arrows or bolts can be transmuted, but affected projectile weapons (such as bows) don’t confer the benefit to the projectiles they shoot.
 
 In addition, all critical hit rolls against evil foes are automatically successful, so every threat is a critical hit. This last effect does not apply to any weapon that already has a magical effect related to critical hits, such as a keen weapon or a vorpal sword.
@@ -971,6 +1004,7 @@ In addition, all critical hit rolls against evil foes are automatically successf
 **Duration:** instantaneous 
 **Saving Throw:** Fortitude half; see text
 **Spell Resistance:** yes 
+
 This spell withers a single plant of any size. An affected plant creature takes 1d6 points of damage per level (maximum 15d6) and may attempt a Fortitude saving throw for half damage. A plant that isn’t a creature doesn’t receive a save and immediately withers and dies. 
 
 This spell has no effect on the soil or surrounding plant life. 
@@ -986,7 +1020,8 @@ This spell has no effect on the soil or surrounding plant life.
 **Range:** medium (100 ft. + 10 ft./level) 
 **Target:**one living creature 
 **Duration:** permanent (D) 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates; **Spell Resistance:** yes 
+
 You call upon the powers of unlife to render the subject blinded or deafened, as you choose.
 
 
@@ -1000,11 +1035,10 @@ You call upon the powers of unlife to render the subject blinded or deafened, as
 **Range:** personal 
 **Target:**you 
 **Duration:** 1 round/level (D) 
-You “blink” quickly back and forth between the Material Plane and the 
-Ethereal Plane, and look as though you’re winking in and out of reality at random. Blink has several effects, as follows.
 
-Physical attacks against you have a 50% miss chance, and the Blind- 
-Fight feat doesn’t help opponents, since you’re ethereal and not merely invisible. If the attack is capable of striking ethereal creatures, the miss chance is only 20% (for concealment).
+You “blink” quickly back and forth between the Material Plane and the Ethereal Plane, and look as though you’re winking in and out of reality at random. Blink has several effects, as follows.
+
+Physical attacks against you have a 50% miss chance, and the Blind-Fight feat doesn’t help opponents, since you’re ethereal and not merely invisible. If the attack is capable of striking ethereal creatures, the miss chance is only 20% (for concealment).
 
 If the attacker can see invisible creatures, the miss chance is also only 20%. (For an attacker who can both see and strike ethereal creatures, there is no miss chance.) Likewise, your own attacks have a 20% miss chance, since you sometimes go ethereal just as you are about to strike.
 
@@ -1034,7 +1068,8 @@ Force effects and abjurations affect you normally. Their effects extend onto the
 **Range:** touch 
 **Target:**creature touched 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless); **Spell Resistance:** yes (harmless) 
+
 The subject’s outline appears blurred, shifting and wavering. This distortion grants the subject concealment (20% miss chance).
 
 A see invisibility spell does not counteract the blur effect, but a true seeing spell does.
@@ -1052,7 +1087,8 @@ Opponents that cannot see the subject ignore the spell’s effect (though fighti
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets up to one creature per level, all within 30 ft. of each other 
 **Duration:** instantaneous 
-**Saving Throw:** see text; Spell Resistance no 
+**Saving Throw:** see text; **Spell Resistance:** no 
+
 This spell frees victims from enchantments, transmutations, and curses. Break enchantment can reverse even an instantaneous effect.
 
 For each such effect, you make a caster level check (1d20 + caster level, maximum +15) against a DC of 11 + caster level of the effect. Success means that the creature is free of the spell, curse, or effect. For a cursed magic item, the DC is 25.
@@ -1072,8 +1108,8 @@ If the effect comes from some permanent magic item, break enchantment does not r
 **Range:** touch 
 **Target:**creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates (harmless) or Will half, see text; Spell 
-Resistance yes (harmless) or yes, see text 
+**Saving Throw:** Will negates (harmless) or Will half, see text; **Spell Resistance:** yes (harmless) or yes, see text 
+
 This spell cures 5d8 points of damage +1 point per caster level (maximum +25).
 
 Unlike other spells that heal damage, breath of life can bring recently slain creatures back to life. If cast upon a creature that has died within 1 round, apply the healing from this spell to the creature. If this healing brings the creature up to –9 or fewer hit points, it comes back to life and stabilizes at its new hit point total. If the healing fails to bring the creature’s hit point total up past –10 hit points, the creature remains dead.
@@ -1095,7 +1131,8 @@ Like cure spells, breath of life deals damage to undead creatures rather than cu
 **Range:** touch 
 **Target:**creature touched 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless); **Spell Resistance:** yes (harmless) 
+
 The subject becomes stronger. The spell grants a +4 enhancement bonus to Strength, adding the usual benefits to melee attack rolls, melee damage rolls, and other uses of the Strength modifier.
 
 
@@ -1105,7 +1142,9 @@ The subject becomes stronger. The spell grants a +4 enhancement bonus to Strengt
 **School:** transmutation
 **Level:** cleric 6, druid 6, sorcerer/wizard 6 
 **Range:** close (25 ft. + 5 ft./2 levels) 
-Targets one creature/level, no two of which can be more than 30 ft. apart 
+
+Targets one creature/level, no two of which can be more than 30 ft. apart.
+
 This spell functions like bull’s strength, except that it affects multiple creatures.
 
 
@@ -1117,10 +1156,10 @@ This spell functions like bull’s strength, except that it affects multiple cre
 **Casting Time:**  1 standard action 
 **Components:**  V, S 
 **Range:** 15 ft.
-
 **Area:** cone-shaped burst 
 **Duration:** instantaneous 
-**Saving Throw:** Reflex half; Spell Resistance yes 
+**Saving Throw:** Reflex half; **Spell Resistance:** yes 
+
 A cone of searing flame shoots from your fingertips. Any creature in the area of the flames takes 1d4 points of fire damage per caster level (maximum 5d4). Flammable materials burn if the flames touch them. A character can extinguish burning items as a fullround action.
 
 
