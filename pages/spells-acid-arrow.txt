@@ -1,9 +1,9 @@
 title:Acid Arrow
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#school|School:]]]**  [[/cell]] [[cell]]  conjuration (creation) [acid]  [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **Level:** [[/cell]] [[cell]] sorcerer/wizard 2  [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **Casting Time:**  [[/cell]] [[cell]]  1 standard action (creation) [acid]  [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **Components:**  [[/cell]] [[cell]]  V, S, M (rhubarb leaf and an adder’s stomach), F (a dart) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level:]]]** [[/cell]] [[cell]] sorcerer/wizard 2  [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting_time|Casting Time:]]]**  [[/cell]] [[cell]]  1 standard action (creation) [acid]  [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components:]]]**  [[/cell]] [[cell]]  V, S, M (rhubarb leaf and an adder’s stomach), F (a dart) [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **Range:**  [[/cell]] [[cell]]  long (400 ft. + 40 ft./level)   [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **Effect:**  [[/cell]] [[cell]]  one arrow of acid   [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **Duration:**  [[/cell]] [[cell]]  1 round + 1 round per three levels   [[/cell]] [[/row]]
