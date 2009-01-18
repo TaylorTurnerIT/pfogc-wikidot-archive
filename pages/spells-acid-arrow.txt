@@ -1,0 +1,23 @@
+title:Acid Arrow
+[[table]]
+[[row]] [[cell style="text-align: right"]] **School:**  [[/cell]] [[cell]]  conjuration (creation) [acid]  [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **Level:** [[/cell]] [[cell]] sorcerer/wizard 2  [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **Casting Time:**  [[/cell]] [[cell]]  1 standard action (creation) [acid]  [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **Components:**  [[/cell]] [[cell]]  V, S, M (rhubarb leaf and an adder’s stomach), F (a dart) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **Range:**  [[/cell]] [[cell]]  long (400 ft. + 40 ft./level)   [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **Effect:**  [[/cell]] [[cell]]  one arrow of acid   [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **Duration:**  [[/cell]] [[cell]]  1 round + 1 round per three levels   [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **Saving Throw:**  [[/cell]] [[cell]]  none  [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **Spell Resistance:**  [[/cell]] [[cell]]  no  [[/cell]] [[/row]]
+[[/table]]
+
+
+A magical arrow of acid springs from your hand and speeds to its target. You must succeed on a ranged touch attack to hit your target.
+
+The arrow deals 2d4 points of acid damage with no splash damage. For every three caster levels you possess (to a maximum of 6 additional rounds at 18th level), the acid, unless somehow neutralized, lasts for another round, dealing another 2d4 points of damage in that round.
+
+++++++ Material Component
+rhubarb leaf and an adder’s stomach
+
+++++++ Focus
+A dart.
