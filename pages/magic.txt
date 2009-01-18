@@ -319,7 +319,7 @@ A spell’s range indicates how far from you it can reach, as defined in the Ran
 
 **Range Expressed in Feet:** Some spells have no standard range category, just a range expressed in feet. 
 
-++ [[# aimint-a-spell]]Aiming a Spell 
+++ [[# aiming-a-spell]]Aiming a Spell 
 
 You must make some choice about whom the spell is to affect or where the effect is to originate, depending on the type of spell. The next entry in a spell description defines the spell’s target (or targets), its effect, or its area, as appropriate. 
 
