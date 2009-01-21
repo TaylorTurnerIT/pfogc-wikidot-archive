@@ -2,7 +2,7 @@ title:Spells Index
 parent:main
 [[div style="float:left; width: 21%; padding: 0 2%"]]
 ++ Spells (A)
-[[[spells#acid-arrow|Acid Arrow]]]
+[[[spell-acid-arrow|Acid Arrow]]]
 [[[spells#acid-fog|Acid Fog]]]
 [[[spells#aid|Aid]]]
 [[[spells#air-walk|Air Walk]]]
