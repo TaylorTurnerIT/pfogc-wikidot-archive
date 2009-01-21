@@ -2,14 +2,13 @@ title:Spells (E-G)
 ++ [[# eagles-splendor]]Eagle’s Splendor
 
 **School:** transmutation; Level bard 2, cleric 2, paladin 2, sorcerer/wizard 2 
- 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (feathers or droppings from an eagle) 
- 
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes 
  
 The transmuted creature becomes more poised, articulate, and personally forceful. The spell grants a +4 enhancement bonus to 
 Charisma, adding the usual benefits to Charisma-based skill checks and other uses of the Charisma modifier. Bards, paladins, and sorcerers (and other spellcasters who rely on Charisma) affected by this spell do not gain any additional bonus spells for the increased Charisma, but the save DCs for spells they cast while under this spell’s effect do increase.
@@ -19,7 +18,6 @@ Charisma, adding the usual benefits to Charisma-based skill checks and other use
 ++ [[# eagles-splendor-mass]]Eagle’s Splendor, Mass
 
 **School:** transmutation; Level bard 6, cleric 6, sorcerer/wizard 6 
- 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** One creature/level, no two of which can be more than 30 ft. apart 
  
@@ -125,7 +123,8 @@ Water elemental: As elemental body I except that you gain a +4 enhancement bonus
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** two or more summoned creatures, no two of which can be more than 30 ft. apart 
 **Duration:** 10 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 This spell opens a portal to an Elemental Plane and summons elementals from it. A druid can choose the plane (Air, Earth, Fire, or Water); a cleric opens a portal to the plane matching his domain.
 When the spell is complete, 2d4 Large elementals appear. Ten minutes later, 1d4 Huge elementals appear. Ten minutes after that, one greater elemental appears. Each elemental has maximum hit points per 
@@ -145,7 +144,8 @@ When you use a summoning spell to summon an air, earth, fire, or water creature,
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 24 hours 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 A creature protected by endure elements suffers no harm from being in a hot or cold environment. It can exist comfortably in conditions between –50 and 140 degrees Fahrenheit without having to make 
 Fortitude saves. The creature’s equipment is likewise protected.
@@ -175,7 +175,8 @@ An undead creature struck by the ray gains 2d4x5 temporary hit points for 1 hour
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** ray of negative energy 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 You point your finger and utter the incantation, releasing a black ray of crackling negative energy that suppresses the life force of any living creature it strikes. You must make a ranged touch attack to hit. If the attack succeeds, the subject gains 1d4 temporary negative levels.
 If the subject has at least as many negative levels as HD, it dies. Each negative level gives a creature a –1 penalty on attack rolls, saving throws, skill checks, ability checks, and effective level (for determining the power, duration, DC, and other details of spells or special abilities). Negative levels stack.
@@ -194,7 +195,8 @@ An undead creature struck by the ray gains 1d4x5 temporary hit points for 1 hour
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one humanoid creature 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes 
  
 This spell causes instant growth of a humanoid creature, doubling its height and multiplying its weight by 8. This increase changes the creature’s size category to the next larger one. The target gains a +2 size bonus to Strength, a –2 size penalty to Dexterity (to a minimum of 1), and a –1 penalty on attack rolls and AC due to its increased size.
 A humanoid creature whose size increases to Large has a space of 10 feet and a natural reach of 10 feet. This spell does not change the target’s speed.
@@ -226,7 +228,8 @@ Effect
 **Range:** long (400 ft. + 40 ft./level) 
 **Area:** plants in a 40-ft.-radius spread 
 **Duration:** 1 min/level (D) 
-Saving Throw: Reflex partial; see text; Spell Resistance: no 
+Saving Throw: Reflex partial; see text
+**Spell Resistance:**: no 
 Description 
 This spell causes plants to wrap around foes in the area of effect or those that enter the area. Creatures that fail their save gain the entangled condition. Creatures that make their save can move as normal, but those that remain in the area must save again at the end of your turn. Creatures that move into the area must save immediately.
 Those that fail must end their movement and gain the entangled condition. Entangled creatures can attempt to break free as a move action, making a Strength or Escape Artist check. The DC for this check is equal to the DC of the spell. The entire area of effect is considered difficult terrain while the effect lasts.
@@ -244,7 +247,8 @@ If the plants in the area are covered in thorns, those in the area take 1 point 
 **Range:** medium (100 ft. + 10 ft./level) 
 Targets any number of creatures 
 **Duration:** 1 hour or less 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes 
  
 If you have the attention of a group of creatures, you can use this spell to hold them spellbound. To cast the spell, you must speak or sing without interruption for 1 full round. Thereafter, those affected give you their undivided attention, ignoring their surroundings. They are considered to have an attitude of friendly while under the effect of the spell. Any potentially affected creature of a race or religion unfriendly to yours gets a +4 bonus on the saving throw.
 A creature with 4 or more HD or with a Wisdom score of 16 or higher remains aware of its surroundings and has an attitude of indifferent. It gains a new saving throw if it witnesses actions that it opposes.
@@ -283,7 +287,8 @@ A magical field appears around you, glowing with a chaotic blast of multicolored
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one scroll or two pages 
 **Duration:** instantaneous 
-**Saving Throw:** see text; Spell Resistance no 
+**Saving Throw:** see text
+**Spell Resistance:** no 
  
 Erase removes writings of either magical or mundane nature from a scroll or from one or two pages of paper, parchment, or similar surfaces.
 With this spell, you can remove explosive runes, a glyph of warding, a sepia snake sigil, or an arcane mark, but not illusory script or a symbol spell. Nonmagical writing is automatically erased if you touch it and no one else is holding it. Otherwise, the chance of erasing nonmagical writing is 90%.
@@ -355,7 +360,8 @@ This spell increases your base land speed by 30 feet. This adjustment is treated
 **Range:** touch 
 **Target:** one touched object weighing no more than 10 lb.
 **Duration:** permanent until discharged (D) 
-**Saving Throw:** see text; Spell Resistance yes 
+**Saving Throw:** see text
+**Spell Resistance:** yes 
  
 You trace these mystic runes upon a book, map, scroll, or similar object bearing written information. The explosive runes detonate when read, dealing 6d6 points of force damage. Anyone next to the explosive runes (close enough to read them) takes the full damage with no saving throw; any other creature within 10 feet of the explosive runes is entitled to a Reflex save for half damage. The object on which the explosive runes were written also takes full damage (no saving throw).
 You and any characters you specifically instruct can read the protected writing without triggering the explosive runes. Likewise, you can remove the explosive runes whenever desired. Another creature can remove them with a successful dispel magic or erase spell, but attempting to dispel or erase the explosive runes and failing to do so triggers the explosion.
@@ -374,7 +380,8 @@ Effect
 **Range:** Close (25 ft. + 5 ft./2 levels) 
 **Target:** one living creature 
 **Duration:** 1 round/level 
-Saving Throw: Fortitude negates; Spell Resistance: yes 
+Saving Throw: Fortitude negates
+**Spell Resistance:**: yes 
 Description 
 Each round, you may target a single living creature, striking it with waves of evil power. Depending on the target’s HD, this attack has as many as three effects.
 HD	Effect 10 or more Sickened 5–9 Panicked, sickened 4 or less Comatose, panicked, sickened 
@@ -417,7 +424,8 @@ Casting requires 1 round per 10 cubic feet (or 1 cubic foot) of material to be a
 **Range:** long (400 ft. + 40 ft./level) 
 **Area:** creatures and objects within a 5-ft.-radius burst 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 A pale glow surrounds and outlines the subjects. Outlined subjects shed light as candles. Outlined creatures do not benefit from the concealment normally provided by darkness (though a 2nd-level or higher magical darkness effect functions normally), blur, displacement, invisibility, or similar effects. The light is too dim to have any special effect on undead or dark-dwelling creatures vulnerable to light. The faerie fire can be blue, green, or violet, according to your choice at the time of casting. The faerie fire does not cause any harm to the objects or creatures thus outlined.
 
@@ -448,7 +456,8 @@ You harness the power of unlife to grant yourself a limited ability to avoid dea
 **Range:** touch 
 **Area:** 40-ft.-radius emanation 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 Any divination (scrying) spell used to view anything within the area of this spell instead receives a false image (as the major image spell), as defined by you at the time of casting. As long as the duration lasts, you can concentrate to change the image as desired. While you aren’t concentrating, the image remains static.
 
@@ -464,7 +473,8 @@ Any divination (scrying) spell used to view anything within the area of this spe
 **Range:** 30 ft.
 **Area:** cone-shaped burst 
 **Duration:** 1 round/level or 1 round; see text 
-**Saving Throw:** Will partial; Spell Resistance yes 
+**Saving Throw:** Will partial
+**Spell Resistance:** yes 
  
 An invisible cone of terror causes each living creature in the area to become panicked unless it succeeds on a Will save. If cornered, a panicked creature begins cowering. If the Will save succeeds, the creature is shaken for 1 round.
 
@@ -500,7 +510,8 @@ Feather fall works only upon free-falling objects. It does not affect a sword bl
 **Range:** medium (100 ft. + 10 ft./level) 
 **Target:** one creature 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes 
  
 If the target creature fails the Will saving throw, its Intelligence and 
 Charisma scores each drop to 1. The affected creature is unable to use Intelligence- or Charisma-based skills, cast spells, understand language, or communicate coherently. Still, it knows who its friends are and can follow them and even protect them. The subject remains in this state until a heal, limited wish, miracle, or wish spell is used to cancel the effect of the feeblemind. A creature that can cast arcane spells, such as a sorcerer or a wizard, takes a –4 penalty on its saving throw.
@@ -517,7 +528,8 @@ Effect
 **Range:** personal or touch 
 **Target:** you or creature touched 
 **Duration:** 10 min/level 
-**Saving Throw:** none or Will negates (harmless); Spell Resistance no or yes (harmless) 
+**Saving Throw:** none or Will negates (harmless)
+**Spell Resistance:** no or yes (harmless) 
 Description 
 The recipient of this spell can find the shortest, most direct physical route to a large specified destination, such as a city, keep, lake, or dungeon. The locale can be outdoors or underground, as long as it is large. For example, a hunter’s cabin is not large enough, but a logging camp is. Find the path works with respect to locations, not objects or creatures at a locale. The location must be on the same plane as the subject at the time of casting.
 The spell enables the subject to sense the correct direction that will eventually lead it to its destination, indicating at appropriate times the exact path to follow or physical actions to take. For example, the spell enables the subject to sense what cavern corridor to take when a choice presents itself. The spell ends when the destination is reached or the duration expires, whichever comes first. Find the path can be used to remove the subject and its companions from the effect of a maze spell in a single round, specifying the destination as “outside the maze.” 
@@ -553,7 +565,8 @@ Note that find traps grants no ability to disable the traps that you may find.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one creature 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude partial; Spell Resistance yes 
+**Saving Throw:** Fortitude partial
+**Spell Resistance:** yes 
  
 This spell instantly delivers 10 points of damage per caster level. If the target’s Fortitude saving throw succeeds, it instead takes 3d6 points of damage +1 point per caster level. The subject might die from damage even if it succeeds on its saving throw.
 
@@ -569,7 +582,8 @@ This spell instantly delivers 10 points of damage per caster level. If the targe
 **Range:** long (400 ft. + 40 ft./level) 
 **Area:** 20-ft.-radius spread 
 **Duration:** instantaneous 
-**Saving Throw:** Reflex half; Spell Resistance yes 
+**Saving Throw:** Reflex half
+**Spell Resistance:** yes 
  
 A fireball spell is an explosion of flame that detonates with a low roar and deals 1d6 points of fire damage per caster level (maximum 10d6) to every creature within the area. Unattended objects also take this damage. The explosion creates almost no pressure.
 You point your finger and determine the range (distance and height) at which the fireball is to burst. A glowing, pea-sized bead streaks from the pointing digit and, unless it impacts upon a material body or solid barrier prior to attaining the prescribed range, blossoms into the fireball at that point. An early impact results in an early detonation. If you attempt to send the bead through a narrow passage, such as through an arrow slit, you must “hit” the opening with a ranged touch attack, or else the bead strikes the barrier and detonates prematurely.
@@ -628,7 +642,8 @@ Effect
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** two 10-ft. cubes per level (S) 
 **Duration:** instantaneous 
-**Saving Throw:** Reflex half; Spell Resistance yes 
+**Saving Throw:** Reflex half
+**Spell Resistance:** yes 
 Description 
 When a fire storm spell is cast, the whole area is shot through with sheets of roaring flame. The raging flames do not harm natural vegetation, ground cover, and any plant creatures in the area that you wish to exclude from damage. Any other creature within the area takes 1d6 points of fire damage per caster level (maximum 20d6). Creatures that fail their Reflex save catch on fire, taking 4d6 points of fire damage each round until the flames are extinguished. Extinguishing the flames is a full-round action that requires a DC 20 Reflex save.
 
@@ -644,7 +659,8 @@ When a fire storm spell is cast, the whole area is shot through with sheets of r
 **Range:** touch 
 **Target:** object touched 
 **Duration:** permanent until discharged (D) 
-**Saving Throw:** Reflex half; see text; Spell Resistance yes 
+**Saving Throw:** Reflex half; see text
+**Spell Resistance:** yes 
  
 Fire trap creates a fiery explosion when an intruder opens the item that the trap protects. A fire trap can ward any object that can be opened and closed.
 When casting fire trap, you select a point on the object as the spell’s center. When someone other than you opens the object, a fiery explosion fills the area within a 5-foot radius around the spell’s center.
@@ -666,7 +682,8 @@ Magic traps such as fire trap are hard to detect and disable. A rogue (only) can
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** fifty projectiles, all of which must be in contact with each other at the time of casting 
 **Duration:** 10 min./level 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 You turn ammunition (such as arrows, bolts, shuriken, and stones) into fiery projectiles. Each piece of ammunition deals an extra 1d6 points of fire damage to any target it hits. A flaming projectile can easily ignite a flammable object or structure, but it won’t ignite a creature it strikes.
 
@@ -682,7 +699,8 @@ You turn ammunition (such as arrows, bolts, shuriken, and stones) into fiery pro
 **Range:** 0 ft.
 **Effect:** sword-like beam 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 A 3-foot-long, blazing beam of red-hot fire springs forth from your hand. You wield this blade-like beam as if it were a scimitar. Attacks with the flame blade are melee touch attacks. The blade deals 1d8 points of fire damage +1 point per two caster levels (maximum +10).
 Since the blade is immaterial, your Strength modifier does not apply to the damage. A flame blade can ignite combustible materials such as parchment, straw, dry sticks, and cloth.
@@ -700,7 +718,8 @@ The spell does not function underwater.
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** cylinder (10-ft. radius, 40 ft. high) 
 **Duration:** instantaneous 
-**Saving Throw:** Reflex half; Spell Resistance yes 
+**Saving Throw:** Reflex half
+**Spell Resistance:** yes 
  
 A flame strike produces a vertical column of divine fire roaring downward.
 The spell deals 1d6 points of damage per caster level (maximum 15d6).
@@ -718,7 +737,8 @@ Half the damage is fire damage, but the other half results directly from divine 
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** 5-ft.-diameter sphere 
 **Duration:** 1 round/level 
-**Saving Throw:** Reflex negates; Spell Resistance yes 
+**Saving Throw:** Reflex negates
+**Spell Resistance:** yes 
  
 A burning globe of fire rolls in whichever direction you point and burns those it strikes. It moves 30 feet per round. As part of this movement, it can ascend or jump up to 30 feet to strike a target. If it enters a space with a creature, it stops moving for the round and deals 3d6 points of fire damage to that creature, though a successful Reflex save negates that damage. A flaming sphere rolls over barriers less than 4 feet tall. It ignites flammable substances it touches and illuminates the same area as a torch would.
 The sphere moves as long as you actively direct it (a move action for you); otherwise, it merely stays at rest and burns. It can be extinguished by any means that would put out a normal fire of its size. The surface of the sphere has a spongy, yielding consistency and so does not cause damage except by its flame. It cannot push aside unwilling creatures or batter down large obstacles. A flaming sphere winks out if it exceeds the spell’s range.
@@ -735,7 +755,8 @@ The sphere moves as long as you actively direct it (a move action for you); othe
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** burst of light 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes 
  
 This cantrip creates a burst of light. If you cause the light to burst directly in front of a single creature, that creature is dazzled for 1 minute unless it makes a successful Fortitude save. Sightless creatures, as well as creatures already dazzled, are not affected by flare.
 
@@ -751,7 +772,8 @@ This cantrip creates a burst of light. If you cause the light to burst directly 
 **Range:** medium (100 ft. + 10 ft./level) 
 **Target:** one creature 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes 
  
 The subject, along with all its carried gear, turns into a mindless, inert statue. If the statue resulting from this spell is broken or damaged, the subject (if ever returned to its original state) has similar damage or deformities. The creature is not dead, but it does not seem to be alive either when viewed with spells such as deathwatch.
 Only creatures made of flesh are affected by this spell.
@@ -768,7 +790,8 @@ Only creatures made of flesh are affected by this spell.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** 3-ft.-diameter disk of force 
 **Duration:** 1 hour/level 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 You create a slightly concave, circular plane of force that follows you about and carries loads for you. The disk is 3 feet in diameter and 1 inch deep at its center. It can hold 100 pounds of weight per caster level.
 If used to transport a liquid, its capacity is 2 gallons. The disk floats approximately 3 feet above the ground at all times and remains level. It floats along horizontally within spell range and will accompany you at a rate of no more than your normal speed each round. If not otherwise directed, it maintains a constant interval of 5 feet between itself and you. The disk winks out of existence when the spell duration expires.
@@ -786,7 +809,8 @@ The disk also winks out if you move beyond its range or try to take the disk mor
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 The subject can fly at a speed of 60 feet (or 40 feet if it wears medium or heavy armor, or if it carries a medium or heavy load). It can ascend at half speed and descend at double speed, and its maneuverability is good. Using a fly spell requires only as much concentration as walking, so the subject can attack or cast spells normally. The subject of a fly spell can charge but not run, and it cannot carry aloft more weight than its maximum load, plus any armor it wears. The subject gains a bonus on Fly skill checks equal to half your caster level.
 Should the spell duration expire while the subject is still aloft, the magic fails slowly. The subject floats downward 60 feet per round for 1d6 rounds. If it reaches the ground in that amount of time, it lands safely. If not, it falls the rest of the distance, taking 1d6 points of damage per 10 feet of fall. Since dispelling a spell effectively ends it, the subject also descends safely in this way if the fly spell is dispelled, but not if it is negated by an antimagic field.
@@ -803,7 +827,8 @@ Should the spell duration expire while the subject is still aloft, the magic fai
 **Range:** medium (100 ft. + 10 ft. level) 
 **Effect:** fog spreads in 20-ft. radius, 20 ft. high 
 **Duration:** 10 min./level 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 A bank of fog billows out from the point you designate. The fog obscures all sight, including darkvision, beyond 5 feet. A creature within 5 feet has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker can’t use sight to locate the target).
 A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind (21+ mph) disperses the fog in 1 round.
@@ -851,7 +876,8 @@ Effect
 **Range:** Close (25 ft. + 5 ft./2 levels) 
 **Area:** barred cage (20-ft. cube) or windowless cell (10-ft. cube) 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** Reflex negates; Spell Resistance no 
+**Saving Throw:** Reflex negates
+**Spell Resistance:** no 
 Description 
 This powerful spell brings into being an immobile, invisible cubical prison composed of either bars of force or solid walls of force (your choice).
 Creatures within the area are caught and contained unless they are too big to fit inside, in which case the spell automatically fails. Teleportation and other forms of astral travel provide a means of escape, but the force walls or bars extend into the Ethereal Plane, blocking ethereal travel.
@@ -884,7 +910,8 @@ Directing the spell to a new target is a move action. Forceful hand prevents the
 **Range:** personal or touch 
 **Target:** see text 
 **Duration:** 10 min./level 
-**Saving Throw:** none or Will negates (harmless); Spell Resistance no or yes (harmless) 
+**Saving Throw:** none or Will negates (harmless)
+**Spell Resistance:** no or yes (harmless) 
  
 This spell grants you a powerful sixth sense in relation to yourself or another. Once foresight is cast, you receive instantaneous warnings of impending danger or harm to the subject of the spell. You are never surprised or flat-footed. In addition, the spell gives you a general idea of what action you might take to best protect yourself and gives you a +2 insight bonus to AC and Reflex saves. This insight bonus is lost whenever you would lose a Dexterity bonus to AC.
 When another creature is the subject of the spell, you receive warnings about that creature. You must communicate what you learn to the other creature for the warning to be useful, and the creature can be caught unprepared in the absence of such a warning. Shouting a warning, yanking a person back, and even telepathically communicating (via an appropriate spell) can all be accomplished before some danger befalls the subject, provided you act on the warning without delay. The subject, however, does not gain the insight bonus to AC and Reflex saves.
@@ -944,7 +971,8 @@ DR 1./magic, frightful presence (DC equal to the DC for this spell), and immunit
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes 
  
 The transmuted creature becomes smarter. The spell grants a +4 enhancement bonus to Intelligence, adding the usual benefits to 
 Intelligence-based skill checks and other uses of the Intelligence modifier. Wizards (and other spellcasters who rely on Intelligence) affected by this spell do not gain any additional bonus spells for the increased Intelligence, but the save DCs for spells they cast while under this spell’s effect do increase. This spell doesn’t grant extra skill points.
@@ -972,7 +1000,8 @@ This spell functions like fox’s cunning, except that it affects multiple creat
 **Range:** close (25 ft. + 5 ft./2 levels) or see text 
 **Target:** one creature 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes 
  
 The subject is freed from spells and effects that restrict its movement, including binding, entangle, grappling, imprisonment, maze, paralysis, petrification, pinning, sleep, slow, stunning, temporal stasis, and web.
 To free a creature from imprisonment or maze, you must know its name and background, and you must cast this spell at the spot where it was entombed or banished into the maze.
@@ -989,7 +1018,8 @@ To free a creature from imprisonment or maze, you must know its name and backgro
 **Range:** personal or touch 
 **Target:** you or creature touched 
 **Duration:** 10 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 This spell enables you or a creature you touch to move and attack normally for the duration of the spell, even under the influence of magic that usually impedes movement, such as paralysis, solid fog, slow, and web. All combat maneuver checks made to grapple the target automatically fail. The subject automatically succeeds on any combat maneuver checks and Escape Artist checks made to escape a grapple or a pin.
 The spell also allows the subject to move and attack normally while underwater, even with slashing weapons such as axes and swords or with bludgeoning weapons such as flails, hammers, and maces, provided that the weapon is wielded in the hand rather than hurled. The freedom of movement spell does not, however, allow water breathing.
@@ -1028,7 +1058,8 @@ You can refrain from firing the globe after completing the spell, if you wish. T
 **Range:** touch 
 **Target:** willing corporeal creature touched 
 **Duration:** 2 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 The subject and all its gear become insubstantial, misty, and translucent.
 Its material armor (including natural armor) becomes worthless, though its size, Dexterity, deflection bonuses, and armor bonuses from force effects still apply. The subject gains damage reduction 1./ magic and becomes immune to poison and critical hits. It can’t attack or cast spells with verbal, somatic, material, or focus components while in gaseous form. This does not rule out the use of certain spells that the subject may have prepared using the feats Silent Spell, Still Spell, and Eschew Materials. The subject also loses supernatural abilities while in gaseous form. If it has a touch spell ready to use, that spell is discharged harmlessly when the gaseous form spell takes effect.
@@ -1085,7 +1116,8 @@ Level bard 3, sorcerer/wizard 4
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one living creature with 7 HD or less 
 **Duration:** 1 day/level or until discharged (D) 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
  
 A lesser geas places a magical command on a creature to carry out some service or to refrain from some action or course of activity, as desired by you. The creature must have 7 or fewer Hit Dice and be able to understand you. While a geas cannot compel a creature to kill itself or perform acts that would result in certain death, it can cause almost any other course of activity.
 The geased creature must follow the given instructions until the geas is completed, no matter how long it takes.
@@ -1103,7 +1135,8 @@ Level bard 6, cleric 6, sorcerer/wizard 6
 **Casting Time:**  10 minutes 
 Effect 
 **Target:** one living creature 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
 Description 
 This spell functions similarly to lesser geas, except that it affects a creature of any HD and allows no saving throw.
 If the subject is prevented from obeying the gea./quest for 24 hours, it takes a –3 penalty to each of its ability scores. Each day, another –3 penalty accumulates, up to a total of –12. No ability score can be reduced to less than 1 by this effect. The ability score penalties are removed 24 hours after the subject resumes obeying the gea./quest.
@@ -1122,7 +1155,8 @@ Bards, sorcerers, and wizards usually refer to this spell as geas, while clerics
 **Range:** touch 
 **Target:** corpse touched 
 **Duration:** 1 day/level 
-**Saving Throw:** Will negates (object); Spell Resistance yes (object) 
+**Saving Throw:** Will negates (object)
+**Spell Resistance:** yes (object) 
  
 You preserve the remains of a dead creature so that they do not decay.
 Doing so effectively extends the time limit on raising that creature from the dead (see raise dead). Days spent under the influence of this spell don’t count against the time limit. Additionally, this spell makes transporting a fallen comrade more pleasant.
@@ -1140,7 +1174,8 @@ The spell also works on severed body parts and the like.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** illusory sounds 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** Will disbelief; Spell Resistance no 
+**Saving Throw:** Will disbelief
+**Spell Resistance:** no 
  
 Ghost sound allows you to create a volume of sound that rises, recedes, approaches, or remains at a fixed place. You choose what type of sound ghost sound creates when casting it and cannot thereafter change the sound’s basic character.
 The volume of sound created depends on your level. You can produce as much noise as four normal humans per caster level (maximum twenty humans). Thus, talking, singing, shouting, walking, marching, or running sounds can be created. The noise a ghost sound spell produces can be virtually any type of sound within the volume limit. A horde of rats running and squeaking is about the same volume as eight humans running and shouting. A roaring lion is equal to the noise from 16 humans, while a roaring dragon is equal to the noise from 32 humans. Anyone who hears a ghost sound receives a Will save to disbelieve.
@@ -1158,7 +1193,8 @@ Ghost sound can enhance the effectiveness of a silent image spell.Ghost sound ca
 **Range:** touch 
 **Target:** living humanoid touched 
 **Duration:** 1d6+2 rounds 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes 
  
 Imbuing you with negative energy, this spell allows you to paralyze a single living humanoid for the duration of the spell with a successful melee touch attack.
 Additionally, the paralyzed subject exudes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become sickened (Fortitude negates). A neutralize poison spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench.
@@ -1265,7 +1301,8 @@ This spell functions like lesser globe of invulnerability, except that it also e
 **Range:** 10 ft.
 **Area:** 10-ft.-radius spherical emanation, centered on you 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 An immobile, faintly shimmering magical sphere surrounds you and excludes all spell effects of 3rd level or lower. The area or effect of any such spells does not include the area of the lesser globe of invulnerability. Such spells fail to affect any target located within the globe. Excluded effects include spell-like abilities and spells or spell-like effects from items. Any type of spell, however, can be cast through or out of the magical globe. Spells of 4th level and higher are not affected by the globe, nor are spells already in effect when the globe is cast. The globe can be brought down by a targeted dispel magic spell, but not by an area dispel magic. You can leave and return to the globe without penalty.
 Note that spell effects are not disrupted unless their effects enter the globe, and even then they are merely suppressed, not dispelled.
@@ -1326,7 +1363,8 @@ Material Component: You trace the glyph with incense, which must first be sprink
 **Range:** touch 
 Targets 2d4 fresh berries touched 
 **Duration:** 1 day/level 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 Casting goodberry upon a handful of freshly picked berries makes 2d4 of them magical. You (as well as any other druid of 3rd or higher level) can immediately discern which berries are affected. Each transmuted berry provides nourishment as if it were a normal meal for a Medium creature. The berry also cures 1 point of damage when eaten, subject to a maximum of 8 points of such curing in any 24-hour period.
 
@@ -1342,7 +1380,8 @@ Casting goodberry upon a handful of freshly picked berries makes 2d4 of them mag
 **Range:** medium (100 ft. + 10 ft./level) 
 Targets one living creature/level, no two of which may be more than 30 ft. apart 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 This spell instills powerful hope in the subjects. Each affected creature gains a +2 morale bonus on saving throws, attack rolls, ability checks, skill checks, and weapon damage rolls.
 Good hope counters and dispels crushing despair.
@@ -1432,7 +1471,8 @@ The whole warded area radiates strong magic of the abjuration school. A dispel m
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 minute or until discharged 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes 
  
 This spell imbues the subject with a touch of divine guidance. The creature gets a +1 competence bonus on a single attack roll, saving throw, or skill check. It must choose to use the bonus before making the roll to which it applies.
 
