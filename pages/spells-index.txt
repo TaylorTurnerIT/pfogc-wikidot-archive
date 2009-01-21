@@ -3,8 +3,8 @@ parent:main
 [[div style="float:left; width: 21%; padding: 0 2%"]]
 ++ Spells (A)
 [[[spell-acid-arrow|Acid Arrow]]]
-[[[spells#acid-fog|Acid Fog]]]
-[[[spells#aid|Aid]]]
+[[[spell-acid-fog|Acid Fog]]]
+[[[spell-aid|Aid]]]
 [[[spells#air-walk|Air Walk]]]
 [[[spells#alarm|Alarm]]]
 [[[spells#align-fang|Align Fang]]]
