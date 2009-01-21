@@ -10,7 +10,8 @@ title:Spells R S
 **Range:** medium (100 ft. + 10 ft./level) 
 **Targets:** one willing living creature per three levels, no two of which may be more than 30 ft. apart 
 **Duration:** Concentration + 1 round/level (D) 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 Each affected creature gains a +2 morale bonus to Strength and 
 Constitution, a +1 morale bonus on Will saves, and a –2 penalty to AC.
@@ -49,7 +50,8 @@ Casting
 **Range:** touch 
 **Target:** dead creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** none, see text; Spell Resistance yes (harmless) 
+**Saving Throw:** none, see text
+**Spell Resistance:** yes (harmless) 
  
 You restore life to a deceased creature. You can raise a creature that has been dead for no longer than 1 day per caster level. In addition, the subject’s soul must be free and willing to return. If the subject’s soul is not willing to return, the spell does not work; therefore, a subject that wants to return receives no saving throw.
 Coming back from the dead is an ordeal. The subject of the spell gains two permanent negative levels when it is raised, just as if it had been hit by an energy-draining creature. If the subject is 1st level, it takes 2 points of Constitution drain instead (if this would reduce its 
@@ -72,7 +74,8 @@ A creature who has been turned into an undead creature or killed by a death effe
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** ray 
 **Duration:** 1 round/level 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 A coruscating ray springs from your hand. You must succeed on a ranged touch attack to strike a target. The subject takes a penalty to 
 Strength equal to 1d6+1 per two caster levels (maximum 1d6+5). The subject’s Strength score cannot drop below 1.
@@ -90,7 +93,8 @@ Strength equal to 1d6+1 per two caster levels (maximum 1d6+5). The subject’s S
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** ray 
 **Duration:** 1 min./level 
-**Saving Throw:** Fortitude partial; see text; Spell Resistance yes 
+**Saving Throw:** Fortitude partial; see text
+**Spell Resistance:** yes 
  
 A black ray projects from your pointing finger. You must succeed on a ranged touch attack with the ray to strike a target.
 The subject is immediately exhausted for the spell’s duration. A successful Fortitude save means the creature is only fatigued.
@@ -110,7 +114,8 @@ This spell has no effect on a creature that is already exhausted. Unlike normal 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** ray 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 A ray of freezing air and ice projects from your pointing finger. You must succeed on a ranged touch attack with the ray to deal damage to a target. The ray deals 1d3 points of cold damage.
 
@@ -145,7 +150,8 @@ Read magic can be made permanent with a permanency spell.
 **Range:** touch 
 **Target:** one willing animal of Small, Medium, Large, or Huge size 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 This spell functions like reduce person, except that it affects a single willing animal. Reduce the damage dealt by the animal’s natural attacks as appropriate for its new size.
 
@@ -173,7 +179,8 @@ This spell functions like reduce person, except that it affects multiple creatur
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one humanoid creature 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes 
  
 This spell causes instant diminution of a humanoid creature, halving its height, length, and width and dividing its weight by 8. This decrease changes the creature’s size category to the next smaller one. The target gains a +2 size bonus to Dexterity, a –2 size penalty to Strength (to a minimum of 1), and a +1 bonus on attack rolls and AC due to its reduced size.
 A Small humanoid creature whose size decreases to Tiny has a space of 2-./2 feet and a natural reach of 0 feet (meaning that it must enter an opponent’s square to attack). A Large humanoid creature whose size decreases to Medium has a space of 5 feet and a natural reach of 5 feet.
@@ -195,7 +202,8 @@ Multiple magical effects that reduce size do not stack. Reduce person counters a
 **Range:** touch 
 **Target:** object touched 
 **Duration:** permanent until discharged 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 You create powerful magic in some specially prepared object. This object contains the power to instantly transport its possessor across any distance within the same plane to your abode. Once the item is transmuted, you must give it willingly to a creature and at the same time inform it of a command word to be spoken when the item is used.
 To make use of the item, the subject speaks the command word at the same time that it rends or breaks the item (a standard action). When this is done, the individual and all objects it is wearing and carrying (to a maximum of the character’s heavy load) are instantly transported to your abode. No other creatures are affected (aside from a familiar that is touching the subject).
@@ -214,7 +222,8 @@ You can alter the spell when casting it so that it transports you to within 10 f
 **Range:** touch 
 **Target:** living creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Fortitude negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 The subject’s severed body members (fingers, toes, hands, feet, arms, legs, tails, or even heads of multiheaded creatures), broken bones, and ruined organs grow back. After the spell is cast, the physical regeneration is complete in 1 round if the severed members are present and touching the creature. It takes 2d10 rounds otherwise.
 Regenerate also cures 4d8 points of damage +1 point per caster level (maximum +35), rids the subject of exhaustion an./or fatigue, and eliminates all nonlethal damage the subject has taken. It has no effect on nonliving creatures (including undead).
@@ -232,7 +241,8 @@ Casting
 **Range:** touch 
 **Target:** dead creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** none, see text; Spell Resistance yes (harmless) 
+**Saving Throw:** none, see text
+**Spell Resistance:** yes (harmless) 
  
 With this spell, you bring back a dead creature in another body, provided that its death occurred no more than one week before the casting of the spell and the subject’s soul is free and willing to return.
 If the subject’s soul is not willing to return, the spell does not work; therefore, a subject that wants to return receives no saving throw.
@@ -259,7 +269,8 @@ A wish or a miracle spell can restore a reincarnated character to his or her ori
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Fortitude negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 Remove blindnes./deafness cures blindness or deafness (your choice), whether the effect is normal or magical in nature. The spell does not restore ears or eyes that have been lost, but it repairs them if they are damaged.
 Remove blindnes./deafness counters and dispels blindnes./deafness.
@@ -277,7 +288,8 @@ Casting
 **Range:** touch 
 **Target:** creature or object touched 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 Remove curse can remove all curses on an object or a creature. If the target is a creature, you must make a caster level check (1d20 + caster level) against the DC of each curse affecting the target. Success means that the curse is removed. Remove curse does not remove the curse from a cursed shield, weapon, or suit of armor, although a successful caster level check enables the creature afflicted with any such cursed item to remove and get rid of it.
 Remove curse counters and dispels bestow curse.
@@ -295,7 +307,8 @@ Casting
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Fortitude negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 Remove disease can cure all diseases that the subject is suffering from.
 You must make a caster level check (1d20 + caster level) against the DC of each disease affecting the target. Success means that the disease is cured. The spell also kills parasites, including green slime and others.
@@ -314,7 +327,8 @@ Since the spell’s duration is instantaneous, it does not prevent reinfection a
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Targets:** one creature plus one additional creature per four levels, no two of which can be more than 30 ft. apart 
 **Duration:** 10 minutes; see text 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 You instill courage in the subject, granting it a +4 morale bonus against fear effects for 10 minutes. If the subject is under the influence of a fear effect when receiving the spell, that effect is suppressed for the duration of the spell.
 Remove fear counters and dispels cause fear.
@@ -332,7 +346,8 @@ Remove fear counters and dispels cause fear.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Targets:** up to four creatures, no two of which can be more than 30 ft. apart 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 You can free one or more creatures from the effects of any temporary paralysis or related magic, including a ghoul’s touch or a slow spell.
 If the spell is cast on one creature, the paralysis is negated. If cast on two creatures, each receives another save with a +4 resistance bonus against the effect that afflicts it. If cast on three or four creatures, each receives another save with a +2 resistance bonus.
@@ -351,7 +366,8 @@ The spell does not restore ability scores reduced by penalties, damage, or drain
 **Range:** 60 ft.
 **Area:** 60-ft. line from you 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 Like repel wood, this spell creates waves of invisible and intangible energy that roll forth from you. All metal or stone objects in the path of the spell are pushed away from you to the limit of the range. Fixed metal or stone objects larger than 3 inches in diameter and loose objects weighing more than 500 pounds are not affected. Anything else, including animated objects, small boulders, and creatures in metal armor, moves back. Fixed objects 3 inches in diameter or smaller bend or break, and the pieces move with the wave of energy. Objects affected by the spell are repelled at the rate of 40 feet per round.
 Objects such as metal armor, swords, and the like are pushed back, dragging their bearers with them. Even magic items with metal components are repelled, although an antimagic field blocks the effects.
@@ -410,7 +426,8 @@ The waves of energy continue to sweep down the set path for the spell’s durati
 **Range:** up to 10 ft./level 
 **Area:** up to 10-ft.-radius/level emanation centered on you 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
  
 An invisible, mobile field surrounds you and prevents creatures from approaching you. You decide how big the field is at the time of casting (to the limit your level allows). Any creature within or entering the field must attempt a save. If it fails, it becomes unable to move toward you for the duration of the spell. Repelled creatures’ actions are not otherwise restricted.
 They can fight other creatures and can cast spells and attack you with ranged weapons. If you move closer to an affected creature, nothing happens. The creature is not forced back. The creature is free to make melee attacks against you if you come within reach. If a repelled creature moves away from you and then tries to turn back toward you, it cannot move any closer if it is still within the spell’s area.
@@ -448,7 +465,8 @@ The subject may resist, but the sphere cannot be physically moved either by peop
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 minute 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 You imbue the subject with magical energy that protects it from harm, granting it a +1 resistance bonus on saves. Resistance can be made permanent with a permanency spell.
 
@@ -465,7 +483,8 @@ You imbue the subject with magical energy that protects it from harm, granting i
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 10 min./level 
-**Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Fortitude negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 This abjuration grants a creature limited protection from damage of whichever one of five energy types you select: acid, cold, electricity, fire, or sonic. The subject gains energy resistance 10 against the energy type chosen, meaning that each time the creature is subjected to such damage (whether from a natural or magical source), that damage is reduced by 10 points before being applied to the creature’s hit points.
 The value of the energy resistance granted increases to 20 points at 7th level and to a maximum of 30 points at 11th level. The spell protects the recipient’s equipment as well.
@@ -498,7 +517,8 @@ Greater restoration also dispels all magical effects penalizing the creature’s
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 Lesser restoration dispels any magical effects reducing one of the subject’s ability scores or cures 1d4 points of temporary ability damage to one of the subject’s ability scores. It also eliminates any fatigue suffered by the character, and improves an exhausted condition to fatigued. It does not restore permanent ability drain.
 
@@ -515,7 +535,8 @@ Lesser restoration dispels any magical effects reducing one of the subject’s a
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 This spell functions like lesser restoration, except that it also dispels temporary negative levels or one permanent negative level. If this spell is used to dispel a permanent negative level, it has a material component of diamond dust worth 1,000 gp. This spell cannot be used to dispel more than one permanent negative level possessed by a target in a one-week period.
 Restoration cures all temporary ability damage, and it restores all points permanently drained from a single ability score (your choice if more than one is drained). It also eliminates any fatigue or exhaustion suffered by the target.
@@ -547,7 +568,8 @@ You can resurrect someone killed by a death effect or someone who has been turne
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** up to one 10-ft. cube per level (S) 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** none; see text; Spell Resistance no 
+**Saving Throw:** none; see text
+**Spell Resistance:** no 
  
 This spell reverses gravity in an area, causing all unattached objects and creatures within that area to fall upward and reach the top of the area in 1 round. If some solid object (such as a ceiling) is encountered in this fall, falling objects and creatures strike it in the same manner as they would during a normal downward fall. If an object or creature reaches the top of the area without striking anything, it remains there, oscillating slightly, until the spell ends. At the end of the spell duration, affected objects and creatures fall downward.
 Provided it has something to hold onto, a creature caught in the area can attempt a Reflex save to secure itself when the spell strikes. Creatures who can fly or levitate can keep themselves from falling.
@@ -585,7 +607,8 @@ Multiple magical effects that increase size do not stack.
 **Range:** touch 
 **Target:** one touched piece of rope from 5 ft. to 30 ft. long 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 When this spell is cast upon a piece of rope from 5 to 30 feet long, one end of the rope rises into the air until the whole rope hangs perpendicular to the ground, as if affixed at the upper end. The upper end is, in fact, fastened to an extradimensional space that is outside the multiverse of extradimensional spaces (“planes”). Creatures in the extradimensional space are hidden, beyond the reach of spells (including divinations), unless those spells work across planes. The space holds as many as eight creatures (of any size). The rope cannot be removed or hidden. The rope can support up to 16,000 pounds. A weight greater than that can pull the rope free.
 Spells cannot be cast across the extradimensional interface, nor can area effects cross it. Those in the extradimensional space can see out of it as if a 3-foot-by- 5-foot window were centered on the rope. The window is present on the Material Plane, but it’s invisible, and even creatures that can see the window can’t see through it. Anything inside the extradimensional space drops out when the spell ends. The rope can be climbed by only one person at a time. The rope trick spell enables climbers to reach a normal place if they do not climb all the way to the extradimensional space.
@@ -604,7 +627,8 @@ It is hazardous to create an extradimensional space within an existing extradime
 **Range:** touch 
 **Target:** one nonmagical ferrous object (or the volume of the object within 3 ft. of the touched point) or one ferrous creature 
 **Duration:** see text 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 Any iron or iron alloy item you touch becomes instantaneously rusted, pitted, and worthless, effectively destroyed. If the item is so large that it cannot fit within a 3-foot radius a 3-foot-radius volume of the metal is rusted and destroyed. Magic items made of metal are immune to this spell.
 You may employ rusting grasp in combat with a successful melee touch attack. Rusting grasp used in this way instantaneously destroys 1d6 points of Armor Class gained from metal armor (to the maximum amount of protection the armor offered) through corrosion.
@@ -626,7 +650,8 @@ The spell lasts for 1 round per level, and you can make one melee touch attack p
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 round/level 
-**Saving Throw:** Will negates; Spell Resistance no 
+**Saving Throw:** Will negates
+**Spell Resistance:** no 
  
 Any opponent attempting to strike or otherwise directly attack the warded creature, even with a targeted spell, must attempt a Will save. If the save succeeds, the opponent can attack normally and is unaffected by that casting of the spell. If the save fails, the opponent can’t follow through with the attack, that part of its action is lost, and it can’t directly attack the warded creature for the duration of the spell. Those not attempting to attack the subject remain unaffected. This spell does not prevent the warded creature from being attacked or affected by area or effect spells. The subject cannot attack without breaking the spell but may use nonattack spells or otherwise act.
 
@@ -643,7 +668,8 @@ Any opponent attempting to strike or otherwise directly attack the warded creatu
 **Range:** medium (100 ft. + 10 ft./level) 
 **Targets:** one living creature per three levels, no two of which can be more than 30 ft. apart 
 **Duration:** 1 round/level or 1 round; see text for cause fear 
-**Saving Throw:** Will partial; Spell Resistance yes 
+**Saving Throw:** Will partial
+**Spell Resistance:** yes 
  
 This spell functions like cause fear, except that it causes all targeted creatures of less than 6 HD to become frightened.
 
@@ -660,7 +686,8 @@ This spell functions like cause fear, except that it causes all targeted creatur
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** colorful lights in a 20-ft.-radius spread 
 **Duration:** Concentration + 2 rounds 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 A twisting pattern of discordant, coruscating colors weaves through the air, affecting creatures within it. The spell affects a total number of Hit Dice of creatures equal to your caster level (maximum 20).
 Creatures with the fewest HD are affected first; and, among creatures with equal HD, those who are closest to the spell’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted. The spell affects each subject according to its Hit Dice. 6 or less: Unconscious for 1d4 rounds, then stunned for 1d4 rounds, and then confused for 1d4 rounds. (Treat an unconscious result as stunned for nonliving creatures.) 7 to 12: Stunned for 1d4 rounds, then confused for 1d4 rounds. 13 or more: Confused for 1d4 rounds.
@@ -679,7 +706,8 @@ Sightless creatures are not affected by scintillating pattern.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** one or more rays 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 You blast your enemies with fiery rays. You may fire one ray, plus one additional ray for every four levels beyond 3rd (to a maximum of three rays at 11th level). Each ray requires a ranged touch attack to hit and deals 4d6 points of fire damage.
 The rays may be fired at the same or different targets, but all rays must be aimed at targets within 30 feet of each other and fired simultaneously.
@@ -731,7 +759,8 @@ This spell functions like scrying, except as noted above. Additionally, all of t
 **Range:** see text 
 **Effect:** magical sensor 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
  
 You can see and hear some creature, which may be at any distance. If the subject succeeds on a Will save, the scrying attempt simply fails.
 The difficulty of the save depends on how well you know the subject and what sort of physical connection (if any) you have to that creature.
@@ -762,7 +791,8 @@ If the save succeeds, you can’t attempt to scry on that subject again for at l
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Targets:** one creature or object/level, no two of which can be more than 30 ft. apart 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** Will negates (object); Spell Resistance yes (object) 
+**Saving Throw:** Will negates (object)
+**Spell Resistance:** yes (object) 
  
 You can change the sounds that creatures or objects make. You can create sounds where none exist, deaden sounds, or transform sounds into other sounds. All affected creatures or objects must be transmuted in the same way. Once the transmutation is made, you cannot change it.
 You can change the qualities of sounds but cannot create words with which you are unfamiliar yourself.
@@ -781,7 +811,8 @@ A spellcaster whose voice is changed dramatically is unable to cast spells with 
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** ray 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 Focusing divine power like a ray of the sun, you project a blast of light from your open palm. You must succeed on a ranged touch attack to strike your target. A creature struck by this ray of light takes 1d8 points of damage per two caster levels (maximum 5d8). An undead creature takes 1d6 points of damage per caster level (maximum 10d6), and an undead creature particularly vulnerable to bright light takes 1d8 points of damage per caster level (maximum 10d8). A construct or inanimate object takes only 1d6 points of damage per two caster levels (maximum 5d6).
 
@@ -901,7 +932,8 @@ Unwilling targets can negate the spell’s effect on them by making Will saves o
 **Range:** see text 
 **Target:** one creature 
 **Duration:** 1 round; see text 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 You contact a particular creature with which you are familiar and send a short message of twenty-five words or less to the subject. The subject recognizes you if it knows you. It can answer in like manner immediately. A creature with an Intelligence score as low as 1 can understand the sending, though the subject’s ability to react is limited as normal by its Intelligence score. Even if the sending is received, the subject is not obligated to act upon it in any manner.
 If the creature in question is not on the same plane of existence as you are, there is a 5% chance that the sending does not arrive. (Local conditions on other planes may worsen this chance considerably.) 
@@ -1044,7 +1076,8 @@ Objects automatically succeed on their Will saves against this spell.
 **Range:** touch 
 **Targets:** up to one touched creatur./ level 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
  
 To use the shadow walk spell, you must be in an area of shadowy illumination. You and any creature you touch are then transported along a coiling path of shadowstuff to the edge of the Material Plane where it borders the Plane of Shadow. The effect is largely illusory, but the path is quasi-real. You can take more than one creature along with you (subject to your level limit), but all must be touching each other.
 In the region of shadow, you move at a rate of 50 miles per hour, moving normally on the borders of the Plane of Shadow but much more rapidly relative to the Material Plane. Thus, you can use this spell to travel rapidly by stepping onto the Plane of Shadow, moving the desired distance, and then stepping back onto the Material Plane.
@@ -1067,7 +1100,8 @@ They may opt to follow you, wander off through the plane, or stumble back into t
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** three or more shambling mounds, no two of which can be more than 30 ft. apart; see text 
 **Duration:** seven days or seven months (D); see text 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 The shambler spell creates 1d4+2 shambling mounds with 11 HD each.
 The creatures willingly aid you in combat or battle, perform a specific mission, or serve as bodyguards. The creatures remain with you for seven days unless you dismiss them. If the shamblers are created only for guard duty, however, the duration of the spell is seven months. In this case, the shamblers can only be ordered to guard a specific site or location. Shamblers summoned to guard duty cannot move outside the spell’s range, which is measured from the point where each first appeared.
@@ -1102,7 +1136,8 @@ This spell allows you to take the form of a wide variety of creatures. This spel
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Area:** or Target 5-ft.-radius spread; or one solid object or one crystalline creature 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates (object); Will negates (object) or Fortitude half; see text; Spell Resistance yes des cript ion (obje ct) 
+**Saving Throw:** Will negates (object); Will negates (object) or Fortitude half; see text
+**Spell Resistance:** yes des cript ion (obje ct) 
 Shatter creates a loud, ringing noise that breaks brittle, nonmagical objects; sunders a single solid, nonmagical object; or damages a crystalline creature.
 Used as an area attack, shatter destroys nonmagical objects of crystal, glass, ceramic, or porcelain. All such objects within a 5-foot radius of the point of origin are smashed into dozens of pieces by the spell. Objects weighing more than 1 pound per your level are not affected, but all other objects of the appropriate composition are shattered.
 Alternatively, you can target shatter against a single solid object, regardless of composition, weighing up to 10 pounds per caster level.
@@ -1121,7 +1156,8 @@ Targeted against a crystalline creature (of any weight), shatter deals 1d6 point
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 This spell creates a shimmering, magical field around the touched creature that averts attacks. The spell grants the subject a +2 deflection bonus to AC, with an additional +1 to the bonus for every six levels you have (maximum +5 deflection bonus at 18th level).
 
@@ -1138,7 +1174,8 @@ This spell creates a shimmering, magical field around the touched creature that 
 **Range:** 20 ft.
 **Targets:** one creature/level in a 20-ft.-radius burst centered on you 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** see text; Spell Resistance yes (harmless) 
+**Saving Throw:** see text
+**Spell Resistance:** yes (harmless) 
  
 A dim, blue glow surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by chaotic creatures, and slowing chaotic creatures when they strike the subjects. This abjuration has four effects.
 First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike protection from chaos, this benefit applies against all attacks, not just against attacks by chaotic creatures.
@@ -1159,7 +1196,8 @@ Finally, if a chaotic creature succeeds on a melee attack against a warded creat
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one creature 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 This spell wards the subject and creates a mystic connection between you and the subject so that some of its wounds are transferred to you. The subject gains a +1 deflection bonus to AC and a +1 resistance bonus on saves. Additionally, the subject takes only half damage from all wounds and attacks (including that dealt by special abilities) that deal hit point damage. The amount of damage not taken by the warded creature is taken by you. Forms of harm that do not involve hit points, such as charm effects, temporary ability damage, level draining, and death effects, are not affected. If the subject suffers a reduction of hit points from a lowered Constitution score, the reduction is not split with you because it is not hit point damage. When the spell ends, subsequent damage is no longer divided between the subject and you, but damage already split is not reassigned to the subject.
 If you and the subject of the spell move out of range of each other, the spell ends.
@@ -1194,7 +1232,8 @@ The disk also provides a +4 shield bonus to AC. This bonus applies against incor
 **Range:** touch 
 **Target:** one touched nonmagical oak club or quarterstaff 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (object); Spell Resistance yes (object) 
+**Saving Throw:** Will negates (object)
+**Spell Resistance:** yes (object) 
  
 Your own nonmagical club or quarterstaff becomes a weapon with a +1 enhancement bonus on attack and damage rolls. A quarterstaff gains this enhancement for both ends of the weapon. It deals damage as if it were two size categories larger (a Small club or quarterstaff so transmuted deals 1d8 points of damage, a Medium 2d6, and a Large 3d6), +1 for its enhancement bonus. These effects only occur when the weapon is wielded by you. If you do not wield it, the weapon behaves as if unaffected by this spell.
 
@@ -1211,7 +1250,8 @@ Your own nonmagical club or quarterstaff becomes a weapon with a +1 enhancement 
 **Range:** touch 
 **Target:** creature or object touched 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 Your successful melee touch attack deals 1d6 points of electricity damage per caster level (maximum 5d6). When delivering the jolt, you gain a +3 bonus on attack rolls if the opponent is wearing metal armor (or made out of metal, carrying a lot of metal, or the like).
 
@@ -1279,7 +1319,8 @@ Casting
 **Range:** long (400 ft. + 40 ft./level) 
 **Area:** 20-ft.-radius emanation centered on a creature, object, or point in space 
 **Duration:** 1 min/level (D) 
-**Saving Throw:** Will negates; see text or none (object); Spell Resistance: yes; see text or no (object) 
+**Saving Throw:** Will negates; see text or none (object)
+**Spell Resistance:**: yes; see text or no (object) 
  
 Upon the casting of this spell, complete silence prevails in the affected area. All sound is stopped: Conversation is impossible, spells with verbal components cannot be cast, and no noise whatsoever issues from, enters, or passes through the area. The spell can be cast on a point in space, but the effect is stationary unless cast on a mobile object. The spell can be centered on a creature, and the effect then radiates from the creature and moves as it moves. An unwilling creature can attempt a Will save to negate the spell and can use spell resistance, if any. Items in a creature’s possession or magic items that emit sound receive the benefits of saves and spell resistance, but unattended objects and points in space do not. This spell provides a defense against sonic or language-based attacks.
 
@@ -1296,7 +1337,8 @@ Upon the casting of this spell, complete silence prevails in the affected area. 
 **Range:** long (400 ft. + 40 ft./level) 
 **Effect:** visual figment that cannot extend beyond four 10-ft. cubes + one 10-ft. cube/level (S) 
 **Duration:** Concentration 
-**Saving Throw:** Will disbelief (if interacted with); Spell Resistance no 
+**Saving Throw:** Will disbelief (if interacted with)
+**Spell Resistance:** no 
  
 This spell creates the visual illusion of an object, creature, or force, as visualized by you. The illusion does not create sound, smell, texture, or temperature. You can move the image within the limits of the size of the effect.
 
@@ -1333,7 +1375,8 @@ At all times the simulacrum remains under your absolute command. No special tele
 **Range:** touch 
 **Target:** living creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude partial; Spell Resistance yes 
+**Saving Throw:** Fortitude partial
+**Spell Resistance:** yes 
  
 You can attempt to slay any one living creature. You must succeed on a melee touch attack to touch the target. The target takes 12d6 points of damage +1 point per caster level. If the target’s Fortitude saving throw succeeds, it instead takes 3d6 points of damage +1 point per caster level. The subject might die from damage even if it succeeds on its saving throw.
 
@@ -1350,7 +1393,8 @@ You can attempt to slay any one living creature. You must succeed on a melee tou
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** one or more living creatures within a 10-ft.-radius burst 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
  
 A sleep spell causes a magical slumber to come upon 4 Hit Dice of creatures. Creatures with the fewest HD are affected first. Among creatures with equal HD, those who are closest to the spell’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted.
 Sleeping creatures are helpless. Slapping or wounding awakens an affected creature, but normal noise does not. Awakening a creature is a standard action (an application of the aid another action).
@@ -1369,7 +1413,8 @@ Sleep does not target unconscious creatures, constructs, or undead creatures.
 **Range:** long (400 ft. + 40 ft./level) 
 **Area:** cylinder (40-ft. radius, 20 ft. high) 
 **Duration:** 1 round/level 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 Driving sleet blocks all sight (even darkvision) within it and causes the ground in the area to be icy. A creature can walk within or through the area of sleet at half normal speed with a DC 10 Acrobatics check. Failure means it can’t move in that round, while failure by 5 or more means it falls (see the Acrobatics skill for details).
 The sleet extinguishes torches and small fires.
@@ -1387,7 +1432,8 @@ The sleet extinguishes torches and small fires.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Targets:** one creature/level, no two of which can be more than 30 ft. apart 
 **Duration:** 1 round/level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
  
 An affected creature moves and attacks at a drastically slowed rate. A slowed creature can take only a single move action or standard action each turn, but not both (nor may it take full-round actions). Additionally, it takes a –1 penalty on attack rolls, AC, and Reflex saves. A slowed creature moves at half its normal speed (round down to the next 5-foot increment), which affects the creature’s jumping distance as normal for decreased speed.
 Multiple slow effects don’t stack. Slow counters and dispels haste.
@@ -1405,7 +1451,8 @@ Multiple slow effects don’t stack. Slow counters and dispels haste.
 **Range:** touch 
 **Target:** touched nonmagical circle of vine, rope, or thong with a 2 ft. diameter + 2 ft./level 
 **Duration:** Until triggered or broken 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 This spell enables you to make a snare that functions as a magic trap.
 The snare can be made from any supple vine, a thong, or a rope. When you cast snare upon it, the cordlike object blends with its surroundings (Perception DC 23 for a character with the trapfinding ability to locate).
@@ -1470,7 +1517,8 @@ Solid fog can be made permanent with a permanency spell. A permanent solid fog d
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** creatures within a 20-ft.-radius spread 
 **Duration:** 1 round/level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
  
 This spell causes those within the area to turn on each other rather than attack their foes. Each affected creature has a 50% chance to attack the nearest target each round. (Roll to determine each creature’s behavior every round at the beginning of its turn.) A creature that does not attack its nearest neighbor is free to act normally for that round.
 Creatures forced by a song of discord to attack their fellows employ all methods at their disposal, choosing their deadliest spells and most advantageous combat tactics. They do not, however, harm targets that have fallen unconscious.
@@ -1488,7 +1536,8 @@ Creatures forced by a song of discord to attack their fellows employ all methods
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** corpse 
 **Duration:** permanent 
-**Saving Throw:** Will negates; Spell Resistance no 
+**Saving Throw:** Will negates
+**Spell Resistance:** no 
  
 You draw the soul from a newly dead body and imprison it in a black sapphire gem. The subject must have been dead no more than 1 round per caster level. The soul, once trapped in the gem, cannot be returned through clone, raise dead, reincarnation, resurrection, true resurrection, or even a miracle or a wish. Only by destroying the gem or dispelling the spell on the gem can one free the soul (which is then still dead).
 The focus for this spell is a black sapphire of at least 1,000 gp value for every Hit Die possessed by the creature whose soul is to be bound. If the gem is not valuable enough, it shatters when the binding is attempted.
@@ -1507,7 +1556,8 @@ While creatures have no concept of level or Hit Dice as such, the value of the g
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Area:** 10-ft.-radius spread 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude partial; Spell Resistance yes 
+**Saving Throw:** Fortitude partial
+**Spell Resistance:** yes 
  
 You blast an area with a tremendous cacophony. Every creature in the area takes 1d8 points of sonic damage and must succeed on a Fortitude save to avoid being stunned for 1 round. Creatures that cannot hear are not stunned but are still damaged.
 
@@ -1541,7 +1591,8 @@ Furthermore, wary and cunning animals are likely to be terse and evasive, while 
 **Range:** 10 ft.
 **Target:** one dead creature 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates; see text; Spell Resistance no 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** no 
  
 You grant the semblance of life and intellect to a corpse, allowing it to answer several questions that you put to it. You may ask one question per two caster levels. Unasked questions are wasted if the duration expires. The corpse’s knowledge is limited to what the creature knew during life, including the languages it spoke (if any). Answers are usually brief, cryptic, or repetitive.
 This spell allows you to speak to the person whose soul has departed.
@@ -1581,7 +1632,8 @@ The spell doesn’t make plant creatures any more friendly or cooperative than n
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** one spectral hand 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 A ghostly, glowing hand shaped from your life force materializes and moves as you desire, allowing you to deliver low-level, touch range spells at a distance. On casting the spell, you lose 1d4 hit points that return when the spell ends (even if it is dispelled), but not if the hand is destroyed. (The hit points can be healed as normal.) For as long as the spell lasts, any touch range spell of 4th level or lower that you cast can be delivered by the spectral hand. The spell gives you a +2 bonus on your melee touch attack roll, and attacking with the hand counts normally as an attack. The hand always strikes from your direction. The hand cannot flank targets like a creature can. After it delivers a spell, or if the hand goes beyond the spell range or goes out of your sight, the hand returns to you and hovers.
 The hand is incorporeal and thus cannot be harmed by normal weapons. It has improved evasion (half damage on a failed Reflex save and no damage on a successful save), your save bonuses, and an AC of at least 22. Your Intelligence modifier applies to the hand’s AC as if it were the hand’s Dexterity modifier. The hand has 1 to 4 hit points, the same number that you lost in creating it.
@@ -1609,7 +1661,8 @@ A creature can have only one spell immunity or greater spell immunity spell in e
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 10 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 The warded creature is immune to the effects of one specified spell for every four levels you have. The spells must be of 4th level or lower. The warded creature effectively has unbeatable spell resistance regarding the specified spell or spells. Naturally, that immunity doesn’t protect a creature from spells for which spell resistance doesn’t apply. Spell immunity protects against spells, spell-like effects of magic items, and innate spell-like abilities of creatures. It does not protect against supernatural or extraordinary abilities, such as breath weapons or gaze attacks.
 Only a particular spell can be protected against, not a certain domain or school of spells or a group of spells that are similar in effect.
@@ -1628,7 +1681,8 @@ A creature can have only one spell immunity or greater spell immunity spell in e
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 The creature gains spell resistance equal to 12 + your caster level.
 
@@ -1645,7 +1699,8 @@ The creature gains spell resistance equal to 12 + your caster level.
 **Range:** touch 
 **Target:** wooden quarterstaff touched 
 **Duration:** permanent until discharged (D) 
-**Saving Throw:** Will negates (object); Spell Resistance yes (object) 
+**Saving Throw:** Will negates (object)
+**Spell Resistance:** yes (object) 
  
 You store one spell that you can normally cast in a wooden quarterstaff.
 Only one such spell can be stored in a staff at a given time, and you cannot have more than one spellstaff at any given time. You can cast a spell stored within a staff just as though it were among those you had prepared, but it does not count against your normal allotment for a given day. You use up any applicable material components required to cast the spell when you store it in the spellstaff.
@@ -1683,7 +1738,8 @@ Roll randomly to determine the result. d% Effect 01–70 Spell drains away witho
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 10 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 The subject can climb and travel on vertical surfaces or even traverse ceilings as well as a spider does. The affected creature must have its hands free to climb in this manner. The subject gains a climb speed of 20 feet; furthermore, it need not make Climb checks to traverse a vertical or horizontal surface (even upside down). A spider climbing creature retains its Dexterity bonus to Armor Class (if any) while climbing, and opponents get no special bonus to their attacks against it. It cannot, however, use the run action while climbing.
 
@@ -1700,7 +1756,8 @@ The subject can climb and travel on vertical surfaces or even traverse ceilings 
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** one 20-ft. square/level 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** Reflex partial; Spell Resistance yes 
+**Saving Throw:** Reflex partial
+**Spell Resistance:** yes 
  
 Any ground-covering vegetation in the spell’s area becomes very hard and sharply pointed without changing its appearance.
 In areas of bare earth, roots and rootlets act in the same way. Typically, spike growth can be cast in any outdoor setting except open water, ice, heavy snow, sandy desert, or bare stone. Any creature moving on foot into or through the spell’s area takes 1d4 points of piercing damage for each 5 feet of movement through the spiked area.
@@ -1722,7 +1779,8 @@ DC 28 for spike growth (or DC 27 for spike growth cast by a ranger). Spike growt
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** one 20-ft. square/level 
 **Duration:** 1 hour/level (D) 
-**Saving Throw:** Reflex partial; Spell Resistance yes 
+**Saving Throw:** Reflex partial
+**Spell Resistance:** yes 
  
 Rocky ground, stone floors, and similar surfaces shape themselves into long, sharp points that blend into the background.
 Spike stones impede progress through an area and deal damage. Any creature moving on foot into or through the spell’s area moves at half speed.
@@ -1745,7 +1803,8 @@ DC 29 for spike stones. Spike stones is a magic trap that can’t be disabled wi
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** magic weapon of force 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
  
 A weapon made of pure force springs into existence and attacks opponents at a distance, as you direct it, dealing 1d8 force damage per hit, +1 point per three caster levels (maximum +5 at 15th level). The weapon takes the shape of a weapon favored by your deity or a weapon with some spiritual significance or symbolism to you (see below) and has the same threat range and critical multipliers as a real weapon of its form. It strikes the opponent you designate, starting with one attack in the round the spell is cast and continuing each round thereafter on your turn. It uses your base attack bonus (possibly allowing it multiple attacks per round in subsequent rounds) plus your Wisdom modifier as its attack bonus. It strikes as a spell, not as a weapon, so, for example, it can damage creatures that have damage reduction. As a force effect, it can strike incorporeal creatures without the normal miss chance associated with incorporeality. The weapon always strikes from your direction. It does not get a flanking bonus or help a combatant get one.
 Your feats or combat actions do not affect the weapon. If the weapon goes beyond the spell range, if it goes out of your sight, or if you are not directing it, the weapon returns to you and hovers.
@@ -1767,7 +1826,8 @@ Casting
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one living creature 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates (harmless); Spell Resistance: yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:**: yes (harmless) 
  
 You stanch the most grievous wounds of a dying creature. Upon casting this spell, you target a living creature that has –1 or fewer hit points. That creature is automatically stabilized and does not lose any further hit points. If the creature later takes damage, it continues dying normally.
 
@@ -1804,7 +1864,8 @@ The subject of a statue spell can return to its normal state, act, and then retu
 **Range:** touch 
 **Targets:** one living creature touched per three levels 
 **Duration:** 1 hour/level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 When you need to keep track of comrades who may get separated, status allows you to mentally monitor their relative positions and general condition. You are aware of direction and distance to the creatures and any conditions affecting them: unharmed, wounded, disabled, staggered, unconscious, dying, nauseated, panicked, stunned, poisoned, diseased, confused, or the like. Once the spell has been cast upon the subjects, the distance between them and the caster does not affect the spell as long as they are on the same plane of existence. If a subject leaves the plane, or if it dies, the spell ceases to function for it.
 
@@ -1821,7 +1882,8 @@ When you need to keep track of comrades who may get separated, status allows you
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** cloud spreads in 20-ft. radius, 20 ft. high 
 **Duration:** 1 round/level 
-**Saving Throw:** Fortitude negates; see text; Spell Resistance no 
+**Saving Throw:** Fortitude negates; see text
+**Spell Resistance:** no 
  
 Stinking cloud creates a bank of fog like that created by fog cloud, except that the vapors are nauseating. Living creatures in the cloud become nauseated. This condition lasts as long as the creature is in the cloud and for 1d4+1 rounds after it leaves. (Roll separately for each nauseated character.) Any creature that succeeds on its save but remains in the cloud must continue to save each round on your turn.
 Stinking cloud can be made permanent with a permanency spell. A permanent stinking cloud dispersed by wind reforms in 10 minutes.
@@ -1839,7 +1901,8 @@ Stinking cloud can be made permanent with a permanency spell. A permanent stinki
 **Range:** touch 
 **Target:** stone or stone object touched, up to 10 cu. ft. + 1 cu. ft./level 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 You can form an existing piece of stone into any shape that suits your purpose. While it’s possible to make crude coffers, doors, and so forth with stone shape, fine detail isn’t possible. There is a 30% chance that any shape including moving parts simply doesn’t work.
 
@@ -1856,7 +1919,8 @@ You can form an existing piece of stone into any shape that suits your purpose. 
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 10 min./level or until discharged 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
  
 The warded creature gains resistance to blows, cuts, stabs, and slashes.
 The subject gains damage reduction 1./adamantine. It ignores the first 10 points of damage each time it takes damage from a weapon, though an adamantine weapon bypasses the reduction. Once the spell has prevented a total of 10 points of damage per caster level (maximum 150 points), it is discharged.
@@ -1891,7 +1955,8 @@ You can speak with natural or worked stone.
 **Range:** medium (100 ft. + 10 ft./level) 
 **Target:** one petrified creature or a cylinder of stone from 1 ft. to 3 ft. in diameter and up to 10 ft. long 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude negates (object); see text; Spell Resistance yes 
+**Saving Throw:** Fortitude negates (object); see text
+**Spell Resistance:** yes 
  
 This spell restores a petrified creature to its normal state, restoring life and goods. The creature must make a DC 15 Fortitude save to survive the process. Any petrified creature, regardless of size, can be restored.
 The spell also can convert a mass of stone into a fleshy substance. Such flesh is inert and lacking a vital life force unless a life force or magical energy is available. For example, this spell would turn a stone golem into a flesh golem, but an ordinary statue would become a corpse. You can affect an object that fits within a cylinder from 1 foot to 3 feet in diameter and up to 10 feet long or a cylinder of up to those dimensions in a larger mass of stone.
@@ -1909,7 +1974,8 @@ The spell also can convert a mass of stone into a fleshy substance. Such flesh i
 **Range:** long (400 ft. + 40 ft./level) 
 **Effect:** 360-ft.-radius storm cloud 
 **Duration:** Concentration (maximum 10 rounds) (D) 
-**Saving Throw:** see text; Spell Resistance yes 
+**Saving Throw:** see text
+**Spell Resistance:** yes 
  
 This spell creates an enormous black storm cloud. Lightning and crashing claps of thunder appear within the storm. Each creature beneath the cloud must succeed on a Fortitude save or be deafened for 1d4x10 minutes.
 If you do not maintain concentration on the spell after casting it, the spell ends. If you continue to concentrate, the spell generates additional effects in each following round, as noted below. Each effect occurs during your turn. 2nd Round: Acid rains down in the area, dealing 1d6 points of acid damage (no save). 3rd Round: You call six bolts of lightning down from the cloud. You decide where the bolts strike. No two bolts may be directed at the same target. Each bolt deals 10d6 points of electricity damage. A creature struck can attempt a Reflex save for half damage. 4th Round: Hailstones rain down in the area, dealing 5d6 points of bludgeoning damage (no save). 5th through 10th Rounds: Violent rain and wind gusts reduce visibility.
@@ -1941,7 +2007,8 @@ Level bard 2, sorcerer/wizard 3
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one living creature 
 **Duration:** 1 hour/level or until completed 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
  
 You influence the actions of the target creature by suggesting a course of activity (limited to a sentence or two). The suggestion must be worded in such a manner as to make the activity sound reasonable. Asking the creature to do some obviously harmful act automatically negates the effect of the spell.
 The suggested course of activity can continue for the entire duration.
@@ -1962,7 +2029,8 @@ A very reasonable suggestion causes the save to be made with a penalty (such as 
 **Range:** 0 ft.
 **Effect:** One summoned handheld musical instrument 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 This spell summons one handheld musical instrument of your choice.
 This instrument appears in your hands or at your feet (your choice).
@@ -1999,7 +2067,8 @@ This spell functions like summon monster I, except that you can summon one creat
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** one summoned creature 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 This spell summons an extraplanar creature (typically an outsider, elemental, or magical beast native to another plane). It appears where you designate and acts immediately, on your turn. It attacks your opponents to the best of its ability. If you can communicate with the creature, you can direct it not to attack, to attack particular enemies, or to perform other actions.
 The spell conjures one of the creatures from the 1st-level list on Table 11–1. You choose which kind of creature to summon, and you can change that choice each time you cast the spell.
@@ -2094,7 +2163,8 @@ This spell functions like summon nature’s ally I, except that you can summon o
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** one summoned creature 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 This spell summons a natural creature. It appears where you designate and acts immediately, on your turn. It attacks your opponents to the best of its ability. If you can communicate with the creature, you can direct it not to attack, to attack particular enemies, or to perform other actions.
 A summoned monster cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities. Creatures cannot be summoned into an environment that cannot support them.
@@ -2173,7 +2243,8 @@ When you use a summoning spell to summon an air, chaotic, earth, evil, fire, goo
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** one swarm of bats, rats, or spiders 
 **Duration:** Concentration + 2 rounds 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
  
 You summon a swarm of bats, rats, or spiders (your choice), which attacks all other creatures within its area. (You may summon the swarm so that it shares the area of other creatures.) If no living creatures are within its area, the swarm attacks or pursues the nearest creature as best it can. The caster has no control over its target or direction of travel.
 
@@ -2190,7 +2261,8 @@ You summon a swarm of bats, rats, or spiders (your choice), which attacks all ot
 **Range:** 60 ft.
 **Area:** line from your hand 
 **Duration:** 1 round/level or until all beams are exhausted 
-**Saving Throw:** Reflex negates and Reflex half; see text; Spell Resistance yes 
+**Saving Throw:** Reflex negates and Reflex half; see text
+**Spell Resistance:** yes 
  
 For the duration of this spell, you can use a standard action to evoke a dazzling beam of intense light each round. You can call forth one beam per three caster levels (maximum six beams at 18th level). The spell ends when its duration runs out or your allotment of beams is exhausted.
 Each creature in the beam is blinded and takes 4d6 points of damage.
@@ -2211,7 +2283,8 @@ The ultraviolet light generated by the spell deals damage to fungi, mold, oozes,
 **Range:** long (400 ft. + 40 ft./level) 
 **Area:** 80-ft.-radius burst 
 **Duration:** instantaneous 
-**Saving Throw:** Reflex partial; see text; Spell Resistance yes 
+**Saving Throw:** Reflex partial; see text
+**Spell Resistance:** yes 
  
 Sunburst causes a globe of searing radiance to explode silently from a point you select. All creatures in the globe are blinded and take 6d6 points of damage. A creature to which sunlight is harmful or unnatural takes double damage. A successful Reflex save negates the blindness and reduces the damage by half.
 An undead creature caught within the globe takes 1d6 points of damage per caster level (maximum 25d6), or half damage if a Reflex save is successful. In addition, the burst results in the destruction of any undead creature specifically harmed by bright light if it fail its save.
