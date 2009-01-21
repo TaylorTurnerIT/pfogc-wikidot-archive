@@ -8,7 +8,8 @@ title:Spells (C-D)
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** one or more 30-ft.-long vertical lines of lightning 
 **Duration:** 1 min./level 
-**Saving Throw:** Reflex half; Spell Resistance yes 
+**Saving Throw:** Reflex half
+**Spell Resistance:** yes 
 Immediately upon completion of the spell, and once per round thereafter, you may call down a 5-foot-wide, 30-foot-long, vertical bolt of lightning that deals 3d6 points of electricity damage. The bolt of lightning flashes down in a vertical stroke at whatever target point you choose within the spell’s range (measured from your position at the time). Any creature in the target square or in the path of the bolt is affected.
 
 You need not call a bolt of lightning immediately; other actions, even spellcasting, can be performed. Each round after the first you may use a standard action (concentrating on the spell) to call a bolt. You may call a total number of bolts equal to your caster level (maximum 10 bolts).
@@ -39,7 +40,8 @@ This spell functions like call lightning, except that each bolt deals 5d6 points
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets animals within 30 ft. of each other 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes 
 This spell soothes and quiets animals, rendering them docile and harmless. Only ordinary animals (those with Intelligence scores of 1 or 2) can be affected by this spell. All the subjects must be of the same kind, and no two may be more than 30 feet apart. The maximum number of Hit Dice of animals you can affect is equal to 2d4 + caster level. A dire animal or an animal trained to attack or guard is allowed a saving throw; other animals are not.
 
 The affected creatures remain where they are and do not attack or flee.
@@ -58,7 +60,8 @@ They are not helpless and defend themselves normally if attacked. Any threat bre
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** creatures in a 20-ft.-radius spread 
 **Duration:** concentration, up to 1 round/level (D) 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 This spell calms agitated creatures. You have no control over the affected creatures, but calm emotions can stop raging creatures from fighting or joyous ones from reveling. Creatures so affected cannot take violent actions (although they can defend themselves) or do anything destructive. Any aggressive action against or damage dealt to a calmed creature immediately breaks the spell on all calmed creatures.
 
 This spell automatically suppresses (but does not dispel) any morale bonuses granted by spells such as bless, good hope, and rage, as well as negating a bard’s ability to inspire courage or a barbarian’s rage ability.
@@ -77,7 +80,8 @@ It also suppresses any fear effects and removes the confused condition from all 
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes 
 The transmuted creature becomes more graceful, agile, and coordinated. The spell grants a +4 enhancement bonus to Dexterity, adding the usual benefits to AC, Reflex saves, and other uses of the 
 Dexterity modifier.
 
@@ -104,7 +108,8 @@ This spell functions like cat’s grace, except that it affects multiple creatur
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one living creature with 5 or fewer HD 
 **Duration:** 1d4 rounds or 1 round; see text 
-**Saving Throw:** Will partial; Spell Resistance yes 
+**Saving Throw:** Will partial
+**Spell Resistance:** yes 
 The affected creature becomes frightened. If the subject succeeds on a Will save, it is shaken for 1 round. Creatures with 6 or more Hit Dice are immune to this effect.
 
 Cause fear counters and dispels remove fear.
@@ -121,7 +126,8 @@ Cause fear counters and dispels remove fear.
 **Range:** long (400 ft. + 40 ft./level) 
 Targets one primary target, plus one secondary target/level (each of which must be within 30 ft. of the primary target) 
 **Duration:** instantaneous 
-**Saving Throw:** Reflex half; Spell Resistance yes 
+**Saving Throw:** Reflex half
+**Spell Resistance:** yes 
 This spell creates an electrical discharge that begins as a single stroke commencing from your fingertips. Unlike lightning bolt, chain lightning strikes one object or creature initially, then arcs to other targets.
 
 The bolt deals 1d6 points of electricity damage per caster level (maximum 20d6) to the primary target. After it strikes, lightning can arc to a number of secondary targets equal to your caster level (maximum 20). The secondary bolts each strike one target and deal half as much damage as the primary one did (rounded down).
@@ -158,7 +164,8 @@ However, it is by no means a true treant; it cannot converse with actual treants
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** 20-ft.-radius burst 
 **Duration:** instantaneous (1d6 rounds); see text 
-**Saving Throw:** Will partial; see text; Spell Resistance yes 
+**Saving Throw:** Will partial; see text
+**Spell Resistance:** yes 
 You unleash chaotic power to smite your enemies. The power takes the form of a multicolored explosion of leaping, ricocheting energy. Only lawful and neutral (not chaotic) creatures are harmed by the spell.
 
 The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to lawful creatures (or 1d6 points of damage per caster level, maximum 10d6, to lawful outsiders) and slows them for 1d6 rounds (see the slow spell). A successful Will save reduces the damage by half and negates the slow effect.
@@ -210,7 +217,8 @@ This spell functions like charm monster, except that mass charm monster affects 
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one humanoid creature 
 **Duration:** 1 hour/level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 This charm makes a humanoid creature regard you as its trusted friend and ally (treat the target’s attitude as friendly). If the creature is currently being threatened or attacked by you or your allies, however, it receives a +5 bonus on its saving throw. 
 
 The spell does not enable you to control the charmed person as if it were an automaton, but it perceives your words and actions in the most favorable way. You can try to give the subject orders, but you must win an opposed Charisma check to convince it to do anything it wouldn’t ordinarily do. (Retries are not allowed.) An affected creature never obeys suicidal or obviously harmful orders, but it might be convinced that something very dangerous is worth doing. Any act by you or your apparent allies that threatens the charmed person breaks the spell. You must speak the person’s language to communicate your commands, or else be good at pantomiming.
@@ -227,7 +235,8 @@ The spell does not enable you to control the charmed person as if it were an aut
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** metal equipment of one creature per two levels, no two of which can be more than 30 ft. apart; or 25 lb. of metal/level, none of which can be more than 30 ft. away from any of the rest 
 **Duration:** 7 rounds 
-**Saving Throw:** Will negates (object); Spell Resistance yes (object) 
+**Saving Throw:** Will negates (object)
+**Spell Resistance:** yes (object) 
 Chill metal makes metal extremely cold. Unattended, nonmagical metal gets no saving throw. Magical metal is allowed a saving throw against the spell. An item in a creature’s possession uses the creature’s saving throw bonus unless its own is higher.
 
 A creature takes cold damage if its equipment is chilled. It takes full damage if its armor is affected or if it is holding, touching, wearing, or carrying metal weighing one-fifth of its weight. The creature takes minimum damage (1 point or 2 points; see the table) if it’s not wearing metal armor and the metal that it’s carrying weighs less than one-fifth of its weight.
@@ -271,7 +280,8 @@ An undead creature you touch takes no damage of either sort, but it must make a 
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** several living creatures within a 40-ft.-radius burst 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes 
 A circle of death snuffs out the life force of living creatures, killing them instantly.
 
 The spell slays 1d4 HD worth of living creatures per caster level (maximum 20d4). Creatures with the fewest HD are affected first; among creatures with equal HD, those who are closest to the burst’s point of origin are affected first. No creature of 9 or more HD can be affected, and Hit Dice that are not sufficient to affect a creature are wasted.
@@ -288,7 +298,8 @@ The spell slays 1d4 HD worth of living creatures per caster level (maximum 20d4)
 **Range:** long (400 ft. + 40 ft./level) 
 **Effect:** magical sensor 
 **Duration:** 1 min./level (D) 
-**Saving Throw:** None; Spell Resistance no 
+**Saving Throw:** None
+**Spell Resistance:** no 
 Clairaudienc./clairvoyance creates an invisible magical sensor at a specific location that enables you to hear or see (your choice) almost as if you were there. You don’t need line of sight or line of effect, but the locale must be known—a place familiar to you or an obvious one. Once you have selected the locale, the sensor doesn’t move, but you can rotate it in all directions to view the area as desired. Unlike other scrying spells, this spell does not allow magically or supernaturally enhanced senses to work through it. If the chosen locale is magically dark, you see nothing.
 
 If it is naturally pitch black, you can see in a 10- foot radius around the center of the spell’s effect. Clairaudienc./clairvoyance functions only on the plane of existence you are currently occupying.
@@ -321,7 +332,8 @@ Clerics who cast this spell name it for their deities.
 
 Targets one creature/level in a 20-ft.-radius burst centered on you 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** See text; Spell Resistance yes (harmless) 
+**Saving Throw:** See text
+**Spell Resistance:** yes (harmless) 
 A random pattern of color surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by lawful creatures, and causing lawful creatures that strike the subjects to become confused.
 
 This abjuration has four effects.
@@ -371,7 +383,8 @@ A duplicate can be grown while the original still lives, or when the original so
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** cloud spreads in 20-ft. radius, 20 ft. high 
 **Duration:** 1 min./level 
-**Saving Throw:** Fortitude partial; see text; Spell Resistance no 
+**Saving Throw:** Fortitude partial; see text
+**Spell Resistance:** no 
 This spell generates a bank of fog, similar to a fog cloud, except that its vapors are yellowish green and poisonous. These vapors automatically kill any living creature with 3 or fewer HD (no save). A living creature with 4 to 6 HD is slain unless it succeeds on a Fortitude save (in which case it takes 1d4 points of Constitution damage on your turn each round while in the cloud).
 
 A living creature with 6 or more HD takes 1d4 points of Constitution damage on your turn each round while in the cloud (a successful Fortitude save halves this damage). Holding one’s breath doesn’t help, but creatures immune to poison are unaffected by the spell.
@@ -395,7 +408,8 @@ Because the vapors are heavier than air, they sink to the lowest level of the la
 
 **Area:** cone-shaped burst 
 **Duration:** instantaneous; see text 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 A vivid cone of clashing colors springs forth from your hand, causing creatures to become stunned, perhaps also blinded, and possibly knocking them unconscious. Each creature within the cone is affected according to its Hit Dice. 2 HD or less: The creature is unconscious, blinded, and stunned for 2d4 rounds, then blinded and stunned for 1d4 rounds, and then stunned for 1 round. (Only living creatures are knocked unconscious.) 3 or 4 HD: The creature is blinded and stunned for 1d4 rounds, then stunned for 1 round. 5 or more HD: The creature is stunned for 1 round.
 
 Sightless creatures are not affected by color spray.
@@ -413,7 +427,8 @@ Affecting]
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one living creature 
 **Duration:** 1 round 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 You give the subject a single command, which it obeys to the best of its ability at its earliest opportunity. You may select from the following options.
 
 Approach: On its turn, the subject moves toward you as quickly and directly as possible for 1 round. The creature may do nothing but move during its turn, and it provokes attacks of opportunity for this movement as normal.
@@ -468,7 +483,8 @@ You can affect a number of plant creatures whose combined level or HD do not exc
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets one undead creature 
 **Duration:** 1 day/level 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes 
 This spell allows you some degree of control over an undead creature.
 
 Assuming the subject is intelligent, it perceives your words and actions in the most favorable way (treat its attitude as friendly). It will not attack you while the spell lasts. You can try to give the subject orders, but you must win an opposed Charisma check to convince it to do anything it wouldn’t ordinarily do. Retries are not allowed.
@@ -546,7 +562,8 @@ Comprehend languages can be made permanent with a permanency spell.
 
 **Area:** cone-shaped burst 
 **Duration:** instantaneous 
-**Saving Throw:** Reflex half; Spell Resistance yes 
+**Saving Throw:** Reflex half
+**Spell Resistance:** yes 
 Cone of cold creates an area of extreme cold, originating at your hand and extending outward in a cone. It drains heat, dealing 1d6 points of cold damage per caster level (maximum 15d6).
 
 
@@ -562,7 +579,8 @@ Casting
 **Range:** medium (100 ft. + 10 ft./level) 
 Targets all creatures in a 15-ft.-radius burst 
 **Duration:** 1 round/level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 This spell causes the targets to become confused, making them unable to independently determine what they will do.
 
 Roll on the following table at the beginning of each subject’s turn each round to see what it does in that round. d% Behavior 01–25 Act normally. 26–50 Do nothing but babble incoherently. 51–75 Deal 1d8 points of damage + Str modifier to self with item in hand. 76–100 Attack nearest creature (for this purpose, a familiar counts as part of the subject’s self ).
@@ -582,7 +600,8 @@ Casting
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one living creature 
 **Duration:** 1 round 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 This spell causes a single creature to become confused for 1 round.
 
 
@@ -652,7 +671,8 @@ Random Answer: The entity tries to lie but doesn’t know the answer, so it make
 **Range:** touch 
 **Target:** living creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude negates; Spell Resistance yes 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes 
 The subject contracts one of the following diseases: blinding sickness, cackle fever, filth fever, mindfire, red ache, shakes, or slimy doom. Once contracted, use the standard DCs for any subsequent saving throws (use contagion’s normal save DC for the initial saving throw). For more information on these diseases, see the Glossary Chapter.
 
 
@@ -690,7 +710,8 @@ You can use only one contingency spell at a time; if a second is cast, the first
 **Target:** object touched 
 **Effect:** magical, heatless flame 
 **Duration:** permanent 
-**Saving Throw:** None; Spell Resistance no 
+**Saving Throw:** None
+**Spell Resistance:** no 
 A flame, equivalent in brightness to a torch, springs forth from an object that you touch. The effect looks like a regular flame, but it creates no heat and doesn’t use oxygen. A continual flame can be covered and hidden but not smothered or quenched.
 
 Light spells counter and dispel darkness spells of an equal or lower level.
@@ -724,7 +745,8 @@ Suicidal or self-destructive commands are simply ignored.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets up to 2 HD/level of undead creatures, no two of which can be more than 30 ft. apart 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 This spell enables you to command undead creatures for a short period of time. You command them by voice and they understand you, no matter what language you speak. Even if vocal communication is impossible, the controlled undead do not attack you. At the end of the spell, the subjects revert to their normal behavior.
 
 Intelligent undead creatures remember that you controlled them.
@@ -768,7 +790,8 @@ With either version, you may reduce one horizontal dimension by half and double 
 **Range:** 2 miles 
 **Area:** 2-mile-radius circle, centered on you; see text 
 **Duration:** 4d12 hours; see text 
-**Saving Throw:** None; Spell Resistance no 
+**Saving Throw:** None
+**Spell Resistance:** no 
 You change the weather in the local area. It takes 10 minutes to cast the spell and an additional 10 minutes for the effects to manifest. You can call forth weather appropriate to the climate and season of the area you are in.
 
 Season Possible Weather 
@@ -824,7 +847,8 @@ A tornado (175+ mph) destroys all nonfortified buildings and often uproots large
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** food and water to sustain three humans or one horse/level for 24 hours 
 **Duration:** 24 hours; see text 
-**Saving Throw:** None; Spell Resistance no 
+**Saving Throw:** None
+**Spell Resistance:** no 
 The food that this spell creates is simple fare of your choice—highly nourishing, if rather bland. Food so created decays and becomes inedible within 24 hours, although it can be kept fresh for another 24 hours by casting a purify food and water spell on it. The water created by this spell is just like clean rain water, and it doesn’t go bad as the food does.
 
 
@@ -878,7 +902,8 @@ This spell must be cast at night.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** up to 2 gallons of water/level 
 **Duration:** Instantaneous 
-**Saving Throw:** None; Spell Resistance no 
+**Saving Throw:** None
+**Spell Resistance:** no 
 This spell generates wholesome, drinkable water, just like clean rain water. Water can be created in an area as small as will actually contain the liquid, or in an area three times as large—possibly creating a downpour or filling many small receptacles.
 
 Note: Conjuration spells can’t create substances or objects within a creature. Water weighs about 8 pounds per gallon. One cubic foot of water contains roughly 8 gallons and weighs about 60 pounds.
@@ -896,7 +921,8 @@ Casting
 **Range:** close (25 ft. + 5 ft./2 levels./100 ft.; see text 
 **Effect:** four swarms of insects 
 **Duration:** 1 round/level 
-**Saving Throw:** Fort partial, see text; Spell Resistance no 
+**Saving Throw:** Fort partial, see text
+**Spell Resistance:** no 
 This spell summons four massive swarms of biting and stinging insects. These swarms appear adjacent to one another, but can be directed to move independently. Treat these swarms as centipede swarms with the following adjustments. The swarms have a fly speed of 30 feet with perfect maneuverability. The swarms have 60 hit point each and deal 4d6 points of damage with their swarm attack. The save to resist their poison and distraction effects is equal to the save DC of this spell. Creatures caught in multiple swarms only take damage and make saves once.
 
 You may summon the swarms so that they share the area of other creatures. As a standard action, you can command any number of the swarms to move toward any prey within 100 feet of you. You cannot command any swarm to move more than 100 feet away from you, and if you move more than 100 feet from any swarm, that swarm remains stationary, attacking any creatures in its area (but can be commanded again if you move within 100 feet).
@@ -914,7 +940,8 @@ You may summon the swarms so that they share the area of other creatures. As a s
 
 **Area:** cone-shaped burst 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 An invisible cone of despair causes great sadness in the subjects. Each affected creature takes a –2 penalty on attack rolls, saving throws, ability checks, skill checks, and weapon damage rolls.
 
 Crushing despair counters and dispels good hope.
@@ -959,7 +986,8 @@ This spell functions like mass cure light wounds, except that it cures 4d8 point
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** instantaneous 
-**Saving Throw:** Will half (harmless); see text; Spell Resistance yes (harmless); see text 
+**Saving Throw:** Will half (harmless); see text
+**Spell Resistance:** yes (harmless); see text 
 When laying your hand upon a living creature, you channel positive energy that cures 1d8 points of damage +1 point per caster level (maximum +5).
 
 Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can apply spell resistance, and can attempt a Will save to take half damage.
@@ -976,7 +1004,8 @@ Since undead are powered by negative energy, this spell deals damage to them ins
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one creature/level, no two of which can be more than 30 ft. apart 
 **Duration:** instantaneous 
-**Saving Throw:** Will half (harmless) or Will half; see text; Spell Resistance yes (harmless) or yes; see text 
+**Saving Throw:** Will half (harmless) or Will half; see text
+**Spell Resistance:** yes (harmless) or yes; see text 
 You channel positive energy to cure 1d8 points of damage +1 point per caster level (maximum +25) in each selected creature.
 
 Like other cure spells, mass cure light wounds deals damage to undead in its area rather than curing them. Each affected undead may attempt a 
@@ -1029,7 +1058,8 @@ This spell functions like mass cure light wounds, except that it cures 3d8 point
 **Range:** touch 
 **Target:** flask of water touched 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates (object); Spell Resistance yes (object) 
+**Saving Throw:** Will negates (object)
+**Spell Resistance:** yes (object) 
 This spell imbues a flask (1 pint) of water with negative energy, turning it into unholy water. Unholy water damages good outsiders the way holy water damages undead and evil outsiders.
 
 
@@ -1044,7 +1074,8 @@ This spell imbues a flask (1 pint) of water with negative energy, turning it int
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** Up to four lights, all within a 10-ft.-radius area 
 **Duration:** 1 minute (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 Depending on the version selected, you create up to four lights that resemble lanterns or torches (and cast that amount of light), or up to four glowing spheres of light (which look like will-o’-wisps), or one faintly glowing, vaguely humanoid shape. The dancing lights must stay within a 10-foot-radius area in relation to each other but otherwise move as you desire (no concentration required): forward or back, up or down, straight or turning corners, or the like. The lights can move up to 100 feet per round. A light winks out if the distance between you and it exceeds the spell’s range.
 
 Dancing lights can be made permanent with a permanency spell.
@@ -1062,7 +1093,8 @@ Casting
 **Range:** touch 
 **Target:** object touched 
 **Duration:** 1 min/level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 This spell causes an object to radiate darkness out to a 20-foot radius.
 
 Creatures without darkvision are effectively blinded in this area. Normal lights (torches, candles, lanterns, and so forth) and light spells brought inside the area of darkness can brighten the area, allowing a creature to see normally in the light’s radius.
@@ -1083,7 +1115,8 @@ Darkness can be used to counter or dispel any light spell of equal or lower spel
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 hour/level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
 The subject gains the ability to see 60 feet even in total darkness.
 
 Darkvision is black and white only but otherwise like normal sight.
@@ -1102,7 +1135,8 @@ Darkvision can be made permanent with a permanency spell.
 **Range:** touch 
 **Target:** object touched 
 **Duration:** 10 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 The object touched sheds light as bright as full daylight in a 60-foot radius, and dim light for an additional 60 feet beyond that. Creatures that take penalties in bright light also take them while within the radius of this magical light. Despite its name, this spell is not the equivalent of daylight for the purposes of creatures that are damaged or destroyed by bright light.
 
 If daylight is cast on a small object that is then placed inside or under a light- proof covering, the spell’s effects are blocked until the covering is removed.
@@ -1123,7 +1157,8 @@ Daylight counters or dispels any darkness spell of equal or lower level, such as
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one humanoid creature of 4 HD or less 
 **Duration:** 1 round 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 This enchantment clouds the mind of a humanoid creature with 4 or fewer Hit Dice so that it takes no actions. Humanoids of 5 or more HD are not affected. A dazed subject is not stunned, so attackers get no special advantage against it.
 
 
@@ -1149,7 +1184,8 @@ This spell functions like daze, but daze monster can affect any one living creat
 **Range:** touch 
 **Target:** living creature touched 
 **Duration:** instantaneou./10 minutes per HD of subject; see text 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 You draw forth the ebbing life force of a creature and use it to fuel your own power. Upon casting this spell, you touch a living creature that has –1 or fewer hit points. If the subject fails its saving throw, it dies, and you gain 1d8 temporary hit points and a +2 bonus to Strength.
 
 Additionally, your effective caster level goes up by +1, improving spell effects dependent on caster level. This increase in effective caster level does not grant you access to more spells. These effects last for 10 minutes per HD of the subject creature. 
@@ -1167,7 +1203,8 @@ Casting
 **Range:** touch 
 **Target:** living creature touched 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
 The subject gains a +4 morale bonus on saves against all death spells and magical death effects. The subject is granted a save to negate such effects even if one is not normally allowed. The subject is immune to energy drain and any negative energy effects, including channeled negative energy.
 
 This spell does not remove negative levels that the subject has already gained, but it does remove the penalties from negative levels for the duration of its effect.
@@ -1187,7 +1224,8 @@ Death ward does not protect against other sorts of attacks, even if those attack
 
 **Area:** cone-shaped emanation 
 **Duration:** 10 min./level 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 Using the powers of necromancy, you can determine the condition of creatures near death within the spell’s range. You instantly know whether each creature within the area is dead, fragile (alive and wounded, with 3 or fewer hit points left), fighting off death (alive with 4 or more hit points), undead, or neither alive nor dead (such as a construct).
 
 Deathwatch sees through any spell or ability that allows creatures to feign death.
@@ -1238,7 +1276,8 @@ The glowing bead created by delayed blast fireball can detonate immediately if y
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 hour/level 
-**Saving Throw:** Fortitude negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Fortitude negates (harmless)
+**Spell Resistance:** yes (harmless) 
 The subject becomes temporarily immune to poison. Any poison in its system or any poison to which it is exposed during the spell’s duration does not affect the subject until the spell’s duration has expired. Delay poison does not cure any damage that poison may have already done.
 
 
@@ -1248,7 +1287,8 @@ The subject becomes temporarily immune to poison. Any poison in its system or an
 
 **School:** enchantment (compulsion) [mind-affecting]
 **Level:** sorcerer/ wizard 8 
-**Saving Throw:** Will partial; Spell Resistance yes 
+**Saving Throw:** Will partial
+**Spell Resistance:** yes 
 This spell functions like sending, but the message can also contain a suggestion (see the suggestion spell), which the subject does its best to carry out. A successful Will save negates the suggestion effect but not the contact itself. The demand, if received, is understood even if the subject’s Intelligence score is as low as 1. If the message is impossible or meaningless according to the circumstances that exist for the subject at the time the demand is issued, the message is understood but the suggestion is ineffective.
 
 The demand’s message to the creature must be 25 words or less, including the suggestion. The creature can also give a short reply immediately.
@@ -1288,7 +1328,8 @@ Desecrate counters and dispels consecrate.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one creature 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude partial; Spell Resistance yes 
+**Saving Throw:** Fortitude partial
+**Spell Resistance:** yes 
 This spell instantly delivers 10 points of damage per caster level. If the spell slays the target, it consumes the remains utterly in holy (or unholy) fire (but not its equipment or possessions). If the target’s Fortitude saving throw succeeds, it instead takes 10d6 points of damage. The only way to restore life to a character who has failed to save against this spell (and was slain) is to use true resurrection, a carefully worded wish spell followed by resurrection, or miracle.
 
 
@@ -1348,7 +1389,8 @@ Component V, S, DF
 
 **Area:** cone-shaped emanation 
 **Duration:** concentration, up to 10 min./ level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 You can sense the presence of evil. The amount of information revealed depends on how long you study a particular area or subject. 1st Round: Presence or absence of evil. 2nd Round: Number of evil auras (creatures, objects, or spells) in the area and the power of the most potent evil aura present.
 
 If you are of good alignment, and the strongest evil aura’s power is overwhelming (see below), and the HD or level of the aura’s source is at least twice your character level, you are stunned for 1 round and the spell ends. 3rd Round: The power and location of each aura. If an aura is outside your line of sight, then you discern its direction but not its exact location.
@@ -1398,7 +1440,8 @@ Component: V, S
 
 **Area:** cone-shaped emanation 
 **Duration:** concentration, up to 1 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 You detect magical auras. The amount of information revealed depends on how long you study a particular area or subject. 1st Round: Presence or absence of magical auras. 2nd Round: Number of different magical auras and the power of the most potent aura. 3rd Round: The strength and location of each aura. If the items or creatures bearing the auras are in line of sight, you can make Knowledge (arcane) skill checks to determine the school of magic involved in each. (Make one check per aura: DC 15 + spell level, or 15 + half caster level for a nonspell effect.) 
 Magical areas, multiple types of magic, or strong local magical emanations may distort or conceal weaker auras.
 
@@ -1428,7 +1471,8 @@ Detect magic can be made permanent with a permanency spell.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** or Area one creature, one object, or a 5-ft. cube 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 You determine whether a creature, object, or area has been poisoned or is poisonous. You can determine the exact type of poison with a DC 20 
 Wisdom check. A character with the Craft (alchemy) skill may try a DC 20 Craft (alchemy) check if the Wisdom check fails, or may try the Craft (alchemy) check prior to the Wisdom check.
 
@@ -1447,7 +1491,8 @@ The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a
 
 **Area:** 40-ft.-radius emanation centered on you 
 **Duration:** 24 hours 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 You immediately become aware of any attempt to observe you by means of a divination (scrying) spell or effect. The spell’s area radiates from you and moves as you move. You know the location of every magical sensor within the spell’s area.
 
 If the scrying attempt originates within the area, you also know its location; otherwise, you and the scrier immediately make opposed caster level checks (1d20 + caster level). If you at least match the scrier’s result, you get a visual image of the scrier and an accurate sense of his direction and distance from you.
@@ -1465,7 +1510,8 @@ If the scrying attempt originates within the area, you also know its location; o
 
 **Area:** cone-shaped emanation 
 **Duration:** Concentration, up to 1 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 You can detect secret doors, compartments, caches, and so forth. Only passages, doors, or openings that have been specifically constructed to escape detection are detected by this spell. The amount of information revealed depends on how long you study a particular area or subject. 1st Round: Presence or absence of secret doors. 2nd Round: Number of secret doors and the location of each. If an aura is outside your line of sight, then you discern its direction but not its exact location.
 
 Each Additional Round: The mechanism or trigger for one particular secret portal closely examined by you. Each round, you can turn to detect secret doors in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
@@ -1483,7 +1529,8 @@ Each Additional Round: The mechanism or trigger for one particular secret portal
 
 **Area:** cone-shaped emanation 
 **Duration:** concentration, up to 10 min./level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 You can detect simple pits, deadfalls, and snares as well as mechanical traps constructed of natural materials. The spell does not detect complex traps, including trapdoor traps.
 
 Detect snares and pits does detect certain natural hazards—quicksand (a snare), a sinkhole (a pit), or unsafe walls of natural rock (a deadfall). It does not reveal other potentially dangerous conditions. The spell does not detect magic traps (except those that operate by pit, deadfall, or snaring; see the spell snare), nor mechanically complex ones, nor those that have been rendered safe or inactive.
@@ -1507,7 +1554,8 @@ Each round, you can turn to detect snares and pits in a new area. The spell can 
 
 **Area:** cone-shaped emanation 
 **Duration:** concentration, up to 1 min./level (D) 
-**Saving Throw:** Will negates; see text; Spell Resistance no 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** no 
 You detect surface thoughts. The amount of information revealed depends on how long you study a particular area or subject. 1st Round: Presence or absence of thoughts (from conscious creatures with Intelligence scores of 1 or higher). 2nd Round: Number of thinking minds and the Intelligence score of each. If the highest Intelligence is 26 or higher (and at least 10 points higher than your own Intelligence score), you are stunned for 1 round and the spell ends. This spell does not let you determine the location of the thinking minds if you can’t see the creatures whose thoughts you are detecting. 3rd Round: Surface thoughts of any mind in the area. A target’s Will save prevents you from reading its thoughts, and you must cast detect thoughts again to have another chance. Creatures of animal intelligence (Int 1 or 2) have simple, instinctual thoughts that you can pick up.
 
 Each round, you can turn to detect thoughts in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
@@ -1525,7 +1573,8 @@ Each round, you can turn to detect thoughts in a new area. The spell can penetra
 
 **Area:** cone-shaped emanation 
 **Duration:** concentration, up to 1 minut./ level (D) 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 You can detect the aura that surrounds undead creatures. The amount of information revealed depends on how long you study a particular area. 1st Round: Presence or absence of undead auras. 2nd Round: Number of undead auras in the area and the strength of the strongest undead aura present. If you are of good alignment, and the strongest undead aura’s strength is overwhelming (see below), and the creature has HD of at least twice your character level, you are stunned for 1 round and the spell ends. 3rd Round: The strength and location of each undead aura. If an aura is outside your line of sight, then you discern its direction but not its exact location.
 
 Aura Strength: The strength of an undead aura is determined by the 
@@ -1588,7 +1637,8 @@ Creatures whose Hit Dice exceed your caster level are unaffected by dictum.
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** ray 
 **Duration:** 1 min./level 
-**Saving Throw:** none; Spell Resistance yes (object) 
+**Saving Throw:** none
+**Spell Resistance:** yes (object) 
 A green ray springs from your outstretched hand. You must make a ranged touch attack to hit the target. Any creature or object struck by the ray is covered with a shimmering emerald field that completely blocks extradimensional travel. Forms of movement barred by a dimensional anchor include astral projection, blink, dimension door, ethereal jaunt, etherealness, gate, maze, plane shift, shadow walk, teleport, and similar spell-like or psionic abilities. The spell also prevents the use of a gate or teleportation circle for the duration of the spell.
 
 A dimensional anchor does not interfere with the movement of creatures already in ethereal or astral form when the spell is cast, nor does it block extradimensional perception or attack forms. Also, dimensional anchor does not prevent summoned creatures from disappearing at the end of a summoning spell.
@@ -1605,7 +1655,8 @@ A dimensional anchor does not interfere with the movement of creatures already i
 **Range:** medium (100 ft. + 10 ft./level) 
 **Area:** 20-ft.-radius emanation centered on a point in space 
 **Duration:** 1 day/level 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
 You create a shimmering emerald barrier that completely blocks extradimensional travel. Forms of movement barred include astral projection, blink, dimension door, ethereal jaunt, etherealness, gate, maze, plane shift, shadow walk, teleport, and similar spell-like or psionic abilities. Once dimensional lock is in place, extradimensional travel into or out of the area is not possible.
 
 A dimensional lock does not interfere with the movement of creatures already in ethereal or astral form when the spell is cast, nor does it block extradimensional perception or attack forms. Also, the spell does not prevent summoned creatures from disappearing at the end of a summoning spell.
@@ -1622,7 +1673,8 @@ A dimensional lock does not interfere with the movement of creatures already in 
 **Range:** long (400 ft. + 40 ft./level) 
 **Target:** you and touched objects or other touched willing creatures 
 **Duration:** instantaneous 
-**Saving Throw:** none and Will negates (object); Spell Resistance no and yes (object) 
+**Saving Throw:** none and Will negates (object)
+**Spell Resistance:** no and yes (object) 
 You instantly transfer yourself from your current location to any other spot within range. You always arrive at exactly the spot desired— whether by simply visualizing the area or by stating direction. After using this spell, you can’t take any other actions until your next turn.
 
 You can bring along objects as long as their weight doesn’t exceed your maximum load. You may also bring one additional willing Medium or smaller creature (carrying gear or objects up to its maximum load) or its equivalent per three caster levels. A Large creature counts as two 
@@ -1670,7 +1722,8 @@ This spell has no effect on plant creatures.
 **Range:** close (25 ft. + 5 ft./2 levels) 
 Targets one creature/level, no two of which can be more than 30 ft. apart 
 **Duration:** Concentration, up to 1 round/level 
-**Saving Throw:** Will negates; Spell Resistance no 
+**Saving Throw:** Will negates
+**Spell Resistance:** no 
 Each round, you concentrate on one target, who must be within range. You know if the target deliberately and knowingly speaks a lie by discerning disturbances in its aura caused by lying. The spell does not reveal the truth, uncover unintentional inaccuracies, or necessarily reveal evasions.
 
 Each round, you may concentrate on a different target.
@@ -1687,7 +1740,8 @@ Each round, you may concentrate on a different target.
 **Range:** unlimited 
 **Target:** one creature or object 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 A discern location spell is among the most powerful means of locating creatures or objects. Nothing short of a mind blank spell or the direct intervention of a deity keeps you from learning the exact location of a single individual or object. Discern location circumvents normal means of protection from scrying or location. The spell reveals the name of the creature or object’s location (place, name, business name, building name, or the like), community, county (or similar political division), country, continent, and the plane of existence where the target lies.
 
 To find a creature with the spell, you must have seen the creature or have some item that once belonged to it. To find an object, you must have touched it at least once.
@@ -1720,7 +1774,8 @@ The spell does not provide the abilities or mannerisms of the chosen form, nor d
 **Range:** medium (100 ft. + 10 ft./level) 
 **Effect:** ray 
 **Duration:** instantaneous 
-**Saving Throw:** Fortitude partial (object); Spell Resistance yes 
+**Saving Throw:** Fortitude partial (object)
+**Spell Resistance:** yes 
 A thin, green ray springs from your pointing finger. You must make a successful ranged touch attack to hit. Any creature struck by the ray takes 2d6 points of damage per caster level (to a maximum of 40d6).
 
 Any creature reduced to 0 or fewer hit points by this spell is entirely disintegrated, leaving behind only a trace of fine dust. A disintegrated creature’s equipment is unaffected.
@@ -1743,7 +1798,8 @@ Only the first creature or object struck can be affected; that is, the ray affec
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one extraplanar creature 
 **Duration:** instantaneous 
-**Saving Throw:** Will negates; see text; Spell Resistance yes 
+**Saving Throw:** Will negates; see text
+**Spell Resistance:** yes 
 This spell forces an extraplanar creature back to its proper plane if it fails a special Will save (DC = spell’s save DC – creature’s HD + your caster level). If the spell is successful, the creature is instantly whisked away, but there is a 20% chance of actually sending the subject to a plane other than its own.
 
 
@@ -1767,7 +1823,8 @@ This spell functions like dispel evil, except that you are surrounded by constan
 **Range:** touch 
 **Target:** or Targets you and a touched evil creature from another plane, or you and an enchantment or evil spell on a touched creature or object 
 **Duration:** 1 round/level or until discharged, whichever comes first 
-**Saving Throw:** see text; Spell Resistance see text 
+**Saving Throw:** see text
+**Spell Resistance:** see text 
 Shimmering, white, holy energy surrounds you. This power has three effects. First, you gain a +4 deflection bonus to AC against attacks by evil creatures.
 
 Second, on making a successful melee touch attack against an evil creature from another plane, you can choose to drive that creature back to its home plane. The creature can negate the effects with a successful Will save (spell resistance applies). This use discharges and ends the spell.
@@ -1804,7 +1861,8 @@ This spell functions like dispel evil, except that you are surrounded by flicker
 **Range:** medium (100 ft. + 10 ft./level) 
 **Target:** or Area one spellcaster, creature, or object, or 20-ft.-radius burst 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance no 
+**Saving Throw:** none
+**Spell Resistance:** no 
 You can use dispel magic to end ongoing spells that have been cast on a creature or object, to temporarily suppress the magical abilities of a magic item, to end ongoing spells (or at least their effects) within an area, or to counter another spellcaster’s spell. A dispelled spell ends as if its duration had expired. Some spells, as detailed in their descriptions, can’t be defeated by dispel magic. Dispel magic can dispel (but not counter) spell-like effects just as it does spells. The effect of a spell with an instantaneous duration can’t be dispelled, because the magical effect is already over before the dispel magic can take effect.
 
 You choose to use dispel magic in one of three ways: a targeted dispel, an area dispel, or a counterspell: 
@@ -1856,7 +1914,8 @@ Additionally, greater dispel magic has a chance to dispel any effect that remove
 **Range:** touch 
 **Target:** creature touched 
 **Duration:** 1 round/level (D) 
-**Saving Throw:** Will negates (harmless); Spell Resistance yes (harmless) 
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless) 
 The subject of this spell appears to be about 2 feet away from its true location. The creature benefits from a 50% miss chance as if it had total concealment. Unlike actual total concealment, displacement does not prevent enemies from targeting the creature normally. True seeing reveals its true location and negates the miss chance.
 
 
@@ -1871,7 +1930,8 @@ The subject of this spell appears to be about 2 feet away from its true location
 **Range:** touch 
 Targets one melee weapon 
 **Duration:** 1 round/level 
-**Saving Throw:** Will negates (harmless, object); see text; Spell Resistance yes (harmless, object) 
+**Saving Throw:** Will negates (harmless, object); see text
+**Spell Resistance:** yes (harmless, object) 
 This spell makes a melee weapon deadly to undead. Any undead creature with HD equal to or less than your caster level must succeed on a Will save or be destroyed utterly if struck in combat with this weapon. Spell resistance does not apply against the destruction effect.
 
 
@@ -1886,7 +1946,8 @@ This spell makes a melee weapon deadly to undead. Any undead creature with HD eq
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Effect:** ray 
 **Duration:** instantaneous 
-**Saving Throw:** none; Spell Resistance yes 
+**Saving Throw:** none
+**Spell Resistance:** yes 
 You direct a ray of positive energy. You must make a ranged touch attack to hit, and if the ray hits an undead creature, it deals 1d6 points of damage to it.
 
 
@@ -1947,7 +2008,8 @@ Calling upon the divine power of your patron, you imbue yourself with strength a
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one animal 
 **Duration:** 1 round/level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 You can enchant an animal and direct it with simple commands such as “Attack,” “Run,” and “Fetch.” Suicidal or self-destructive commands (including an order to attack a creature two or more size categories larger than the dominated animal) are simply ignored.
 
 Dominate animal establishes a mental link between you and the subject creature. The animal can be directed by silent mental command as long as it remains in range. You need not see the creature to control it. You do not receive direct sensory input from the creature, but you know what it is experiencing. Because you are directing the animal with your own intelligence, it may be able to undertake actions normally beyond its own comprehension. You need not concentrate exclusively on controlling the creature unless you are trying to direct it to do something it normally couldn’t do. Changing your instructions or giving a dominated creature a new command is the equivalent of redirecting a spell, so it is a move action.
@@ -1974,7 +2036,8 @@ This spell functions like dominate person, except that the spell is not restrict
 **Range:** close (25 ft. + 5 ft./2 levels) 
 **Target:** one humanoid 
 **Duration:** 1 day/level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 You can control the actions of any humanoid creature through a telepathic link that you establish with the subject’s mind.
 
 If you and the subject have a common language, you can generally force the subject to perform as you desire, within the limits of its abilities. If no common language exists, you can communicate only basic commands, such as “Come here,” “Go there,” “Fight,” and “Stand still.” You know what the subject is experiencing, but you do not receive direct sensory input from it, nor can it communicate with you telepathically.
@@ -2006,7 +2069,8 @@ Protection from evil or a similar spell can prevent you from exercising control 
 **Range:** medium (100 ft. + 10 ft./level) 
 **Target:** one living creature 
 **Duration:** 1 min./level 
-**Saving Throw:** Will negates; Spell Resistance yes 
+**Saving Throw:** Will negates
+**Spell Resistance:** yes 
 This spell fills a single subject with a feeling of horrible dread that causes it to become shaken.
 
 
