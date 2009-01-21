@@ -3,7 +3,7 @@ title:Spells A B
 [[include spell-acid-arrow]]
 ----
 ++ [[# acid-fog]]Acid Fog
-[[include-spell-acid-fog]]
+[[include spell-acid-fog]]
 ----
 ++ [[# aid]]Aid
 [[include spell-aid]]
