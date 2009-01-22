@@ -1,14 +1,16 @@
 title:Animate Dead
 parent:spells-index
 ++++ [[[magic#necromancy|necromancy]]] [[[[magic#descriptor|evil]]]]
-**[[[magic#level|Level]]]:** [[[spell-lists#cleric-3|cleric 3]]], [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
-**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:** V, S, M (an onyx gem worth at least 25 gp per Hit Die of the undead) 
-**[[[magic#range|Range]]]:** touch 
-**[[[magic#target|Targets]]]:** one or more corpses touched 
-**[[[magic#duration|Duration]]]:** instantaneous 
-**[[[magic#saving-throw|Saving Throw]]]:** none
-**[[[magic#spell-resistance|Spell Resistance]]]:** no 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-3|cleric 3]]], [[[spell-lists#wizard-4|sorcerer/wizard 4]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (an onyx gem worth at least 25 gp per Hit Die of the undead) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Targets]]]:**[[/cell]] [[cell]] one or more corpses touched [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] instantaneous [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+[[/table]]
 
 This spell turns the bones or bodies of dead creatures into undead skeletons or zombies that follow your spoken commands.
 
