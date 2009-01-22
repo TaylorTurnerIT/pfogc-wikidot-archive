@@ -1,0 +1,14 @@
+title:Bane
+++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [fear, mind-affecting]
+**[[[magic#level|Level]]]:** [[[spell-lists#cleric-1|cleric 1]]] 
+**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:** V, S, DF 
+**[[[magic#range|Range]]]:** 50 ft.
+**[[[magic#area|Area]]]:** all enemies within 50 ft.
+**[[[magic#duration|Duration]]]:** 1 min./level 
+**[[[magic#saving-throw|Saving Throw]]]:** Will negates
+**[[[magic#spell-resistance|Spell Resistance]]]:** yes 
+
+Bane fills your enemies with fear and doubt. Each affected creature takes a –1 penalty on attack rolls and a –1 penalty on saving throws against fear effects.
+
+Bane counters and dispels bless.
