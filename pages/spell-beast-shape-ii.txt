@@ -1,4 +1,4 @@
-title:Beast Shape Ii
+title:Beast Shape II
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
 **[[[magic#level|Level]]]:** [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
 
