@@ -1,16 +1,16 @@
 title:Air Walk
 parent:spells-index
-++++ [[[magic#transmutation|transmutation]]] [air]
-**Level:** cleric 4, druid 4 
-**Casting Time:**  1 standard action 
-**Components:**  V, S, DF 
-**Range:** touch 
-**Target:**creature (Gargantuan or smaller) touched 
-**Duration:** 10 min./level 
-**Saving Throw:** none
-**Spell Resistance:** yes (harmless) 
+++++ [[[magic#transmutation|transmutation]]] [[[[magic#descriptor|air]]]]
+**[[[magic#level|Level]]]:** [[[spell-lists#cleric-4|cleric 4]]], [[[spell-lists#druid-4|druid 4]]] 
+**[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:**  V, S, DF 
+**[[[magic#range|Range]]]:** touch 
+**[[[magic#target|Target]]]:**creature (Gargantuan or smaller) touched 
+**[[[magic#duration|Duration]]]:** 10 min./level 
+**[[[magic#saving-throw|Saving Throw]]]:** none
+**[[[magic#spell-resistance|Spell Resistance]]]:** yes (harmless) 
 
-The subject can tread on air as if walking on solid ground. Moving upward is similar to walking up a hill. The maximum upward or downward angle possible is 45 degrees, at a rate equal to one-half the air walker’s normal speed.
+The subject can tread on air as if walking on solid ground. Moving upward is similar to walking up a hill. The maximum upward or downward angle possible is 45 degrees, at a rate equal to one-half the air walker's normal speed.
 
 A strong wind (21+ mph) can push the subject along or hold it back.
 
