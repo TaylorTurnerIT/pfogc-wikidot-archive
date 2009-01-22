@@ -1,4 +1,5 @@
 title:Bestow Curse
+parent:spells-index
 ++++ [[[magic#necromancy|necromancy]]]
 **[[[magic#level|Level]]]:** [[[spell-lists#cleric-3|cleric 3]]], [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
 **[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
