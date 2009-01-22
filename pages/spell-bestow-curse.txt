@@ -1,0 +1,18 @@
+title:Bestow Curse
+++++ [[[magic#necromancy|necromancy]]]
+**[[[magic#level|Level]]]:** [[[spell-lists#cleric-3|cleric 3]]], [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
+**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:** V, S 
+**[[[magic#range|Range]]]:** touch 
+**[[[magic#target|Target]]]:** creature touched 
+**[[[magic#duration|Duration]]]:** permanent 
+**[[[magic#saving-throw|Saving Throw]]]:** Will negates
+**[[[magic#spell-resistance|Spell Resistance]]]:** yes 
+
+You place a curse on the subject. Choose one of the following three effects. â€¢ â€“6 decrease to an ability score (minimum 1). â€¢ â€“4 penalty on attack rolls, saves, ability checks, and skill checks. â€¢ Each turn, the target has a 50% chance to act normally; otherwise, it takes no action.
+
+You may also invent your own curse, but it should be no more powerful than those described above.
+
+The curse bestowed by this spell cannot be dispelled, but it can be removed with a break [[[magic#enchantment|enchantment]]], limited wish, miracle, remove curse, or wish spell.
+
+Bestow curse counters //[[[spell-remove-curse|remove curse]]]//.
