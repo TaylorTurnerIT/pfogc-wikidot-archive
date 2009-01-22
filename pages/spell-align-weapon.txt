@@ -1,17 +1,17 @@
 title:Align Weapon
 parent:spells-index
-++++ [[[magic#transmutation|transmutation]]] [see text]
-**Level:** cleric 2 
-**Casting Time:**  1 standard action 
-**Components:**  V, S, DF 
-**Range:** touch 
-**Target:**weapon touched or fifty projectiles (all of which must be in contact with each other at the time of casting) 
-**Duration:** 1 min./level 
-**Saving Throw:** Will negates (harmless, object)
-**Spell Resistance:** yes (harmless, object) 
+++++ [[[magic#transmutation|transmutation]]] [[[[magic#descriptor|see text]]]]
+**[[[magic#level|Level]]]:** [[[spell-lists#cleric-2|cleric 2]]] 
+**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:** V, S, DF 
+**[[[magic#range|Range]]]:** touch 
+**[[[magic#target|Target]]]:** weapon touched or fifty projectiles (all of which must be in contact with each other at the time of casting) 
+**[[[magic#duration|Duration]]]:** 1 min./level 
+**[[[magic#saving-throw|Saving Throw]]]:** Will negates (harmless, object)
+**[[[magic#spell-resistance|Spell Resistance]]]:** yes (harmless, object) 
  
 Align weapon makes a weapon good, evil, lawful, or chaotic, as you choose. A weapon that is aligned can bypass the damage reduction of certain creatures. This spell has no effect on a weapon that already has an alignment.
 
-You can’t cast this spell on a natural weapon, such as an unarmed strike.
+You can't cast this spell on a natural weapon, such as an unarmed strike.
 
 When you make a weapon good, evil, lawful, or chaotic, align weapon is a good, evil, lawful, or chaotic spell, respectively.
