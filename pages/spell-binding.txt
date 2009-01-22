@@ -1,4 +1,5 @@
 title:Binding
+parent:spells-index
 ++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|mind-affecting]]]]
 **[[[magic#level|Level]]]:** [[[spell-lists#wizard-8|sorcerer/wizard 8]]]
 **[[[magic#casting-time|Casting Time]]]:** 1 minute 
