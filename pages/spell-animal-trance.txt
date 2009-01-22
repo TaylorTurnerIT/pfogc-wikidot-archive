@@ -1,14 +1,14 @@
 title:Animal Trance
 parent:spells-index
-++++ [[[magic#enchantment|enchantment]]] (compulsion) [mind-affecting, sonic]
-**Level:** bard 2, druid 2 
-**Casting Time:**  1 standard action 
-**Components:**  V, S 
-**Range:** close (25 ft. + 5 ft./2 levels) 
-**Targets:** animals or magical beasts with Intelligence 1 or 2 
-**Duration:** concentration 
-**Saving Throw:** Will negates; see text
-**Spell Resistance:** yes 
+++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [mind-affecting, sonic]
+**[[[magic#level|Level]]]:** [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#druid-2|druid 2]]] 
+**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:** V, S 
+**[[[magic#range|Range]]]:** close (25 ft. + 5 ft./2 levels) 
+**[[[magic#target|Targets]]]:** animals or magical beasts with Intelligence 1 or 2 
+**[[[magic#duration|Duration]]]:** concentration 
+**[[[magic#saving-throw|Saving Throw]]]:** Will negates; see text
+**[[[magic#spell-resistance|Spell Resistance]]]:** yes 
 
 Your swaying motions and music (or singing, or chanting) compel animals and magical beasts to do nothing but watch you. Only a creature with an Intelligence score of 1 or 2 can be fascinated by this spell. Roll 2d6 to determine the total number of HD worth of creatures that you fascinate. The closest targets are selected first until no more targets within range can be affected.
 
