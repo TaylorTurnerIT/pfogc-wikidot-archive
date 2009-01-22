@@ -2,10 +2,10 @@ title:Air Walk
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] [[[[magic#descriptor|air]]]]
 **[[[magic#level|Level]]]:** [[[spell-lists#cleric-4|cleric 4]]], [[[spell-lists#druid-4|druid 4]]] 
-**[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:**  V, S, DF 
+**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:** V, S, DF 
 **[[[magic#range|Range]]]:** touch 
-**[[[magic#target|Target]]]:**creature (Gargantuan or smaller) touched 
+**[[[magic#target|Target]]]:** creature (Gargantuan or smaller) touched 
 **[[[magic#duration|Duration]]]:** 10 min./level 
 **[[[magic#saving-throw|Saving Throw]]]:** none
 **[[[magic#spell-resistance|Spell Resistance]]]:** yes (harmless) 
