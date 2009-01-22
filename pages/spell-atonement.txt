@@ -1,4 +1,5 @@
 title:Atonement
+parent:spells-index
 ++++ [[[magic#abjuration|abjuration]]]
 **Level:**cleric 5, druid 5
 **Casting Time:** 1 hour 
