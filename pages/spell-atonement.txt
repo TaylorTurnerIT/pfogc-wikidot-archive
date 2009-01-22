@@ -1,29 +1,59 @@
 title:Atonement
 parent:spells-index
 ++++ [[[magic#abjuration|abjuration]]]
-**[[[magic#level|Level]]]:** [[[spell-lists#cleric-5|cleric 5]]], [[[spell-lists#druid-5|druid 5]]]
-**[[[magic#casting-time|Casting Time]]]:** 1 hour 
-**[[[magic#components|Components]]]:** V, S, M (burning incense), F (a set of prayer beads (or other prayer device) worth at least 500 gp), DF 
-**[[[magic#range|Range]]]:** touch 
-**[[[magic#target|Target]]]:** living creature touched 
-**[[[magic#duration|Duration]]]:** instantaneous 
-**[[[magic#saving-throw|Saving Throw]]]:** none
-**[[[magic#spell-resistance|Spell Resistance]]]:** yes 
+
+[[table]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-5|cleric 5]]], [[[spell-lists#druid-5|druid 5]]][[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 hour [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (burning incense), F (a set of prayer beads (or other prayer device) worth at least 500 gp), DF [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] living creature touched [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] instantaneous [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes [[/cell]] [[/row]]
+
+[[/table]]
+
+
 
 This spell removes the burden of misdeeds from the subject. 
 
+
+
 The creature seeking atonement must be truly repentant and desirous of setting right its misdeeds. If the atoning creature committed the evil act unwittingly or under some form of compulsion, atonement operates normally at no cost to you. However, in the case of a creature atoning for deliberate misdeeds, you must intercede with your deity (requiring you to expend 2,500 gp in rare incense and offerings). 
+
+
 
 Atonement may be cast for one of several purposes, depending on the version selected. 
 
+
+
 Reverse Magical Alignment Change: If a creature has had its alignment magically changed, atonement returns its alignment to its original status at no additional cost. 
+
+
 
 Restore Class: A paladin who has lost her class features due to committing an evil act may have her paladinhood restored to her by this spell. 
 
+
+
 Restore Cleric or Druid Spell Powers: A cleric or druid who has lost the ability to cast spells by incurring the anger of his or her deity may regain that ability by seeking atonement from another cleric of the same deity or another druid. If the transgression was intentional, the casting cleric must expend 2,500 gp in rare incense and offerings for his god's intercession. 
+
+
 
 Redemption or Temptation: You may cast this spell upon a creature of an opposing alignment in order to offer it a chance to change its alignment to match yours. The prospective subject must be present for the entire casting process. Upon completion of the spell, the subject freely chooses whether it retains its original alignment or acquiesces to your offer and changes to your alignment. No duress, compulsion, or magical influence can force the subject to take advantage of the opportunity offered if it is unwilling to abandon its old alignment. This use of the spell does not work on outsiders or any creature incapable of changing its alignment naturally. 
 
+
+
 Though the spell description refers to evil acts, atonement can also be used on any creature that has performed acts against its alignment. 
+
+
 
 Note: Normally, changing alignment is up to the player. This use of atonement offers a method for a character to change his or her alignment drastically, suddenly, and definitively.
