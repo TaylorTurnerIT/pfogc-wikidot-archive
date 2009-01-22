@@ -1,7 +1,5 @@
 title:Alter Self
 parent:spells-index
-++ [[# alter-self]]Alter Self
-
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
 **[[[magic#level|Level]]]:** [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
 **[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
