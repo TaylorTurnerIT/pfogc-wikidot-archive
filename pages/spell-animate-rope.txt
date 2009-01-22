@@ -1,4 +1,5 @@
 title:Animate Rope
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
 **Level:**bard 1, sorcerer/wizard 1
 **Casting Time:** 1 standard action 
