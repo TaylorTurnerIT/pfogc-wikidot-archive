@@ -1,5 +1,15 @@
 title:Atonement
 parent:spells-index
+++++ [[[magic#abjuration|abjuration]]]
+**[[[magic#level|Level]]]:** [[[spell-lists#cleric-5|cleric 5]]], [[[spell-lists#druid-5|druid 5]]]
+**[[[magic#casting-time|Casting Time]]]:** 1 hour 
+**[[[magic#components|Components]]]:** V, S, M (burning incense), F (a set of prayer beads (or other prayer device) worth at least 500 gp), DF 
+**[[[magic#range|Range]]]:** touch 
+**[[[magic#target|Target]]]:** living creature touched 
+**[[[magic#duration|Duration]]]:** instantaneous 
+**[[[magic#saving-throw|Saving Throw]]]:** none
+**[[[magic#spell-resistance|Spell Resistance]]]:** yes 
+
 This spell removes the burden of misdeeds from the subject. 
 
 The creature seeking atonement must be truly repentant and desirous of setting right its misdeeds. If the atoning creature committed the evil act unwittingly or under some form of compulsion, atonement operates normally at no cost to you. However, in the case of a creature atoning for deliberate misdeeds, you must intercede with your deity (requiring you to expend 2,500 gp in rare incense and offerings). 
