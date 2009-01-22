@@ -1,4 +1,5 @@
 title:Baleful Polymorph
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
 **[[[magic#level|Level]]]:** [[[spell-lists#druid-5|druid 5]]], [[[spell-lists#wizard-5|sorcerer/wizard 5]]] 
 **[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
