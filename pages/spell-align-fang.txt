@@ -1,14 +1,14 @@
 title:Align Fang
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] [see text]
-**Level:** druid 2, ranger 2 
-**Casting Time:**  1 standard action 
-**Components:**  V, S, DF 
-**Range:** touch 
-**Target:**living creature touched 
-**Duration:** 1 min/level 
-**Saving Throw:** Will negates (harmless)
-**Spell Resistance:** yes (harmless) 
+**[[[magic#level|Level]]]:** [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#ranger-2|ranger 2]]] 
+**[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:**  V, S, DF 
+**[[[magic#range|Range]]]:** touch 
+**[[[magic#target|Target]]]:**living creature touched 
+**[[[magic#duration|Duration]]]:** 1 min/level 
+**[[[magic#saving-throw|Saving Throw]]]:** Will negates (harmless)
+**[[[magic#spell-resistance|Spell Resistance]]]:** yes (harmless) 
 
 Align fang makes one natural weapon of the subject good, evil, lawful, or chaotic, as you choose. A natural weapon that is aligned can bypass the damage reduction of certain creatures. This spell has no effect on a natural weapon that already has an alignment.
 
