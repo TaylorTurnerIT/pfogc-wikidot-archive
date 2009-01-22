@@ -1,5 +1,15 @@
 title:Astral Projection
 parent:spells-index
+++++ [[[magic#necromancy|necromancy]]]
+**[[[magic#level|Level]]]:** [[[spell-lists#cleric-9|cleric 9]]], [[[spell-lists#wizard-9|sorcerer/wizard 9]]] 
+**[[[magic#casting-time|Casting Time]]]:** 30 minutes 
+**[[[magic#components|Components]]]:** V, S, M (1,000 gp jacinth) 
+**[[[magic#range|Range]]]:** touch 
+**[[[magic#target|Targets]]]:** you plus one additional willing creature touched per two caster levels 
+**[[[magic#duration|Duration]]]:** see text 
+**[[[magic#saving-throw|Saving Throw]]]:** none
+**[[[magic#spell-resistance|Spell Resistance]]]:** yes 
+
 By freeing your spirit from your physical body, this spell allows you to project an astral body onto another plane altogether. 
 
 You can bring the astral forms of other willing creatures with you, provided that these subjects are linked in a circle with you at the time of the casting. These fellow travelers are dependent upon you and must accompany you at all times. If something happens to you during the journey, your companions are stranded wherever you left them. 
