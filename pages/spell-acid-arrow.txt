@@ -1,7 +1,5 @@
 title:Acid Arrow
 parent:spells-index
-++ [[# acid-arrow]]Acid Arrow
-
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#creation|creation]]]) [[[[magic#descriptor|acid]]]]
 **[[[magic#level|Level]]]:** [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
 **[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
