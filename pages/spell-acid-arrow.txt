@@ -1,14 +1,16 @@
 title:Acid Arrow
 parent:spells-index
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#creation|creation]]]) [[[[magic#descriptor|acid]]]]
-**[[[magic#level|Level]]]:** [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
-**[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:**  V, S, M (rhubarb leaf and an adder's stomach), F (a dart) 
-**[[[magic#range|Range]]]:** long (400 ft. + 40 ft./level) 
-**[[[magic#effect|Effect]]]:** one arrow of acid 
-**[[[magic#duration|Duration]]]:** 1 round + 1 round per three levels 
-**[[[magic#saving-throw|Saving Throw]]]:** none
-**[[[magic#spell-resistance|Spell Resistance]]]:** no 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-2|sorcerer/wizard 2]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (rhubarb leaf and an adder's stomach), F (a dart) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] long (400 ft. + 40 ft./level) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#effect|Effect]]]:**[[/cell]] [[cell]] one arrow of acid [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 round + 1 round per three levels [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+[[/table]]
 
 A magical arrow of acid springs from your hand and speeds to its target. You must succeed on a ranged touch attack to hit your target.
 
