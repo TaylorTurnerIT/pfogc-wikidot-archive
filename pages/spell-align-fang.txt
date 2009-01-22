@@ -1,4 +1,5 @@
 title:Align Fang
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] [see text]
 **Level:** druid 2, ranger 2 
 **Casting Time:**  1 standard action 
