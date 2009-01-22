@@ -1,6 +1,6 @@
 title:Align Fang
 parent:spells-index
-++++ [[[magic#transmutation|transmutation]]] [see text]
+++++ [[[magic#transmutation|transmutation]]] [[[[magic#descriptor|see text]]]]
 **[[[magic#level|Level]]]:** [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#ranger-2|ranger 2]]] 
 **[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
 **[[[magic#components|Components]]]:**  V, S, DF 
