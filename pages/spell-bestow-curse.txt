@@ -14,6 +14,6 @@ You place a curse on the subject. Choose one of the following three effects. Ã¢â
 
 You may also invent your own curse, but it should be no more powerful than those described above.
 
-The curse bestowed by this spell cannot be dispelled, but it can be removed with a break [[[magic#enchantment|enchantment]]], limited wish, miracle, remove curse, or wish spell.
+The curse bestowed by this spell cannot be dispelled, but it can be removed with a //[[[spell-break-enchantment|break enchantment]]]//, //[[[spell-limited-wish|limited wish]]]//, //[[[spell-miracle|miracle]]]//, //[[[spell-remove-curse|remove curse]]]//, or //[[[spell-wish|wish]]]// spell.
 
 Bestow curse counters //[[[spell-remove-curse|remove curse]]]//.
