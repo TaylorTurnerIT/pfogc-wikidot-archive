@@ -1,4 +1,5 @@
 title:Black Tentacles
+parent:spells-index
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#creation|creation]]])
 **[[[magic#level|Level]]]:** [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
 **[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
