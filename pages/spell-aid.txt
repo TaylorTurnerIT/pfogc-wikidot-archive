@@ -2,8 +2,8 @@ title:Aid
 parent:spells-index
 ++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|mind-affecting]]]]
 **[[[magic#level|Level]]]:** [[[spell-lists#cleric-2|cleric 2]]] 
-**[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:**  V, S, DF 
+**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:** V, S, DF 
 **[[[magic#range|Range]]]:** touch 
 **[[[magic#target|Target]]]:**living creature touched 
 **[[[magic#duration|Duration]]]:** 1 min./level 
