@@ -35,4 +35,4 @@ Metamorphosis: The subject assumes gaseous form, except for its head or face. It
 
 Minimus Containment: The subject is shrunk to a height of 1 inch or even less and held within some gem, jar, or similar object. The binding is permanent. The subject does not need to breathe, eat, or drink while contained, nor does it age. Reduce the save DC by 4. 
 
-You can't dispel a binding spell with dispel magic or a similar effect, though an antimagic field or Mage's disjunction affects it normally. A bound extraplanar creature cannot be sent back to its home plane due to dismissal, banishment, or a similar effect.
+You can't dispel a binding spell with //[[[spell-dispel-magic|dispel magic]]]// or a similar effect, though an //[[[spell-antimagic-field|antimagic field]]]// or //[[[spell-mages-disjunction|Mage's disjunction]]]// affects it normally. A bound extraplanar creature cannot be sent back to its home plane due to //[[[spell-dismissal|dismissal]]]//, //[[[spell-banishment|banishment]]]//, or a similar effect.
