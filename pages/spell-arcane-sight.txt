@@ -1,4 +1,5 @@
 title:Arcane Sight
+parent:spells-index
 ++++ [[[magic#divination|divination]]]
 **Level:** sorcerer/wizard 3 
 **Casting Time:**  1 standard action 
