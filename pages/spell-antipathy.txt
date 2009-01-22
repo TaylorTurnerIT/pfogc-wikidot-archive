@@ -1,4 +1,5 @@
 title:Antipathy
+parent:spells-index
 ++++ [[[magic#enchantment|enchantment]]] (compulsion) [mind-affecting]
 **Level:**druid 9, sorcerer/wizard 8
 **Casting Time:** 1 hour 
