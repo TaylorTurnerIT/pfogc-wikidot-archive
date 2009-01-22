@@ -2,8 +2,8 @@ title:Alarm
 parent:spells-index
 ++++ [[[magic#abjuration|abjuration]]]
 **[[[magic#level|Level]]]:** [[[spell-lists#bard-1|bard 1]]], [[[spell-lists#ranger-1|ranger 1]]], [[[spell-lists#wizard-1|sorcerer/wizard 1]]] 
-**[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:**  V, S, M/DF (a tiny bell and a piece of very fine silver wire) 
+**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:** V, S, M/DF (a tiny bell and a piece of very fine silver wire) 
 **[[[magic#range|Range]]]:** close (25 ft. + 5 ft./2 levels) 
 **[[[magic#area|Area]]]:** 20-ft.-radius emanation centered on a point in space 
 **[[[magic#duration|Duration]]]:** 2 hours/level (D) 
