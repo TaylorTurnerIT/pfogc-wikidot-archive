@@ -1,4 +1,5 @@
 title:Arcane Sight, Greater
+parent:spells-index
 ++++ [[[magic#divination|divination]]]
 **Level:** sorcerer/wizard 7 
 
