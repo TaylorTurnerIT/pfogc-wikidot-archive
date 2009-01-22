@@ -1,15 +1,17 @@
 title:Antilife Shell
 parent:spells-index
 ++++ [[[magic#abjuration|abjuration]]]
-**[[[magic#level|Level]]]:** [[[spell-lists#cleric-6|cleric 6]]], [[[spell-lists#druid-6|druid 6]]] 
-**[[[magic#components|Components]]]:** V, S, DF 
-**[[[magic#casting-time|Casting Time]]]:** 1 round 
-**[[[magic#range|Range]]]:** 10 ft.
-
-**[[[magic#area|Area]]]:** 10-ft.-radius emanation, centered on you 
-**[[[magic#duration|Duration]]]:** 10 min./level (D) 
-**[[[magic#saving-throw|Saving Throw]]]:** none
-**[[[magic#spell-resistance|Spell Resistance]]]:** yes 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-6|cleric 6]]], [[[spell-lists#druid-6|druid 6]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, DF [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 round [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] 10 ft.
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] 10-ft.-radius emanation, centered on you [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 10 min./level (D) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes [[/cell]] [[/row]]
+[[/table]]
 
 You bring into being a mobile, hemispherical energy field that prevents the entrance of most types of living creatures.
 
