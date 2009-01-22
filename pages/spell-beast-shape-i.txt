@@ -1,6 +1,6 @@
 title:Beast Shape I
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
-**[[[magic#level|Level]]]:** wizar./sorcerer 3 
+**[[[magic#level|Level]]]:** [[[spell-lists#wizard-3|sorcerer/wizard 3]]]
 **[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
 **[[[magic#components|Components]]]:** V, S, M (a piece of the creature whose form you plan to assume) 
 **[[[magic#range|Range]]]:** personal 
