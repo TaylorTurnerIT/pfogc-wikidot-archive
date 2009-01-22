@@ -1,12 +1,14 @@
 title:Alter Self
 parent:spells-index
-++++ [[[magic#transmutation|transmutation]]] (polymorph)
-**Level:** bard 2, sorcerer/wizard 2 
-**Casting Time:**  1 standard action 
-**Components:**  V, S, M (a piece of the creature whose form you plan to assume) 
-**Range:** personal 
-**Target:**you 
-**Duration:** 1 min/level (D) 
+++ [[# alter-self]]Alter Self
+
+++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
+**[[[magic#level|Level]]]:** [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
+**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:** V, S, M (a piece of the creature whose form you plan to assume) 
+**[[[magic#range|Range]]]:** personal 
+**[[[magic#target|Target]]]:** you 
+**[[[magic#duration|Duration]]]:** 1 min/level (D) 
 
 When you cast this spell, you can assume the form of any Small or Medium creature of the humanoid type. If the form you assume has any of the following abilities, you gain the listed ability: swim 30 feet, darkvision 60 feet, low-light vision, and scent.
 
