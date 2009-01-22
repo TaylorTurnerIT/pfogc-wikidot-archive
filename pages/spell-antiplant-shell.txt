@@ -5,19 +5,11 @@ parent:spells-index
 [[table]]
 
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-4|druid 4]]] [[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, DF [[/cell]] [[/row]]
-
-[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] 10 ft.
-
-[[table]]
-
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] 10 ft.[[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] 10-ft.-radius emanation, centered on you [[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 10 min./level (D) [[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
 
 [[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes [[/cell]] [[/row]]
