@@ -1,13 +1,13 @@
 title:Aid
 parent:spells-index
-++++ [[[magic#enchantment|enchantment]]] (compulsion) [mind-affecting]
-**Level:** cleric 2 
-**Casting Time:**  1 standard action 
-**Components:**  V, S, DF 
-**Range:** touch 
-**Target:**living creature touched 
-**Duration:** 1 min./level 
-**Saving Throw:** none
-**Spell Resistance:** yes (harmless) 
+++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [mind-affecting]
+**[[[magic#level|Level]]]:** [[[spell-lists#cleric-2|cleric 2]]] 
+**[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:**  V, S, DF 
+**[[[magic#range|Range]]]:** touch 
+**[[[magic#target|Target]]]:**living creature touched 
+**[[[magic#duration|Duration]]]:** 1 min./level 
+**[[[magic#saving-throw|Saving Throw]]]:** none
+**[[[magic#spell-resistance|Spell Resistance]]]:** yes (harmless) 
 
 Aid grants the target a +1 morale bonus on attack rolls and saves against fear effects, plus temporary hit points equal to 1d8 + caster level (to a maximum of 1d8+10 temporary hit points at caster level 10th).
