@@ -1,4 +1,5 @@
 title:Barkskin
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
 **[[[magic#level|Level]]]:** [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#ranger-2|ranger 2]]] 
 **[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
