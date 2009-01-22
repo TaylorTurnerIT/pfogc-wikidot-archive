@@ -1,4 +1,5 @@
 title:Awaken
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
 **Level:** druid 5 
 **Casting Time:**  24 hours 
