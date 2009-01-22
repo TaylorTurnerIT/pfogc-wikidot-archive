@@ -1,4 +1,5 @@
 title:Banishment
+parent:spells-index
 ++++ [[[magic#abjuration|abjuration]]]
 **[[[magic#level|Level]]]:** [[[spell-lists#cleric-6|cleric 6]]], [[[spell-lists#wizard-7|sorcerer/wizard 7]]] 
 **[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
