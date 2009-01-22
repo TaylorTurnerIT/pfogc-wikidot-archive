@@ -1,15 +1,19 @@
 title:Alter Self
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
-**[[[magic#level|Level]]]:** [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
-**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:** V, S, M (a piece of the creature whose form you plan to assume) 
-**[[[magic#range|Range]]]:** personal 
-**[[[magic#target|Target]]]:** you 
-**[[[magic#duration|Duration]]]:** 1 min/level (D) 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (a piece of the creature whose form you plan to assume) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] personal [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] you [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min/level (D) 
 
 When you cast this spell, you can assume the form of any Small or Medium creature of the humanoid type. If the form you assume has any of the following abilities, you gain the listed ability: swim 30 feet, darkvision 60 feet, low-light vision, and scent.
 
 Small creature: If the form you take is that of a Small humanoid, you gain a +2 enhancement bonus to your Dexterity.
 
 Medium creature: If the form you take is that of a Medium humanoid, you gain a +2 enhancement bonus to your Strength.
+
+
+, you gain a +2 enhancement bonus to your Strength.
