@@ -1,15 +1,20 @@
 title:Align Fang
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] [[[[magic#descriptor|see text]]]]
-**[[[magic#level|Level]]]:** [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#ranger-2|ranger 2]]] 
-**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:** V, S, DF 
-**[[[magic#range|Range]]]:** touch 
-**[[[magic#target|Target]]]:** living creature touched 
-**[[[magic#duration|Duration]]]:** 1 min/level 
-**[[[magic#saving-throw|Saving Throw]]]:** Will negates (harmless)
-**[[[magic#spell-resistance|Spell Resistance]]]:** yes (harmless) 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#ranger-2|ranger 2]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, DF [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] living creature touched [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min/level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates (harmless)[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes (harmless) [[/cell]] [[/row]]
+[[/table]]
 
 Align fang makes one natural weapon of the subject good, evil, lawful, or chaotic, as you choose. A natural weapon that is aligned can bypass the damage reduction of certain creatures. This spell has no effect on a natural weapon that already has an alignment.
 
 When you make a natural weapon good, evil, lawful, or chaotic, align fang is a good, evil, lawful, or chaotic spell, respectively.
+
+
+ is a good, evil, lawful, or chaotic spell, respectively.
