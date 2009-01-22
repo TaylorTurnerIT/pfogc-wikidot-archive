@@ -1,4 +1,5 @@
 title:Alter Self
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] (polymorph)
 **Level:** bard 2, sorcerer/wizard 2 
 **Casting Time:**  1 standard action 
