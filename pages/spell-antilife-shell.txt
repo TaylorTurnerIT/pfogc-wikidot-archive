@@ -1,4 +1,5 @@
 title:Antilife Shell
+parent:spells-index
 ++++ [[[magic#abjuration|abjuration]]]
 **Level:** cleric 6, druid 6 
 **Components:**  V, S, DF 
