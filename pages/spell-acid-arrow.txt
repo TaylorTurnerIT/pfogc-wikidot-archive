@@ -1,14 +1,16 @@
 title:Acid Arrow
 parent:spells-index
-++++ [[[magic#conjuration|conjuration]]] (creation) [acid]
-**Level:** sorcerer/wizard 2 
-**Casting Time:**  1 standard action 
-**Components:**  V, S, M (rhubarb leaf and an adder’s stomach), F (a dart) 
-**Range:** long (400 ft. + 40 ft./level) 
-**Effect:** one arrow of acid 
-**Duration:** 1 round + 1 round per three levels 
-**Saving Throw:** none
-**Spell Resistance:** no 
+++ [[# acid-arrow]]Acid Arrow
+
+++++ [[[magic#conjuration|conjuration]]] ([[[magic#creation|creation]]]) [[[magic#descriptor|[acid] ]]]
+**[[[magic#level|Level]]]:** [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
+**[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:**  V, S, M (rhubarb leaf and an adder's stomach), F (a dart) 
+**[[[magic#range|Range]]]:** long (400 ft. + 40 ft./level) 
+**[[[magic#effect|Effect]]]:** one arrow of acid 
+**[[[magic#duration|Duration]]]:** 1 round + 1 round per three levels 
+**[[[magic#saving-throw|Saving Throw]]]:** none
+**[[[magic#spell-resistance|Spell Resistance]]]:** no 
 
 A magical arrow of acid springs from your hand and speeds to its target. You must succeed on a ranged touch attack to hit your target.
 
