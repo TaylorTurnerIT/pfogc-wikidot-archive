@@ -2,7 +2,7 @@ title:Beast Shape Ii
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
 **[[[magic#level|Level]]]:** [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
 
-This spell functions as //[[[spell-beast-shape-1|beast shape I]]]//, except that it also allows you to assume the form of a Tiny or Large creature of the animal type. If the form you assume has any of the following abilities, you gain the listed ability: climb 60 feet, fly 60 feet (good maneuverability), swim 60 feet, darkvision 60 feet, low-light vision, scent, improved grab, pounce, and trip.
+This spell functions as //[[[spell-beast-shape-I|beast shape I]]]//, except that it also allows you to assume the form of a Tiny or Large creature of the animal type. If the form you assume has any of the following abilities, you gain the listed ability: climb 60 feet, fly 60 feet (good maneuverability), swim 60 feet, darkvision 60 feet, low-light vision, scent, improved grab, pounce, and trip.
 
 Tiny animal: If the form you take is that of a Tiny animal, you gain a +4 enhancement bonus to your Dexterity, a –2 penalty to your Strength, and a +1 natural armor bonus.
 
