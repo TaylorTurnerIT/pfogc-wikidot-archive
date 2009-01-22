@@ -1,14 +1,14 @@
 title:Arcane Mark
 parent:spells-index
 ++++ [[[magic#school|universal]]]
-**Level:** sorcerer/wizard 0 
-**Casting Time:**  1 standard action 
-**Components:**  V, S 
-**Range:** 0 ft.
-**Effect:** one personal rune or mark, all of which must fit within 1 sq. ft.
-**Duration:** permanent 
-**Saving Throw:** none
-**Spell Resistance:** no 
+**[[[magic#level|Level]]]:** [[[spell-lists#wizard-0|sorcerer/wizard 0]]] 
+**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:** V, S 
+**[[[magic#range|Range]]]:** 0 ft.
+**[[[magic#effect|Effect]]]:** one personal rune or mark, all of which must fit within 1 sq. ft.
+**[[[magic#duration|Duration]]]:** permanent 
+**[[[magic#saving-throw|Saving Throw]]]:** none
+**[[[magic#spell-resistance|Spell Resistance]]]:** no 
 
 This spell allows you to inscribe your personal rune or mark, which can consist of no more than six characters. The writing can be visible or invisible. An arcane mark spell enables you to etch the rune upon any substance without harm to the material upon which it is placed. If an invisible mark is made, a detect magic spell causes it to glow and be visible, though not necessarily understandable.
 
