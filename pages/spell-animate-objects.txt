@@ -1,4 +1,5 @@
 title:Animate Objects
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
 **Level:**bard 6, cleric 6
 **Casting Time:** 1 standard action 
