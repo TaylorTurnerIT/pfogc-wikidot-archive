@@ -1,5 +1,5 @@
 title:Acid Fog
-**School:** conjuration (creation) [acid]
+++++ [[[magic#conjuration|conjuration]]] (creation) [acid]
 **Level:** sorcerer/wizard 6 
 **Casting Time:**  1 standard action 
 **Components:**  V, S, ./DF (powdered peas and an animal hoof ) 
