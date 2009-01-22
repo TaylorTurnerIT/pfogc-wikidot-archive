@@ -1,4 +1,5 @@
 title:Aid
+parent:spells-index
 ++++ [[[magic#enchantment|enchantment]]] (compulsion) [mind-affecting]
 **Level:** cleric 2 
 **Casting Time:**  1 standard action 
