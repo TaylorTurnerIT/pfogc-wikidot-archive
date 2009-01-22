@@ -43,7 +43,6 @@ parent:main
 [[[spell-beast-shape-ii|Beast Shape II]]]
 [[[spell-beast-shape-iii|Beast Shape III]]]
 [[[spell-beast-shape-iv|Beast Shape IV]]]
-[[[spell-beath-of-life|Breath of Life]]]
 [[[spell-bestow-curse|Bestow Curse]]]
 [[[spell-binding|Binding]]]
 [[[spell-black-tentacles|Black Tentacles]]]
