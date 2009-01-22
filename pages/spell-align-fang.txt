@@ -2,10 +2,10 @@ title:Align Fang
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] [[[[magic#descriptor|see text]]]]
 **[[[magic#level|Level]]]:** [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#ranger-2|ranger 2]]] 
-**[[[magic#casting-time|Casting Time]]]:**  1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:**  V, S, DF 
+**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
+**[[[magic#components|Components]]]:** V, S, DF 
 **[[[magic#range|Range]]]:** touch 
-**[[[magic#target|Target]]]:**living creature touched 
+**[[[magic#target|Target]]]:** living creature touched 
 **[[[magic#duration|Duration]]]:** 1 min/level 
 **[[[magic#saving-throw|Saving Throw]]]:** Will negates (harmless)
 **[[[magic#spell-resistance|Spell Resistance]]]:** yes (harmless) 
