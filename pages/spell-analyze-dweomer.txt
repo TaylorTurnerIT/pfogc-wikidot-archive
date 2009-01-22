@@ -1,4 +1,5 @@
 title:Analyze Dweomer
+parent:spells-index
 ++++ [[[magic#divination|divination]]]
 **Level:** bard 6, sorcerer/wizard 6 
 **Casting Time:**  1 standard action 
