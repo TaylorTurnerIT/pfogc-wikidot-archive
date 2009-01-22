@@ -1,4 +1,5 @@
 title:Augury
+parent:spells-index
 ++++ [[[magic#divination|divination]]]
 **Level:** cleric 2 
 **Casting Time:**  1 minute 
