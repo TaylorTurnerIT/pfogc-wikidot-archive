@@ -41,7 +41,7 @@ parent:main
 [[[spell-bears-endurance-mass|Bear’s Endurance, Mass]]]
 [[[spell-beast-shape-i|Beast Shape I]]]
 [[[spell-beast-shape-ii|Beast Shape II]]]
-[[[spell-beast-shape-iii|Beast Shape II]]]
+[[[spell-beast-shape-iii|Beast Shape III]]]
 [[[spell-beast-shape-iv|Beast Shape IV]]]
 [[[spell-beath-of-life|Breath of Life]]]
 [[[spell-bestow-curse|Bestow Curse]]]
