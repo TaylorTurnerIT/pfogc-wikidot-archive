@@ -1,0 +1,15 @@
+title:Cause Fear
+++++ [[[magic#necromancy|necromancy]]] [fear, mind-affecting]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-1|bard 1]]], [[[spell-lists#cleric-1|cleric 1]]], [[[spell-lists#wizard-1|sorcerer/wizard 1]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one living creature with 5 or fewer HD [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1d4 rounds or 1 round; see text [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will partial[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes [[/cell]] [[/row]]
+[[/table]]
+The affected creature becomes frightened. If the subject succeeds on a Will save, it is shaken for 1 round. Creatures with 6 or more Hit Dice are immune to this effect.
+
+Cause fear counters and dispels //[[[spell-remove-fear|remove fear]]]//.
