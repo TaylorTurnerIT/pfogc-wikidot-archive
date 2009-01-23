@@ -1,6 +1,6 @@
 title:Bane
 parent:spells-index
-++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [fear, mind-affecting]
+++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|fear, mind-affecting]]]]
 
 [[table]]
 
