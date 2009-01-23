@@ -1,0 +1,22 @@
+title:Breath Of Life
+++++ [[[magic#conjuration|conjuration]]] ([[[magic#healing|healing]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-5|cleric 5]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] creature touched [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] instantaneous [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates (harmless) or Will half, see text[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes (harmless) or yes, see text [[/cell]] [[/row]]
+[[/table]]
+
+This spell cures 5d8 points of damage +1 point per caster level (maximum +25).
+
+Unlike other spells that heal damage, breath of life can bring recently slain creatures back to life. If cast upon a creature that has died within 1 round, apply the healing from this spell to the creature. If this healing brings the creature up to –9 or fewer hit points, it comes back to life and stabilizes at its new hit point total. If the healing fails to bring the creature's hit point total up past –10 hit points, the creature remains dead.
+
+Creatures brought back to life through breath of life gain a temporary negative level that lasts for 1 day.
+
+Creatures slain by death effects cannot be saved by breath of life.
+
+Like cure spells, breath of life deals damage to undead creatures rather than curing them.
