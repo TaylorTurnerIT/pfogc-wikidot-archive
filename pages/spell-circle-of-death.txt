@@ -1,4 +1,5 @@
 title:Circle Of Death
+parent:spells-index
 ++++ [[[magic#necromancy|necromancy]]] [[[[magic#descriptor|death]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-6|sorcerer/wizard 6]]] [[/cell]] [[/row]]
