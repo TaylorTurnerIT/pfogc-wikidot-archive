@@ -1,16 +1,10 @@
 title:Arcane Sight, Greater
 parent:spells-index
 ++++ [[[magic#divination|divination]]]
-
 [[table]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-7|sorcerer/wizard 7]]] [[/cell]] [[/row]]
 [[/table]]
 
-
-
 This spell functions like //[[[spell-arcane-sight|arcane sight]]]//, except that you automatically know which spells or magical effects are active upon any individual or object you see.
-
-
 
 Unlike arcane sight, this spell cannot be made permanent with a //[[[spell-permanency|permanency]]]// spell.
