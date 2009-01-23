@@ -1,5 +1,7 @@
 title:Spells
 parent:spells-index
+[[include spells-index/spells-all.txt]]
+
 [[include spells-a-b]]
 [[include spells-c-d]]
 [[include spells-e-g]]
