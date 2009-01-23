@@ -30,4 +30,4 @@ If the spell succeeds, the subject must also make a Will save. If this second sa
 
 
 
-Incorporeal or gaseous creatures are immune to baleful polymorph, and a creature with the shapechanger subtype can revert to its natural form as a [[[combat#standard-actions|standard action]]].ion]]].
+Incorporeal or gaseous creatures are immune to baleful polymorph, and a creature with the shapechanger subtype can revert to its natural form as a [[[combat#standard-actions|standard action]]].
