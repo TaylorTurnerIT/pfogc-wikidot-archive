@@ -1,14 +1,16 @@
 title:Black Tentacles
 parent:spells-index
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#creation|creation]]])
-**[[[magic#level|Level]]]:** [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
-**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:** V, S, M (octopus or squid tentacle) 
-**[[[magic#range|Range]]]:** medium (100 ft. + 10 ft./level) 
-**[[[magic#area|Area]]]:** 20-ft.-radius spread 
-**[[[magic#duration|Duration]]]:** 1 round/level (D) 
-**[[[magic#saving-throw|Saving Throw]]]:** : none
-**[[[magic#spell-resistance|Spell Resistance]]]:** : no 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-4|sorcerer/wizard 4]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (octopus or squid tentacle) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] medium (100 ft. + 10 ft./level) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] 20-ft.-radius spread [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 round/level (D) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] : none[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] : no [[/cell]] [[/row]]
+[[/table]]
 
 This spell causes a field of rubbery black tentacles to appear, burrowing up from the floor and reaching for any creature in the area.
 
