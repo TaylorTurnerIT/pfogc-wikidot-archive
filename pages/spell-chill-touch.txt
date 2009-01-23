@@ -7,7 +7,8 @@ title:Chill Touch
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#target|Targets]]]:**[[/cell]] [[cell]] creature or creatures touched (up to one/level) [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] instantaneous [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Fortitude partial or Will negates; see text; Spell Resistance yes [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Fortitude partial or Will negates; see text
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes [[/cell]] [[/row]]
 [[/table]]
 A touch from your hand, which glows with blue energy, disrupts the life force of living creatures. Each touch channels negative energy that deals 1d6 points of damage. The touched creature also takes 1 point of Strength damage unless it makes a successful Fortitude saving throw.
 
