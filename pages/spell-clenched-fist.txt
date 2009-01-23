@@ -1,4 +1,5 @@
 title:Clenched Fist
+parent:spells-index
 ++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|Force]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-8|sorcerer/wizard 8]]][[/cell]] [[/row]]
