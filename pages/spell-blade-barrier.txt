@@ -1,4 +1,5 @@
 title:Blade Barrier
+parent:spells-index
 ++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|force]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-6|cleric 6]]] [[/cell]] [[/row]]
