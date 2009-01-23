@@ -1,0 +1,8 @@
+title:Charm Monster
+++++ [[[magic#enchantment|enchantment]]] ([[[magic#charm|charm]]]) [[[[magic#descriptor|mind-affecting]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-3|bard 3]]], sorcerer/ wizard 4 [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one living creature [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 day/level [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-charm-person|charm person]]]//, except that the effect is not restricted by creature type or size.
