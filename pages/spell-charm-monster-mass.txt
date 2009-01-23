@@ -1,0 +1,9 @@
+title:Charm Monster, Mass
+++++ [[[magic#enchantment|enchantment]]] ([[[magic#charm|charm]]]) [[[[magic#descriptor|mind-affecting]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-6|bard 6]]], sorcerer/ wizard 8 [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Targets]]]:**[[/cell]] [[cell]] One or more creatures, no two of which can be more than 30 ft. apart [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 day/level [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-charm-monster|charm monster]]]//, except that mass charm monster affects a number of creatures whose combined HD do not exceed twice your level, or at least one creature regardless of HD. If there are more potential targets than you can affect, you choose them one at a time until you choose a creature with too many HD.
