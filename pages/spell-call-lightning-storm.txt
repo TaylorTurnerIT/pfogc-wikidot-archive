@@ -1,0 +1,7 @@
+title:Call Lightning Storm
+++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|electricity]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-5|druid 5]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] long (400 ft. + 40 ft./level) [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-call-lightning|call lightning]]]//, except that each bolt deals 5d6 points of electricity damage (or 5d10 if created outdoors in a stormy area), and you may call a maximum of 15 bolts.
