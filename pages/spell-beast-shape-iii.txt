@@ -1,7 +1,9 @@
 title:Beast Shape III
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
-**[[[magic#level|Level]]]:** [[[spell-lists#wizard-5|sorcerer/wizard 5]]] 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-5|sorcerer/wizard 5]]][[/cell]] [[/row]]
+[[/table]]
 
 This spell functions as //[[[spell-beast-shape-ii|beast shape II]]]//, except that it also allows you to assume the form of a Diminutive or Huge creature of the animal type.
 
