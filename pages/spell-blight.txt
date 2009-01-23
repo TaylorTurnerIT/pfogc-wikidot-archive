@@ -1,4 +1,5 @@
 title:Blight
+parent:spells-index
 ++++ [[[magic#necromancy|necromancy]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-4|druid 4]]], [[[spell-lists#wizard-5|sorcerer/wizard 5]]][[/cell]] [[/row]]
