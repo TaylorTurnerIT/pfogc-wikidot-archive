@@ -1,4 +1,5 @@
 title:Charm Monster
+parent:spells-index
 ++++ [[[magic#enchantment|enchantment]]] ([[[magic#charm|charm]]]) [[[[magic#descriptor|mind-affecting]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-3|bard 3]]], sorcerer/ wizard 4 [[/cell]] [[/row]]
