@@ -1,14 +1,16 @@
 title:Binding
 parent:spells-index
 ++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|mind-affecting]]]]
-**[[[magic#level|Level]]]:** [[[spell-lists#wizard-8|sorcerer/wizard 8]]]
-**[[[magic#casting-time|Casting Time]]]:** 1 minute 
-**[[[magic#components|Components]]]:** V, S, M (opals worth 500 gp per HD of the target creature, see below) 
-**[[[magic#range|Range]]]:** close (25 ft. + 5 ft./2 levels) 
-**[[[magic#target|Target]]]:** one living creature 
-**[[[magic#duration|Duration]]]:** see text (D) 
-**[[[magic#saving-throw|Saving Throw]]]:** Will negates; see text
-**[[[magic#spell-resistance|Spell Resistance]]]:** yes 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-8|sorcerer/wizard 8]]][[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 minute [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (opals worth 500 gp per HD of the target creature, see below) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one living creature [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] see text (D) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates; see text[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes [[/cell]] [[/row]]
+[[/table]]
 
 A binding spell creates a magical restraint to hold a creature. 
 
@@ -36,4 +38,4 @@ Metamorphosis: The subject assumes gaseous form, except for its head or face. It
 
 Minimus Containment: The subject is shrunk to a height of 1 inch or even less and held within some gem, jar, or similar object. The binding is permanent. The subject does not need to breathe, eat, or drink while contained, nor does it age. Reduce the save DC by 4. 
 
-You can't dispel a binding spell with //[[[spell-dispel-magic|dispel magic]]]// or a similar effect, though an //[[[spell-antimagic-field|antimagic field]]]// or //[[[spell-mages-disjunction|Mage's disjunction]]]// affects it normally. A bound extraplanar creature cannot be sent back to its home plane due to //[[[spell-dismissal|dismissal]]]//, //[[[spell-banishment|banishment]]]//, or a similar effect.
+You can't dispel a binding spell with dispel magic or a similar effect, though an antimagic field or Mage's disjunction affects it normally. A bound extraplanar creature cannot be sent back to its home plane due to dismissal, banishment, or a similar effect.
