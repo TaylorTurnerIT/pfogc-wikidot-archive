@@ -1,0 +1,18 @@
+title:Blur
+++++ [[[magic#illusion|illusion]]] ([[[magic#glamer|glamer]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] creature touched [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min./level (D) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates (harmless)[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes (harmless) [[/cell]] [[/row]]
+[[/table]]
+
+The subject's outline appears blurred, shifting and wavering. This distortion grants the subject concealment (20% miss chance).
+
+A //[[[spell-see-invisibility|see invisibility]]]// spell does not counteract the blur effect, but a //[[[spell-true-seeing|true seeing]]]// spell does.
+
+Opponents that cannot see the subject ignore the spell's effect (though fighting an unseen opponent carries penalties of its own).
