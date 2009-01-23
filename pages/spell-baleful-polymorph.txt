@@ -22,7 +22,7 @@ parent:spells-index
 
 [[/table]]
 
-As [[[spell-beast-shape-iii|beast shape III]]], except that you change the subject into a Small or smaller animal of no more than 1 HD. If the new form would prove fatal to the creature, such as an aquatic creature not in water, the subject gets a +4 bonus on the save.
+As //[[[spell-beast-shape-iii|beast shape III]]]//, except that you change the subject into a Small or smaller animal of no more than 1 HD. If the new form would prove fatal to the creature, such as an aquatic creature not in water, the subject gets a +4 bonus on the save.
 
 
 
@@ -30,4 +30,4 @@ If the spell succeeds, the subject must also make a Will save. If this second sa
 
 
 
-Incorporeal or gaseous creatures are immune to baleful polymorph, and a creature with the shapechanger subtype can revert to its natural form as a [[[combat#standard-actions|standard action]]].
+Incorporeal or gaseous creatures are immune to baleful polymorph, and a creature with the shapechanger subtype can revert to its natural form as a [[[combat#standard-actions|standard action]]].ion]]].
