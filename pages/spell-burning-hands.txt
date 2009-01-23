@@ -1,4 +1,5 @@
 title:Burning Hands
+parent:spells-index
 ++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|fire]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-1|sorcerer/wizard 1]]] [[/cell]] [[/row]]
