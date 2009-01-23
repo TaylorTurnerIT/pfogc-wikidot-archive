@@ -1,12 +1,13 @@
 title:Beast Shape I
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
-**[[[magic#level|Level]]]:** [[[spell-lists#wizard-3|sorcerer/wizard 3]]]
-**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:** V, S, M (a piece of the creature whose form you plan to assume) 
-**[[[magic#range|Range]]]:** personal 
-**[[[magic#target|Target]]]:** you 
-**[[[magic#duration|Duration]]]:** 1 min/level (D) 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-3|sorcerer/wizard 3]]][[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (a piece of the creature whose form you plan to assume) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] personal [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] you [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min/level (D) 
 
 When you cast this spell, you can assume the form of any Small or Medium creature of the animal type. If the form you assume has any of the following abilities, you gain the listed ability: climb 30 feet, fly 30 feet (average maneuverability), swim 30 feet, darkvision 60 feet, lowlight vision, and scent.
 
