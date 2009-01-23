@@ -1,14 +1,16 @@
 title:Bear's Endurance
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
-**[[[magic#level|Level]]]:** [[[spell-lists#cleric-2|cleric 2]]], [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#ranger-2|ranger 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
-**[[[magic#casting-time|Casting Time]]]:** 1 [[[combat#standard-actions|standard action]]] 
-**[[[magic#components|Components]]]:** V, S, DF 
-**[[[magic#range|Range]]]:** touch 
-**[[[magic#target|Target]]]:** creature touched 
-**[[[magic#duration|Duration]]]:** 1 min./level 
-**[[[magic#saving-throw|Saving Throw]]]:** Will negates (harmless)
-**[[[magic#spell-resistance|Spell Resistance]]]:** yes 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-2|cleric 2]]], [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#ranger-2|ranger 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, DF [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] creature touched [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min./level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates (harmless)[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes [[/cell]] [[/row]]
+[[/table]]
 
 The affected creature gains greater vitality and stamina. The spell grants the subject a +4 enhancement bonus to Constitution, which adds the usual benefits to hit points, Fortitude saves, Constitution checks, and so forth.
 
