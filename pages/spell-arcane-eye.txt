@@ -1,39 +1,21 @@
 title:Arcane Eye
 parent:spells-index
 ++++ [[[magic#divination|divination]]] ([[[magic#scrying|scrying]]])
-
 [[table]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-4|sorcerer/wizard 4]]] [[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 10 minutes [[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (a bit of bat fur) [[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] unlimited [[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#effect|Effect]]]:**[[/cell]] [[cell]] magical sensor [[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min./level (D) [[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
-
 [[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
-
 [[/table]]
-
-
 
 You create an invisible magical sensor that sends you visual information.
 
-
-
 You can create the arcane eye at any point you can see, but it can then travel outside your line of sight without hindrance. An arcane eye travels at 30 feet per round (300 feet per minute) if viewing an area ahead as a human would (primarily looking at the floor) or 10 feet per round (100 feet per minute) if examining the ceiling and walls as well as the floor ahead. It sees exactly as you would see if you were there.
 
-
-
 The eye can travel in any direction as long as the spell lasts. Solid barriers block its passage, but it can pass through a hole or space as small as 1 inch in diameter. The eye can't enter another plane of existence, even through a gate or similar magical portal.
-
-
 
 You must concentrate to use an arcane eye. If you do not concentrate, the eye is inert until you again concentrate.
