@@ -1,0 +1,8 @@
+title:Cat's Grace, Mass
+++++ [[[magic#transmutation|transmutation]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-6|bard 6]]], [[[spell-lists#druid-6|druid 6]]], [[[spell-lists#wizard-6|sorcerer/wizard 6]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Targets]]]:**[[/cell]] [[cell]] one creature/level, no two of which can be more than 30 ft. apart [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-cats-grace|cat's grace]]]//, except that it affects multiple creatures.
