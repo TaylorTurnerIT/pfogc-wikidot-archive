@@ -1,4 +1,4 @@
-title:Spell Control Water
+title:Control Water
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] [[[[magic#descriptor|Water]]]]
 [[table]]
