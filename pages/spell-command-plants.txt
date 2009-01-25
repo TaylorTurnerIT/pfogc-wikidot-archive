@@ -1,4 +1,5 @@
 title:Command Plants
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
 
 [[table]]
