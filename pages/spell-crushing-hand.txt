@@ -1,0 +1,8 @@
+title:Crushing Hand
+++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|force]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-9|sorcerer/wizard 9]]] [[/cell]] [[/row]]
+[[/table]]
+This spell functions as interposing hand, except that it can also grapple one opponent as grasping hand. The crushing hand has a +13 bonus on attack rolls and a +15 bonus on combat maneuver checks due to its Strength (35) and size (Large). 
+
+A crushing hand deals 2d6+12 points of damage on each successful grapple check against an opponent. The crushing hand can instead be directed to bull rush a target, using the same bonuses outlined above, or it can be directed to interpose itself, as interposing hand does.
