@@ -1,4 +1,4 @@
-title:Spell Contingency
+title:Contingency
 parent:spells-index
 ++++ [[[magic#evocation|evocation]]]
 [[table]]
