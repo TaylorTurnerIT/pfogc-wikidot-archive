@@ -1,0 +1,26 @@
+title:Control Weather
+++++ [[[magic#transmutation|transmutation]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-7|cleric 7]]], [[[spell-lists#druid-7|druid 7]]], [[[spell-lists#wizard-7|sorcerer/wizard 7]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 10 minutes; see text [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] 2 miles [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] 2-mile-radius circle, centered on you; see text [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 4d12 hours; see text [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] None[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+[[/table]]
+You change the weather in the local area. It takes 10 minutes to cast the spell and an additional 10 minutes for the effects to manifest. You can call forth weather appropriate to the climate and season of the area you are in.
+
+||Season|| Possible Weather ||
+||Spring|| Tornado, thunderstorm, sleet storm, or hot weather ||
+||Summer|| Torrential rain, heat wave, or hailstorm ||
+||Autumn|| Hot or cold weather, fog, or sleet ||
+||Winter|| Frigid cold, blizzard, or thaw ||
+||Late winter|| Hurricane-force winds or early spring ||
+
+You control the general tendencies of the weather, suchas the direction and intensity of the wind. You cannot control specific applications of the weather—where lightning strikes, for example, or the exact path of a tornado. When you select a certain weather condition to occur, the weather assumes that condition 10 minutes later (changing gradually, not abruptly). The weather continues as you left it for the duration, or until you use a [[[combat#standard-actions|standard action]]] to designate a new kind of weather (which fully manifests itself 10 minutes later). Contradictory conditions are not possible simultaneously.
+
+Control weather can do away with atmospheric phenomena (naturally occurring or otherwise) as well as create them.
+
+A druid casting this spell doubles the duration and affects a circle with a 3-mile radius.
