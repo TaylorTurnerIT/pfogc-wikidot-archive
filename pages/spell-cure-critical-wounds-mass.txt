@@ -1,0 +1,6 @@
+title:Cure Critical Wounds, Mass
+++++ [[[magic#conjuration|conjuration]]] ([[[magic#healing|healing]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-8|cleric 8]]], [[[spell-lists#druid-9|druid 9]]] [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-cure-light-wounds-mass|mass cure light wounds]]]//, except that it cures 4d8 points of damage +1 point per caster level (maximum +40).
