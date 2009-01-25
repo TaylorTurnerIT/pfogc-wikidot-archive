@@ -1,4 +1,5 @@
 title:Curse Water
+parent:spells-index
 ++++ [[[magic#necromancy|necromancy]]] [[[[magic#descriptor|evil]]]];Level [[[spell-lists#cleric-1|cleric 1]]] [[/cell]] [[/row]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 minute [[/cell]] [[/row]]
