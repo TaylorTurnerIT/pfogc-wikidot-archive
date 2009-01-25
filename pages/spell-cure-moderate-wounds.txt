@@ -1,0 +1,6 @@
+title:Cure Moderate Wounds
+++++ [[[magic#conjuration|conjuration]]] ([[[magic#healing|healing]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#cleric-2|cleric 2]]], [[[spell-lists#druid-3|druid 3]]], [[[spell-lists#paladin-3|paladin 3]]], [[[spell-lists#ranger-3|ranger 3]]] [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-cure-light-wounds|cure light wounds]]]//, except that it cures 2d8 points of damage +1 point per caster level (maximum +10).
