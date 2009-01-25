@@ -2,5 +2,5 @@ title:Cure Critical Wounds
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#healing|healing]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-4|bard 4]]], [[[spell-lists#cleric-4|cleric 4]]], [[[spell-lists#druid-5|druid 5]]] [[/cell]] [[/row]]
-[[[/table]]]
+[[/table]]]
 This spell functions like //[[[spell-cure-light-wounds|cure light wounds]]]//, except that it cures 4d8 points of damage +1 point per caster level (maximum +20).
