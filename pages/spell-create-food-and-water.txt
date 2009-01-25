@@ -1,4 +1,5 @@
 title:Create Food And Water
+parent:spells-index
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#creation|creation]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-3|cleric 3]]] [[/cell]] [[/row]]
