@@ -1,6 +1,6 @@
 title:Curse Water
 ++++ [[[magic#necromancy|necromancy]]] [[[[magic#descriptor|evil]]]];Level [[[spell-lists#cleric-1|cleric 1]]] [[/cell]] [[/row]]
-[[/table]]
+[[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 minute [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (5 pounds of powdered silver worth 25 gp) [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
