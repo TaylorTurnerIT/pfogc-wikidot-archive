@@ -1,0 +1,11 @@
+title:Command, Greater
+++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|language-dependent, mind-affecting]]]]; 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]][[[spell-lists#cleric-5|cleric 5]]] [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Targets]]]:**[[/cell]] [[cell]] one creature/level, no two of which can be more than 30 ft. apart [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 round/level [[/cell]] [[/row]]
+[[/table]]
+
+This spell functions like //[[[spell-command|command]]]//, except that up to one creature per level may be affected, and the activities continue beyond 1 round. At the start of each commanded creature's action after the first, it gets another Will save to attempt to break free from the spell. Each creature must receive the same command.
