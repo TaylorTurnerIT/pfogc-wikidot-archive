@@ -2,7 +2,7 @@ title:Darknes
 parent:spells-index
 ++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|darkness]]]]
 [[table]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#cleric-2|cleric 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#cleric-2|cleric 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, M/DF (bat fur and a piece of coal) [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
