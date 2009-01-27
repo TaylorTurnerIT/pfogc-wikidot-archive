@@ -1,0 +1,7 @@
+title:Deep Slumber
+++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|mind-affecting]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-3|bard 3]]], [[[spell-lists#wizard-3|sorcerer/wizard 3]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels)  [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-sleep|sleep]]]//, except that it affects 10 HD of creatures.
