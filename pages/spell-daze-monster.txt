@@ -3,5 +3,6 @@ title:Daze Monster
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] medium (100 ft. + 10 ft./level) [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one living creature of 6 HD or less 
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one living creature of 6 HD or less [[/cell]] [[/row]]
+[[/table]]
 This spell functions like //[[[spell-daze|daze]]]//, but daze monster can affect any one living creature of any type. Creatures of 7 or more HD are not affected.
