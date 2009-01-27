@@ -1,0 +1,20 @@
+title:Darknes
+++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|darkness]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#cleric-2|cleric 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
+Casting [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, M/DF (bat fur and a piece of coal) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] object touched [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min/level (D) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+[[/table]]
+This spell causes an object to radiate darkness out to a 20-foot radius.
+
+Creatures without darkvision are effectively blinded in this area. Normal lights (torches, candles, lanterns, and so forth) and light spells brought inside the area of darkness can brighten the area, allowing a creature to see normally in the light's radius.
+
+If darkness is cast on a small object that is then placed inside or under a lightproof covering, the spell's effect is blocked until the covering is removed.
+
+Darkness can be used to counter or dispel any light spell of equal or lower spell level.
