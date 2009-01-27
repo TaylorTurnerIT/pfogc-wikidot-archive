@@ -1,4 +1,5 @@
 title:Delayed Blast Fireball
+parent:spells-index
 ++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|fire]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-7|sorcerer/wizard 7]]] [[/cell]] [[/row]]
