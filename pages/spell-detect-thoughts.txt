@@ -1,4 +1,5 @@
 title:Detect Thoughts
+parent:spells-index
 ++++ [[[magic#divination|divination]]] [[[[magic#descriptor|mind-affecting]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] [[/cell]] [[/row]]
