@@ -1,0 +1,15 @@
+title:Detect Scrying
+++++ [[[magic#divination|divination]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-4|bard 4]]], [[[spell-lists#wizard-4|sorcerer/wizard 4]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (a piece of mirror and a miniature brass hearing trumpet) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] 40 ft.[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] 40-ft.-radius emanation centered on you [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 24 hours [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+[[/table]]
+You immediately become aware of any attempt to observe you by means of a [[[magic#divination|divination]]] ([[[magic#scrying|scrying]]]) spell or effect. The spell's area radiates from you and moves as you move. You know the location of every magical sensor within the spell's area.
+
+If the scrying attempt originates within the area, you also know its location; otherwise, you and the scrier immediately make opposed caster level checks (1d20 + caster level). If you at least match the scrier's result, you get a visual image of the scrier and an accurate sense of his direction and distance from you.
