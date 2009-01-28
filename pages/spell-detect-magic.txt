@@ -2,7 +2,7 @@ title:Detect Magic
 ++++ [[[magic#divination|divination]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-0|bard 0]]], [[[spell-lists#cleric-0|cleric 0]]], [[[spell-lists#druid-0|druid 0]]], [[[spell-lists#wizard-0|sorcerer/wizard 0]]] [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] 
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] 60 ft.[[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] cone-shaped emanation [[/cell]] [[/row]]
