@@ -1,0 +1,6 @@
+title:Detect Law
+++++ [[[magic#divination|divination]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-1|cleric 1]]] [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-detect-evil|detect evil]]]//, except that it detects the auras of lawful creatures, clerics of lawful deities, lawful spells, and lawful magic items, and you are vulnerable to an overwhelming lawful aura if you are chaotic.
