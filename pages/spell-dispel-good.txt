@@ -1,0 +1,6 @@
+title:Dispel Good
+++++ [[[magic#abjuration|abjuration]]] [[[[magic#descriptor|evil]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-5|cleric 5]]] [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-dispel-evil|dispel evil]]]//, except that you are surrounded by dark, wavering, unholy energy, and the spell affects good creatures and spells rather than evil ones.
