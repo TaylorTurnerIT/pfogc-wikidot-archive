@@ -1,0 +1,8 @@
+title:Dispel Magic Greater
+++++ [[[magic#abjuration|abjuration]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-5|bard 5]]], [[[spell-lists#cleric-6|cleric 6]]], [[[spell-lists#druid-6|druid 6]]], [[[spell-lists#wizard-6|sorcerer/wizard 6]]] [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-dispel-magic|dispel magic]]]//, except that the maximum caster level on your dispel check is +20 instead of +10.
+
+Additionally, greater dispel magic has a chance to dispel any effect that //[[[spell-remove-curse|remove curse]]]// can remove, even if dispel magic can't dispel that effect.
