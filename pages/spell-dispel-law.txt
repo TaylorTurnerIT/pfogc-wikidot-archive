@@ -1,0 +1,6 @@
+title:Dispel Law
+++++ [[[magic#abjuration|abjuration]]] [[[[magic#descriptor|chaotic]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-5|cleric 5]]] [[/cell]] [[/row]]
+[[/table]]
+This spell functions like //[[[spell-dispel-evil|dispel evil]]]//, except that you are surrounded by flickering, yellow, chaotic energy, and the spell affects lawful creatures and spells rather than evil ones.
