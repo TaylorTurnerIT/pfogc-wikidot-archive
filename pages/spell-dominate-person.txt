@@ -1,4 +1,5 @@
 title:Dominate Person
+parent:spells-index
 ++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|mind-affecting]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-4|bard 4]]], [[[spell-lists#wizard-5|sorcerer/wizard 5]]] [[/cell]] [[/row]]
