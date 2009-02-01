@@ -5,4 +5,4 @@ title:Dispel Magic Greater
 [[/table]]
 This spell functions like //[[[spell-dispel-magic|dispel magic]]]//, except that the maximum caster level on your dispel check is +20 instead of +10.
 
-Additionally, greater dispel magic has a chance to dispel any effect that //[[[spell-remove-curse|remove curse]]]// can remove, even if dispel magic can't dispel that effect.
+Additionally, greater dispel magic has a chance to dispel any effect that //[[[spell-remove-curse|remove curse]]]// can remove, even if //[[[spell-dispel-magic|dispel magic]]]// can't dispel that effect.
