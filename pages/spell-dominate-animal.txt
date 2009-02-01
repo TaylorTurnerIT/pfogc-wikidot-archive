@@ -1,4 +1,5 @@
 title:Dominate Animal
+parent:spells-index
 ++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|mind-affecting]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-3|druid 3]]] [[/cell]] [[/row]]
