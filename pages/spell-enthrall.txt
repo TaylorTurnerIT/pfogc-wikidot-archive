@@ -1,4 +1,5 @@
 title:Enthrall
+parent:spells-index
 ++++ [[[magic#enchantment|enchantment]]] ([[[magic#charm|charm]]]) [[[[magic#descriptor|language dependent, mind-affecting, sonic]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#cleric-2|cleric 2]]] 
