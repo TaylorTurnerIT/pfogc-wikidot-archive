@@ -1,0 +1,17 @@
+title:Elemental Body IV
+++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-7|sorcerer/wizard 7]]] [[/cell]] [[/row]]
+[[/table]]
+ 
+This spell functions as //[[[spell-elemental-body-i|elemental body I]]]//, except that it also allows you to assume the form of a Huge air, earth, fire, or water elemental. The abilities you gain depend upon the type of elemental you change into.
+
+You are also immune to critical hits and sneak attacks while in elemental form and gain DR M/—.
+
+//Air elemental:// As //[[[spell-elemental-body-i|elemental body I]]]// except that you gain a +4 enhancement bonus to your Strength, +6 enhancement bonus to your Dexterity, and a +4 natural armor bonus. You also gain fly 120 feet (perfect).
+
+//Earth elemental:// As //[[[spell-elemental-body-i|elemental body I]]]// except that you gain a +8 enhancement bonus to your Strength, a –2 penalty on your Dexterity, a +4 enhancement bonus to your Constitution, and a +6 natural armor bonus.
+
+//Fire elemental:// As //[[[spell-elemental-body-i|elemental body I]]]// except that you gain a +6 enhancement bonus to your Dexterity, a +4 enhancement bonus to your Constitution, and a +4 natural armor bonus. Your base land speed also increases by 20 feet.
+
+//Water elemental:// As //[[[spell-elemental-body-i|elemental body I]]]// except that you gain a +4 enhancement bonus to your Strength, a –2 penalty on your Dexterity, a +8 enhancement bonus to your Constitution, and a +6 natural armor bonus. You also gain swim 120 feet.
