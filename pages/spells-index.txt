@@ -2,7 +2,7 @@ title:Spells Index
 parent:main
 ** Note: This page is being updated.  Each spell is being given its own page.  There is a break in the spell list, and there are greyed out spells.  Spells that appear before the break have been updated.  Greyed out spells are dummy links, with no file extant.  Spells listed after the greyed out list are in the "all-in-one-file" list. **
 
-[[div style="float:left; width: 21%; padding: 0 2%"]]
+[[div style="float:left; width: 16%; padding: 0 2%"]]
 ++ Spells (A)
 [[[spell-acid-arrow|Acid Arrow]]]
 [[[spell-acid-fog|Acid Fog]]]
@@ -124,6 +124,8 @@ parent:main
 [[[spell-cure-serious-wounds|Cure Serious Wounds]]]
 [[[spell-cure-serious-wounds-mass|Cure Serious Wounds, Mass]]]
 [[[spell-curse-water|Curse Water]]]
+[[/div]]
+[[div style="float:left; width: 16%; padding: 0 2%"]]
 ++ Spells (D)
 [[[spell-dancing-lights|Dancing Lights]]]
 [[[spell-darknes|Darkness]]]
@@ -180,8 +182,7 @@ parent:main
 [[[spell-dominate-person|Dominate Person]]]
 [[[spell-doom|Doom]]]
 [[[spell-dream|Dream]]]
-[[/div]]
-[[div style="float:left; width: 21%; padding: 0 2%"]]
+
 ++ Spells (E)
 [[[spell-eagles-splendor|Eagle’s Splendor]]]
 [[[spell-eagles-splendor-mass|Eagle’s Splendor, Mass]]]
@@ -242,6 +243,7 @@ parent:main
 [[[spell-freedom|Freedom]]]
 [[[spell-freedom-of-movement|Freedom of Movement]]]
 [[[spell-freezing-sphere|Freezing Sphere]]]
+
 ++ Spells (G)
 [[[spell-gaseous-form|Gaseous Form]]]
 [[[spell-gate|Gate]]]
@@ -267,6 +269,8 @@ parent:main
 [[[spell-guards-and-wards|Guards and Wards]]]
 [[[spell-guidance|Guidance]]]
 [[[spell-gust-of-wind|Gust of Wind]]]
+[[/div]]
+[[div style="float:left; width: 16%; padding: 0 2%"]]
 ++ Spells (H)
 [[[spell-hallow|Hallow ]]]
 [[[spell-hallucinatory-terrain|Hallucinatory Terrain]]]
@@ -332,8 +336,7 @@ parent:main
 [[[spell-keen-edge|Keen Edge]]]
 [[[spell-knock|Knock]]]
 [[[spell-know-direction|Know Direction]]]
-[[/div]]
-[[div style="float:left; width: 21%; padding: 0 2%"]]
+
 ++ Spells (L)
 [[[spell-legend-lore|Legend Lore]]]
 [[[spell-levitate|Levitate]]]
@@ -345,6 +348,7 @@ parent:main
 [[[spell-locate-object|Locate Object]]]
 [[[spell-longstrider|Longstrider]]]
 [[[spell-lullaby|Lullaby]]]
+
 ++ Spells (M)
 [[[spell-mage-armor|Mage Armor]]]
 [[[spell-mage-hand|Mage Hand]]]
@@ -391,6 +395,7 @@ parent:main
 [[[spell-moment-of-prescience|Moment of Prescience]]]
 [[[spell-mount|Mount]]]
 [[[spell-move-earth|Move Earth]]]
+
 ++ Spells (N)
 [[[spell-neutralize-poison|Neutralize Poison]]]
 [[[spell-nightmare|Nightmare]]]
@@ -403,6 +408,8 @@ parent:main
 [[[spell-overland-flight|Overland Flight]]]
 [[[spell-owls-wisdom-mass|Owl’s Wisdom, Mass]]]
 [[[spell-owls-wisdom|Owl’s Wisdom]]]
+[[/div]]
+[[div style="float:left; width: 16%; padding: 0 2%"]]
 ++ Spells (P)
 [[[spell-passwall|Passwall]]]
 [[[spell-pass-without-trace|Pass without Trace]]]
@@ -453,6 +460,7 @@ parent:main
 [[[spell-pyrotechnics|Pyrotechnics]]]
 ++ Spells (Q)
 [[[spell-quench|Quench]]]
+
 ++ Spells (R)
 [[[spell-rage|Rage]]]
 [[[spell-rainbow-pattern|Rainbow Pattern]]]
@@ -487,8 +495,7 @@ parent:main
 [[[spell-righteous-might|Righteous Might]]]
 [[[spell-rope-trick|Rope Trick]]]
 [[[spell-rusting-grasp|Rusting Grasp]]]
-[[/div]]
-[[div style="float:left; width: 21%; padding: 0 2%"]]
+
 ++ Spells (S)
 [[[spell-sanctuary|Sanctuary]]]
 [[[spell-scare|Scare]]]
@@ -594,6 +601,8 @@ parent:main
 [[[spell-symbol-of-weakness|Symbol of Weakness]]]
 [[[spell-sympathetic-vibration|Sympathetic Vibration]]]
 [[[spell-sympathy|Sympathy]]]
+[[/div]]
+[[div style="float:left; width: 16%; padding: 0 2%"]]
 ++ Spells (T)
 [[[spell-telekinesis|Telekinesis]]]
 [[[spell-telekinetic-sphere|Telekinetic Sphere]]]
