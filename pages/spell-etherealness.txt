@@ -1,4 +1,5 @@
 title:Etherealness
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-9|cleric 9]]], [[[spell-lists#wizard-9|sorcerer/wizard 9]]] [[/cell]] [[/row]]
