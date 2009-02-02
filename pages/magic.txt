@@ -323,7 +323,7 @@ A spell’s range indicates how far from you it can reach, as defined in the Ran
 
 You must make some choice about whom the spell is to affect or where the effect is to originate, depending on the type of spell. The next entry in a spell description defines the spell’s target (or targets), its effect, or its area, as appropriate. 
 
-**Target or Targets:** Some spells have a target or targets. You cast these spells on creatures or objects, as def ined by the spell itself. You must be able to see or touch the target, and you must specif ically choose that target. You do not have to select your target until you f inish casting the spell. 
+[[# target]]**Target or Targets:** Some spells have a target or targets. You cast these spells on creatures or objects, as def ined by the spell itself. You must be able to see or touch the target, and you must specif ically choose that target. You do not have to select your target until you f inish casting the spell. 
 
 If the target of a spell is yourself (the spell description has a line that reads Target: You), you do not receive a saving throw, and spell resistance does not apply. The Saving Throw and Spell Resistance lines are omitted from such spells. 
 
