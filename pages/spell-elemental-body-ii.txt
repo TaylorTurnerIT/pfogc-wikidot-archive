@@ -1,4 +1,4 @@
-title:Elemental Body Ii
+title:Elemental Body II
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
 [[table]]
