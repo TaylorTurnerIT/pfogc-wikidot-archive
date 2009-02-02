@@ -1,0 +1,22 @@
+title:Elemental Body I
+++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (the element you plan to assume) 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] personal [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] you [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min/level (D) [[/cell]] [[/row]]
+[[/table]]
+
+When you cast this spell, you can assume the form of a Small air, earth, fire or water elemental. The abilities you gain depend upon the type of elemental you change into. Elemental abilities based on size, such as burn, vortex, and whirlwind, use the size of the elemental you transform into to determine their effect.
+
+//Air elemental:// If the form you take is that of a Small air elemental, you gain a +2 enhancement bonus to your Dexterity and a +2 natural armor bonus. You also gain fly 60 feet (perfect), darkvision 60 feet, and the ability to create a whirlwind.
+
+//Earth elemental:// If the form you take is that of a Small earth elemental, you gain a +2 enhancement bonus to your Strength and a +4 natural armor bonus. You also gain darkvision 60 feet, the push ability, and the ability to earthglide.
+
+//Fire elemental:// If the form you take is that of a Small fire elemental, you gain a +2 enhancement bonus to your Dexterity and a +2 natural armor bonus. Your base land speed also increases by 10 feet. You gain darkvision 60 feet, resist fire 20, vulnerability to cold, and the burn ability.
+
+//Water elemental:// If the form you take is that of a Small water elemental, you gain a +2 enhancement bonus to your Constitution and a +4 natural armor bonus. You also gain swim 60 feet, darkvision 60 feet, and the ability to create a vortex.
