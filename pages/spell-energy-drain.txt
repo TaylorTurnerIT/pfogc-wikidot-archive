@@ -1,0 +1,13 @@
+title:Energy Drain
+++++ [[[magic#necromancy|necromancy]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-9|cleric 9]]], [[[spell-lists#wizard-9|sorcerer/wizard 9]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Fortitude partial; see text for enervation [[/cell]] [[/row]]
+[[/table]]
+ 
+This spell functions like enervation, except that the creature struck gains 2d4 temporary negative levels, and the negative levels last longer.
+
+There is no saving throw to avoid gaining the negative levels, but 24 hours after gaining them, the subject must make a Fortitude saving throw (DC = energy drain spell's save DC) for each negative level. If the save succeeds, that negative level is removed. If it fails, the negative level becomes permanent.
+
+An undead creature struck by the ray gains 2d4x5 temporary hit points for 1 hour.
