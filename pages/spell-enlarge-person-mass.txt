@@ -1,0 +1,9 @@
+title:Enlarge Person, Mass
+++++ [[[magic#transmutation|transmutation]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] One humanoid creature/level, no two of which can be more than 30 ft. apart [[/cell]] [[/row]]
+[[/table]]
+ 
+This spell functions like //[[[spell-enlarge-person|enlarge person]]]//, except that it affects multiple creatures.
