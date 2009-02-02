@@ -1,4 +1,5 @@
 title:Elemental Swarm
+parent:spells-index
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#summoning|summoning]]]) [[[[magic#descriptor|see text]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-9|druid 9]]] 
