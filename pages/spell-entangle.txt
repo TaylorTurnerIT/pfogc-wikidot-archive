@@ -1,16 +1,13 @@
 title:Entangle
 ++++ [[[magic#transmutation|transmutation]]]
 [[table]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-1|druid 1]]], [[[spell-lists#ranger-1|ranger 1]]] 
-[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-1|druid 1]]], [[[spell-lists#ranger-1|ranger 1]]] [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, DF 
-Effect [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, DF [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] long (400 ft. + 40 ft./level) [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] plants in a 40-ft.-radius spread [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min/level (D) [[/cell]] [[/row]]
-[[/table]]
-[[[magic#saving-throw|Saving Throw]]]: Reflex partial; see text[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] partial; see text[[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] : no [[/cell]] [[/row]]
 [[/table]]
  
