@@ -4,12 +4,12 @@ title:Elemental Body Ii
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-5|sorcerer/wizard 5]]] [[/cell]] [[/row]]
 [[/table]]
  
-This spell functions as //[[[spell-elemental-body|elemental body I]]]//, except that it also allows you to assume the form of a Medium air, earth, fire, or water elemental. The abilities you gain depend upon the type of elemental you change into.
+This spell functions as //[[[spell-elemental-body-i|elemental body I]]]//, except that it also allows you to assume the form of a Medium air, earth, fire, or water elemental. The abilities you gain depend upon the type of elemental you change into.
 
-//Air elemental:// As //[[[spell-elemental-body|elemental body I]]]// except that you gain a +4 enhancement bonus to your Dexterity and a +3 natural armor bonus.
+//Air elemental:// As //[[[spell-elemental-body-i|elemental body I]]]// except that you gain a +4 enhancement bonus to your Dexterity and a +3 natural armor bonus.
 
-//Earth elemental:// As //[[[spell-elemental-body|elemental body I]]]// except that you gain a +4 enhancement bonus to your Strength and a +5 natural armor bonus.
+//Earth elemental:// As //[[[spell-elemental-body-i|elemental body I]]]// except that you gain a +4 enhancement bonus to your Strength and a +5 natural armor bonus.
 
-//Fire elemental:// As //[[[spell-elemental-body|elemental body I]]]// except that you gain a +4 enhancement bonus to your Dexterity and a +3 natural armor bonus.
+//Fire elemental:// As //[[[spell-elemental-body-i|elemental body I]]]// except that you gain a +4 enhancement bonus to your Dexterity and a +3 natural armor bonus.
 
-//Water elemental:// As //[[[spell-elemental-body|elemental body I]]]// except that you gain a +4 enhancement bonus to your Constitution and a +5 natural armor bonus.
+//Water elemental:// As //[[[spell-elemental-body-i|elemental body I]]]// except that you gain a +4 enhancement bonus to your Constitution and a +5 natural armor bonus.
