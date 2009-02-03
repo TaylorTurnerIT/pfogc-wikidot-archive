@@ -1,4 +1,5 @@
 title:Fire Storm
+parent:spells-index
 ++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|fire]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-8|cleric 8]]], [[[spell-lists#druid-7|druid 7]]] [[/cell]] [[/row]]
