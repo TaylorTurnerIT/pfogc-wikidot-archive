@@ -1,4 +1,5 @@
 title:Spell Giant Form II
+parent:spells-index
 ++++ Transmutation ([[[magic#polymorph|polymorph]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-8|sorcerer/wizard 8]]] [[/cell]] [[/row]]
