@@ -1,4 +1,5 @@
 title:Giant Form I
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-7|sorcerer/wizard 7]]] [[/cell]] [[/row]]
