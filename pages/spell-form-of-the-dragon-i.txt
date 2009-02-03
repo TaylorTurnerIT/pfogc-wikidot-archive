@@ -7,7 +7,8 @@ title:Form Of The Dragon I
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] personal [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] you [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min/level (D) [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **Save:**[[/cell]] [[cell]] see below; SR no [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] see below[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no[[/cell]] [[/row]]
 [[/table]]
  
 When you cast this spell you assume the form of a Medium chromatic or metallic dragon. You gain the following abilities: a +4 enhancement bonus to Strength, a +2 enhancement bonus to Constitution, a +4 natural armor bonus, fly 60 feet (poor), darkvision 60 feet, a breath weapon, and resistance to one element. You also gain one bite (1d8), two claws (1d6), and two wing attacks (1d4). Your breath weapon and resistance depend on the type of dragon that you transform into. You can only use the breath weapon once per casting of this spell. All breath weapons deal 6d8 points of damage and allow a Reflex save for half damage. In addition, some of the dragon types grant additional abilities as noted below.
