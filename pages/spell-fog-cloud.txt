@@ -1,4 +1,5 @@
 title:Fog Cloud
+parent:spells-index
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#creation|creation]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
