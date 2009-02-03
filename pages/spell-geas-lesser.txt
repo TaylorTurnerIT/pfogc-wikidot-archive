@@ -1,4 +1,4 @@
-title:Geas Lesser
+title:Geas, Lesser
 ++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|language-dependent, mind-affecting]]]]; 
 
 [[table]]
