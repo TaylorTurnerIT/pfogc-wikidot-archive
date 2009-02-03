@@ -5,7 +5,7 @@ title:Freezing Sphere
 [[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, F (a small crystal sphere) [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] long (400 ft. + 40 ft./level) [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **Target, Effect, or [[[magic#area|Area]]]:**[[/cell]] [[cell]] see text [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#area|Target, Effect, or Area]]]:**[[/cell]] [[cell]] see text [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] instantaneous or 1 round/level; see text [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Reflex half; see text[[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes [[/cell]] [[/row]]
