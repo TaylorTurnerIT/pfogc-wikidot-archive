@@ -1,4 +1,5 @@
 title:Gust Of Wind
+parent:spells-index
 ++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|air]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]][[/cell]] [[/row]]
