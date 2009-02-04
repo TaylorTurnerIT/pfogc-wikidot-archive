@@ -673,31 +673,7 @@ parent:main
 
 [[div style="float:left; width: 21%; padding: 0 2%"]]
 
-++ Spells (G)
-[[[spells#gaseous-form|Gaseous Form]]]
-[[[spells#gate|Gate]]]
-[[[spells#geas-lesser|Geas, Lesser]]]
-[[[spells#geas-quest|Geas/Quest]]]
-[[[spells#gentle-repose|Gentle Repose]]]
-[[[spells#ghost-sound|Ghost Sound]]]
-[[[spells#ghoultouch|Ghoultouch]]]
-[[[spells#giant-form-i|Giant Form I]]]
-[[[spells#giant-form-ii|Giant Form II]]]
-[[[spells#giant-vermin|Giant Vermin]]]
-[[[spells#glibness|Glibness]]]
-[[[spells#glitterdust|Glitterdust]]]
-[[[spells#globe-of-invulnerability|Globe of Invulnerability]]]
-[[[spells#globe-of-invulnerability-lesser|Globe of Invulnerability, Lesser]]]
-[[[spells#glyph-of-warding|Glyph of Warding]]]
-[[[spells#glyph-of-warding-greater|Glyph of Warding, Greater]]]
-[[[spells#goodberry|Goodberry]]]
-[[[spells#good-hope|Good Hope]]]
-[[[spells#grasping-hand|Grasping Hand]]]
-[[[spells#grease|Grease]]]
-[[[spells#greater-spell-name|Greater (Spell Name)]]]
-[[[spells#guards-and-wards|Guards and Wards]]]
-[[[spells#guidance|Guidance]]]
-[[[spells#gust-of-wind|Gust of Wind]]]
+
 ++ Spells (H)
 [[[spells#hallow|Hallow ]]]
 [[[spells#hallucinatory-terrain|Hallucinatory Terrain]]]
@@ -728,8 +704,7 @@ parent:main
 [[[spells#horrid-wilting|Horrid Wilting]]]
 [[[spells#hypnotic-pattern|Hypnotic Pattern]]]
 [[[spells#hypnotism|Hypnotism]]]
-[[/div]]
-[[div style="float:left; width: 21%; padding: 0 2%"]]
+
 ++ Spells (I)
 [[[spells#ice-storm|Ice Storm]]]
 [[[spells#identify|Identify]]]
@@ -765,8 +740,7 @@ parent:main
 [[[spells#keen-edge|Keen Edge]]]
 [[[spells#knock|Knock]]]
 [[[spells#know-direction|Know Direction]]]
-[[/div]]
-[[div style="float:left; width: 21%; padding: 0 2%"]]
+
 ++ Spells (L)
 [[[spells#legend-lore|Legend Lore]]]
 [[[spells#levitate|Levitate]]]
@@ -778,6 +752,8 @@ parent:main
 [[[spells#locate-object|Locate Object]]]
 [[[spells#longstrider|Longstrider]]]
 [[[spells#lullaby|Lullaby]]]
+[[/div]]
+[[div style="float:left; width: 21%; padding: 0 2%"]]
 ++ Spells (M)
 [[[spells#mage-armor|Mage Armor]]]
 [[[spells#mage-hand|Mage Hand]]]
@@ -836,6 +812,7 @@ parent:main
 [[[spells#overland-flight|Overland Flight]]]
 [[[spells#owls-wisdom-mass|Owl’s Wisdom, Mass]]]
 [[[spells#owls-wisdom|Owl’s Wisdom]]]
+
 ++ Spells (P)
 [[[spells#passwall|Passwall]]]
 [[[spells#pass-without-trace|Pass without Trace]]]
@@ -884,10 +861,11 @@ parent:main
 [[[spells#prying-eyes|Prying Eyes]]]
 [[[spells#purify-food-and-drink|Purify Food and Drink]]]
 [[[spells#pyrotechnics|Pyrotechnics]]]
-[[/div]]
-[[div style="float:left; width: 21%; padding: 0 2%"]]
+
 ++ Spells (Q)
 [[[spells#quench|Quench]]]
+[[/div]]
+[[div style="float:left; width: 21%; padding: 0 2%"]]
 ++ Spells (R)
 [[[spells#rage|Rage]]]
 [[[spells#rainbow-pattern|Rainbow Pattern]]]
@@ -922,8 +900,7 @@ parent:main
 [[[spells#righteous-might|Righteous Might]]]
 [[[spells#rope-trick|Rope Trick]]]
 [[[spells#rusting-grasp|Rusting Grasp]]]
-[[/div]]
-[[div style="float:left; width: 21%; padding: 0 2%"]]
+
 ++ Spells (S)
 [[[spells#sanctuary|Sanctuary]]]
 [[[spells#scare|Scare]]]
@@ -1029,6 +1006,8 @@ parent:main
 [[[spells#symbol-of-weakness|Symbol of Weakness]]]
 [[[spells#sympathetic-vibration|Sympathetic Vibration]]]
 [[[spells#sympathy|Sympathy]]]
+[[/div]]
+[[div style="float:left; width: 21%; padding: 0 2%"]]
 ++ Spells (T)
 [[[spells#telekinesis|Telekinesis]]]
 [[[spells#telekinetic-sphere|Telekinetic Sphere]]]
