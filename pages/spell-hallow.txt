@@ -1,0 +1,26 @@
+title:Hallow
+++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|good]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-5|cleric 5]]], [[[spell-lists#druid-5|druid 5]]][[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 24 hours [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of the spell to be included in the hallowed area), DF [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] 40-ft. radius emanating from the touched point [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] instantaneous [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] see text[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] see text [[/cell]] [[/row]]
+[[/table]]
+
+//Hallow// makes a particular site, building, or structure a holy site. This has four major effects. 
+
+First, the site or structure is guarded by a //[[[spell-magic-circle-against-evil|magic circle against evil]]]// effect. 
+
+Second, the DC to resist positive channeled energy within this area gains a +4 sacred bonus and the DC to resist negative energy is reduced by –4. Spell resistance does not apply to this effect. This provision does not apply to the druid version of the spell. 
+
+Third, any dead body interred in a hallowed site cannot be turned into an undead creature. 
+
+Finally, you may choose to fix a single spell effect to the hallowed site. The spell effect lasts for 1 year and functions throughout the entire site, regardless of the normal duration and area or effect. You may designate whether the effect applies to all creatures, creatures who share your faith or alignment, or creatures who adhere to another faith or alignment. At the end of the year, the chosen effect lapses, but it can be renewed or replaced simply by casting hallow again. 
+
+Spell effects that may be tied to a hallowed site include //[[[spell-aid|aid]]]//, //[[[spell-bane|bane]]]//, //[[[spell-bless|bless]]]//, //[[[spell-cause-fear|cause fear]]]//, //[[[spell-darkness|darkness]]]//, //[[[spell-daylight|daylight]]]//, //[[[spell-death-ward|death ward]]]//, //[[[spell-deeper-darkness|deeper darkness]]]//, //[[[spell-detect-evil|detect evil]]]//, //[[[spell-detect-magic|detect magic]]]//, //[[[spell-dimensional-anchor|dimensional anchor]]]//, //[[[spell-discern-lies|discern lies]]]//, //[[[spell-dispel-magic|dispel magic]]]//, //[[[spell-endure-elements|endure elements]]]//, //[[[spell-freedom-of-movement|freedom of movement]]]//, //[[[spell-invisibility-purge|invisibility purge]]]//, //[[[spell-protection-from-energy|protection from energy]]]//, //[[[spell-remove-fear|remove fear]]]//, //[[[spell-resist-energy|resist energy]]]//, //[[[spell-silence|silence]]]//, //[[[spell-tongues|tongues]]]//, and //[[[spell-zone-of-truth|zone of truth]]]//. Saving throws and spell resistance might apply to these spells' effects. (See the individual spell descriptions for details.) 
+
+An area can receive only one //hallow// spell (and its associated spell effect) at a time. Hallow counters but does not dispel //[[[spell-unhallow|unhallow]]]//.
