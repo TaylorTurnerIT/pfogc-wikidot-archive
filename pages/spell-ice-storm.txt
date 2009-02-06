@@ -1,4 +1,5 @@
 title:Ice Storm
+parent:spells-index
 ++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|cold]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-4|druid 4]]], [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
