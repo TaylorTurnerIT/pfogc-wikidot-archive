@@ -16,12 +16,12 @@ title:Holy Aura
 
 A brilliant divine radiance surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by evil creatures, and causing evil creatures to become blinded when they strike the subjects.
 
-This [[[magic#abjuration|abjuration]]] has four effects.
+This abjuration has four effects.
 
-First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike protection from evil, this benefit applies against all attacks, not just against attacks by evil creatures.
+First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike //[[[spell-protection-from-evil|protection from evil]]]//, this benefit applies against all attacks, not just against attacks by evil creatures.
 
 Second, each warded creature gains spell resistance 25 against evil spells and spells cast by evil creatures.
 
-Third, the [[[magic#abjuration|abjuration]]] blocks possession and mental influence, just as protection from evil does.
+Third, the abjuration blocks possession and mental influence, just as //[[[spell-protection-from-evil|protection from evil]]]// does.
 
-Finally, if an evil creature succeeds on a melee attack against a warded creature, the offending attacker is blinded (Fortitude save negates, as blindnes./deafness, but against holy aura's save DC).
+Finally, if an evil creature succeeds on a melee attack against a warded creature, the offending attacker is blinded (Fortitude save negates, as //[[[spell-blindness-deafness|blindness/deafness]]]//, but against holy aura's save DC).
