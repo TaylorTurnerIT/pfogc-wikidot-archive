@@ -49,7 +49,7 @@ Like other spellcasters, a cleric can cast only a certain number of spells of ea
 
 Clerics meditate or pray for their spells. Each cleric must choose a time at which she must spend 1 hour each day in quiet contemplation or supplication to regain her daily allotment of spells. Time spent resting has no effect on whether a cleric can prepare spells. A cleric may prepare and cast any spell on the cleric spell list, provided that she can cast spells of that level, but she must choose which spells to prepare during her daily meditation.
 ++++ [[# channel-energy]]Channel Energy [[[ability-types#supernatural-abilities|(Su)]]]
-Any cleric, regardless of alignment, has the power to affect undead creatures by channeling the power of her faith through her holy (or unholy) symbol (see Channel Energy in the Combat Chapter). This power also heals or harms living creatures in the radius.
+Any cleric, regardless of alignment, has the power to affect undead creatures by channeling the power of her faith through her holy (or unholy) symbol (see [[[combat#channel-energy|Channel Energy]]] in the [[[Combat]]] Chapter). This power also heals or harms living creatures in the radius.
 
 A good cleric (or a neutral cleric who worships a good deity) channels positive energy, damaging undead creatures and causing them to f lee. An evil cleric (or a neutral cleric who worships an evil deity) channels negative energy, healing undead and bending them to her will. A neutral cleric of a neutral deity must choose whether she channels positive or negative energy. Once this choice is made, it cannot be reversed. This decision also determines whether the cleric can cast spontaneous cure or inf lict spells (see spontaneous casting).
 
