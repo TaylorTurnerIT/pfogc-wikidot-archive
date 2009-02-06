@@ -1,4 +1,5 @@
 title:Identify
+parent:spells-index
 ++++ [[[magic#divination|divination]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-1|bard 1]]], [[[spell-lists#wizard-1|sorcerer/wizard 1]]] [[/cell]] [[/row]]
