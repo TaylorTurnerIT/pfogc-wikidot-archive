@@ -2,7 +2,7 @@ title:Spells Index
 parent:main
 ** Note: This page is being updated.  Each spell is being given its own page.  There is a break in the spell list, and there are greyed out spells.  Spells that appear before the break have been updated.  Greyed out spells are dummy links, with no file extant.  Spells listed after the greyed out list are in the "all-in-one-file" list. **
 
-[[div style="float:left; width: 18%; padding: 0 1%"]]
+[[div style="float:left; width: 15%; padding: 0 1%"]]
 ++ Spells (A)
 [[[spell-acid-arrow|Acid Arrow]]]
 [[[spell-acid-fog|Acid Fog]]]
@@ -125,7 +125,7 @@ parent:main
 [[[spell-cure-serious-wounds-mass|Cure Serious Wounds, Mass]]]
 [[[spell-curse-water|Curse Water]]]
 [[/div]]
-[[div style="float:left; width: 18%; padding: 0 1%"]]
+[[div style="float:left; width: 15%; padding: 0 1%"]]
 ++ Spells (D)
 [[[spell-dancing-lights|Dancing Lights]]]
 [[[spell-darkness|Darkness]]]
@@ -243,7 +243,8 @@ parent:main
 [[[spell-freedom|Freedom]]]
 [[[spell-freedom-of-movement|Freedom of Movement]]]
 [[[spell-freezing-sphere|Freezing Sphere]]]
-
+[[/div]]
+[[div style="float:left; width: 15%; padding: 0 1%"]]
 ++ Spells (G)
 [[[spell-gaseous-form|Gaseous Form]]]
 [[[spell-gate|Gate]]]
@@ -270,7 +271,7 @@ parent:main
 [[[spell-guidance|Guidance]]]
 [[[spell-gust-of-wind|Gust of Wind]]]
 [[/div]]
-[[div style="float:left; width: 18%; padding: 0 1%"]]
+[[div style="float:left; width: 15%; padding: 0 1%"]]
 ++ Spells (H)
 [[[spell-hallow|Hallow ]]]
 [[[spell-hallucinatory-terrain|Hallucinatory Terrain]]]
@@ -409,7 +410,7 @@ parent:main
 [[[spell-owls-wisdom-mass|Owl’s Wisdom, Mass]]]
 [[[spell-owls-wisdom|Owl’s Wisdom]]]
 [[/div]]
-[[div style="float:left; width: 18%; padding: 0 1%"]]
+[[div style="float:left; width: 15%; padding: 0 1%"]]
 ++ Spells (P)
 [[[spell-passwall|Passwall]]]
 [[[spell-pass-without-trace|Pass without Trace]]]
@@ -602,7 +603,7 @@ parent:main
 [[[spell-sympathetic-vibration|Sympathetic Vibration]]]
 [[[spell-sympathy|Sympathy]]]
 [[/div]]
-[[div style="float:left; width: 18%; padding: 0 1%"]]
+[[div style="float:left; width: 15%; padding: 0 1%"]]
 ++ Spells (T)
 [[[spell-telekinesis|Telekinesis]]]
 [[[spell-telekinetic-sphere|Telekinetic Sphere]]]
