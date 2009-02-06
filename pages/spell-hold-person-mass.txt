@@ -1,0 +1,10 @@
+title:Hold Person, Mass
+++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|mind-affecting]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] sorcerer/ wizard 7 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Targets]]]:**[[/cell]] [[cell]] one or more humanoid creatures, no two of which can be more than 30 ft. apart 
+[[/cell]] [[/row]]
+[[/table]] 
+
+This spell functions like //[[[spell-hold-person|hold person]]]//, except as noted above.
