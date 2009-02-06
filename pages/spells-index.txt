@@ -674,37 +674,6 @@ parent:main
 [[div style="float:left; width: 21%; padding: 0 2%"]]
 
 
-++ Spells (H)
-[[[spells#hallow|Hallow ]]]
-[[[spells#hallucinatory-terrain|Hallucinatory Terrain]]]
-[[[spells#halt-undead|Halt Undead ]]]
-[[[spells#harm|Harm]]]
-[[[spells#haste|Haste]]]
-[[[spells#heal|Heal]]]
-[[[spells#heal-mass|Heal , Mass]]]
-[[[spells#heal-mount|Heal Mount]]]
-[[[spells#heat-metal|Heat Metal]]]
-[[[spells#helping-hand|Helping Hand ]]]
-[[[spells#heroes-feast|Heroes’ Feast]]]
-[[[spells#heroism-greater|Heroism, Greater]]]
-[[[spells#heroism|Heroism]]]
-[[[spells#hide-from-animals|Hide from Animals]]]
-[[[spells#hide-from-undead|Hide from Undead]]]
-[[[spells#hideous-laughter|Hideous Laughter]]]
-[[[spells#hold-animal|Hold Animal]]]
-[[[spells#hold-monster|Hold Monster]]]
-[[[spells#hold-monster-mass|Hold Monster, Mass]]]
-[[[spells#hold-person|Hold Person]]]
-[[[spells#hold-person-mass|Hold Person, Mass]]]
-[[[spells#hold-portal|Hold Portal]]]
-[[[spells#holy-aura|Holy Aura]]]
-[[[spells#holy-smite|Holy Smite]]]
-[[[spells#holy-sword|Holy Sword]]]
-[[[spells#holy-word|Holy Word ]]]
-[[[spells#horrid-wilting|Horrid Wilting]]]
-[[[spells#hypnotic-pattern|Hypnotic Pattern]]]
-[[[spells#hypnotism|Hypnotism]]]
-
 ++ Spells (I)
 [[[spells#ice-storm|Ice Storm]]]
 [[[spells#identify|Identify]]]
@@ -752,8 +721,7 @@ parent:main
 [[[spells#locate-object|Locate Object]]]
 [[[spells#longstrider|Longstrider]]]
 [[[spells#lullaby|Lullaby]]]
-[[/div]]
-[[div style="float:left; width: 21%; padding: 0 2%"]]
+
 ++ Spells (M)
 [[[spells#mage-armor|Mage Armor]]]
 [[[spells#mage-hand|Mage Hand]]]
@@ -800,6 +768,8 @@ parent:main
 [[[spells#moment-of-prescience|Moment of Prescience]]]
 [[[spells#mount|Mount]]]
 [[[spells#move-earth|Move Earth]]]
+[[/div]]
+[[div style="float:left; width: 21%; padding: 0 2%"]]
 ++ Spells (N)
 [[[spells#neutralize-poison|Neutralize Poison]]]
 [[[spells#nightmare|Nightmare]]]
@@ -864,8 +834,7 @@ parent:main
 
 ++ Spells (Q)
 [[[spells#quench|Quench]]]
-[[/div]]
-[[div style="float:left; width: 21%; padding: 0 2%"]]
+
 ++ Spells (R)
 [[[spells#rage|Rage]]]
 [[[spells#rainbow-pattern|Rainbow Pattern]]]
@@ -900,7 +869,8 @@ parent:main
 [[[spells#righteous-might|Righteous Might]]]
 [[[spells#rope-trick|Rope Trick]]]
 [[[spells#rusting-grasp|Rusting Grasp]]]
-
+[[/div]]
+[[div style="float:left; width: 21%; padding: 0 2%"]]
 ++ Spells (S)
 [[[spells#sanctuary|Sanctuary]]]
 [[[spells#scare|Scare]]]
