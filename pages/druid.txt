@@ -216,3 +216,5 @@ Tyrannosaurus (dinosaur)
 ^^1^^ Available only in an aquatic environment.
 [[/div]]
 ~~~~
+
+Alternate Animal Companion rules are presented in [[[animal-companion|here]]].
