@@ -86,7 +86,7 @@ Each animal companion has a type, which defines it starting size, speed, attacks
 > **Attack** 2 claws (1d4), bite (1d4)
 > **Ability Scores** Str 13, Dex 17, Con 10, Int 2, Wis 12, Cha 7
 > **Special Qualities** low-light vision, scent
-> 
+
 > **4th Level Advancement:** 
 > **Size** Large
 > **AC** +2 natural armor
@@ -94,76 +94,261 @@ Each animal companion has a type, which defines it starting size, speed, attacks
 > **Ability Scores** Str +8, Dex –2, Con +4
 
 ++++ Badger (Wolverine)
-**Starting Statistics:** Size Small; Speed 30 ft., burrow 10 ft., climb 10 ft.; AC +2 natural armor; Attack 2 claws (1d3), bite (1d4); Ability Scores Str 10, Dex 17, Con 15, Int 2, Wis 12, Cha 10; Special Attacks rage; Special Qualities low-light vision, scent.
-**4th Level Advancement:** Size Medium; Attack 2 claws (1d4), bite (1d6); Ability Scores Str +4, Dex –2, Con +2.
+> **Size** Small
+> **Speed** 30 ft., burrow 10 ft., climb 10 ft
+> **AC** +2 natural armor
+> **Attack** 2 claws (1d3), bite (1d4)
+> **Ability Scores** Str 10, Dex 17, Con 15, Int 2, Wis 12, Cha 10
+> **Special Attacks** rage
+> **Special Qualities** low-light vision, scent
+
+> **4th Level Advancement**
+> **Size** Medium
+> **Attack** 2 claws (1d4), bite (1d6)
+> **Ability Scores** Str +4, Dex –2, Con +2
 ++++ Bear
-**Starting Statistics:** Size Small; Speed 40 ft.; AC +2 natural armor; Attack 2 claws (1d3), bite (1d4); Ability Scores Str 15, Dex 15, Con 13, Int 2, Wis 12, Cha 6; Special Qualities low-light vision, scent.
-**4th Level Advancement:** Size Medium; Attack 2 claws (1d4), bite (1d6); Ability Scores Str 4, Dex –2, Con +2.
+> **Size** Small
+> **Speed** 40 ft
+> **AC** +2 natural armor
+> **Attack** 2 claws (1d3), bite (1d4)
+> **Ability Scores** Str 15, Dex 15, Con 13, Int 2, Wis 12, Cha 6
+> **Special Qualities** low-light vision, scent
+
+> **4th Level Advancement**
+> **Size** Medium
+> **Attack** 2 claws (1d4), bite (1d6)
+> **Ability Scores** Str 4, Dex –2, Con +2
 
 ++++ Bird (Eagle/Hawk/Owl)
-**Starting Statistics:** Size Small; Speed 10 ft., fly 80 ft. (average); AC +1 natural armor; Attack 2 talons (1d4), bite (1d4); Ability Scores Str 10, Dex 15, Con 12, Int 2, Wis 14, Cha 6; Special Qualities low-light vision.
-**4th Level Advancement:** Ability Scores Str +2, Con +2.
+> **Size** Small
+> **Speed** 10 ft., fly 80 ft. (average)
+> **AC** +1 natural armor
+> **Attack** 2 talons (1d4), bite (1d4)
+> **Ability Scores** Str 10, Dex 15, Con 12, Int 2, Wis 14, Cha 6
+> **Special Qualities** low-light vision
+
+> **4th Level Advancement** 
+> **Ability Scores** Str +2, Con +2
 
 ++++ Boar
-**Starting Statistics:** Size Small; Speed 40 ft.; AC +6 natural armor; Attack gore (1d6); Ability Scores Str 11, Dex 12, Con 15, Int 2, Wis 13, Cha 4; Special Qualities low-light vision, scent.
-**4th Level Advancement:** Size Medium; Attack gore (1d8); Ability Scores Str 4, Dex –2, Con +2; Special Attacks ferocity.
+> **Size** Small
+> **Speed** 40 ft
+> **AC** +6 natural armor
+> **Attack** gore (1d6)
+> **Ability Scores** Str 11, Dex 12, Con 15, Int 2, Wis 13, Cha 4
+> **Special Qualities** low-light vision, scent
+
+> **4th Level Advancement**
+> **Size** Medium
+> **Attack** gore (1d8)
+> **Ability Scores** Str 4, Dex –2, Con +2
+> **Special Attacks** ferocity
 
 ++++ Camel
-**Starting Statistics:** Size Large; Speed 50 ft.; AC +1 natural armor; Attack bite* (1d4*); Ability Scores Str 18, Dex 16, Con 14, Int 2, Wis 11, Cha 4; Special Qualities low-light vision, scent. * A camel’s bite is a treated as a secondary attack and adds only half the camel’s Str bonus on the damage roll.
-**4th Level Advancement:** Ability Scores Str +2, Con +2.
+> **Size** Large
+> **Speed** 50 ft
+> **AC** +1 natural armor
+> **Attack** bite* (1d4^^*^^)
+> **Ability Scores** Str 18, Dex 16, Con 14, Int 2, Wis 11, Cha 4
+> **Special Qualities** low-light vision, scent. 
+> ^^*^^ A camel’s bite is a treated as a secondary attack and adds only half the camel’s Str bonus on the damage roll
+
+> **4th Level Advancement** 
+> **Ability Scores** Str +2, Con +2
 
 ++++ Cat, Big (Lion, Tiger)
-**Starting Statistics:** Size Medium; Speed 40 ft.; AC +1 natural armor; Attack 2 claws (1d4), bite (1d6); Ability Scores Str 13, Dex 17, Con 13, Int 2, Wis 15, Cha 10; Special Attacks pounce; Special Qualities low-light vision, scent.
-**7th Level Advancement:** Size Large; AC +2 natural armor; Attack 2 claws (1d6), bite (1d8); Ability Scores Str +8, Dex –2, Con +4; Special Attacks improved grab, rake (1d6).
+> **Size** Medium
+> **Speed** 40 ft
+> **AC** +1 natural armor
+> **Attack** 2 claws (1d4), bite (1d6)
+> **Ability Scores** Str 13, Dex 17, Con 13, Int 2, Wis 15, Cha 10
+> **Special Attacks** pounce
+> **Special Qualities** low-light vision, scent
+
+> **7th Level Advancement**
+> **Size** Large
+> **AC** +2 natural armor
+> **Attack** 2 claws (1d6), bite (1d8)
+> **Ability Scores** Str +8, Dex –2, Con +4
+> **Special Attacks** improved grab, rake (1d6)
 
 ++++ Cat, Small (Cheetah, Leopard)
-**Starting Statistics:** Size Small; Speed 50 ft.; AC +1 natural armor; Attack bite (1d4), 2 claws (1d2); Ability Scores Str 12, Dex 21, Con 13, Int 2, Wis 12, Cha 6; Special Attacks trip; Special Qualities low-light vision, scent.
-**4th Level Advancement:** Size Medium; Attack bite (1d6), 2 claws (1d2); Ability Scores Str 4, Dex –2, Con +2; Special Qualities sprint.
+> **Size** Small
+> **Speed** 50 ft
+> **AC** +1 natural armor
+> **Attack** bite (1d4), 2 claws (1d2)
+> **Ability Scores** Str 12, Dex 21, Con 13, Int 2, Wis 12, Cha 6
+> **Special Attacks** trip
+> **Special Qualities** low-light vision, scent
+
+> **4th Level Advancement**
+> **Size** Medium
+> **Attack** bite (1d6), 2 claws (1d2)
+> **Ability Scores** Str 4, Dex –2, Con +2
+> **Special Qualities** sprint
 
 ++++ Crocodile (Alligator)
-**Starting Statistics:** Size Small; Speed 20 ft., swim 30 ft.; AC +4 natural armor; Attack bite (1d6); Ability Scores Str 15, Dex 14, Con 15, Int 1, Wis 12, Cha 2; Special Qualities hold breath, low-light vision.
-**4th Level Advancement:** Size Medium; Attack bite (1d8) or tail slap (1d12); Ability Scores Str +4, Dex –2, Con +2; Special Attacks improved grab.
+> **Size** Small
+> **Speed** 20 ft., swim 30 ft
+> **AC** +4 natural armor
+> **Attack** bite (1d6)
+> **Ability Scores** Str 15, Dex 14, Con 15, Int 1, Wis 12, Cha 2
+> **Special Qualities** hold breath, low-light vision
+
+> **4th Level Advancement**
+> **Size** Medium
+> **Attack** bite (1d8) or tail slap (1d12)
+> **Ability Scores** Str +4, Dex –2, Con +2
+> **Special Attacks** improved grab
 
 ++++ Dinosaur, Theropod (Megaraptor, Tyrannosaurus)
-**Starting Statistics:** Size Medium; Speed 40 ft.; AC +2 natural armor; Attack bite (1d8); Ability Scores Str 12, Dex 16, Con 13, Int 2, Wis 15, Cha 10; Special Qualities low-light vision, scent.
-**7th Level Advancement:** Size Large; AC +2 natural armor; Attack bite (2d6); Ability Scores Str +8, Dex –2, Con +4; Special Attacks improved grab, swallow whole.
+> **Size** Medium
+> **Speed** 40 ft
+> **AC** +2 natural armor
+> **Attack** bite (1d8)
+> **Ability Scores** Str 12, Dex 16, Con 13, Int 2, Wis 15, Cha 10
+> **Special Qualities** low-light vision, scent
+
+> **7th Level Advancement**
+> **Size** Large
+> **AC** +2 natural armor
+> **Attack** bite (2d6)
+> **Ability Scores** Str +8, Dex –2, Con +4
+> **Special Attacks** improved grab, swallow whole
 
 ++++ Dire Rat
-**Starting Statistics:** Size Small; Speed 40 ft., climb 20 ft.; AC +1 natural armor; Attack bite (1d4); Ability Scores Str 10, Dex 17, Con 12, Int 1, Wis 12, Cha 4; Special Attacks disease; Special Qualities low-light vision, scent.
-**4th Level Advancement:** Ability Scores Str +2, Con +2.
+> **Size** Small
+> **Speed** 40 ft., climb 20 ft
+> **AC** +1 natural armor
+> **Attack** bite (1d4)
+> **Ability Scores** Str 10, Dex 17, Con 12, Int 1, Wis 12, Cha 4
+> **Special Attacks** disease
+> **Special Qualities** low-light vision, scent
+
+> **4th Level Advancement** 
+> **Ability Scores** Str +2, Con +2
 
 ++++ Dog
-**Starting Statistics:** Size Small; Speed 40 ft.; AC +2 natural armor; Attack bite (1d4); Ability Scores Str 13, Dex 17, Con 15, Int 2, Wis 12, Cha 6; Special Qualities low-light vision, scent.
-**4th Level Advancement:** Size Medium; Attack bite (1d6); Ability Scores Str +4, Dex –2, Con +2.
+> **Size** Small
+> **Speed** 40 ft
+> **AC** +2 natural armor
+> **Attack** bite (1d4)
+> **Ability Scores** Str 13, Dex 17, Con 15, Int 2, Wis 12, Cha 6
+> **Special Qualities** low-light vision, scent
+
+> **4th Level Advancement**
+> **Size** Medium
+> **Attack** bite (1d6)
+> **Ability Scores** Str +4, Dex –2, Con +2
 
 ++++ Horse, heavy
-**Starting Statistics:** Size Large; Speed 50 ft.; AC +4 natural armor; Attack 2 hooves (1d6*); Ability Scores Str 16, Dex 13, Con 15, Int 2, Wis 12, Cha 6; Special Qualities low-light vision, scent. * A horse’s bite is a treated as a secondary attack and adds only half the horse’s Str bonus on the damage roll.
-**4th Level Advancement:** Attack 2 hooves (1d6), bite (1d4); Ability Scores Str +2, Con +2; Special Qualities war trained.
+> **Size** Large
+> **Speed** 50 ft
+> **AC** +4 natural armor
+> **Attack** 2 hooves (1d6^^*^^)
+> **Ability Scores** Str 16, Dex 13, Con 15, Int 2, Wis 12, Cha 6
+> **Special Qualities** low-light vision, scent. 
+> ^^*^^ A horse’s bite is a treated as a secondary attack and adds only half the horse’s Str bonus on the damage roll
+
+> **4th Level Advancement** Attack 2 hooves (1d6), bite (1d4)
+> **Ability Scores** Str +2, Con +2
+> **Special Qualities** war trained
 
 ++++ Horse, light
-**Starting Statistics:** Size Large; Speed 60 ft.; AC +4 natural armor; Attack 2 hooves (1d4*); Ability Scores Str 14, Dex 13, Con 15, Int 2, Wis 12, Cha 6; Special Qualities low-light vision, scent. * A horse’s bite is a treated as a secondary attack and adds only half the horse’s Str bonus on the damage roll.
-**4th Level Advancement:** Attack 2 hooves (1d4), bite (1d3); Ability Scores Str +2, Con +2; Special Qualities war trained.
+> **Size** Large
+> **Speed** 60 ft
+> **AC** +4 natural armor
+> **Attack** 2 hooves (1d4^^*^^)
+> **Ability Scores** Str 14, Dex 13, Con 15, Int 2, Wis 12, Cha 6
+> **Special Qualities** low-light vision, scent. 
+> ^^*^^ A horse’s bite is a treated as a secondary attack and adds only half the horse’s Str bonus on the damage roll
+
+> **4th Level Advancement** 
+> **Attack** 2 hooves (1d4), bite (1d3)
+> **Ability Scores** Str +2, Con +2
+> **Special Qualities** war trained
 
 ++++ Monitor Lizard
-**Starting Statistics:** Size Small; Speed 30 ft., swim 30 ft.; AC +3 natural armor; Attack bite (1d6); Ability Scores Str 13, Dex 17, Con 15, Int 1, Wis 12, Cha 2; Special Qualities low-light vision.
-**4th Level Advancement:** Size Medium; Attack bite (1d8); Ability Scores Str +4, Dex –2, Con +2.
+> **Size** Small
+> **Speed** 30 ft., swim 30 ft
+> **AC** +3 natural armor
+> **Attack** bite (1d6)
+> **Ability Scores** Str 13, Dex 17, Con 15, Int 1, Wis 12, Cha 2
+> **Special Qualities** low-light vision
+
+> **4th Level Advancement**
+> **Size** Medium
+> **Attack** bite (1d8)
+> **Ability Scores** Str +4, Dex –2, Con +2
 
 ++++ Pony
-**Starting Statistics:** Size Medium; Speed 40 ft.; AC +2 natural armor; Attack 2 hooves (1d3*); Ability Scores Str 13, Dex 13, Con 12, Int 2, Wis 11, Cha 4; Special Qualities low-light vision, scent. * A pony’s bite is a treated as a secondary attack and adds only half the camel’s Str bonus on the damage roll.
-**4th Level Advancement:** Ability Scores Str +2, Con +2; Special Qualities war trained.
+> **Size** Medium
+> **Speed** 40 ft
+> **AC** +2 natural armor
+> **Attack** 2 hooves (1d3^^*^^)
+> **Ability Scores** Str 13, Dex 13, Con 12, Int 2, Wis 11, Cha 4
+> **Special Qualities** low-light vision, scent. 
+> ^^*^^ A pony’s bite is a treated as a secondary attack and adds only half the camel’s Str bonus on the damage roll
+
+> **4th Level Advancement** 
+> **Ability Scores** Str +2, Con +2
+> **Special Qualities** war trained
 
 ++++ Shark
-**Starting Statistics:** Size Small; Speed swim 60 ft.; AC +4 natural armor; Attack bite (1d4); Ability Scores Str 13, Dex 15, Con 15, Int 1, Wis 12, Cha 2; Special Qualities keen scent.
-**4th Level Advancement:** Size Medium; Attack bite (1d6); Ability Scores Str +4, Dex –2, Con +2; Special Qualities blindsense.
+> **Size** Small
+> **Speed** swim 60 ft
+> **AC** +4 natural armor
+> **Attack** bite (1d4)
+> **Ability Scores** Str 13, Dex 15, Con 15, Int 1, Wis 12, Cha 2
+> **Special Qualities** keen scent
+
+> **4th Level Advancement**
+> **Size** Medium
+> **Attack** bite (1d6)
+> **Ability Scores** Str +4, Dex –2, Con +2
+> **Special Qualities** blindsense
 
 ++++ Snake, constrictor
-**Starting Statistics:** Size Small; Speed 20 ft., climb 20 ft., swim 20 ft.; AC +2 natural armor; Attack bite (1d2); Ability Scores Str 13, Dex 19, Con 11, Int 1, Wis 12, Cha 2; Special Attacks improved grab; Special Qualities scent.
-**4th Level Advancement:** Size Medium; Attack bite (1d3); Ability Scores Str +4, Dex –2, Con +2; Special Attacks constrict (1d3+4).
+> **Size** Small
+> **Speed** 20 ft., climb 20 ft., swim 20 ft
+> **AC** +2 natural armor
+> **Attack** bite (1d2)
+> **Ability Scores** Str 13, Dex 19, Con 11, Int 1, Wis 12, Cha 2
+> **Special Attacks** improved grab
+> **Special Qualities** scent
+
+> **4th Level Advancement**
+> **Size** Medium
+> **Attack** bite (1d3)
+> **Ability Scores** Str +4, Dex –2, Con +2
+> **Special Attacks** constrict (1d3+4)
 
 ++++ Snake, viper
-**Starting Statistics:** Size Medium; Speed 20 ft., climb 20 ft., swim 20 ft.; AC +2 natural armor; Attack bite (1d4 plus poison); Ability Scores Str 8, Dex 17, Con 11, Int 1, Wis 12, Cha 2; Special Attacks poison (1d6 Con/1d6 Con, Con-based DC); Special Qualities scent.
-**4th Level Advancement:** Size Large; AC +2 natural armor; Attack bite (1d6); Ability Scores Str +8, Dex –2, Con +4.
+> **Size** Medium
+> **Speed** 20 ft., climb 20 ft., swim 20 ft
+> **AC** +2 natural armor
+> **Attack** bite (1d4 plus poison)
+> **Ability Scores** Str 8, Dex 17, Con 11, Int 1, Wis 12, Cha 2
+> **Special Attacks** poison (1d6 Con/1d6 Con, Con-based DC)
+> **Special Qualities** scent
+
+> **4th Level Advancement**
+> **Size** Large
+> **AC** +2 natural armor
+> **Attack** bite (1d6)
+> **Ability Scores** Str +8, Dex –2, Con +4
 
 ++++ Wolf
-**Starting Statistics:** Size Medium; Speed 50 ft.; AC +2 natural armor; Attack bite (1d6); Ability Scores Str 13, Dex 15, Con 15, Int 2, Wis 12, Cha 6; Special Attacks trip; Special Qualities scent.
-**7th Level Advancement:** Size Large; AC +2 natural armor; Attack bite (1d8); Ability Scores Str +8, Dex –2, Con +4.
+> **Size** Medium
+> **Speed** 50 ft
+> **AC** +2 natural armor
+> **Attack** bite (1d6)
+> **Ability Scores** Str 13, Dex 15, Con 15, Int 2, Wis 12, Cha 6
+> **Special Attacks** trip
+> **Special Qualities** scent
+
+> **7th Level Advancement**
+> **Size** Large
+> **AC** +2 natural armor
+> **Attack** bite (1d8)
+> **Ability Scores** Str +8, Dex –2, Con +4
