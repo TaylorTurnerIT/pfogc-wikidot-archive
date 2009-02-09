@@ -1,0 +1,40 @@
+title:Illusory Wall
+++ [[# illusory-wall]]Illusory Wall
+
+
+
+++++ [[[magic#illusion|illusion]]] ([[[magic#figment|figment]]])
+
+[[table]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-4|sorcerer/wizard 4]]] 
+
+ [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S 
+
+ [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#effect|Effect]]]:**[[/cell]] [[cell]] image 1 ft. by 10 ft. by 10 ft.[[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] permanent [[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will disbelief (if interacted with)[[/cell]] [[/row]]
+
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+
+[[/table]]
+
+ 
+
+
+
+This spell creates the [[[magic#illusion|illusion]]] of a wall, floor, ceiling, or similar surface.
+
+
+
+It appears absolutely real when viewed, but physical objects can pass through it without difficulty. When the spell is used to hide pits, traps, or normal doors, any detection abilities that do not require sight work normally. touch or a probing search reveals the true nature of the surface, though such measures do not cause the illusion to disappear.
