@@ -1,8 +1,4 @@
 title:Illusory Wall
-++ [[# illusory-wall]]Illusory Wall
-
-
-
 ++++ [[[magic#illusion|illusion]]] ([[[magic#figment|figment]]])
 
 [[table]]
