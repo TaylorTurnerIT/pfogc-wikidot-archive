@@ -18,7 +18,7 @@ You transfer some of your currently prepared spells, and the ability to cast the
 
 ||~ HD of Recipient||~ Spells Imbued||
 || 2 or lower|| One 1st-level spell||
-|| 34|| One or two 1st-level spells||
+|| 3 or 4|| One or two 1st-level spells||
 || 5 or higher|| One or two 1st-level spells and one 2nd-level spell ||
 
 The transferred spell's variable characteristics (range, duration, area, and the like) function according to your level, not the level of the recipient.
