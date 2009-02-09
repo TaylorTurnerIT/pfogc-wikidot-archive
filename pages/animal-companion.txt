@@ -79,8 +79,19 @@ Animal companions can select from the following feats: Acrobatic, Agile Maneuver
 Each animal companion has a type, which defines it starting size, speed, attacks, ability scores, and other special qualities. As you gain in levels, your animal companion gains in power as well, usually at 4th or 7th level, in addition to the standard bonuses noted on table X–XX.
 
 ++++ Ape
-**Starting Statistics:** Size Medium; Speed 30 ft., Climb 30 ft.; AC +1 natural armor; Attack 2 claws (1d4), bite (1d4); Ability Scores Str 13, Dex 17, Con 10, Int 2, Wis 12, Cha 7; Special Qualities low-light vision, scent.
-**4th Level Advancement:** Size Large; AC +2 natural armor; Attack 2 claws (1d6), bite (1d6); Ability Scores Str +8, Dex –2, Con +4.
+> **Size** Medium 
+> **Speed** 30 ft. 
+> **Climb** 30 ft. 
+> **AC** +1 natural armor
+> **Attack** 2 claws (1d4), bite (1d4)
+> **Ability Scores** Str 13, Dex 17, Con 10, Int 2, Wis 12, Cha 7
+> **Special Qualities** low-light vision, scent
+> 
+> **4th Level Advancement:** 
+> **Size** Large
+> **AC** +2 natural armor
+> **Attack** 2 claws (1d6), bite (1d6)
+> **Ability Scores** Str +8, Dex –2, Con +4
 
 ++++ Badger (Wolverine)
 **Starting Statistics:** Size Small; Speed 30 ft., burrow 10 ft., climb 10 ft.; AC +2 natural armor; Attack 2 claws (1d3), bite (1d4); Ability Scores Str 10, Dex 17, Con 15, Int 2, Wis 12, Cha 10; Special Attacks rage; Special Qualities low-light vision, scent.
