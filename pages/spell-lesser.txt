@@ -2,4 +2,4 @@ title:Lesser
 parent:spells-index
 Lesser (Spell Name) 
 
-Any spell whose name begins with lesser is alphabetized in this chapter according to the spell name. Thus, the description of a lesser spell appears near the description of the spell on which it is based. Spell chains that have lesser spells in them include those based on the spells //[[[spell-confusion|confusion]]]//, //[[[spell-geas|geas]]]//, //[[[spell-globe-of-invulnerability|globe of invulnerability]]]//, //[[[spell-planar-ally|planar ally]]]//, //[[[spell-planar-binding|planar binding]]]//, and //[[[spell-restoration|restoration]]]//.
+Any spell whose name begins with lesser is alphabetized in this chapter according to the spell name. Thus, the description of a lesser spell appears near the description of the spell on which it is based. Spell chains that have lesser spells in them include those based on the spells //[[[spell-confusion|confusion]]]//, //[[[spell-geas-quest|geas]]]//, //[[[spell-globe-of-invulnerability|globe of invulnerability]]]//, //[[[spell-planar-ally|planar ally]]]//, //[[[spell-planar-binding|planar binding]]]//, and //[[[spell-restoration|restoration]]]//.
