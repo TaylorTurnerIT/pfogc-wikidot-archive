@@ -1,4 +1,5 @@
 title:Spell Limited Wish
+parent:spells-index
 ++ [[# limited-wish]]Limited Wish
 
 **School:** universal
