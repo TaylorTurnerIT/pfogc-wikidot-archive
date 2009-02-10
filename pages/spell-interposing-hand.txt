@@ -1,4 +1,5 @@
 title:Interposing Hand
+parent:spells-index
 ++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|force]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-5|sorcerer/wizard 5]]][[/cell]] [[/row]]
