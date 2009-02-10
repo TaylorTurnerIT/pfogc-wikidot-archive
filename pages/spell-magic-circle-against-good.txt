@@ -6,4 +6,4 @@ title:Magic Circle Against Good
 [[/table]] 
 
 
-This spell functions like //[[[spell-magic-circle-against-evil|magic circle against evil]]]//, except that it is similar to protection from good instead of protection from evil, and it can imprison a nonevil called creature.
+This spell functions like //[[[spell-magic-circle-against-evil|magic circle against evil]]]//, except that it is similar to //[[[spell-protection-from-good|protection from good]]]// instead of //[[[spell-protection-from-evil|protection from evil]]]//, and it can imprison a non-evil called creature.
