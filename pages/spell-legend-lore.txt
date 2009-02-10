@@ -1,4 +1,5 @@
 title:Legend Lore
+parent:spells-index
 ++++ [[[magic#divination|divination]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-4|bard 4]]], [[[spell-lists#wizard-6|sorcerer/wizard 6]]] 
