@@ -339,6 +339,7 @@ parent:main
 
 ++ Spells (L)
 [[[spell-legend-lore|Legend Lore]]]
+[[[spell-lesser|Lesser (spell name)]]]
 [[[spell-levitate|Levitate]]]
 [[[spell-light|Light]]]
 [[[spell-lightning-bolt|Lightning Bolt]]]
