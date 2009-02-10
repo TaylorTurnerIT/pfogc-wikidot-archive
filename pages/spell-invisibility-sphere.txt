@@ -1,4 +1,5 @@
 title:Invisibility Sphere
+parent:spells-index
 ++++ [[[magic#illusion|illusion]]] ([[[magic#glamer|glamer]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-3|bard 3]]], [[[spell-lists#wizard-3|sorcerer/wizard 3]]] 
