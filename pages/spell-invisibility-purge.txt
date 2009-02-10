@@ -1,15 +1,17 @@
-title:Spell Invisibility Purge
-++ [[# invisibility-purge]]Invisibility Purge
+title:Invisibility Purge
+++++ [[[magic#evocation|evocation]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-3|cleric 3]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] personal [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] you [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min./level (D) [[/cell]] [[/row]]
+[[/table]]
+ 
 
-**School:** evocation
-**Level:** cleric 3 
- 
-**Casting Time:**  1 standard action 
-**Components:**  V, S 
- 
-**Range:** personal 
-**Target:** you 
-**Duration:** 1 min./level (D) 
- 
 You surround yourself with a sphere of power with a radius of 5 feet per caster level that negates all forms of invisibility.
+
 Anything invisible becomes visible while in the area.
