@@ -1,0 +1,8 @@
+title:Inflict Moderate Wounds, Mass
+++++ [[[magic#necromancy|necromancy]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-6|cleric 6]]] [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell functions like //[[[spell-inflict-light-wounds-mass|mass inflict light wounds]]]//, except that it deals 2d8 points of damage +1 point per caster level (maximum +30).
