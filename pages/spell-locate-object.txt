@@ -1,17 +1,20 @@
-title:Spell Locate Object
-++ [[# locate-object]]Locate Object
+title:Locate Object
+++++ [[[magic#divination|divination]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#cleric-3|cleric 3]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M/DF (a forked twig) 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] long (400 ft. + 40 ft./level) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] circle, centered on you, with a radius of 400 ft. + 40 ft./level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min./level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+[[/table]]
+ 
 
-**School:** divination
-**Level:** bard 2, cleric 3, sorcerer/wizard 2 
- 
-**Casting Time:**  1 standard action 
-**Components:**  V, S, ./DF (a forked twig) 
- 
-**Range:** long (400 ft. + 40 ft./level) 
-**Area:** circle, centered on you, with a radius of 400 ft. + 40 ft./level 
-**Duration:** 1 min./level 
-**Saving Throw:** none
-**Spell Resistance:** no 
- 
-You sense the direction of a well-known or clearly visualized object. You can search for general items, in which case you locate the nearest one of its kind if more than one is within range. Attempting to find a certain item requires a specific and accurate mental image; if the image is not close enough to the actual object, the spell fails. You cannot specify a unique item unless you have observed that particular item firsthand (not through divination).
+You sense the direction of a well-known or clearly visualized object. You can search for general items, in which case you locate the nearest one of its kind if more than one is within range. Attempting to find a certain item requires a specific and accurate mental image; if the image is not close enough to the actual object, the spell fails. You cannot specify a unique item unless you have observed that particular item firsthand (not through [[[magic#divination|divination]]]).
+
 The spell is blocked by even a thin sheet of lead. Creatures cannot be found by this spell. Polymorph any object fools it.
+eatures cannot be found by this spell. Polymorph any object fools it.
