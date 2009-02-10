@@ -6,4 +6,4 @@ parent:spells-index
 [[/cell]] [[/row]]
 [[/table]] 
 
-This spell functions like //[[[spell-magic-circle-against-evil|magic circle against evil]]]//, except that it is similar to protection from chaos instead of protection from evil, and it can imprison a nonlawful called creature.
+This spell functions like //[[[spell-magic-circle-against-evil|magic circle against evil]]]//, except that it is similar to //[[[spell-protection-from-chaos|protection from chaos]]]// instead of //[[[spell-protection-from-evil|protection from evil]]]//, and it can imprison a nonlawful called creature.
