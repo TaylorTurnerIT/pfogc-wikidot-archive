@@ -1,0 +1,20 @@
+title:Magic Aura
+++++ [[[magic#illusion|illusion]]] ([[[magic#glamer|glamer]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-1|bard 1]]], [[[spell-lists#wizard-1|sorcerer/wizard 1]]][[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, F (a small square of silk that must be passed over the object that receives the aura) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one touched object weighing up to 5 lb./level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] one day/level (D) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none; see text[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+[[/table]]
+
+You alter an item's aura so that it registers to detect spells (and spells with similar capabilities) as though it were nonmagical, or a magic item of a kind you specify, or the subject of a spell you specify. 
+
+If the object bearing magic aura has identify cast on it or is similarly examined, the examiner recognizes that the aura is false and detects the object's actual qualities if he succeeds on a Will save. Otherwise, he believes the aura and no amount of testing reveals what the true magic is. 
+
+If the targeted item's own aura is exceptionally powerful (if it is an artifact, for instance), magic aura doesn't work. 
+
+Note: A magic weapon, shield, or suit of armor must be a masterwork item, so a sword of average make, for example, looks suspicious if it has a magical aura.
