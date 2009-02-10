@@ -1,4 +1,4 @@
-title:Spell Invisibility
+title:Invisibility
 parent:spells-index
 ++++ [[[magic#illusion|illusion]]] ([[[magic#glamer|glamer]]])
 [[table]]
