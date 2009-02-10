@@ -1,11 +1,14 @@
-title:Spell Invisibility Mass
-++ [[# invisibility-mass]]Invisibility, Mass
+title:Invisibility, Mass
+++++ [[[magic#illusion|illusion]]] ([[[magic#glamer|glamer]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-7|sorcerer/wizard 7]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] long (400 ft. + 40 ft./level) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Targets]]]:**[[/cell]] [[cell]] any number of creatures, no two of which can be more than 180 ft. apart 
+ [[/cell]] [[/row]]
+[[/table]]
 
-**School:** illusion (glamer)
-**Level:** sorcerer/wizard 7 
- 
-**Range:** long (400 ft. + 40 ft./level) 
-Targets any number of creatures, no two of which can be more than 180 ft. apart 
- 
-This spell functions like invisibility, except that the effect is mobile with the group and is broken when anyone in the group attacks.
+
+This spell functions like //[[[spell-invisibility|invisibility]]]//, except that the effect is mobile with the group and is broken when anyone in the group attacks.
+
 Individuals in the group cannot see each other. The spell is broken for any individual who moves more than 180 feet from the nearest member of the group. If only two individuals are affected, the one moving away from the other one loses its invisibility. If both are moving away from each other, they both become visible when the distance between them exceeds 180 feet.
