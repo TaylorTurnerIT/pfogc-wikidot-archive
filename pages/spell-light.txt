@@ -1,17 +1,18 @@
-title:Spell Light
-++ [[# light]]Light
+title:Light
+++++ [[[magic#evocation|evocation]]] [[[[magic#descriptor|light]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-0|bard 0]]], [[[spell-lists#cleric-0|cleric 0]]], [[[spell-lists#druid-0|druid 0]]], sorcerer/ wizard 0 [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, M/DF (a firefly) 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] object touched [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 10 min/level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+[[/table]]
+ 
 
-**School:** evocation [light]
-**Level:** bard 0, cleric 0, druid 0, sorcerer/ wizard 0 
-Casting 
-**Casting Time:**  1 standard action 
-**Components:**  V, ./DF (a firefly) 
- 
-**Range:** touch 
-**Target:** object touched 
-**Duration:** 10 min/level 
-**Saving Throw:** none
-**Spell Resistance:** no 
- 
 This spell causes an object to glow like a torch, shedding bright light in a 20-foot radius (and dim light for an additional 20 feet) from the point you touch. The effect is immobile, but it can be cast on a movable object.
-Light can be used to counter or dispel any darkness spell of equal or lower spell level.
+
+//Light// can be used to counter or dispel any darkness spell of equal or lower spell level.
