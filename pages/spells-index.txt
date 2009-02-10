@@ -1,6 +1,6 @@
 title:Spells Index
 parent:main
-** Note: This page is being updated.  Each spell is being given its own page.  There is a break in the spell list, and there are greyed out spells.  Spells that appear before the break have been updated.  Greyed out spells are dummy links, with no file extant.  Spells listed after the greyed out list are in the "all-in-one-file" list. **
+** Note: This page is being updated.  Each spell is being given its own page.  If a spell is grayed out scroll down lower on the page and there is a second listing which you can use. 
 
 [[div style="float:left; width: 14%; padding: 0 1%"]]
 ++ Spells (A)
