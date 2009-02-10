@@ -1,18 +1,21 @@
-title:Spell Keen Edge
-++ [[# keen-edge]]Keen Edge
+title:Keen Edge
+++++ [[[magic#transmutation|transmutation]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-3|sorcerer/wizard 3]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Targets]]]:**[[/cell]] [[cell]] one weapon or fifty projectiles, all of which must be in contact with each other at the time of casting [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 10 min./level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates (harmless, object)[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes (harmless, object) [[/cell]] [[/row]]
+[[/table]]
+ 
 
-**School:** transmutation
-**Level:** sorcerer/wizard 3 
- 
-**Casting Time:**  1 standard action 
-**Components:**  V, S 
- 
-**Range:** close (25 ft. + 5 ft./2 levels) 
-Targets one weapon or fifty projectiles, all of which must be in contact with each other at the time of casting 
-**Duration:** 10 min./level 
-**Saving Throw:** Will negates (harmless, object)
-**Spell Resistance:** yes (harmless, object) 
- 
-This spell makes a weapon magically keen, improving its ability to deal telling blows. This transmutation doubles the threat range of the weapon.
+This spell makes a weapon magically keen, improving its ability to deal telling blows. This [[[magic#transmutation|transmutation]]] doubles the threat range of the weapon.
+
 A threat range of 20 becomes 19–20, a threat range of 19–20 becomes 17–20, and a threat range of 18–20 becomes 15–20. The spell can be cast only on piercing or slashing weapons. If cast on arrows or crossbow bolts, the keen edge on a particular projectile ends after one use, whether or not the missile strikes its intended target. Treat shuriken as arrows, rather than as thrown weapons, for the purpose of this spell.
-Multiple effects that increase a weapon’s threat range (such as the keen special weapon property and the Improved Critical feat) don’t stack. You can’t cast this spell on a natural weapon, such as a claw.
+
+Multiple effects that increase a weapon's threat range (such as the keen special weapon property and the Improved Critical feat) don't stack. You can't cast this spell on a natural weapon, such as a claw.
