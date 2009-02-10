@@ -1,0 +1,8 @@
+title:Inflict Serious Wounds
+++++ [[[magic#necromancy|necromancy]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-3|cleric 3]]] [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell functions like //[[[spell-inflict-light-wounds|inflict light wounds]]]//, except that you deal 3d8 points of damage +1 point per caster level (maximum +15).
