@@ -1,4 +1,5 @@
 title:Know Direction
+parent:spells-index
 ++++ [[[magic#divination|divination]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-0|bard 0]]], [[[spell-lists#druid-0|druid 0]]] 
