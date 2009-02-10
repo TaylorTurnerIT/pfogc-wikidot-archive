@@ -1,0 +1,8 @@
+title:Magic Circle Against Law
+++++ [[[magic#abjuration|abjuration]]] [[[[magic#descriptor|chaotic]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-3|cleric 3]]], [[[spell-lists#wizard-3|sorcerer/wizard 3]]] 
+[[/cell]] [[/row]]
+[[/table]] 
+
+This spell functions like //[[[spell-magic-circle-against-evil|magic circle against evil]]]//, except that it is similar to //[[[spell-protection-from-law|protection from law]]]// instead of //[[[spell-protection-from-evil|protection from evil]]]//, and it can imprison a non-chaotic called creature.
