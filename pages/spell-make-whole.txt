@@ -1,0 +1,12 @@
+title:Make Whole
+++++ [[[magic#transmutation|transmutation]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-2|cleric 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one object of up to 10 cu. ft./level or one construct creature 
+[[/cell]] [[/row]]
+[[/table]] 
+
+
+This spell functions as //[[[spell-mending|mending]]]//, except that it repairs 1d6 points of damage per level. In addition, make whole can be used on broken magic items (at 0 hit points or less) and it restores the magic abilities of the item if your caster level is at least twice that of the item. Items with charges (such as wands) and single use items (such as potions and scrolls) cannot be repaired in this way. This spell repairs damage done to construct creatures, bypassing their immunity to magic as if it did not allow spell resistance. When used in this way, make whole can restore no more than 5d6 points of damage.
