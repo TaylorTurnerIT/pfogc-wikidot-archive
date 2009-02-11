@@ -1,0 +1,16 @@
+title:Magic Fang, Greater
+++++ [[[magic#transmutation|transmutation]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-3|druid 3]]], [[[spell-lists#ranger-3|ranger 3]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one living creature [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 hour/level 
+[[/cell]] [[/row]]
+[[/table]] 
+
+This spell functions like //[[[spell-magic-fang|magic fang]]]//, except that the enhancement bonus on attack and damage rolls is +1 per four caster levels (maximum +5). This bonus does not allow a natural weapon to bypass damage reduction aside from magic.
+
+Alternatively, you may imbue all of the creature's natural weapons with a +1 enhancement bonus (regardless of your caster level).
+
+Greater magic fang can be made permanent with a //[[[spell-permanency|permanency]]]// spell.
