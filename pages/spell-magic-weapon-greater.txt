@@ -1,4 +1,4 @@
-title:Magic Weapon Greater
+title:Magic Weapon, Greater
 parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
 [[table]]
