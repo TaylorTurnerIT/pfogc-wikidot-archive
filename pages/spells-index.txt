@@ -378,6 +378,7 @@ parent:main
 [[[spell-major-image|Major Image]]]
 [[[spell-make-whole|Make Whole]]]
 [[[spell-mark-of-justice|Mark of Justice]]]
+[[[spell-mass|Mass (spell name)]]]
 [[[spell-maze|Maze]]]
 [[[spell-meld-into-stone|Meld into Stone]]]
 [[[spell-mending|Mending]]]
