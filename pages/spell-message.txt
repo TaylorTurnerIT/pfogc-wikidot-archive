@@ -1,4 +1,5 @@
 title:Message
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] [language-dependent]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-0|bard 0]]], sorcerer/ wizard 0 
