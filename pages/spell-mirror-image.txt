@@ -1,4 +1,5 @@
 title:Mirror Image
+parent:spells-index
 ++++ [[[magic#illusion|illusion]]] ([[[magic#figment|figment]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-2|bard 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] [[/cell]] [[/row]]
