@@ -9,7 +9,7 @@ title:Mending
 [[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one object of up to 1 lb./level [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] instantaneous [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:** [[/cell]] [[cell]] Will negates (harmless, object)[[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] : yes (harmless, object) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes (harmless, object) [[/cell]] [[/row]]
 [[/table]]
  
 
