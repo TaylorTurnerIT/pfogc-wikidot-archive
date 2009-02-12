@@ -1,0 +1,18 @@
+title:Mind Blank
+++++ [[[magic#abjuration|abjuration]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-8|sorcerer/wizard 8]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one creature [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 24 hours [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates (harmless)[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes (harmless) [[/cell]] [[/row]]
+[[/table]]
+ 
+
+The subject is protected from all devices and spells that gather information about the target through [[[magic#divination|divination]]] magic (such as detect evil, locate creature, scry, and see invisibile). This spell also grants a +8 bonus on saving throws against all mind-affecting spells and effects.
+
+//Mind blank// even foils limited wish, miracle, and wish spells when they are used in such a way as to gain information about the target. In the case of scrying that scans an area the creature is in, such as arcane eye, the spell works but the creature simply isn't detected. Scrying attempts that are targeted specifically at the subject do not work at all.
