@@ -1,12 +1,10 @@
 title:Mislead
 parent:spells-index
 ++++ [[[magic#illusion|illusion]]] ([[[magic#figment|figment]]], [[[magic#glamer|glamer]]])
-[table]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-5|bard 5]]], [[[spell-lists#wizard-6|sorcerer/wizard 6]]] 
- [[/cell]] [[/row]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-5|bard 5]]], [[[spell-lists#wizard-6|sorcerer/wizard 6]]]  [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] S 
- [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] S  [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#target|Target/Effect]]]:**[[/cell]] [[cell]] you/one illusory double [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 round/level (D) and concentration + 3 rounds; see text [[/cell]] [[/row]]
