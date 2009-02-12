@@ -1,0 +1,14 @@
+title:Mirage Arcana
+++++ [[[magic#illusion|illusion]]] ([[[magic#glamer|glamer]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-5|bard 5]]], [[[spell-lists#wizard-5|sorcerer/wizard 5]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] one 20-ft. cube/level (S) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] Concentration +1 hou./ level (D) [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell functions like //[[[spell-hallucinatory-terrain|hallucinatory terrain]]]//, except that it enables you to make any area appear to be something other than it is. The [[[magic#illusion|illusion]]] includes audible, visual, tactile, and olfactory elements. Unlike hallucinatory terrain, the spell can alter the appearance of structures (or add them where none are present). Still, it can't disguise, conceal, or add creatures (though creatures within the area might hide themselves within the [[[magic#illusion|illusion]]] just as they can hide themselves within a real location).
