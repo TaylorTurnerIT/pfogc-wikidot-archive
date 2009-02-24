@@ -9,7 +9,7 @@ parent:spells-index
 [[row]] [[cell style="text-align: right"]] **[[[magic#target|Target/Effect]]]:**[[/cell]] [[cell]] you/one illusory double [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 round/level (D) and concentration + 3 rounds; see text [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none or Will disbelief (if interacted with); see text; Spell [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#resistance|Resistance]]]:**[[/cell]] [[cell]] No [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Resistance]]]:**[[/cell]] [[cell]] No [[/cell]] [[/row]]
 [[/table]]
  
 
