@@ -2,6 +2,10 @@ title:Spells Index
 parent:main
 ** Note: This page is being updated.  Each spell is being given its own page.  If a spell is grayed out scroll down lower on the page and there is a second listing which you can use. 
 
+** If you want to edit these spells **
+There is a file attached to this page which contains the new-templated spells.  It contains all the links back to the spell lists and definitions. If you cut and paste from this file into individual spell files, there should be very little additional work you need to do. 
+ 
+
 [[div style="float:left; width: 14%; padding: 0 1%"]]
 ++ Spells (A)
 [[[spell-acid-arrow|Acid Arrow]]]
