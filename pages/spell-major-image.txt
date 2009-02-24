@@ -8,6 +8,6 @@ parent:spells-index
 [[/cell]] [[/row]]
 [[/table]] 
 
-This spell functions like //[[[spell-silent-image|silent image]]]//, except that sound, smell, and thermal [[[magic#illusion|illusion]]]s are included in the spell effect. While concentrating, you can move the image within the range.
+This spell functions like //[[[spell-silent-image|silent image]]]//, except that sound, smell, and thermal [[[magic#illusion|illusions]]] are included in the spell effect. While concentrating, you can move the image within the range.
 
 The image disappears when struck by an opponent unless you cause the [[[magic#illusion|illusion]]] to react appropriately.
