@@ -1,6 +1,6 @@
 title:Acrobatics (Dex; Armor Check Penalty)
 parent:skills
-You can keep your balance while traversing narrow or treacherous surfaces. You can also dive, f lip, jump, and roll, avoiding attacks and confusing your opponents.
+You can keep your balance while traversing narrow or treacherous surfaces. You can also dive, flip, jump, and roll, avoiding attacks and confusing your opponents.
 
 **Check:** This skill has three distinct uses. First, you can use it to move on narrow surfaces and uneven ground without falling. A successful check allows you to move at half speed through such situations. Only one check is needed per round to move across such surfaces. Use the following table to determine the base DC, which is then modified by the Acrobatics skill modifiers noted below. While you are using Acrobatics in this way, you are considered flat-footed and lose your Dexterity bonus to your AC (if any). If you take damage while using Acrobatics, you must immediately make another Acrobatics check at the same DC to avoid falling or being knocked prone.
 
