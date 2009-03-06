@@ -21,6 +21,7 @@ title:Main
 [[[Tables]]]
 ----
 [[[open-game-license|Open Game License]]]
+[[[community-use|Community Use]]]
 ----
 [[[system:join|Join this Site!]]]
 [[[forum:start|Forum]]]
