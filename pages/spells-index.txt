@@ -680,6 +680,7 @@ There is a file attached to this page which contains the new-templated spells [h
 [[/div]]
 ~~~~
 
+[[div style="float:left; width: 14%; padding: 0 1%"]]
 [[[spell-modify-memory|Modify Memory]]]
 [[[spell-moment-of-prescience|Moment of Prescience]]]
 [[[spell-mount|Mount]]]
@@ -958,6 +959,3 @@ There is a file attached to this page which contains the new-templated spells [h
 [[[spell-zone-of-truth|Zone of Truth]]]
 [[/div]]
 ~~~~
-
-
-[[div style="float:left; width: 21%; padding: 0 2%"]]
