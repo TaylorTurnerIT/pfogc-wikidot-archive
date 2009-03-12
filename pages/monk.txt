@@ -1,6 +1,14 @@
 title:Monk
 parent:classes
-[[div style="float:right; width: 70%; padding: 0 2%"]]
++++ Alignment
+Any lawful.
++++ Hit Die
+d8.
++++ Class Skills
+The monk’s class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Escape Artist (Dex), Intimidate (Cha), Knowledge (history) (Int), Perception (Wis), Perform (Cha), Profession (Wis), Ride (Dex), Sense Motive (Wis), Stealth (Dex), and Swim (Str). 
++++ Skill Ranks Per Level
+4 + Int modifier.
+[[div]]
 ++ Table 4-8: Monk
 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ Flurry of Blows Attack Bonus||~ [#unarmed-damage Unarmed Damage]^^*^^||~ [#ac-bonus AC Bonus]||~ Unarmored Speed Bonus||
@@ -26,14 +34,7 @@ parent:classes
 ||20th||+15/+10/+5||+12||+12||+12||[#perfect-self Perfect self], [#slow-fall-any-distance slow fall any distance]||+15/+15/+15/+10/+5||2d10||+5||+60 ft.||
 ||||||||||||||||||||^^*^^The value shown is for Medium monks.  For Small or Large monks see [#table-small-or-large-monk-unarmed-damage Table: Small or Large Monk Unarmed Damage.]||
 [[/div]]
-+++ Alignment
-Any lawful.
-+++ Hit Die
-d8.
-+++ Class Skills
-The monk’s class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Escape Artist (Dex), Intimidate (Cha), Knowledge (history) (Int), Perception (Wis), Perform (Cha), Profession (Wis), Ride (Dex), Sense Motive (Wis), Stealth (Dex), and Swim (Str). 
-+++ Skill Ranks Per Level
-4 + Int modifier.
+
 +++ Class Features
 All of the following are class features of the monk.
 +++ Weapon and Armor Proficiency: 
