@@ -1,6 +1,19 @@
 title:Barbarian
 parent:classes
-[[div style="float:right; width: 60%; padding: 0 2%"]]
+++++ Alignment
+Any nonlawful.
+
+++++ Hit Die
+d12.
+
++++ Class Skills
+The barbarian’s class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Handle Animal (Cha), Intimidate (Cha), Knowledge (nature) (Int), Perception (Wis), Ride (Dex),
+Survival (Wis), and Swim (Str).
+
+++++ Skill Ranks Per Level
+ 4 + Int modifier.
+
+[[div style="padding: 0 0"]]
 +++ Table 4–2: Barbarian
 ||~ Level||~ [[[combat#base-attack-bonus|Base Attack Bonus]]]||~ [[[combat#fort-save|Fort Save]]]||~ [[[combat#ref-save|Ref Save]]]||~ [[[combat#will-save|Will Save]]]||~ Special||
 ||1st||+1||+2||+0||+0||[#fast-movement Fast movement], [#rage rage]||
@@ -24,18 +37,6 @@ parent:classes
 ||19th||+19/+14/+9/+4||+11||+6||+6||[#damage-reduction Damage reduction 5/—]||
 ||20th||+20/+15/+10/+5||+12||+6||+6||[#mighty-rage Mighty rage], [#rage-power rage power]||
 [[/div]]
-++++ Alignment
-Any nonlawful.
-
-++++ Hit Die
-d12.
-
-+++ Class Skills
-The barbarian’s class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Handle Animal (Cha), Intimidate (Cha), Knowledge (nature) (Int), Perception (Wis), Ride (Dex),
-Survival (Wis), and Swim (Str).
-
-++++ Skill Ranks Per Level
- 4 + Int modifier.
 
 +++ Class Features
 All of the following are class features of the barbarian.
