@@ -7,7 +7,7 @@ Any nonlawful.
 d12.
 
 +++ Class Skills
-The barbarian’s class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Handle Animal (Cha), Intimidate (Cha), Knowledge (nature) (Int), Perception (Wis), Ride (Dex),
+The barbarian’s class skills are [[[acrobatics | Acrobatics]]] (Dex), Climb (Str), Craft (Int), Handle Animal (Cha), Intimidate (Cha), Knowledge (nature) (Int), Perception (Wis), Ride (Dex),
 Survival (Wis), and Swim (Str).
 
 ++++ Skill Ranks Per Level
