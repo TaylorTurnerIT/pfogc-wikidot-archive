@@ -1,6 +1,19 @@
 title:Sorcerer
 parent:classes
-[[div style="float:right; width: 70%; padding: 0 2%"]]
++++ Alignment
+Any.
+
++++ Hit Die
+d6.
+
++++ Class Skills
+
+The sorcerer’s class skills are Appraise (Int), Bluff (Cha), Craft (Int), Fly (Dex), Intimidate (Cha), Knowledge (arcane)(Int), Profession (Wis), Spellcraft (Int), and Use Magic Device (Cha).
+
++++ Skill Ranks Per Level
+2 + Int modifier.
+
+[[div]]
 +++ Table  4–12: Sorcerer
 
 ||~ ||~ ||~ ||~ ||~ ||||||||||||||||||||~ Spells Per Day||
@@ -26,18 +39,6 @@ parent:classes
 ||19th||+9/+4||+6||+6||+11||[#bloodline-feat Bloodline feat]||6||6||6||6||6||6||6||6||4||
 ||20th||+10/+5||+6||+6||+12||[#bloodline-power Bloodline power]||6||6||6||6||6||6||6||6||6||
 [[/div]]
-+++ Alignment
-Any.
-
-+++ Hit Die
-d6.
-
-+++ Class Skills
-
-The sorcerer’s class skills are Appraise (Int), Bluff (Cha), Craft (Int), Fly (Dex), Intimidate (Cha), Knowledge (arcane)(Int), Profession (Wis), Spellcraft (Int), and Use Magic Device (Cha).
-
-+++ Skill Ranks Per Level
-2 + Int modifier.
 
 +++ Class Features
 
