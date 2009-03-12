@@ -1,6 +1,15 @@
 title:Bard
 parent:classes
-[[div style="float:right; width: 65%; padding: 0 2%"]]
+++++ Alignment
+Any.
+++++ Hit Die
+d8.
+++++ Class Skills
+The bard’s class skills are [[[skills#acrobatics|Acrobatics (Dex)]]], [[[skills#appraise|Appraise (Int)]]], [[[skills#bluff|Bluff (Cha)]]], [[[skills#climb|Climb (Str)]]], [[[skills#craft|Craft (Int)]]], [[[skills#diplomacy|Diplomacy (Cha)]]], [[[skills#disguise|Disguise (Cha)]]], [[[skills#escape-artist|Escape Artist (Dex)]]], [[[skills#knowledge|Knowledge (all) (Int)]]], [[[skills#linguistics|Linguistics (Int)]]], [[[skills#perception|Perception (Wis)]]], [[[skills#perform|Perform (Cha)]]], [[[skills#profession|Profession (Wis)]]], [[[skills#sense-motive|Sense Motive (Wis)]]], [[[skills#sleight-of-hand|Sleight of Hand (Dex)]]], [[[skills#spellcraft|Spellcraft (Int)]]], [[[skills#stealth|Stealth (Dex)]]], and [[[skills#use-magic-device|Use Magic Device (Cha)]]].
+++++ Skill Ranks Per Level
+6 + Int modifier.
+
+[[div style="padding: 0 0"]]
 ++ Table 4–3: Bard
 ||~         ||~         ||~ ||~ ||~ ||~ ||||||||||||~ Spells Per Day||
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
@@ -26,15 +35,6 @@ parent:classes
 ||20th||+15/+10/+5||+6||+12||+12||[#deadly-performance Deadly performance]||5||5||5||5||5||5||
 [[/div]]
 
-
-++++ Alignment
-Any.
-++++ Hit Die
-d8.
-++++ Class Skills
-The bard’s class skills are [[[skills#acrobatics|Acrobatics (Dex)]]], [[[skills#appraise|Appraise (Int)]]], [[[skills#bluff|Bluff (Cha)]]], [[[skills#climb|Climb (Str)]]], [[[skills#craft|Craft (Int)]]], [[[skills#diplomacy|Diplomacy (Cha)]]], [[[skills#disguise|Disguise (Cha)]]], [[[skills#escape-artist|Escape Artist (Dex)]]], [[[skills#knowledge|Knowledge (all) (Int)]]], [[[skills#linguistics|Linguistics (Int)]]], [[[skills#perception|Perception (Wis)]]], [[[skills#perform|Perform (Cha)]]], [[[skills#profession|Profession (Wis)]]], [[[skills#sense-motive|Sense Motive (Wis)]]], [[[skills#sleight-of-hand|Sleight of Hand (Dex)]]], [[[skills#spellcraft|Spellcraft (Int)]]], [[[skills#stealth|Stealth (Dex)]]], and [[[skills#use-magic-device|Use Magic Device (Cha)]]].
-++++ Skill Ranks Per Level
-6 + Int modifier.
 ++++ Class Features
 All of the following are class features of the bard.
 ++++ Weapon and Armor Proficiency
