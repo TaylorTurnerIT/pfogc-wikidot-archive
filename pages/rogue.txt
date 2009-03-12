@@ -1,6 +1,14 @@
 title:Rogue
 parent:classes
-[[div style="float:right; width: 70%; padding: 0 2%"]]
++++ Alignment
+Any.
++++ Hit Die
+d8.
++++ Class Skills
+The rogue’s class skills are Acrobatics (Dex), Appraise (Int), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Disable Device (Dex), Disguise (Cha), Escape Artist (Dex), Intimidate (Cha),  Knowledge (dungeoneering) (Int), Knowledge (local) (Int), Linguistics (Int), Perception (Wis), Perform (Cha), Profession (Wis), Sense Motive (Wis), Sleight of Hand (Dex), Stealth (Dex), Swim (Str), and Use Magic Device (Cha). 
++++ Skill Ranks Per Level
+8 + Int modifier.
+[[div]]
 +++ Table 4–11: Rogue
 
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||
@@ -25,14 +33,6 @@ parent:classes
 ||19th||+14/+9/+4||+6||+11||+6||[#sneak-attack Sneak attack] +10d6||
 ||20th||+15/+10/+5||+6||+12||+6||[#master-strike Master strike], [#rogue-talent rogue talent]||
 [[/div]]
-+++ Alignment
-Any.
-+++ Hit Die
-d8.
-+++ Class Skills
-The rogue’s class skills are Acrobatics (Dex), Appraise (Int), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Disable Device (Dex), Disguise (Cha), Escape Artist (Dex), Intimidate (Cha),  Knowledge (dungeoneering) (Int), Knowledge (local) (Int), Linguistics (Int), Perception (Wis), Perform (Cha), Profession (Wis), Sense Motive (Wis), Sleight of Hand (Dex), Stealth (Dex), Swim (Str), and Use Magic Device (Cha). 
-+++ Skill Ranks Per Level
-8 + Int modifier.
 +++ Class Features
 The following are class features of the rogue.
 +++ Weapon and Armor Proficiency
