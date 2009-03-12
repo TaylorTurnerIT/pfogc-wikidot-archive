@@ -1,6 +1,15 @@
 title:Fighter
 parent:classes
-[[div style="float:right; padding: 0 2%"]]
++++ Alignment
+Any.
++++ Hit Die
+d10.
++++ Class Skills
+The fighter’s class skills are Climb (Str), Craft (Int), Handle Animal (Cha), Intimidate (Cha), Knowledge (dungeoneering) (Int), Knowledge (engineering) (Int), Profession (Wis), Ride (Dex), Survival (Wis), and Swim (Str). 
++++ Skill Ranks Per Level
+2 + Int modifier.
+
+[[div]]
 ||~ ||~ Base Attack||~ Fort||~ Ref||~ Will||~ ||
 ||~ Level||~ Bonus||~ Save||~ Save||~ Save||~ Special||
 ||1st||+1||+2||+0||+0||[#bonus-feat Bonus feat]||
@@ -25,14 +34,7 @@ parent:classes
 ||20th||+20/+15/+10/+5||+12||+6||+6||[#bonus-feat Bonus feat], [#weapon-mastery weapon mastery]||
 [[/div]]
 
-+++ Alignment
-Any.
-+++ Hit Die
-d10.
-+++ Class Skills
-The fighter’s class skills are Climb (Str), Craft (Int), Handle Animal (Cha), Intimidate (Cha), Knowledge (dungeoneering) (Int), Knowledge (engineering) (Int), Profession (Wis), Ride (Dex), Survival (Wis), and Swim (Str). 
-+++ Skill Ranks Per Level
-2 + Int modifier.
+
 +++ Class Features
 The following are class features of the fighter. 
 
