@@ -1,6 +1,15 @@
 title:Druid
 parent:classes
-[[div style="float:right; width: 70%; padding: 0 2%"]]
+++++ Alignment
+Neutral good, lawful neutral, neutral, chaotic neutral, or neutral evil.
+++++ Hit Die
+d8.
+++++ Class Skills
+The druid’s class skills are [[[skills#climb|Climb (Str)]]], [[[skills#craft|Craft (Int)]]], [[[skills#fly|Fly (Dex)]]], [[[skills#handle-animal|Handle Animal (Cha)]]], [[[skills#heal|Heal (Wis)]]], [[[skills#knowledge|Knowledge (geography) (Int)]]], [[[skills#knowledge|Knowledge (nature) (Int)]]], [[[skills#perception|Perception (Wis)]]], [[[skills#profession|Profession (Wis)]]], [[[skills#ride|Ride (Dex)]]], [[[skills#spellcraft|Spellcraft (Int)]]], [[[skills#survival|Survival (Wis)]]], and [[[skills#swim|Swim (Str)]]].
+++++ Skill Ranks Per Level
+4 + Int modifier.
+
+[[div]]
 [[size xx-small]]
 ||~         ||~         ||~ ||~ ||~ ||~ ||||||||||||||||||||~ Spells Per Day||
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||~ 0th||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||~ 7th||~ 8th||~ 9th||
@@ -26,15 +35,6 @@ parent:classes
 ||20th||+15/+10/+5||+12||+6||+12||[#wild-shape Wild shape (at will)]||4||4||4||4||4||4||4||4||4||4||
 [[/size]]
 [[/div]]
-
-++++ Alignment
-Neutral good, lawful neutral, neutral, chaotic neutral, or neutral evil.
-++++ Hit Die
-d8.
-++++ Class Skills
-The druid’s class skills are [[[skills#climb|Climb (Str)]]], [[[skills#craft|Craft (Int)]]], [[[skills#fly|Fly (Dex)]]], [[[skills#handle-animal|Handle Animal (Cha)]]], [[[skills#heal|Heal (Wis)]]], [[[skills#knowledge|Knowledge (geography) (Int)]]], [[[skills#knowledge|Knowledge (nature) (Int)]]], [[[skills#perception|Perception (Wis)]]], [[[skills#profession|Profession (Wis)]]], [[[skills#ride|Ride (Dex)]]], [[[skills#spellcraft|Spellcraft (Int)]]], [[[skills#survival|Survival (Wis)]]], and [[[skills#swim|Swim (Str)]]].
-++++ Skill Ranks Per Level
-4 + Int modifier.
 
 +++ Class Features
 All of the following are class features of the druid. 
