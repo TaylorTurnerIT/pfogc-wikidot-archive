@@ -1,6 +1,14 @@
 title:Wizard
 parent:classes
-[[div style="float:right; width: 75%; padding: 0 2%"]]
++++ Alignment
+Any.
++++ Hit Die
+d6.
++++ Class Skills
+The wizard’s class skills are Appraise (Int), Craft (Int), Fly(Dex), Knowledge (all) (Int), Linguistics (Int), Profession(Wis), and Spellcraft (Int).
++++ Skill Ranks Per Level
+2 + Int modifier.
+[[div]]
 +++ Table 4–14: Wizard
 
 ||~ ||~ ||~ ||~ ||~ ||~ ||||||||||||||||||||~ Spells Per Day||
@@ -26,14 +34,6 @@ parent:classes
 ||19th||+9/+4||+6||+6||+11|| ||4||4||4||4||4||4||4||4||3||3||
 ||20th||+10/+5||+6||+6||+12||[#bonus-feat Bonus feat], [#school-power school power]||4||4||4||4||4||4||4||4||4||4||
 [[/div]]
-+++ Alignment
-Any.
-+++ Hit Die
-d6.
-+++ Class Skills
-The wizard’s class skills are Appraise (Int), Craft (Int), Fly(Dex), Knowledge (all) (Int), Linguistics (Int), Profession(Wis), and Spellcraft (Int).
-+++ Skill Ranks Per Level
-2 + Int modifier.
 +++ Class Features
 The following are the class features of the wizard.
 +++ Weapon and Armor Proficiency
