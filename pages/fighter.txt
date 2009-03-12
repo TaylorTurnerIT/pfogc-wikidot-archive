@@ -10,7 +10,7 @@ The fighter’s class skills are Climb (Str), Craft (Int), Handle Animal (Cha), 
 2 + Int modifier.
 
 [[div]]
-++ Table 4–6: Fighter
+++ Table 4–7: Fighter
 
 ||~ ||~ Base Attack||~ Fort||~ Ref||~ Will||~ ||
 ||~ Level||~ Bonus||~ Save||~ Save||~ Save||~ Special||
