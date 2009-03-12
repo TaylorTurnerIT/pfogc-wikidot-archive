@@ -1,6 +1,15 @@
 title:Paladin
 parent:classes
-[[div style="float:right; width: 70%; padding: 0 2%"]]
++++ Alignment
+Lawful Good.
++++ Hit Die
+d10.
++++ Class Skills
+The paladin’s class skills are [[[skills#craft|Craft (Int)]]], [[[skills#diplomacy|Diplomacy (Cha)]]], [[[skills#handle-animal|Handle Animal (Cha)]]], [[[skills#heal|Heal (Wis)]]], [[[skills#knowledge|Knowledge (nobility) (Int)]]], [[[skills#knowledge|Knowledge (religion) (Int)]]], [[[skills#profession|Profession (Wis)]]], [[[skills#ride|Ride (Dex)]]], [[[skills#sense-motive|Sense Motive (Wis)]]], and [[[skills#spellcraft|Spellcraft (Int)]]]. 
++++ Skill Ranks Per Level
+2 + Int modifier.
+
+[[div]]
 ++ Table 4-9: Paladin
 ||~ ||~ Base Attack||~ Fort||~ Ref||~ Will||~ ||||||||~ Spells Per Day||
 ||~ Level||~ Bonus||~ Save||~ Save||~ Save||~ Special||~ 1st||~ 2nd||~ 3rd||~ 4th||
@@ -25,14 +34,6 @@ parent:classes
 ||19th||+19/+14/+9/+4||+11||+6||+6||[#smite-evil Smite evil] 7/day||4||3||3||2||
 ||20th||+20/+15/+10/+5||+12||+6||+6||[#holy-champion Holy champion]||4||4||3||3||
 [[/div]]
-+++ Alignment
-Lawful Good.
-+++ Hit Die
-d10.
-+++ Class Skills
-The paladin’s class skills are [[[skills#craft|Craft (Int)]]], [[[skills#diplomacy|Diplomacy (Cha)]]], [[[skills#handle-animal|Handle Animal (Cha)]]], [[[skills#heal|Heal (Wis)]]], [[[skills#knowledge|Knowledge (nobility) (Int)]]], [[[skills#knowledge|Knowledge (religion) (Int)]]], [[[skills#profession|Profession (Wis)]]], [[[skills#ride|Ride (Dex)]]], [[[skills#sense-motive|Sense Motive (Wis)]]], and [[[skills#spellcraft|Spellcraft (Int)]]]. 
-+++ Skill Ranks Per Level
-2 + Int modifier.
 +++ Class Features
 All of the following are class features of the paladin. 
 +++ Weapon and Armor Proficiency
