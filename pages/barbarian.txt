@@ -109,7 +109,7 @@ At 2nd level, a barbarian retains his Dexterity bonus to AC (if any) even if he 
 ++++ Trap Sense ([[[ability-types#extraordinary-abilities|Ex]]])
 At 3rd level, a barbarian gains a +1 bonus on Ref lex saves made to avoid traps and a +1 dodge bonus to AC against attacks made by traps. These bonuses rise by +1 every three barbarian levels thereafter (6th, 9th, 12th, 15th, and 18th level). Trap sense bonuses gained from multiple classes stack.
 [[# improved-uncanny-dodge]]
-Improved Uncanny Dodge ([[[ability-types#extraordinary-abilities|Ex]]]): At 5th level and higher, a barbarian can no longer be flanked. This defense denies a rogue the ability to sneak attack the barbarian by
+++++Improved Uncanny Dodge ([[[ability-types#extraordinary-abilities|Ex]]]): At 5th level and higher, a barbarian can no longer be flanked. This defense denies a rogue the ability to sneak attack the barbarian by
 flanking him, unless the attacker has at least four more rogue levels than the target has barbarian levels. If a character already has uncanny dodge from a second class, the character automatically gains improved uncanny dodge instead, and the levels from the classes that grant uncanny dodge stack to determine the minimum level a rogue must be to f lank the character.
 [[# damage-reduction]]
 ++++ Damage Reduction ([[[ability-types#extraordinary-abilities|Ex]]])
