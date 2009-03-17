@@ -1,4 +1,4 @@
-title:Spell Moment Of Prescience
+title:Moment Of Prescience
 ++++ [[[magic#divination|divination]]]
 
 [[table]]
