@@ -1,9 +1,7 @@
 title:Neutralize Poison
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#healing|healing]]])
 [[table]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] Bard 4, Cleric 4, Druid 4, Paladin 4, Ranger 3 
-
-Casting [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] Bard 4, Cleric 4, Druid 4, Paladin 4, Ranger 3 [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M/DF (charcoal) 
  [[/cell]] [[/row]]
