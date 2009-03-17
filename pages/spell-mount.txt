@@ -1,4 +1,4 @@
-title:Spell Mount
+title:Mount
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#summoning|summoning]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-1|sorcerer/wizard 1]]] 
