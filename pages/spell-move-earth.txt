@@ -1,4 +1,5 @@
 title:Move Earth
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] [[[[magic#descriptor|earth]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-6|druid 6]]], [[[spell-lists#wizard-6|sorcerer/wizard 6]]] 
