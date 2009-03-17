@@ -1,5 +1,6 @@
 title:Spell Moment Of Prescience
 ++++ [[[magic#divination|divination]]]
+
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-8|sorcerer/wizard 8]]] 
  [[/cell]] [[/row]]
@@ -8,7 +9,7 @@ title:Spell Moment Of Prescience
  [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] personal [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] you [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 hour/level or until discharged 
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 hour/level or until discharged [[/cell]][[/row]][[/table]]
  
 
 This spell grants you a powerful sixth sense in relation to yourself.
