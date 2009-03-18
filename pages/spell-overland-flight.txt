@@ -1,0 +1,13 @@
+title:Overland Flight
+++++ [[[magic#transmutation|transmutation]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-5|sorcerer/wizard 5]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] : V, S 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] personal [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] you [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 hour/level 
+ 
+
+This spell functions like a [[[spell-fly|fly]]] spell, except you can fly at a speed of 40 feet (30 feet if wearing medium or heavy armor, or if carrying a [[[description#carrying-capacity|medium or heavy load]]]) with bonus on [[[fly|Fly]]] skill checks equal to half your caster level. When using this spell for long-distance movement, you can [[[description#hustle|hustle]]] without taking nonlethal damage (a [[[description#forced-march|forced march]]] still requires Constitution checks). This means you can cover 64 miles in an eight-hour period of flight (or 48 miles at a speed of 30 feet).
