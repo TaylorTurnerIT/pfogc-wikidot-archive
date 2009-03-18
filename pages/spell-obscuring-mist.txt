@@ -1,0 +1,23 @@
+title:Obscuring Mist
+++++ [[[magic#conjuration|conjuration]]] ([[[magic#creation|creation]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-1|cleric 1]]], [[[spell-lists#druid-1|druid 1]]], [[[spell-lists#wizard-1|sorcerer/wizard 1]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] 20 ft.[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#effect|Effect]]]:**[[/cell]] [[cell]] cloud spreads in 20-ft. radius from you, 20 ft. high [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min./level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+[[/table]]
+ 
+
+A misty vapor arises around you. It is stationary. The vapor obscures all sight, including [[[ability-descriptions#darkvision|darkvision]]], beyond 5 feet. A creature 5 feet away has [[[combat#concealment|concealment]]] (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker cannot use sight to locate the target).
+
+A moderate wind (11+ mph), such as from a [[[spell-gust-of-wind|gust of wind]]] spell, disperses the fog in 4 rounds. A strong wind (21+ mph) disperses the fog in 1 round.
+
+A [[[spell-fireball|fireball]]], [[[spell-flame-strike|flame strike]]], or similar spell burns away the fog in the explosive or fiery spell's area. A [[[spell-wall-of-fire|wall of fire]]] burns away the fog in the area into which it deals damage.
+
+This spell does not function underwater.
