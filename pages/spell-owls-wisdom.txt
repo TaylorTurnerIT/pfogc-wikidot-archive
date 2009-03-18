@@ -1,4 +1,5 @@
 title:Owl's Wisdom
+parent:spells-index
 ++ [[# owls-wisdom]]Owl's Wisdom
 
 ++++ [[[magic#transmutation|transmutation]]]
