@@ -1,7 +1,5 @@
 title:Owl's Wisdom
 parent:spells-index
-++ [[# owls-wisdom]]Owl's Wisdom
-
 ++++ [[[magic#transmutation|transmutation]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-2|cleric 2]]], [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#paladin-2|paladin 2]]], [[[spell-lists#ranger-2|ranger 2]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
