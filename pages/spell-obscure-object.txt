@@ -1,4 +1,5 @@
 title:Obscure Object
+parent:spells-index
 ++++ [[[magic#abjuration|abjuration]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-1|bard 1]]], [[[spell-lists#cleric-3|cleric 3]]], [[[spell-lists#wizard-2|sorcerer/wizard 2]]] 
