@@ -1,4 +1,5 @@
 title:Obscuring Mist
+parent:spells-index
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#creation|creation]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-1|cleric 1]]], [[[spell-lists#druid-1|druid 1]]], [[[spell-lists#wizard-1|sorcerer/wizard 1]]] 
