@@ -1,4 +1,4 @@
-title:Npc Classes
+title:NPC Classes
 parent:classes
 + [[# adept]]ADEPT
 
