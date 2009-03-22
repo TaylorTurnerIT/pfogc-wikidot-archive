@@ -116,7 +116,7 @@ Born from elven and human parents, half-elves have trouble adjusting to either s
 
 **Favored Class:** Half-elves can choose any one class as their favored class at 1st level. Once made, this choice cannot be changed.
 
-+ [[# half-orcs]]Half-orcs
++ [[# half-orcs]]Half-Orcs
 Born from orc and human parents, half-orcs are outcasts, looked upon with fear, hatred, and pity by most of the civilized world. Half-orcs are not a new phenomenon: in the days when orcs and humans clashed endlessly, many who found themselves caught in-between were the subjects of terrible violence, with half-orcs as the  byproduct. While many half-orcs today share this dark history, others come from entire communities of half-orcs, bound together by their common lineage. Half-orcs favor many of the traits of their less-civilized parents, tending toward violence and a dark, brooding outlook. From their human parentage, half-orcs are gifted with a wide variety of passions. While these stereotypes are not universal, they are quite common. Half-orcs raised in orc society tend to blend in, earning positions of respect so long as they can physically match their peers. Those raised in human society often find themselves the targets of cruel prejudices and are frequently the suspect whenever a crime is uncovered. Due to such difficulties, many half-orcs turn to lives of crime or adventuring, where their combination of strength and wits serves them best.
 
 ++ Half-Orc Racial Traits
