@@ -28,6 +28,8 @@ A creature wounded by a spike growth or spike stones spell must succeed on a Ref
 
 //Treat Disease:// To treat a disease means to tend to a single diseased character. Every time the diseased character makes a saving throw against disease effects, you make a Heal check. The diseased character uses your check result or his saving throw, whichever is higher. 
 
+//Treat Bleed:// The Bleed condition can be removed by a DC 15 heal check.
+
 +++ Action
 Providing first aid, treating a wound, or treating poison is a standard action. Treating a disease or tending a creature wounded by a spike growth or spike stones spell takes 10 minutes of work. Treating deadly wounds takes 1 hour of work. Providing long-term care requires 8 hours of light activity.
 +++ Try Again
