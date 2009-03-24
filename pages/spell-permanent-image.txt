@@ -1,0 +1,13 @@
+title:Permanent Image
+++++ [[[magic#illusion|illusion]]] ([[[magic#figment|figment]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-6|bard 6]]], [[[spell-lists#wizard-6|sorcerer/wizard 6]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#effect|Effect]]]:**[[/cell]] [[cell]] figment that cannot extend beyond a 20-ft. cube + one 10-ft. cube/level (S) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] permanent (D) [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell functions like [[[spell-silent-image|silent image]]], except that the figment includes visual, auditory, olfactory, and thermal elements, and the spell is permanent. By concentrating, you can move the image within the limits of the range, but it is static while you are not concentrating.
+
+Material Component: A bit of fleece plus powdered jade worth 100 gp.
