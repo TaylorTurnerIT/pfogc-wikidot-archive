@@ -17,7 +17,7 @@ To create the trap, you must use a [[[spell-magic-circle-against-evil|magic circ
 
 The target creature is allowed a Will saving throw. If the saving throw succeeds, the creature resists the spell. If the saving throw fails, the creature is immediately drawn to the trap (spell resistance does not keep it from being called). 
 
-The creature can escape from the trap by successfully pitting its spell resistance against your caster level check, by dimensional travel, or with a successful Charisma check (DC 15 + 1/2 your caster level + your Cha modifier). It can try each method once per day. If it breaks loose, it can flee or attack you. A [[[spell-dimenstional-anchor|dimensional anchor]]] cast on the creature prevents its escape via dimensional travel. You can also employ a calling diagram (see [[[spell-magic-circle-against-evil|magic circle against evil]]]) to make the trap more secure. 
+The creature can escape from the trap by successfully pitting its spell resistance against your caster level check, by dimensional travel, or with a successful Charisma check (DC 15 + 1/2 your caster level + your Cha modifier). It can try each method once per day. If it breaks loose, it can flee or attack you. A [[[spell-dimensional-anchor|dimensional anchor]]] cast on the creature prevents its escape via dimensional travel. You can also employ a calling diagram (see [[[spell-magic-circle-against-evil|magic circle against evil]]]) to make the trap more secure. 
 
 If the creature does not break free of the trap, you can keep it bound for as long as you dare. You can attempt to compel the creature to perform a service by describing the service and perhaps offering some sort of reward. 
 
