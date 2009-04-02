@@ -1,8 +1,9 @@
 title:Planar Ally, Greater
-++++ [[[magic#conjuration|conjuration]]] ([[[magic#calling|calling]]]) [see text for lesser planar ally]; 
+++++ [[[magic#conjuration|conjuration]]] ([[[magic#calling|calling]]]) [see text for lesser planar ally] 
 [[table]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-8|cleric 8]]] [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, DF, M (offerings worth 2,500 gp plus payment) [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#effect|Effect]]]:**[[/cell]] [[cell]] up to three called elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear. [[/cell]][[/row]][/table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-8|cleric 8]]][[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, DF, M (offerings worth 2,500 gp plus payment, see text) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#effect|Effect]]]:**[[/cell]] [[cell]] up to three called elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear.  [[/cell]] [[/row]]
+[[/table]]
 
 This spell functions like [[[spell-planar-ally-lesser|lesser planar ally]]], except that you may call a single creature of 18 HD or less, or up to three creatures of the same kind whose Hit Dice total no more than 18. The creatures agree to help you and request your return payment together.
