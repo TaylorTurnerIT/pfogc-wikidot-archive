@@ -1,0 +1,9 @@
+title:Planar Ally
+++++ [[[magic#conjuration|conjuration]]] ([[[magic#calling|calling]]]) [see text for lesser planar ally]; 
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-6|cleric 6]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, DF, M (offerings worth 1,250 gp plus payment) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#effect|Effect]]]:**[[/cell]] [[cell]] one or two called elementals or outsiders, totaling no more than 12 HD, which cannot be more than 30 ft. apart when they appear [[/cell]] [[/row]]
+[[/table]]
+
+This spell functions like [[[spell-planar-ally-lesser|lesser planar ally]]], except you may call a single creature of 12 HD or less, or two creatures of the same kind whose Hit Dice total no more than 12. The creatures agree to help you and request your return payment together.
