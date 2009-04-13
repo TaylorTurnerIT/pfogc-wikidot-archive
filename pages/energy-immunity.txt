@@ -1,3 +1,3 @@
 title:Energy Immunity
 ++ [[# energy-immunity]]Energy Immunity
-A creature with energy immunity never takes damage from that energy type. If a creature has f ire immunity, it also has vulnerability to cold. If a creature has cold immunity, it also has vulnerability to f ire. Vulnerability means the creature takes half again as much (+50%) damage as normal from that energy type, regardless of whether a saving throw is allowed or if the save is a success or failure.
+A creature with energy immunity never takes damage from that energy type. If a creature has fire immunity, it also has vulnerability to cold. If a creature has cold immunity, it also has vulnerability to fire. Vulnerability means the creature takes half again as much (+50%) damage as normal from that energy type, regardless of whether a saving throw is allowed or if the save is a success or failure.
