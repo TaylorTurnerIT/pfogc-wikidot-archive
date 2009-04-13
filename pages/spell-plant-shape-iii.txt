@@ -1,4 +1,5 @@
 title:Plant Shape III
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-7|wizard/sorcerer 7]]] [[/cell]] [[/row]]
