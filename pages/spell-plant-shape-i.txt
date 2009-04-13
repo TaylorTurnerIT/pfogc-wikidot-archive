@@ -1,0 +1,19 @@
+title:Plant Shape I
+++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[[spell-lists#wizard-5|wizard/sorcerer 5]]] [[/cell]] [[/row]]
+[[row]] [[cell]] Casting [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (a piece of the creature whose form you plan to assume) 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] personal [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] you [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min/level (D) [[/cell]] [[/row]]
+[[/table]]
+ 
+
+When you cast this spell you can assume the form of any Small or Medium creature of the plant type. If the form you assume has any of the following abilities, you gain the listed ability: [[[ability-descriptions#darkvision|darkvision]]] 60 feet, [[[ability-descriptions#low-light-vision|low-light vision]]], constrict, improved grab, poison, and shriek. If the form you assume does not possess the ability to move, your speed is reduced to 5 feet and you lose all other forms of movement. If the creature has [[[energy-immunity|vulnerability]]] to one element, you gain that vulnerability.
+
+Small plant: If the form you take is that of a Small plant, you gain a +2 enhancement bonus to your Constitution and a +2 natural armor bonus.
+
+Medium plant: If the form you take is that of a Medium plant, you gain a +2 enhancement bonus to your Strength, a +2 enhancement bonus to your Constitution, and a +2 natural armor bonus.
