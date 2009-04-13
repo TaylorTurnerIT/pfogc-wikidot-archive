@@ -429,7 +429,7 @@ parent:main
 [[[spells#plane-shift|Plane Shift]]]
 [[[spells#plant-growth|Plant Growth]]]
 [[[spells#plant-shape-ii|Plant Shape II]]]
-[[[spells#plant-shape-ii|Plant Shape III]]]
+[[[spells#plant-shape-iii|Plant Shape III]]]
 [[[spells#plant-shape-i|Plant Shape I]]]
 [[[spells#poison|Poison]]]
 [[[spells#polar-ray|Polar Ray]]]
