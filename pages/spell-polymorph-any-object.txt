@@ -1,0 +1,41 @@
+title:Polymorph Any Object
+++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-8|sorcerer/wizard 8]]][[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M/DF (mercury, gum arabic, and smoke) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] one creature, or one nonmagical object of up to 100 cu. ft./level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] see text [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Fortitude negates (object); see text; Spell [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **Resistance:**[[/cell]] [[cell]] yes (object) [[/cell]] [[/row]]
+[[/table]]
+
+This spell functions like [[[spell-greater-polymorph|greater polymorph]]], except that it changes one object or creature into another. The duration of the spell depends on how radical a change is made from the original state to its enchanted state. The duration is determined by using the following guidelines. 
+
+||~ Changed Subject Is:||~ Increase to Duration Factor^^1^^||
+||Same kingdom (animal, vegetable, mineral)|| +5||
+||Same class (mammals, fungi, metals, etc.)|| +2||
+||Same size|| +2||
+||Related (twig is to tree, wolf fur is to wolf, etc.)|| +2||
+||Same or lower Intelligence|| +2||
+||||^^1^^ Add all that apply. Look up the total on the next table.||
+
+||~ Duration Factor||~ Duration||~ Example||
+||0|| 20 minutes|| Pebble to human||
+||2|| 1 hour|| Marionette to human||
+||4|| 3 hours|| Human to marionette||
+||5|| 12 hours|| Lizard to manticore||
+||6|| 2 days|| Sheep to wool coat||
+||7|| 1 week|| Shrew to manticore||
+||9+|| Permanent|| Manticore to shrew||
+
+If the target of the spell does not have physical ability scores (Strength, Dexterity, or Constitution), this spell grants a base score of 10 to each missing ability score. If the target of the spell does not have mental ability scores (Intelligence, Wisdom, or Charisma), polymorph any object grants a score of 5 to such scores. 
+
+Damage taken by the new form can result in the injury or death of the polymorphed creature. In general, damage occurs when the new form is changed through physical force. 
+
+A nonmagical object cannot be made into a magic item with this spell. Magic items aren't affected by this spell. 
+
+This spell cannot create material of great intrinsic value, such as copper, silver, gems, silk, gold, platinum, mithral, or adamantine. It also cannot reproduce the special properties of cold iron in order to overcome the [[[ability-descriptions#damage-reduction|damage reduction]]] of certain creatures. 
+
+This spell can also be used to duplicate the effects of [[[spell-baleful-polymorph|baleful polymorph]]], [[[spell-polymorph|polymorph]]], [[[spell-flesh-to-stone|flesh to stone]]], [[spell-stone-to-flesh|stone to flesh]]], [[[spell-transmute-mud-to-rock|transmute mud to rock]]], [[[spell-transmute-metal-to-wood|transmute metal to wood]]], or [[[spell-transmute-rock-to-mud|transmute rock to mud]]].
