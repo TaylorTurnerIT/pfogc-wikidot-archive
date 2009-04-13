@@ -712,7 +712,7 @@ parent:main
 [[[spell-plane-shift|Plane Shift]]]
 [[[spell-plant-growth|Plant Growth]]]
 [[[spell-plant-shape-ii|Plant Shape II]]]
-[[[spell-plant-shape-ii|Plant Shape III]]]
+[[[spell-plant-shape-iii|Plant Shape III]]]
 [[[spell-plant-shape-i|Plant Shape I]]]
 [[[spell-poison|Poison]]]
 [[[spell-polar-ray|Polar Ray]]]
