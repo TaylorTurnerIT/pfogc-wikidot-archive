@@ -1,7 +1,8 @@
 title:Plant Shape II
 ++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
 [[table]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] wizar./sorcerer 6 
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-6|wizard/sorcerer 6]]] [[/cell]] [[/row]]
+[[/table]]
  
 
 This spell functions as [[[spell-plant-shape-i|plant shape I]]] except that it also allows you to assume the form of a Large creature of the plant type. If the creature has immunity or resistance to any elements, you gain [[[resistance-to-energy|resistance 20]]] to those elements. You are also immune to critical hits and sneak attacks while in plant shape. If the creature has [[[energy-immunity|vulnerability]]] to one element, you gain that vulnerability.
