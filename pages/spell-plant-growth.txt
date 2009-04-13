@@ -1,4 +1,5 @@
 title:Plant Growth
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-3|druid 3]]], [[[spell-lists#ranger-3|ranger 3]]][[/cell]] [[/row]]
