@@ -1,0 +1,9 @@
+title:Polymorph, Greater
+++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] wizar./sorcerer 7 
+ 
+
+This spell functions as [[[spell-polymorph|polymorph]]] except that it allows the creature to take on the form of a dragon or plant creature. If you use this spell to cause the target to take on the form of an animal or magical beast, it functions as [[[spell-beast-shape-iv|beast shape IV]]]. If the form is that of an elemental, the spell functions as [[[spell-elemental-body-iii|elemental body III]]]. If the form is that of a humanoid, the spell functions as [[[spell-alter-self|alter self]]]. If the form is that of a plant, the spell functions as [[[spell-plant-shape-ii|plant shape II]]]. If the form is that of a dragon, the spell functions as [[[spell-form-of-the-dragon-i|form of the dragon I]]].
+
+The subject may choose to resume its normal form as a full-round action; doing so ends the spell.
