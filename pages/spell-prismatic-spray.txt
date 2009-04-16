@@ -1,4 +1,5 @@
 title:Prismatic Spray
+parent:spells-index
 ++++ [[[magic#evocation|evocation]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-7|sorcerer/wizard 7]]] 
