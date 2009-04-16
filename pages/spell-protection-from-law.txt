@@ -1,0 +1,8 @@
+title:Protection From Law
+++++ [[[magic#abjuration|abjuration]]] [[[[magic#descriptor|chaotic]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-1|cleric 1]]], [[[spell-lists#wizard-1|sorcerer/wizard 1]]] [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell functions like [[[spell-protection-from-evil|protection from evil]]], except that the deflection and resistance bonuses apply to attacks from lawful creatures, and lawful summoned creatures cannot touch the subject.
