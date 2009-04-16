@@ -1,0 +1,7 @@
+title:Prying Eyes, Greater
+++++ [[[magic#divination|divination]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-8|sorcerer/wizard 8]]] [[/cell]] [[/row]]
+[[/table]]
+
+This spell functions like [[[spell-prying-eyes|prying eyes]]], except that the eyes can see all things as they actually are, just as if they had [[[spell-true-seeing|true seeing]]] with a range of 120 feet. Thus, they can navigate darkened areas at full normal speed. Also, a greater prying eye's maximum Perception modifier is +25 instead of +15.
