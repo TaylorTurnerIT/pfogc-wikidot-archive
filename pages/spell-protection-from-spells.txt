@@ -1,0 +1,17 @@
+title:Protection From Spells
+++++ [[[magic#abjuration|abjuration]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-8|sorcerer/wizard 8]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (diamond worth 500 gp), F (One 1,000 gp diamond per target. Each subject must carry the gem for the duration of the spell. If a subject loses the gem, the spell ceases to affect him.) 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Targets]]]:**[[/cell]] [[cell]] up to one creature touched per four levels [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 10 min./level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates (harmless)[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes (harmless) [[/cell]] [[/row]]
+[[/table]]
+ 
+
+The subject gains a +8 resistance bonus on saving throws against spells and spell-like abilities (but not against supernatural and extraordinary abilities).
