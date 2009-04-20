@@ -8,7 +8,8 @@ title:Read Magic
  [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] personal [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] you [[/cell]] [[/row]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 10 min./level 
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 10 min./level [[/cell]] [[/row]]
+[[/table]]
  
 
 You can decipher magical inscriptions on objects—books, scrolls, weapons, and the like—that would otherwise be unintelligible. This deciphering does not normally invoke the magic contained in the writing, although it may do so in the case of a cursed or trapped scroll.
