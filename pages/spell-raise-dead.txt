@@ -2,9 +2,7 @@ title:Raise Dead
 parent:spells-index
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#healing|healing]]])
 [[table]]
-[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-5|cleric 5]]] 
-
-Casting [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-5|cleric 5]]] [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 minute [[/cell]] [[/row]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M, DF (diamond worth 5,000 gp) 
  [[/cell]] [[/row]]
