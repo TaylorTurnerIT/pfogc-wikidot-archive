@@ -1,4 +1,5 @@
 title:Reduce Animal
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-2|druid 2]]], [[[spell-lists#ranger-3|ranger 3]]] 
