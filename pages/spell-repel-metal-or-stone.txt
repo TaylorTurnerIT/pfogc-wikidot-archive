@@ -1,4 +1,5 @@
 title:Repel Metal Or Stone
+parent:spells-index
 ++++ [[[magic#abjuration|abjuration]]] [[[[magic#descriptor|earth]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-8|druid 8]]] 
