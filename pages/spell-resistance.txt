@@ -1,4 +1,5 @@
 title:Resistance
+parent:spells-index
 ++++ [[[magic#abjuration|abjuration]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-0|bard 0]]], [[[spell-lists#cleric-0|cleric 0]]], [[[spell-lists#druid-0|druid 0]]], [[[spell-lists#paladin-1|paladin 1]]], sorcerer/ wizard 0 
