@@ -1,4 +1,4 @@
-title:Spell Resistance Ability
+title:Spell Resistance
 ++ [[# spell-resistance]]Spell Resistance
 
 Spell resistance is a special defensive ability. If your spell is being resisted by a creature with spell resistance, you must make a caster level check (1d20 + caster level) at least equal to the creature’s spell resistance for the spell to affect that creature. The defender’s spell resistance is like an Armor Class against magical attacks. Include any adjustments to your caster level to this caster level check.
