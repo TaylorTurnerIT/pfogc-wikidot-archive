@@ -1,0 +1,13 @@
+title:Symbol Of Insanity
+++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|mind-affecting]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-8|cleric 8]]], [[[spell-lists#wizard-8|sorcerer/wizard 8]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (mercury and phosphorus, plus powdered diamond and opal worth a total of 5,000 gp) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates [[/cell]] [[/row]] 
+[[/table]]
+
+This spell functions like [[[spell-symbol-of-death|symbol of death]]], except that all creatures within the radius of the symbol of insanity instead become permanently insane (as the [[[spell-insanity|insanity]]] spell). 
+
+Unlike symbol of death, symbol of insanity has no hit point limit; once triggered, a symbol of insanity simply remains active for 10 minutes per caster level. 
+
+Note: Magic traps such as symbol of insanity are hard to detect and disable. A [[[rogue|rogue]]] (only) can use the [[[perception|Perception]]] skill to find a symbol of insanity and [[[disable-device|Disable Device]]] to thwart it. The DC in each case is 25 + spell level, or 33 for symbol of insanity.
