@@ -15,5 +15,5 @@ parent:special-abilities
 [[include paralysis]]
 [[include resistance-to-energy]]
 [[include scent]]
-[[include spell-resistance]]
+[[include spell-resistance-ability]]
 [[include turn-resistance]]
