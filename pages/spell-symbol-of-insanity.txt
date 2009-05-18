@@ -1,4 +1,5 @@
 title:Symbol Of Insanity
+parent:spells-index
 ++++ [[[magic#enchantment|enchantment]]] ([[[magic#compulsion|compulsion]]]) [[[[magic#descriptor|mind-affecting]]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-8|cleric 8]]], [[[spell-lists#wizard-8|sorcerer/wizard 8]]] [[/cell]] [[/row]]
