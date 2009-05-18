@@ -1,0 +1,12 @@
+title:Symbol Of Weakness
+++++ [[[magic#necromancy|necromancy]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-7|cleric 7]]], [[[spell-lists#wizard-7|sorcerer/wizard 7]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (mercury and phosphorus, plus powdered diamond and opal worth a total of 5,000 gp) [[/cell]] [[/row]]
+[[/table]]
+
+This spell functions like [[[spell-symbol-of-death|symbol of death]]], except that every creature within 60 feet of a symbol of weakness instead suffers crippling weakness that deals 3d6 points of [[[ability-descriptions#ability-damage|Strength damage]]]. 
+
+Unlike symbol of death, symbol of weakness has no hit point limit; once triggered, a symbol of weakness simply remains active for 10 minutes per caster level. 
+
+Note: Magic traps such as symbol of weakness are hard to detect and disable. A [[[rogue|rogue]]] (only) can use the [[[perception|Perception]]] skill to find a symbol of weakness and [[[disable-device|Disable Device]]] to thwart it. The DC in each case is 25 + spell level, or 32 for symbol of weakness.
