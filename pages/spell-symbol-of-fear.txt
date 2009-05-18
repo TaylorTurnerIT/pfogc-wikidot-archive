@@ -1,0 +1,10 @@
+title:Symbol Of Fear
+++++ [[[magic#necromancy|necromancy]]] [[[[magic#descriptor|fear, mind-affecting]]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-6|cleric 6]]], [[[spell-lists#wizard-6|sorcerer/wizard 6]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (mercury and phosphorus, plus powdered diamond and opal worth a total of 1,000 gp) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates 
+
+This spell functions like [[[spell-symbol-of-death|symbol of death]]], except that all creatures within 60 feet of the symbol of fear instead become [[[conditions#panicked|panicked]]] for 1 round per caster level. 
+
+Note: Magic traps such as symbol of fear are hard to detect and disable. A [[[rogue|rogue]]] (only) can use the [[[perception|Perception]]] skill to find a symbol of fear and [[[disable-device|Disable Device]]] to thwart it. The DC in each case is 25 + spell level, or 31 for symbol of fear.
