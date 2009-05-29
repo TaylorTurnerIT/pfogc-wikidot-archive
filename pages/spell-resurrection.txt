@@ -1,4 +1,5 @@
 title:Resurrection
+parent:spells-index
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#healing|healing]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-7|cleric 7]]] [[/cell]] [[/row]]
