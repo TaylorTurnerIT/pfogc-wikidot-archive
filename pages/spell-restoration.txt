@@ -1,0 +1,17 @@
+title:Restoration
+++++ [[[magic#conjuration|conjuration]]] ([[[magic#healing|healing]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-4|cleric 4]]], [[[spell-lists#paladin-4|paladin 4]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 minute [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (diamond dust worth 100 gp or 1,000 gp, see text) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] touch [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] creature touched [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] instantaneous [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates (harmless)[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes (harmless) [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell functions like [[[spell-lesser-restoration|lesser restoration]]], except that it also dispels [[[conditions#energy-drained|temporary negative levels]]] or one permanent negative level. If this spell is used to dispel a permanent negative level, it has a material component of diamond dust worth 1,000 gp. This spell cannot be used to dispel more than one permanent negative level possessed by a target in a one-week period.
+
+Restoration cures all [[[ability-score-bonuses-and-damage#ability-damage|temporary ability damage]]], and it restores all points permanently drained from a single ability score (your choice if more than one is drained). It also eliminates any [[[conditions#fatigued|fatigue]]] or [[[conditions#exhausted|exhaustion]]] suffered by the target.
