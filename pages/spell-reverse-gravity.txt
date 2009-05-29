@@ -1,0 +1,19 @@
+title:Reverse Gravity
+++++ [[[magic#transmutation|transmutation]]]
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-8|druid 8]]], [[[spell-lists#wizard-7|sorcerer/wizard 7]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M/DF (lodestone and iron filings) 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] medium (100 ft. + 10 ft./level) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#area|Area]]]:**[[/cell]] [[cell]] up to one 10-ft. cube per level (S) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 round/level (D) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] none; see text[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] no [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell reverses gravity in an area, causing all unattached objects and creatures within that area to fall upward and reach the top of the area in 1 round. If some solid object (such as a ceiling) is encountered in this fall, falling objects and creatures strike it in the same manner as they would during a normal downward fall. If an object or creature reaches the top of the area without striking anything, it remains there, oscillating slightly, until the spell ends. At the end of the spell duration, affected objects and creatures fall downward.
+
+Provided it has something to hold onto, a creature caught in the area can attempt a Reflex save to secure itself when the spell strikes. Creatures who can fly or levitate can keep themselves from falling.
