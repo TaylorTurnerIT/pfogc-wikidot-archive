@@ -1,4 +1,5 @@
 title:Righteous Might
+parent:spells-index
 ++++ [[[magic#transmutation|transmutation]]]
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-5|cleric 5]]] 
