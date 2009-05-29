@@ -1,0 +1,12 @@
+title:Restoration, Greater
+++++ [[[magic#conjuration|conjuration]]] ([[[magic#healing|healing]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#cleric-7|cleric 7]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M (diamond dust 5,000 gp) [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell functions like [[[spell-lesser-restoration|lesser restoration]]], except that it dispels all permanent and temporary [[[conditions#energy-drained|negative levels]]] afflicting the healed creature.
+
+Greater restoration also dispels all magical effects penalizing the creature's abilities, cures all [[[ability-score-bonuses-and-damage#ability-damage|temporary ability damage]]], and restores all points permanently drained from all ability scores. It also eliminates [[[conditions#fatigued|fatigue]] and [[[conditions#exhausted|exhaustion]]], and removes all forms of insanity, [[[conditions#confused|confusion]]], and similar mental effects.
