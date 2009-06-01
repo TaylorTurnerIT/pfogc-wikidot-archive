@@ -1,0 +1,42 @@
+title:Scrying
+++++ [[[magic#divination|divination]]] ([[[magic#scrying|scrying]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-3|bard 3]]], [[[spell-lists#cleric-5|cleric 5]]], [[[spell-lists#druid-4|druid 4]]], sorcerer/ wizard 4 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 hour [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, M/DF (a pool of water), F (a silver mirror worth 1,000 gp) 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] see text [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#effect|Effect]]]:**[[/cell]] [[cell]] magical sensor [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 min./level [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates[[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:**[[/cell]] [[cell]] yes [[/cell]] [[/row]]
+[[/table]]
+ 
+
+You can see and hear some creature, which may be at any distance. If the subject succeeds on a Will save, the [[[magic#divination|scrying]]] attempt simply fails.
+
+The difficulty of the save depends on how well you know the subject and what sort of physical connection (if any) you have to that creature.
+
+Furthermore, if the subject is on another plane, it gets a +5 bonus on its Will save.
+
+||~ Knowledge || Will Save Modifier ||
+|| None^^1^^ || +10 ||
+|| Secondhand (you have heard of the subject) || +5 ||
+|| Firsthand (you have met the subject) || +0 ||
+|| Familiar (you know the subject well) || –5 ||
+||^^1^^ You must have some sort of connection to a creature of which you have no knowledge. ||||
+
+Connection W ill Save Modifier 
+
+Likeness or picture –2 
+
+Possession or garment –4 
+
+Body part, lock of hair, bit of nail, etc. –10 
+
+If the save fails, you can see and hear the subject and the subject's surroundings (approximately 10 feet in all directions of the subject). If the subject moves, the sensor follows at a speed of up to 150 feet.
+
+As with all [[[magic#divination|divination]]] ([[[magic#scrying|scrying]]]) spells, the sensor has your full visual acuity, including any magical effects. In addition, the following spells have a 5% chance per caster level of operating through the sensor: detect chaos, detect evil, detect good, detect law, detect magic, and message.
+
+If the save succeeds, you can't attempt to scry on that subject again for at least 24 hours.
