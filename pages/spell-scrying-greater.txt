@@ -1,0 +1,13 @@
+title:Scrying, Greater
+++++ [[[magic#divination|divination]]] ([[[magic#scrying|scrying]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-6|bard 6]]], [[[spell-lists#cleric-7|cleric 7]]], [[[spell-lists#druid-7|druid 7]]], sorcerer/ wizard 7 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 1 hour/level [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell functions like [[[spell-scrying|scrying]]], except as noted above. Additionally, all of the following spells function reliably through the sensor: [[[spell-detect-chaos|detect chaos]]], [[[spell-detect-evil|detect evil]]], [[[spell-detect-good|detect good]]], [[[spell-detect-law|detect law]]], [[[spell-detect-magic|detect magic]]], [[[spell-message|message]]], [[[spell-read-magic|read magic]]], and [[[spell-tongues|tongues]]].
