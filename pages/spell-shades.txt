@@ -1,0 +1,7 @@
+title:Shades
+++++ [[[magic#illusion|illusion]]] ([[[magic#shadow|shadow]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-9|sorcerer/wizard 9]]] [[/row]]
+[[/table]]
+
+This spell functions like [[[spell-shadow-conjuration|shadow conjuration]]], except that it mimics sorcerer and wizard [[[magic#conjuration|conjuration]]] spells of 8th level or lower. The illusory conjurations created deal four-fifths (80%) damage to nonbelievers, and nondamaging effects are 80% likely to work against nonbelievers.
