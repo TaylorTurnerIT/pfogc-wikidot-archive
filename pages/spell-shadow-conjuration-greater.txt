@@ -1,4 +1,5 @@
 title:Shadow Conjuration, Greater
+parent:spells-index
 ++++ [[[magic#illusion|illusion]]] ([[[magic#shadow|shadow]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-7|sorcerer/wizard 7]]] [[/cell]] [[/row]] 
