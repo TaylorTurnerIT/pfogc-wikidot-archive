@@ -1,0 +1,7 @@
+title:Shadow Evocation, Greater
+++++ [[[magic#illusion|illusion]]] ([[[magic#shadow|shadow]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#wizard-8|sorcerer/wizard 8]]] [[/cell]] [[/row]]
+[[/table]]
+
+This spell functions like [[[spell-shadow-evocation|shadow evocation]]], except that it enables you to create partially real, illusory versions of sorcerer or wizard [[[magic#evocation|evocation]]] spells of 7th level or lower. If recognized as a greater shadow evocation, a damaging spell deals only three-fifths (60%) damage.
