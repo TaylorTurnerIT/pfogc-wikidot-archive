@@ -1,0 +1,19 @@
+title:Seeming
+++++ [[[magic#illusion|illusion]]] ([[[magic#glamer|glamer]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-5|bard 5]]], [[[spell-lists#wizard-5|sorcerer/wizard 5]]] 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] close (25 ft. + 5 ft./2 levels) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Targets]]]:**[[/cell]] [[cell]] one creature per two levels, no two of which can be more than 30 ft. apart [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 12 hours (D) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will negates or Will disbelief (if interacted with) [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#spell-resistance|Spell Resistance]]]:** [[/cell]] [[cell]] yes or no; see text [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell functions like [[[spell-disguise-self|disguise self]]], except that you can change the appearance of other people as well. Affected creatures resume their normal appearances if slain.
+
+Unwilling targets can negate the spell's effect on them by making Will saves or with spell resistance
