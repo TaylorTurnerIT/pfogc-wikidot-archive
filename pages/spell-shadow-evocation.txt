@@ -1,0 +1,22 @@
+title:Shadow Evocation
+++++ [[[magic#illusion|illusion]]] ([[[magic#shadow|shadow]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-5|bard 5]]], [[[spell-lists#wizard-5|sorcerer/wizard 5]]][[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] see text [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#effect|Effect]]]:**[[/cell]] [[cell]] see text [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] see text [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#saving-throw|Saving Throw]]]:**[[/cell]] [[cell]] Will disbelief (if interacted with); Spell [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **Resistance:**[[/cell]] [[cell]] yes [[/cell]] [[/row]]
+[[/table]]
+
+You tap energy from the Plane of Shadow to cast a quasi-real, illusory version of a sorcerer or wizard [[[magic#evocation|evocation]]] spell of 4th level or lower. (For a spell with more than one level, use the best one applicable to you.) 
+
+Spells that deal damage have normal effects unless an affected creature succeeds on a Will save. Each disbelieving creature takes only one-fifth damage from the attack. If the disbelieved attack has a special effect other than damage, that effect is one-fifth as strong (if applicable) or only 20% likely to occur. If recognized as a shadowevocation, a damaging spell deals only one-fifth (20%) damage. 
+
+Regardless of the result of the save to disbelieve, an affected creature is also allowed any save (or spell resistance) that the spell being simulated allows, but the save DC is set according to shadow evocation's level (5th) rather than the spell's normal level. 
+
+Nondamaging effects have normal effects except against those who disbelieve them. Against disbelievers, they have no effect. 
+
+Objects automatically succeed on their Will saves against this spell.
