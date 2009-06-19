@@ -1,4 +1,5 @@
 title:Secure Shelter
+parent:spells-index
 ++++ [[[magic#conjuration|conjuration]]] ([[[magic#creation|creation]]])
 [[table]]
 [[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#bard-4|bard 4]]], [[[spell-lists#wizard-4|sorcerer/wizard 4]]][[/cell]] [[/row]]
