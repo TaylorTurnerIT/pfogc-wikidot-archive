@@ -18,7 +18,7 @@ parent:main
 [[[prestige-classes#assassin|Assassin]]]
 [[[prestige-classes#dragon-disciple|Dragon Disciple]]]
 [[[prestige-classes#duelist|Duelist]]]
-[[[prestige-classes#eldrich-knight|Eldritch Knight]]]
+[[[prestige-classes#eldritch-knight|Eldritch Knight]]]
 [[[prestige-classes#loremaster|Loremaster]]]
 * [[[prestige-classes#loremaster-secrets|Loremaster Secrets]]]
 [[[prestige-classes#mystic-theurge|Mystic Theurge]]]
