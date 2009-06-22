@@ -321,7 +321,7 @@ These penalties last for 1 minute, except for ability damage, which must be heal
 
 ----
 
-+ [[# eldrich-kinght]]ELDRITCH KNIGHT 
++ [[# eldritch-knight]] ELDRITCH KNIGHT 
 
 **Hit Die:** d10. 
 +++ Requirements
