@@ -1054,7 +1054,7 @@ When you attempt to overrun a target, it can choose to avoid you, allowing you t
 +++ [[# sunder]] Sunder
 You can attempt to sunder an item held or worn by your opponent as part of an attack action in place of a melee attack. If you do not have the Improved Sunder feat, or a similar ability, attempting to sunder an item provokes an attack of opportunity from the target of your maneuver. You must be wielding a weapon to attempt a sunder. 
 
-If your attack is successful, you deal damage to the item normally. If the damage you deal exceeds the object’s hardness, the object gains the broken condition (see the Glossary chapter). If the damage you deal exceeds the object’s hardness and hit points, you can choose to destroy it. If you do not choose to destroy it, the object is left with only 1 hit point. 
+If your attack is successful, you deal damage to the item normally. If the damage you deal exceeds the object’s hardness, the object gains the [[[conditions#broken|broken]]] condition. If the damage you deal exceeds the object’s hardness and hit points, you can choose to destroy it. If you do not choose to destroy it, the object is left with only 1 hit point. 
 
 +++ [[# trip]] Trip
 You can attempt to trip an opponent as a melee attack. You can only trip an opponent who is one size category larger than you or smaller. If you do not have the Improved Trip feat, or a similar ability, initiating a trip provokes an attack of opportunity from the target of your maneuver.
