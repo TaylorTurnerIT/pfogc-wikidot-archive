@@ -1,0 +1,16 @@
+title:Shapechange
+++++ [[[magic#transmutation|transmutation]]] ([[[magic#polymorph|polymorph]]])
+[[table]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#level|Level]]]:**[[/cell]] [[cell]] [[[spell-lists#druid-9|druid 9]]], wizar./sorcerer 9 
+
+Casting [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#casting-time|Casting Time]]]:**[[/cell]] [[cell]] 1 [[[combat#standard-actions|standard action]]] [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#components|Components]]]:**[[/cell]] [[cell]] V, S, F (jade circlet worth 1,500 gp) 
+ [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#range|Range]]]:**[[/cell]] [[cell]] personal [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#target|Target]]]:**[[/cell]] [[cell]] you [[/cell]] [[/row]]
+[[row]] [[cell style="text-align: right"]] **[[[magic#duration|Duration]]]:**[[/cell]] [[cell]] 10 min/level (D) [[/cell]] [[/row]]
+[[/table]]
+ 
+
+This spell allows you to take the form of a wide variety of creatures. This spell can function as [[[spell-alter-self|alter self]]], [[[spell-beast-form-iv|beast form IV]]], [[[spell-elemental-body-iv|elemental body IV]]], [[[spell-form-of-the-dragon-iii|form of the dragon III]]], [[[spell-giant-form-ii|giant form II]]], and [[[spell-plant-shape-iii|plant shape III]]] depending on what form you take. You can change form once each round as a free action. The change takes place either immediately before your regular action or immediately after it, but not during the action.
