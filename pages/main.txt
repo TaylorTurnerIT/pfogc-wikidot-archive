@@ -1,4 +1,14 @@
 title:Main
+With the release of the Pathfinder RPG, Paizo has created their own System Reference Document
+
+[http://paizo.com/pathfinderRPG/prd/index.html Pathfinder Reference Document]
+
+With this release, this site has been made somewhat obsolete.  I'd welcome suggestions as to what should be done with the site at this point.
+
+I appreciate everyone who has clicked a banner (all 142 times).  I hope this site has provided a valuable resource to many.
+
+Joe Shill
+
 [[[basicsRacesDescription|Basics, Races and Description]]]
 [[[Classes]]]
 [[[Skills]]]
