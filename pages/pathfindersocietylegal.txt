@@ -1,2 +1,3 @@
-title:Pathfindersocietylegal
+title:Pathfinder Society Legal Content
 [[[pathfindersocietytraits| Traits]]]
+[[[pathfindersocietyfeats| Feats]]]
