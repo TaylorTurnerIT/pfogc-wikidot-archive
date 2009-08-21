@@ -1,4 +1,6 @@
 title:Pathfinder Society Legal Spells
++From Pathfinder Companion: Cheliax Empire of Devils
+
 Aura of the Unremarkable
 School enchantment (compulsion) [mind-affecting]; Level bard 3, sorcerer/wizard 4
 Casting
