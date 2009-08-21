@@ -1,20 +1,22 @@
 title:Main
 [[[pathfindersocietylegal|Pathfinder Society Legal Content]]]  This is content legal for Pathfinder Society play per Pathfinder Society Guide to Organized Play (version 2.0)
 
+My intention is to compile full set of legal content for Pathfinder Society that is not within the Pathfinder RPG core book.  This way, PFS members can have an easy resource for finding character options.
+
 ---
 With the release of the Pathfinder RPG, Paizo has created their own System Reference Document
 
 [http://paizo.com/pathfinderRPG/prd/index.html Pathfinder Reference Document]
 
-With this release, this site has been made somewhat obsolete.  I'd welcome suggestions as to what should be done with the site at this point.
+With this release, this site has been made somewhat obsolete.  This site will continue to host content from the Beta Test, as I understand that there are still continuing games that have not transitioned from the Beta Test to the Final Release.  
 
-I appreciate everyone who has clicked a banner (all 142 times).  I hope this site has provided a valuable resource to many.
+My thanks to everyone who has clicked a banner link.  
 
 Joe Shill (joe dot shill at gmail dot com)
 
 ---
 
-+ Pathfinder RPG BETA Content 
+++ Pathfinder RPG BETA Content 
 
 [[[basicsRacesDescription|Basics, Races and Description]]]
 [[[Classes]]]
