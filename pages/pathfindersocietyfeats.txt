@@ -1,4 +1,4 @@
-title:Pathfindersocietyfeats
+title:Pathfinder Society Legal Feats
 **Belier’s Bite** [Combat]
 Your unarmed strikes cause your opponent to bleed.
 Prerequisites: Improved Unarmed Strike.
