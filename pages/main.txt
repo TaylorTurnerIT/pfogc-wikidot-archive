@@ -1,4 +1,7 @@
 title:Main
+[[[pathfindersocietylegal|Pathfinder Society Legal Content]]]  This is content legal for Pathfinder Society play per Pathfinder Society Guide to Organized Play (version 2.0)
+
+---
 With the release of the Pathfinder RPG, Paizo has created their own System Reference Document
 
 [http://paizo.com/pathfinderRPG/prd/index.html Pathfinder Reference Document]
